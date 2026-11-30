@@ -1,0 +1,36 @@
+{
+  "title": "A Lost Civilization Was Hiding Under the Amazon",
+  "series": "UNEXPLAINED EARTH #1",
+  "style": "full motion graphics: d3 orthographic Earth zoom to Acre, layered animated rainforest, LiDAR laser sweep that strips the canopy and draws glowing earthworks, spreading map dots, counters, regrowing forest; CC BY 4.0 Nature figure as evidence",
+  "voice": {"provider": "elevenlabs", "voice_id": "uFIXVu9mmnDZ7dTKCBTX", "model": "eleven_v4"},
+  "gap": 0.7,
+  "tail": 1.8,
+  "spoken": {"2026": "twenty twenty six", "432": "four hundred thirty two", "80%": "eighty percent", "30,000": "thirty thousand", "600": "six hundred", "850": "eight hundred fifty", "3": "three"},
+  "lines": [
+    "Under the Amazon rainforest, scientists just found the ruins of a civilization. Maybe 3 million people. And nobody knew it was there.",
+    "For centuries, the Amazon was called a wild, untouched jungle. Too wild for great civilizations.",
+    "Then, in 2026, scientists flew over western Brazil with a laser.",
+    "It's called LiDAR. Hundreds of thousands of laser pulses every second, slipping through gaps in the leaves, all the way down to the ground.",
+    "Then the computer stripped the trees away. And the ground told a different story.",
+    "Perfect circles. Squares. Long, straight roads. Giant earthworks, carved into the land.",
+    "In one patch of jungle, they found 432 of them. Satellites had missed almost 80% of them.",
+    "Scientists now estimate there could be up to 30,000 across the region.",
+    "They call it the Aquiry civilization. Built from around 600 BC, to around 850 AD.",
+    "At its peak, researchers estimate it may have been home to as many as 3 million people.",
+    "Then, around 850 AD, it vanished.",
+    "Nobody knows why. War? Drought? Disease? It's still a mystery.",
+    "And the jungle grew back over everything. So completely, that the world forgot.",
+    "As the lead researcher put it, we can no longer call the Amazon a pristine wilderness.",
+    "What do you think ended them? Tell me in the comments. And follow for more mysteries the Earth is still hiding."
+  ],
+  "structure": {
+    "hook": "line 0: ruins of a civilization of maybe 3 million people found under the Amazon (cold open)",
+    "5W1H": "who (Aquiry builders; Pärssinen et al.), what (20,000+ earthworks; est. 24-30k; 1.25-3 M people), when (600 BC-AD 850; LiDAR study published Jul 2026), where (Acre & Amazonas, SW Amazonia, Brazil), how (airborne LiDAR stripping the canopy), why (collapse cause unknown)",
+    "rehooks": ["line 4: the ground told a different story", "line 10: then it vanished", "line 12: the world forgot"],
+    "tension": "lines 2-9",
+    "release": "line 10: it vanished",
+    "payoff": "lines 11-13: unsolved collapse; Amazon not pristine",
+    "cta": "line 14: comment question + follow line (first episode of the series, no earlier Short to point to)"
+  },
+  "notes": "Sources: Pärssinen et al., 'Over 20,000 precolonial earthworks in the Southwest Amazonia', Nature (29 Jul 2026, CC BY 4.0, doi s41586-026-10835-7); Archaeology Magazine Jul 2026; Live Science; The Art Newspaper 6 Aug 2026; EarthSky; Science Focus; Futura-Sciences. Facts: LiDAR over ~4,500 km² of Acre/Amazonas found 432 earthworks, only 36 previously known, satellites missed ~80%; extrapolated 24,000-30,000 in the ~183,000 km² Aquiry region; population estimate 1.25-3 million (assumes ~300 people per geoglyph); built ~600 BCE-850 CE; cause of end unknown; Pärssinen: 'We can no longer speak of the Amazon rainforest as a pristine wilderness'. Script says 'researchers estimate' / 'may have been' for the population figure."
+}
