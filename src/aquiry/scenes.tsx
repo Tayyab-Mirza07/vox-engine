@@ -668,14 +668,16 @@ export const SegEnd: React.FC<SegProps> = ({at}) => {
 export const AquiryThumb: React.FC = () => (
   <AbsoluteFill>
     <Terrain />
-    <svg width={W} height={H} style={{position: 'absolute'}}>{ew(-200).map((e, i) => <Earthwork key={i} {...e} />)}</svg>
+    <svg width={W} height={H} style={{position: 'absolute'}}>
+      {([{kind: 'square', x: 1010, y: 800, s: 230}, {kind: 'circle', x: 1380, y: 790, s: 250}, {kind: 'd', x: 1720, y: 810, s: 190}] as const).map((e, i) => <Earthwork key={i} {...e} at={-200} />)}
+    </svg>
     <AbsoluteFill style={{clipPath: 'polygon(0 0, 46% 0, 34% 100%, 0 100%)'}}>
       <Sky top="#2d5a4a" bottom="#0a1f17" />
       <Jungle />
     </AbsoluteFill>
     <div style={{position: 'absolute', left: '34%', top: 0, bottom: 0, width: 10, background: C.laser, transform: 'skewX(-6.3deg)', transformOrigin: 'top', boxShadow: `0 0 40px ${C.laser}`}} />
-    <div style={{position: 'absolute', right: 60, top: 60, width: 980, textAlign: 'right', fontFamily: SERIF, fontWeight: 900, fontSize: 118, lineHeight: 1, color: '#fff', textShadow: '0 8px 30px #000'}}>
-      3 MILLION PEOPLE<br /><span style={{color: C.gold}}>HIDDEN UNDER</span><br />THE AMAZON
+    <div style={{position: 'absolute', right: 60, top: 60, width: 980, textAlign: 'right', fontFamily: SERIF, fontWeight: 900, fontSize: 112, lineHeight: 1, color: '#fff', textShadow: '0 8px 30px #000'}}>
+      <span style={{fontSize: 70}}>UP TO</span><br />3 MILLION PEOPLE<br /><span style={{color: C.gold}}>HIDDEN UNDER</span><br />THE AMAZON
     </div>
     <div style={{position: 'absolute', left: 60, bottom: 60, fontFamily: SANS, fontWeight: 900, fontSize: 52, color: C.ink, background: C.laser, padding: '10px 28px'}}>LiDAR · 2026</div>
   </AbsoluteFill>
