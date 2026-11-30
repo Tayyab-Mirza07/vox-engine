@@ -30,6 +30,8 @@ import {Mcnair, T as mcnair} from './mcnair/Video';
 import {McnairThumb} from './mcnair/scenes';
 import {Choi, T as choi} from './choi/Video';
 import {ChoiThumb} from './choi/scenes';
+import {Vaujour, T as vaujour} from './vaujour/Video';
+import {VaujourThumb} from './vaujour/scenes';
 import {Magee, T as magee} from './magee/Video';
 import {MageeThumb} from './magee/scenes';
 import {Isdal, T as isdal} from './isdal/Video';
@@ -75,6 +77,8 @@ const Root: React.FC = () => (
     <Composition id="McnairThumb" component={McnairThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Choi" component={Choi} durationInFrames={choi.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="ChoiThumb" component={ChoiThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Vaujour" component={Vaujour} durationInFrames={vaujour.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="VaujourThumb" component={VaujourThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Magee" component={Magee} durationInFrames={magee.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="MageeThumb" component={MageeThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Isdal" component={Isdal} durationInFrames={isdal.totalFrames} fps={FPS} width={W} height={H} />

@@ -96,6 +96,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Same ESCAPED cartoon beat-synced style; imports helpers exported from `src/mcnair/scenes.tsx` (Title, Tag, Photo, Calendar, DashCam…);
   new props: steel cell `Door` with food slot, `Squeeze` body pouring out, `Dim` measurement arrows, sleeping-officer desks,
   helicopter, octopus, newspaper; Choi only a silhouette (no licensed photo); 1 PD Miryang photo; 2:27; CTA to McNair; thumbnail `ChoiThumb`.
+- `Vaujour` — ESCAPED #4: Michel & Nadine Vaujour helicopter escape from La Santé (Paris 1986); `src/vaujour/`,
+  `public/vaujour/{vo,photos,cta,music.mp3}`. ESCAPED style, 2:05 (Choi's 2:27 got 84% APV vs McNair's 2:51 at 51% — keep
+  ESCAPED episodes to one escape + one gimmick, 2:00–2:30); 2 CC BY-SA La Santé photos; couple as silhouettes; CTA to Choi.
 - Disk: Remotion leaves ~750 MB `/tmp/remotion-webpack-bundle-*` per render — delete them (`rm -rf /tmp/remotion-webpack-bundle-*`)
   before each long render or the disk fills ("No space left on device").
 - Viral cuts of finished Shorts: `scripts/cut-short.py <in> <out> a-b c-d …` (covers the progress bar, loudnorms) →
