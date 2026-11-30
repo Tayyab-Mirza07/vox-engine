@@ -1,0 +1,2149 @@
+{
+ "total": 139.42,
+ "lines": [
+  {
+   "index": 0,
+   "file": "chapo/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.068,
+   "sentences": [
+    {
+     "text": "He vanished from Mexico's most secure prison.",
+     "start": 0.25,
+     "end": 3.005,
+     "words": [
+      {
+       "w": "He",
+       "start": 0.25,
+       "end": 0.453
+      },
+      {
+       "w": "vanished",
+       "start": 0.453,
+       "end": 1.004
+      },
+      {
+       "w": "from",
+       "start": 1.004,
+       "end": 1.323
+      },
+      {
+       "w": "Mexico's",
+       "start": 1.323,
+       "end": 1.816
+      },
+      {
+       "w": "most",
+       "start": 1.816,
+       "end": 2.135
+      },
+      {
+       "w": "secure",
+       "start": 2.135,
+       "end": 2.57
+      },
+      {
+       "w": "prison.",
+       "start": 2.57,
+       "end": 3.005
+      }
+     ]
+    },
+    {
+     "text": "Through a hole in his shower floor.",
+     "start": 3.276,
+     "end": 5.318,
+     "words": [
+      {
+       "w": "Through",
+       "start": 3.276,
+       "end": 3.727
+      },
+      {
+       "w": "a",
+       "start": 3.727,
+       "end": 3.859
+      },
+      {
+       "w": "hole",
+       "start": 3.859,
+       "end": 4.151
+      },
+      {
+       "w": "in",
+       "start": 4.151,
+       "end": 4.337
+      },
+      {
+       "w": "his",
+       "start": 4.337,
+       "end": 4.575
+      },
+      {
+       "w": "shower",
+       "start": 4.575,
+       "end": 4.973
+      },
+      {
+       "w": "floor.",
+       "start": 4.973,
+       "end": 5.318
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "chapo/vo/line1.mp3",
+   "start": 6.018,
+   "dur": 10.841,
+   "sentences": [
+    {
+     "text": "July 11th, 2015.",
+     "start": 6.018,
+     "end": 7.932,
+     "words": [
+      {
+       "w": "July",
+       "start": 6.018,
+       "end": 6.341
+      },
+      {
+       "w": "11th,",
+       "start": 6.341,
+       "end": 6.899
+      },
+      {
+       "w": "2015.",
+       "start": 7.085,
+       "end": 7.932
+      }
+     ]
+    },
+    {
+     "text": "Altiplano prison.",
+     "start": 8.424,
+     "end": 9.514,
+     "words": [
+      {
+       "w": "Altiplano",
+       "start": 8.424,
+       "end": 9.06
+      },
+      {
+       "w": "prison.",
+       "start": 9.06,
+       "end": 9.514
+      }
+     ]
+    },
+    {
+     "text": "Inside one cell sat Joaquín Guzmán.",
+     "start": 10.078,
+     "end": 12.713,
+     "words": [
+      {
+       "w": "Inside",
+       "start": 10.078,
+       "end": 10.627
+      },
+      {
+       "w": "one",
+       "start": 10.627,
+       "end": 10.956
+      },
+      {
+       "w": "cell",
+       "start": 10.956,
+       "end": 11.359
+      },
+      {
+       "w": "sat",
+       "start": 11.359,
+       "end": 11.688
+      },
+      {
+       "w": "Joaquín",
+       "start": 11.688,
+       "end": 12.237
+      },
+      {
+       "w": "Guzmán.",
+       "start": 12.237,
+       "end": 12.713
+      }
+     ]
+    },
+    {
+     "text": "El Chapo.",
+     "start": 13.308,
+     "end": 13.942,
+     "words": [
+      {
+       "w": "El",
+       "start": 13.308,
+       "end": 13.53
+      },
+      {
+       "w": "Chapo.",
+       "start": 13.53,
+       "end": 13.942
+      }
+     ]
+    },
+    {
+     "text": "The most wanted drug lord in the world.",
+     "start": 14.415,
+     "end": 16.859,
+     "words": [
+      {
+       "w": "The",
+       "start": 14.415,
+       "end": 14.671
+      },
+      {
+       "w": "most",
+       "start": 14.671,
+       "end": 14.983
+      },
+      {
+       "w": "wanted",
+       "start": 14.983,
+       "end": 15.41
+      },
+      {
+       "w": "drug",
+       "start": 15.41,
+       "end": 15.722
+      },
+      {
+       "w": "lord",
+       "start": 15.722,
+       "end": 16.035
+      },
+      {
+       "w": "in",
+       "start": 16.035,
+       "end": 16.234
+      },
+      {
+       "w": "the",
+       "start": 16.234,
+       "end": 16.489
+      },
+      {
+       "w": "world.",
+       "start": 16.489,
+       "end": 16.859
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "chapo/vo/line2.mp3",
+   "start": 17.559,
+   "dur": 7.784,
+   "sentences": [
+    {
+     "text": "He had escaped a Mexican prison once before.",
+     "start": 17.559,
+     "end": 19.973,
+     "words": [
+      {
+       "w": "He",
+       "start": 17.559,
+       "end": 17.735
+      },
+      {
+       "w": "had",
+       "start": 17.735,
+       "end": 17.961
+      },
+      {
+       "w": "escaped",
+       "start": 17.961,
+       "end": 18.389
+      },
+      {
+       "w": "a",
+       "start": 18.389,
+       "end": 18.514
+      },
+      {
+       "w": "Mexican",
+       "start": 18.514,
+       "end": 18.942
+      },
+      {
+       "w": "prison",
+       "start": 18.942,
+       "end": 19.319
+      },
+      {
+       "w": "once",
+       "start": 19.319,
+       "end": 19.596
+      },
+      {
+       "w": "before.",
+       "start": 19.596,
+       "end": 19.973
+      }
+     ]
+    },
+    {
+     "text": "And now, he feared one thing above all.",
+     "start": 20.478,
+     "end": 23.337,
+     "words": [
+      {
+       "w": "And",
+       "start": 20.478,
+       "end": 20.757
+      },
+      {
+       "w": "now,",
+       "start": 20.757,
+       "end": 21.035
+      },
+      {
+       "w": "he",
+       "start": 21.238,
+       "end": 21.461
+      },
+      {
+       "w": "feared",
+       "start": 21.461,
+       "end": 21.938
+      },
+      {
+       "w": "one",
+       "start": 21.938,
+       "end": 22.224
+      },
+      {
+       "w": "thing",
+       "start": 22.224,
+       "end": 22.637
+      },
+      {
+       "w": "above",
+       "start": 22.637,
+       "end": 23.051
+      },
+      {
+       "w": "all.",
+       "start": 23.051,
+       "end": 23.337
+      }
+     ]
+    },
+    {
+     "text": "Being sent to America.",
+     "start": 23.899,
+     "end": 25.343,
+     "words": [
+      {
+       "w": "Being",
+       "start": 23.899,
+       "end": 24.29
+      },
+      {
+       "w": "sent",
+       "start": 24.29,
+       "end": 24.621
+      },
+      {
+       "w": "to",
+       "start": 24.621,
+       "end": 24.832
+      },
+      {
+       "w": "America.",
+       "start": 24.832,
+       "end": 25.343
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "chapo/vo/line3.mp3",
+   "start": 26.043,
+   "dur": 5.825,
+   "sentences": [
+    {
+     "text": "Outside, his family and his men started digging.",
+     "start": 26.043,
+     "end": 28.971,
+     "words": [
+      {
+       "w": "Outside,",
+       "start": 26.043,
+       "end": 26.637
+      },
+      {
+       "w": "his",
+       "start": 26.877,
+       "end": 27.099
+      },
+      {
+       "w": "family",
+       "start": 27.099,
+       "end": 27.468
+      },
+      {
+       "w": "and",
+       "start": 27.468,
+       "end": 27.69
+      },
+      {
+       "w": "his",
+       "start": 27.69,
+       "end": 27.912
+      },
+      {
+       "w": "men",
+       "start": 27.912,
+       "end": 28.134
+      },
+      {
+       "w": "started",
+       "start": 28.134,
+       "end": 28.553
+      },
+      {
+       "w": "digging.",
+       "start": 28.553,
+       "end": 28.971
+      }
+     ]
+    },
+    {
+     "text": "A tunnel, aimed straight at his cell.",
+     "start": 29.504,
+     "end": 31.868,
+     "words": [
+      {
+       "w": "A",
+       "start": 29.504,
+       "end": 29.636
+      },
+      {
+       "w": "tunnel,",
+       "start": 29.636,
+       "end": 30.032
+      },
+      {
+       "w": "aimed",
+       "start": 30.405,
+       "end": 30.727
+      },
+      {
+       "w": "straight",
+       "start": 30.727,
+       "end": 31.198
+      },
+      {
+       "w": "at",
+       "start": 31.198,
+       "end": 31.372
+      },
+      {
+       "w": "his",
+       "start": 31.372,
+       "end": 31.595
+      },
+      {
+       "w": "cell.",
+       "start": 31.595,
+       "end": 31.868
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "chapo/vo/line4.mp3",
+   "start": 32.568,
+   "dur": 5.46,
+   "sentences": [
+    {
+     "text": "For days, the camera in his cell picked up loud hammering.",
+     "start": 32.568,
+     "end": 36.307,
+     "words": [
+      {
+       "w": "For",
+       "start": 32.568,
+       "end": 32.921
+      },
+      {
+       "w": "days,",
+       "start": 32.921,
+       "end": 33.351
+      },
+      {
+       "w": "the",
+       "start": 33.601,
+       "end": 33.833
+      },
+      {
+       "w": "camera",
+       "start": 33.833,
+       "end": 34.22
+      },
+      {
+       "w": "in",
+       "start": 34.22,
+       "end": 34.4
+      },
+      {
+       "w": "his",
+       "start": 34.4,
+       "end": 34.632
+      },
+      {
+       "w": "cell",
+       "start": 34.632,
+       "end": 34.916
+      },
+      {
+       "w": "picked",
+       "start": 34.916,
+       "end": 35.302
+      },
+      {
+       "w": "up",
+       "start": 35.302,
+       "end": 35.483
+      },
+      {
+       "w": "loud",
+       "start": 35.483,
+       "end": 35.766
+      },
+      {
+       "w": "hammering.",
+       "start": 35.766,
+       "end": 36.307
+      }
+     ]
+    },
+    {
+     "text": "The guards did nothing.",
+     "start": 36.895,
+     "end": 38.028,
+     "words": [
+      {
+       "w": "The",
+       "start": 36.895,
+       "end": 37.099
+      },
+      {
+       "w": "guards",
+       "start": 37.099,
+       "end": 37.439
+      },
+      {
+       "w": "did",
+       "start": 37.439,
+       "end": 37.643
+      },
+      {
+       "w": "nothing.",
+       "start": 37.643,
+       "end": 38.028
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "chapo/vo/line5.mp3",
+   "start": 38.728,
+   "dur": 8.255,
+   "sentences": [
+    {
+     "text": "That night, El Chapo walked toward the shower.",
+     "start": 38.728,
+     "end": 41.691,
+     "words": [
+      {
+       "w": "That",
+       "start": 38.728,
+       "end": 39.133
+      },
+      {
+       "w": "night,",
+       "start": 39.133,
+       "end": 39.612
+      },
+      {
+       "w": "El",
+       "start": 39.947,
+       "end": 40.112
+      },
+      {
+       "w": "Chapo",
+       "start": 40.112,
+       "end": 40.418
+      },
+      {
+       "w": "walked",
+       "start": 40.418,
+       "end": 40.772
+      },
+      {
+       "w": "toward",
+       "start": 40.772,
+       "end": 41.126
+      },
+      {
+       "w": "the",
+       "start": 41.126,
+       "end": 41.338
+      },
+      {
+       "w": "shower.",
+       "start": 41.338,
+       "end": 41.691
+      }
+     ]
+    },
+    {
+     "text": "The one corner the camera couldn't see.",
+     "start": 42.243,
+     "end": 44.141,
+     "words": [
+      {
+       "w": "The",
+       "start": 42.243,
+       "end": 42.449
+      },
+      {
+       "w": "one",
+       "start": 42.449,
+       "end": 42.655
+      },
+      {
+       "w": "corner",
+       "start": 42.655,
+       "end": 42.998
+      },
+      {
+       "w": "the",
+       "start": 42.998,
+       "end": 43.204
+      },
+      {
+       "w": "camera",
+       "start": 43.204,
+       "end": 43.547
+      },
+      {
+       "w": "couldn't",
+       "start": 43.547,
+       "end": 43.936
+      },
+      {
+       "w": "see.",
+       "start": 43.936,
+       "end": 44.141
+      }
+     ]
+    },
+    {
+     "text": "He crouched down.",
+     "start": 44.858,
+     "end": 45.703,
+     "words": [
+      {
+       "w": "He",
+       "start": 44.858,
+       "end": 45.018
+      },
+      {
+       "w": "crouched",
+       "start": 45.018,
+       "end": 45.452
+      },
+      {
+       "w": "down.",
+       "start": 45.452,
+       "end": 45.703
+      }
+     ]
+    },
+    {
+     "text": "And he was gone.",
+     "start": 46.294,
+     "end": 46.983,
+     "words": [
+      {
+       "w": "And",
+       "start": 46.294,
+       "end": 46.466
+      },
+      {
+       "w": "he",
+       "start": 46.466,
+       "end": 46.6
+      },
+      {
+       "w": "was",
+       "start": 46.6,
+       "end": 46.772
+      },
+      {
+       "w": "gone.",
+       "start": 46.772,
+       "end": 46.983
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "chapo/vo/line6.mp3",
+   "start": 47.683,
+   "dur": 6.269,
+   "sentences": [
+    {
+     "text": "Under the shower was a hole, about twenty inches wide.",
+     "start": 47.683,
+     "end": 50.928,
+     "words": [
+      {
+       "w": "Under",
+       "start": 47.683,
+       "end": 48.02
+      },
+      {
+       "w": "the",
+       "start": 48.02,
+       "end": 48.253
+      },
+      {
+       "w": "shower",
+       "start": 48.253,
+       "end": 48.642
+      },
+      {
+       "w": "was",
+       "start": 48.642,
+       "end": 48.876
+      },
+      {
+       "w": "a",
+       "start": 48.876,
+       "end": 49.006
+      },
+      {
+       "w": "hole,",
+       "start": 49.006,
+       "end": 49.291
+      },
+      {
+       "w": "about",
+       "start": 49.527,
+       "end": 49.864
+      },
+      {
+       "w": "twenty",
+       "start": 49.864,
+       "end": 50.253
+      },
+      {
+       "w": "inches",
+       "start": 50.253,
+       "end": 50.642
+      },
+      {
+       "w": "wide.",
+       "start": 50.642,
+       "end": 50.928
+      }
+     ]
+    },
+    {
+     "text": "A ladder dropped more than thirty feet down.",
+     "start": 51.481,
+     "end": 53.952,
+     "words": [
+      {
+       "w": "A",
+       "start": 51.481,
+       "end": 51.61
+      },
+      {
+       "w": "ladder",
+       "start": 51.61,
+       "end": 51.996
+      },
+      {
+       "w": "dropped",
+       "start": 51.996,
+       "end": 52.433
+      },
+      {
+       "w": "more",
+       "start": 52.433,
+       "end": 52.716
+      },
+      {
+       "w": "than",
+       "start": 52.716,
+       "end": 53
+      },
+      {
+       "w": "thirty",
+       "start": 53,
+       "end": 53.386
+      },
+      {
+       "w": "feet",
+       "start": 53.386,
+       "end": 53.669
+      },
+      {
+       "w": "down.",
+       "start": 53.669,
+       "end": 53.952
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "chapo/vo/line7.mp3",
+   "start": 54.652,
+   "dur": 7.471,
+   "sentences": [
+    {
+     "text": "And then, a tunnel.",
+     "start": 54.652,
+     "end": 56.026,
+     "words": [
+      {
+       "w": "And",
+       "start": 54.652,
+       "end": 54.885
+      },
+      {
+       "w": "then,",
+       "start": 54.885,
+       "end": 55.171
+      },
+      {
+       "w": "a",
+       "start": 55.483,
+       "end": 55.618
+      },
+      {
+       "w": "tunnel.",
+       "start": 55.618,
+       "end": 56.026
+      }
+     ]
+    },
+    {
+     "text": "Almost a mile long.",
+     "start": 56.51,
+     "end": 58.012,
+     "words": [
+      {
+       "w": "Almost",
+       "start": 56.51,
+       "end": 57.046
+      },
+      {
+       "w": "a",
+       "start": 57.046,
+       "end": 57.225
+      },
+      {
+       "w": "mile",
+       "start": 57.225,
+       "end": 57.619
+      },
+      {
+       "w": "long.",
+       "start": 57.619,
+       "end": 58.012
+      }
+     ]
+    },
+    {
+     "text": "With lights.",
+     "start": 58.43,
+     "end": 59.186,
+     "words": [
+      {
+       "w": "With",
+       "start": 58.43,
+       "end": 58.75
+      },
+      {
+       "w": "lights.",
+       "start": 58.75,
+       "end": 59.186
+      }
+     ]
+    },
+    {
+     "text": "Fresh air pumped in.",
+     "start": 59.585,
+     "end": 60.893,
+     "words": [
+      {
+       "w": "Fresh",
+       "start": 59.585,
+       "end": 59.972
+      },
+      {
+       "w": "air",
+       "start": 59.972,
+       "end": 60.239
+      },
+      {
+       "w": "pumped",
+       "start": 60.239,
+       "end": 60.685
+      },
+      {
+       "w": "in.",
+       "start": 60.685,
+       "end": 60.893
+      }
+     ]
+    },
+    {
+     "text": "And rails.",
+     "start": 61.291,
+     "end": 62.123,
+     "words": [
+      {
+       "w": "And",
+       "start": 61.291,
+       "end": 61.632
+      },
+      {
+       "w": "rails.",
+       "start": 61.632,
+       "end": 62.123
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "chapo/vo/line8.mp3",
+   "start": 62.823,
+   "dur": 6.034,
+   "sentences": [
+    {
+     "text": "On those rails waited a motorcycle, rigged to pull a cart.",
+     "start": 62.823,
+     "end": 66.488,
+     "words": [
+      {
+       "w": "On",
+       "start": 62.823,
+       "end": 63.026
+      },
+      {
+       "w": "those",
+       "start": 63.026,
+       "end": 63.402
+      },
+      {
+       "w": "rails",
+       "start": 63.402,
+       "end": 63.779
+      },
+      {
+       "w": "waited",
+       "start": 63.779,
+       "end": 64.213
+      },
+      {
+       "w": "a",
+       "start": 64.213,
+       "end": 64.358
+      },
+      {
+       "w": "motorcycle,",
+       "start": 64.358,
+       "end": 65.024
+      },
+      {
+       "w": "rigged",
+       "start": 65.278,
+       "end": 65.649
+      },
+      {
+       "w": "to",
+       "start": 65.649,
+       "end": 65.821
+      },
+      {
+       "w": "pull",
+       "start": 65.821,
+       "end": 66.093
+      },
+      {
+       "w": "a",
+       "start": 66.093,
+       "end": 66.216
+      },
+      {
+       "w": "cart.",
+       "start": 66.216,
+       "end": 66.488
+      }
+     ]
+    },
+    {
+     "text": "El Chapo rode out of prison.",
+     "start": 67.038,
+     "end": 68.857,
+     "words": [
+      {
+       "w": "El",
+       "start": 67.038,
+       "end": 67.244
+      },
+      {
+       "w": "Chapo",
+       "start": 67.244,
+       "end": 67.625
+      },
+      {
+       "w": "rode",
+       "start": 67.625,
+       "end": 67.948
+      },
+      {
+       "w": "out",
+       "start": 67.948,
+       "end": 68.212
+      },
+      {
+       "w": "of",
+       "start": 68.212,
+       "end": 68.417
+      },
+      {
+       "w": "prison.",
+       "start": 68.417,
+       "end": 68.857
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "chapo/vo/line9.mp3",
+   "start": 69.557,
+   "dur": 5.016,
+   "sentences": [
+    {
+     "text": "The tunnel came up inside a half built house in a field.",
+     "start": 69.557,
+     "end": 72.697,
+     "words": [
+      {
+       "w": "The",
+       "start": 69.557,
+       "end": 69.785
+      },
+      {
+       "w": "tunnel",
+       "start": 69.785,
+       "end": 70.165
+      },
+      {
+       "w": "came",
+       "start": 70.165,
+       "end": 70.444
+      },
+      {
+       "w": "up",
+       "start": 70.444,
+       "end": 70.621
+      },
+      {
+       "w": "inside",
+       "start": 70.621,
+       "end": 71.001
+      },
+      {
+       "w": "a",
+       "start": 71.001,
+       "end": 71.127
+      },
+      {
+       "w": "half",
+       "start": 71.127,
+       "end": 71.406
+      },
+      {
+       "w": "built",
+       "start": 71.406,
+       "end": 71.735
+      },
+      {
+       "w": "house",
+       "start": 71.735,
+       "end": 72.064
+      },
+      {
+       "w": "in",
+       "start": 72.064,
+       "end": 72.242
+      },
+      {
+       "w": "a",
+       "start": 72.242,
+       "end": 72.368
+      },
+      {
+       "w": "field.",
+       "start": 72.368,
+       "end": 72.697
+      }
+     ]
+    },
+    {
+     "text": "And he disappeared.",
+     "start": 73.144,
+     "end": 74.573,
+     "words": [
+      {
+       "w": "And",
+       "start": 73.144,
+       "end": 73.457
+      },
+      {
+       "w": "he",
+       "start": 73.457,
+       "end": 73.701
+      },
+      {
+       "w": "disappeared.",
+       "start": 73.701,
+       "end": 74.573
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "chapo/vo/line10.mp3",
+   "start": 75.273,
+   "dur": 5.747,
+   "sentences": [
+    {
+     "text": "Mexico was humiliated.",
+     "start": 75.273,
+     "end": 77.097,
+     "words": [
+      {
+       "w": "Mexico",
+       "start": 75.273,
+       "end": 75.855
+      },
+      {
+       "w": "was",
+       "start": 75.855,
+       "end": 76.204
+      },
+      {
+       "w": "humiliated.",
+       "start": 76.204,
+       "end": 77.097
+      }
+     ]
+    },
+    {
+     "text": "Prison officials were charged.",
+     "start": 77.616,
+     "end": 79.189,
+     "words": [
+      {
+       "w": "Prison",
+       "start": 77.616,
+       "end": 77.985
+      },
+      {
+       "w": "officials",
+       "start": 77.985,
+       "end": 78.501
+      },
+      {
+       "w": "were",
+       "start": 78.501,
+       "end": 78.771
+      },
+      {
+       "w": "charged.",
+       "start": 78.771,
+       "end": 79.189
+      }
+     ]
+    },
+    {
+     "text": "And the hunt was on.",
+     "start": 79.62,
+     "end": 81.02,
+     "words": [
+      {
+       "w": "And",
+       "start": 79.62,
+       "end": 79.9
+      },
+      {
+       "w": "the",
+       "start": 79.9,
+       "end": 80.18
+      },
+      {
+       "w": "hunt",
+       "start": 80.18,
+       "end": 80.522
+      },
+      {
+       "w": "was",
+       "start": 80.522,
+       "end": 80.802
+      },
+      {
+       "w": "on.",
+       "start": 80.802,
+       "end": 81.02
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "chapo/vo/line11.mp3",
+   "start": 81.72,
+   "dur": 5.381,
+   "sentences": [
+    {
+     "text": "But in the end, El Chapo's biggest weakness wasn't a guard.",
+     "start": 81.72,
+     "end": 85.468,
+     "words": [
+      {
+       "w": "But",
+       "start": 81.72,
+       "end": 81.94
+      },
+      {
+       "w": "in",
+       "start": 81.94,
+       "end": 82.112
+      },
+      {
+       "w": "the",
+       "start": 82.112,
+       "end": 82.333
+      },
+      {
+       "w": "end,",
+       "start": 82.333,
+       "end": 82.553
+      },
+      {
+       "w": "El",
+       "start": 82.918,
+       "end": 83.119
+      },
+      {
+       "w": "Chapo's",
+       "start": 83.119,
+       "end": 83.548
+      },
+      {
+       "w": "biggest",
+       "start": 83.548,
+       "end": 84.035
+      },
+      {
+       "w": "weakness",
+       "start": 84.035,
+       "end": 84.58
+      },
+      {
+       "w": "wasn't",
+       "start": 84.58,
+       "end": 84.952
+      },
+      {
+       "w": "a",
+       "start": 84.952,
+       "end": 85.095
+      },
+      {
+       "w": "guard.",
+       "start": 85.095,
+       "end": 85.468
+      }
+     ]
+    },
+    {
+     "text": "It was his ego.",
+     "start": 86.006,
+     "end": 87.101,
+     "words": [
+      {
+       "w": "It",
+       "start": 86.006,
+       "end": 86.232
+      },
+      {
+       "w": "was",
+       "start": 86.232,
+       "end": 86.521
+      },
+      {
+       "w": "his",
+       "start": 86.521,
+       "end": 86.811
+      },
+      {
+       "w": "ego.",
+       "start": 86.811,
+       "end": 87.101
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "chapo/vo/line12.mp3",
+   "start": 87.801,
+   "dur": 6.531,
+   "sentences": [
+    {
+     "text": "On the run, he wanted a movie made about his life.",
+     "start": 87.801,
+     "end": 90.644,
+     "words": [
+      {
+       "w": "On",
+       "start": 87.801,
+       "end": 87.991
+      },
+      {
+       "w": "the",
+       "start": 87.991,
+       "end": 88.236
+      },
+      {
+       "w": "run,",
+       "start": 88.236,
+       "end": 88.48
+      },
+      {
+       "w": "he",
+       "start": 88.734,
+       "end": 88.894
+      },
+      {
+       "w": "wanted",
+       "start": 88.894,
+       "end": 89.235
+      },
+      {
+       "w": "a",
+       "start": 89.235,
+       "end": 89.348
+      },
+      {
+       "w": "movie",
+       "start": 89.348,
+       "end": 89.644
+      },
+      {
+       "w": "made",
+       "start": 89.644,
+       "end": 89.894
+      },
+      {
+       "w": "about",
+       "start": 89.894,
+       "end": 90.189
+      },
+      {
+       "w": "his",
+       "start": 90.189,
+       "end": 90.394
+      },
+      {
+       "w": "life.",
+       "start": 90.394,
+       "end": 90.644
+      }
+     ]
+    },
+    {
+     "text": "He reached out to an actress.",
+     "start": 91.165,
+     "end": 92.531,
+     "words": [
+      {
+       "w": "He",
+       "start": 91.165,
+       "end": 91.314
+      },
+      {
+       "w": "reached",
+       "start": 91.314,
+       "end": 91.677
+      },
+      {
+       "w": "out",
+       "start": 91.677,
+       "end": 91.87
+      },
+      {
+       "w": "to",
+       "start": 91.87,
+       "end": 92.019
+      },
+      {
+       "w": "an",
+       "start": 92.019,
+       "end": 92.168
+      },
+      {
+       "w": "actress.",
+       "start": 92.168,
+       "end": 92.531
+      }
+     ]
+    },
+    {
+     "text": "He even met Sean Penn.",
+     "start": 92.897,
+     "end": 94.332,
+     "words": [
+      {
+       "w": "He",
+       "start": 92.897,
+       "end": 93.102
+      },
+      {
+       "w": "even",
+       "start": 93.102,
+       "end": 93.424
+      },
+      {
+       "w": "met",
+       "start": 93.424,
+       "end": 93.688
+      },
+      {
+       "w": "Sean",
+       "start": 93.688,
+       "end": 94.01
+      },
+      {
+       "w": "Penn.",
+       "start": 94.01,
+       "end": 94.332
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "chapo/vo/line13.mp3",
+   "start": 95.032,
+   "dur": 3.291,
+   "sentences": [
+    {
+     "text": "Officials said those contacts helped lead them to him.",
+     "start": 95.032,
+     "end": 98.323,
+     "words": [
+      {
+       "w": "Officials",
+       "start": 95.032,
+       "end": 95.622
+      },
+      {
+       "w": "said",
+       "start": 95.622,
+       "end": 95.932
+      },
+      {
+       "w": "those",
+       "start": 95.932,
+       "end": 96.298
+      },
+      {
+       "w": "contacts",
+       "start": 96.298,
+       "end": 96.832
+      },
+      {
+       "w": "helped",
+       "start": 96.832,
+       "end": 97.254
+      },
+      {
+       "w": "lead",
+       "start": 97.254,
+       "end": 97.564
+      },
+      {
+       "w": "them",
+       "start": 97.564,
+       "end": 97.873
+      },
+      {
+       "w": "to",
+       "start": 97.873,
+       "end": 98.07
+      },
+      {
+       "w": "him.",
+       "start": 98.07,
+       "end": 98.323
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "chapo/vo/line14.mp3",
+   "start": 99.023,
+   "dur": 7.523,
+   "sentences": [
+    {
+     "text": "January 8th, 2016.",
+     "start": 99.023,
+     "end": 100.983,
+     "words": [
+      {
+       "w": "January",
+       "start": 99.023,
+       "end": 99.569
+      },
+      {
+       "w": "8th,",
+       "start": 99.569,
+       "end": 100.051
+      },
+      {
+       "w": "2016.",
+       "start": 100.051,
+       "end": 100.983
+      }
+     ]
+    },
+    {
+     "text": "Los Mochis.",
+     "start": 101.37,
+     "end": 102.063,
+     "words": [
+      {
+       "w": "Los",
+       "start": 101.37,
+       "end": 101.63
+      },
+      {
+       "w": "Mochis.",
+       "start": 101.63,
+       "end": 102.063
+      }
+     ]
+    },
+    {
+     "text": "Marines stormed his hideout.",
+     "start": 102.635,
+     "end": 104.211,
+     "words": [
+      {
+       "w": "Marines",
+       "start": 102.635,
+       "end": 103.081
+      },
+      {
+       "w": "stormed",
+       "start": 103.081,
+       "end": 103.528
+      },
+      {
+       "w": "his",
+       "start": 103.528,
+       "end": 103.764
+      },
+      {
+       "w": "hideout.",
+       "start": 103.764,
+       "end": 104.211
+      }
+     ]
+    },
+    {
+     "text": "He escaped again, through the sewers.",
+     "start": 104.559,
+     "end": 106.546,
+     "words": [
+      {
+       "w": "He",
+       "start": 104.559,
+       "end": 104.732
+      },
+      {
+       "w": "escaped",
+       "start": 104.732,
+       "end": 105.151
+      },
+      {
+       "w": "again,",
+       "start": 105.151,
+       "end": 105.472
+      },
+      {
+       "w": "through",
+       "start": 105.673,
+       "end": 106.035
+      },
+      {
+       "w": "the",
+       "start": 106.035,
+       "end": 106.227
+      },
+      {
+       "w": "sewers.",
+       "start": 106.227,
+       "end": 106.546
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "chapo/vo/line15.mp3",
+   "start": 107.246,
+   "dur": 3.396,
+   "sentences": [
+    {
+     "text": "He climbed out, stole a car, and was caught on the highway.",
+     "start": 107.246,
+     "end": 110.642,
+     "words": [
+      {
+       "w": "He",
+       "start": 107.246,
+       "end": 107.399
+      },
+      {
+       "w": "climbed",
+       "start": 107.399,
+       "end": 107.768
+      },
+      {
+       "w": "out,",
+       "start": 107.768,
+       "end": 107.964
+      },
+      {
+       "w": "stole",
+       "start": 108.216,
+       "end": 108.633
+      },
+      {
+       "w": "a",
+       "start": 108.633,
+       "end": 108.793
+      },
+      {
+       "w": "car,",
+       "start": 108.793,
+       "end": 109.082
+      },
+      {
+       "w": "and",
+       "start": 109.311,
+       "end": 109.492
+      },
+      {
+       "w": "was",
+       "start": 109.492,
+       "end": 109.674
+      },
+      {
+       "w": "caught",
+       "start": 109.674,
+       "end": 109.977
+      },
+      {
+       "w": "on",
+       "start": 109.977,
+       "end": 110.118
+      },
+      {
+       "w": "the",
+       "start": 110.118,
+       "end": 110.299
+      },
+      {
+       "w": "highway.",
+       "start": 110.299,
+       "end": 110.642
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "chapo/vo/line16.mp3",
+   "start": 111.342,
+   "dur": 5.198,
+   "sentences": [
+    {
+     "text": "A year later, he got exactly what he feared.",
+     "start": 111.342,
+     "end": 114.222,
+     "words": [
+      {
+       "w": "A",
+       "start": 111.342,
+       "end": 111.483
+      },
+      {
+       "w": "year",
+       "start": 111.483,
+       "end": 111.793
+      },
+      {
+       "w": "later,",
+       "start": 111.793,
+       "end": 112.159
+      },
+      {
+       "w": "he",
+       "start": 112.391,
+       "end": 112.585
+      },
+      {
+       "w": "got",
+       "start": 112.585,
+       "end": 112.835
+      },
+      {
+       "w": "exactly",
+       "start": 112.835,
+       "end": 113.306
+      },
+      {
+       "w": "what",
+       "start": 113.306,
+       "end": 113.611
+      },
+      {
+       "w": "he",
+       "start": 113.611,
+       "end": 113.805
+      },
+      {
+       "w": "feared.",
+       "start": 113.805,
+       "end": 114.222
+      }
+     ]
+    },
+    {
+     "text": "He was sent to the United States.",
+     "start": 114.773,
+     "end": 116.541,
+     "words": [
+      {
+       "w": "He",
+       "start": 114.773,
+       "end": 114.942
+      },
+      {
+       "w": "was",
+       "start": 114.942,
+       "end": 115.16
+      },
+      {
+       "w": "sent",
+       "start": 115.16,
+       "end": 115.426
+      },
+      {
+       "w": "to",
+       "start": 115.426,
+       "end": 115.596
+      },
+      {
+       "w": "the",
+       "start": 115.596,
+       "end": 115.814
+      },
+      {
+       "w": "United",
+       "start": 115.814,
+       "end": 116.177
+      },
+      {
+       "w": "States.",
+       "start": 116.177,
+       "end": 116.541
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "chapo/vo/line17.mp3",
+   "start": 117.241,
+   "dur": 8.307,
+   "sentences": [
+    {
+     "text": "Today, the man who escaped through a mile long tunnel is serving life, in a supermax prison in Colorado.",
+     "start": 117.241,
+     "end": 123.771,
+     "words": [
+      {
+       "w": "Today,",
+       "start": 117.241,
+       "end": 117.723
+      },
+      {
+       "w": "the",
+       "start": 117.962,
+       "end": 118.203
+      },
+      {
+       "w": "man",
+       "start": 118.203,
+       "end": 118.444
+      },
+      {
+       "w": "who",
+       "start": 118.444,
+       "end": 118.686
+      },
+      {
+       "w": "escaped",
+       "start": 118.686,
+       "end": 119.142
+      },
+      {
+       "w": "through",
+       "start": 119.142,
+       "end": 119.598
+      },
+      {
+       "w": "a",
+       "start": 119.598,
+       "end": 119.732
+      },
+      {
+       "w": "mile",
+       "start": 119.732,
+       "end": 120.027
+      },
+      {
+       "w": "long",
+       "start": 120.027,
+       "end": 120.322
+      },
+      {
+       "w": "tunnel",
+       "start": 120.322,
+       "end": 120.724
+      },
+      {
+       "w": "is",
+       "start": 120.724,
+       "end": 120.912
+      },
+      {
+       "w": "serving",
+       "start": 120.912,
+       "end": 121.367
+      },
+      {
+       "w": "life,",
+       "start": 121.367,
+       "end": 121.662
+      },
+      {
+       "w": "in",
+       "start": 121.662,
+       "end": 121.867
+      },
+      {
+       "w": "a",
+       "start": 121.867,
+       "end": 122.014
+      },
+      {
+       "w": "supermax",
+       "start": 122.014,
+       "end": 122.57
+      },
+      {
+       "w": "prison",
+       "start": 122.57,
+       "end": 123.009
+      },
+      {
+       "w": "in",
+       "start": 123.009,
+       "end": 123.214
+      },
+      {
+       "w": "Colorado.",
+       "start": 123.214,
+       "end": 123.771
+      }
+     ]
+    },
+    {
+     "text": "With no way out.",
+     "start": 124.396,
+     "end": 125.548,
+     "words": [
+      {
+       "w": "With",
+       "start": 124.396,
+       "end": 124.748
+      },
+      {
+       "w": "no",
+       "start": 124.748,
+       "end": 124.972
+      },
+      {
+       "w": "way",
+       "start": 124.972,
+       "end": 125.26
+      },
+      {
+       "w": "out.",
+       "start": 125.26,
+       "end": 125.548
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "chapo/vo/line18.mp3",
+   "start": 126.248,
+   "dur": 11.572,
+   "sentences": [
+    {
+     "text": "Genius, or inside job?",
+     "start": 126.248,
+     "end": 128.549,
+     "words": [
+      {
+       "w": "Genius,",
+       "start": 126.248,
+       "end": 126.998
+      },
+      {
+       "w": "or",
+       "start": 126.998,
+       "end": 127.348
+      },
+      {
+       "w": "inside",
+       "start": 127.348,
+       "end": 128.099
+      },
+      {
+       "w": "job?",
+       "start": 128.099,
+       "end": 128.549
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 129.021,
+     "end": 129.999,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 129.021,
+       "end": 129.224
+      },
+      {
+       "w": "me",
+       "start": 129.224,
+       "end": 129.354
+      },
+      {
+       "w": "in",
+       "start": 129.354,
+       "end": 129.483
+      },
+      {
+       "w": "the",
+       "start": 129.483,
+       "end": 129.649
+      },
+      {
+       "w": "comments.",
+       "start": 129.649,
+       "end": 129.999
+      }
+     ]
+    },
+    {
+     "text": "Then watch ESCAPED number five, the killer who lost thirty pounds to fit through a ceiling.",
+     "start": 130.418,
+     "end": 135.791,
+     "words": [
+      {
+       "w": "Then",
+       "start": 130.418,
+       "end": 130.756
+      },
+      {
+       "w": "watch",
+       "start": 130.756,
+       "end": 131.155
+      },
+      {
+       "w": "ESCAPED",
+       "start": 131.155,
+       "end": 131.677
+      },
+      {
+       "w": "number",
+       "start": 131.677,
+       "end": 132.137
+      },
+      {
+       "w": "five,",
+       "start": 132.137,
+       "end": 132.475
+      },
+      {
+       "w": "the",
+       "start": 132.797,
+       "end": 133.006
+      },
+      {
+       "w": "killer",
+       "start": 133.006,
+       "end": 133.354
+      },
+      {
+       "w": "who",
+       "start": 133.354,
+       "end": 133.563
+      },
+      {
+       "w": "lost",
+       "start": 133.563,
+       "end": 133.818
+      },
+      {
+       "w": "thirty",
+       "start": 133.818,
+       "end": 134.166
+      },
+      {
+       "w": "pounds",
+       "start": 134.166,
+       "end": 134.515
+      },
+      {
+       "w": "to",
+       "start": 134.515,
+       "end": 134.677
+      },
+      {
+       "w": "fit",
+       "start": 134.677,
+       "end": 134.886
+      },
+      {
+       "w": "through",
+       "start": 134.886,
+       "end": 135.281
+      },
+      {
+       "w": "a",
+       "start": 135.281,
+       "end": 135.397
+      },
+      {
+       "w": "ceiling.",
+       "start": 135.397,
+       "end": 135.791
+      }
+     ]
+    },
+    {
+     "text": "And follow for more escapes.",
+     "start": 136.236,
+     "end": 137.82,
+     "words": [
+      {
+       "w": "And",
+       "start": 136.236,
+       "end": 136.47
+      },
+      {
+       "w": "follow",
+       "start": 136.47,
+       "end": 136.859
+      },
+      {
+       "w": "for",
+       "start": 136.859,
+       "end": 137.093
+      },
+      {
+       "w": "more",
+       "start": 137.093,
+       "end": 137.378
+      },
+      {
+       "w": "escapes.",
+       "start": 137.378,
+       "end": 137.82
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

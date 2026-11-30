@@ -102,6 +102,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
 - `Bundy` — ESCAPED #5: Ted Bundy's two 1977 Colorado escapes (courthouse window; ~1 ft ceiling hole after losing ~30 lb);
   `src/bundy/`, `public/bundy/{vo,photos,cta,music.mp3}`. ESCAPED style, 1:57; PD Florida DOC mugshot; victims never named or shown,
   Florida killings mentioned in one line over a candle; CTA to Vaujour; thumbnail `BundyThumb`.
+- `Chapo` — ESCAPED #6: El Chapo's 2015 Altiplano shower-tunnel escape → 2016 sewer flight → US supermax; `src/chapo/`,
+  `public/chapo/{vo,photos,cta,music.mp3}`. ESCAPED style, 2:19; 3 PD DEA/DOJ photos; owner supplied a Google Doc source list;
+  biopic/Sean Penn link stated as an official claim; CTA to Bundy; thumbnail `ChapoThumb`.
 - Disk: Remotion leaves ~750 MB `/tmp/remotion-webpack-bundle-*` per render — delete them (`rm -rf /tmp/remotion-webpack-bundle-*`)
   before each long render or the disk fills ("No space left on device").
 - Viral cuts of finished Shorts: `scripts/cut-short.py <in> <out> a-b c-d …` (covers the progress bar, loudnorms) →
