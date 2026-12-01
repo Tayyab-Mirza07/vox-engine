@@ -693,7 +693,7 @@ export const BundyFinalThumb: React.FC = () => (
       <Img src={staticFile('bundyfinal/photos/mug.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: '50% 25%', filter: 'grayscale(1) contrast(1.3) sepia(0.3)'}} />
     </div>
     <div style={{position: 'absolute', left: 560, top: 560, transform: 'rotate(6deg)'}}><Digital text="7:16" size={150} /></div>
-    <div style={{position: 'absolute', left: 520, top: 1140, fontFamily: DISPLAY, fontSize: 96, color: CREAM, background: RED, padding: '0 26px', transform: 'rotate(4deg)', border: `6px solid ${INK}`}}>HIS LAST WORDS</div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1180, display: 'flex', justifyContent: 'center'}}><div style={{fontFamily: DISPLAY, fontSize: 110, color: CREAM, background: RED, padding: '0 34px', transform: 'rotate(-3deg)', border: `6px solid ${INK}`, whiteSpace: 'nowrap', boxShadow: `10px 10px 0 ${INK}`}}>HIS LAST WORDS</div></div>
     <div style={{position: 'absolute', left: 0, right: 0, bottom: 150, textAlign: 'center'}}>
       <span style={{fontFamily: DISPLAY, fontSize: 70, color: GOLD, background: INK, padding: '6px 30px', border: `6px solid ${GOLD}`}}>FINAL HOURS #1</span>
     </div>

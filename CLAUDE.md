@@ -105,6 +105,11 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
 - `Chapo` — ESCAPED #6: El Chapo's 2015 Altiplano shower-tunnel escape → 2016 sewer flight → US supermax; `src/chapo/`,
   `public/chapo/{vo,photos,cta,music.mp3}`. ESCAPED style, 2:19; 3 PD DEA/DOJ photos; owner supplied a Google Doc source list;
   biopic/Sean Penn link stated as an official claim; CTA to Bundy; thumbnail `ChapoThumb`.
+- `BundyFinal` — FINAL HOURS #1: Ted Bundy's last ~24 hours (23–24 Jan 1989, Florida State Prison); `src/bundyfinal/`,
+  `public/bundyfinal/{vo,photos,cta,music.mp3}`. New FINAL HOURS series (idea from a 105K-view "final 24 hours" competitor video; own
+  script/visuals). ESCAPED cartoon style with calmer camera (new framing every 8 beats, punch 0.01) + clocks/countdown props;
+  PD Florida DOC mugshot; victims never named or shown and the execution itself not shown; Kemper music re-used; 2:49;
+  CTA to ESCAPED #5 Bundy; thumbnail `BundyFinalThumb`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
