@@ -1,6 +1,7 @@
 import React from 'react';
 import {Composition, registerRoot} from 'remotion';
 import {DBCooper, T as dbCooper} from './dbcooper/Video';
+import {DBCooperThumbTall, DBCooperThumbWide} from './dbcooper/thumbs';
 import {Celeste, T as celeste} from './celeste/Video';
 import {Fitz, T as fitz} from './fitz/Video';
 import {Coffee, T as coffee} from './coffee/Video';
@@ -56,6 +57,8 @@ const Root: React.FC = () => (
   <>
     <Composition id="Short" component={Short} durationInFrames={TOTAL_FRAMES} fps={FPS} width={W} height={H} />
     <Composition id="DBCooper" component={DBCooper} durationInFrames={dbCooper.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="DBCooperThumbWide" component={DBCooperThumbWide} durationInFrames={1} fps={FPS} width={1920} height={1080} />
+    <Composition id="DBCooperThumbTall" component={DBCooperThumbTall} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Kemper" component={Kemper} durationInFrames={kemper.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Celeste" component={Celeste} durationInFrames={celeste.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Fitz" component={Fitz} durationInFrames={fitz.totalFrames} fps={FPS} width={W} height={H} />
