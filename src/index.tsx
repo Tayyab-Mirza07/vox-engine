@@ -34,6 +34,8 @@ import {Vaujour, T as vaujour} from './vaujour/Video';
 import {VaujourThumb} from './vaujour/scenes';
 import {Bundy, T as bundy} from './bundy/Video';
 import {BundyThumb} from './bundy/scenes';
+import {BundyFinal, T as bundyFinal} from './bundyfinal/Video';
+import {BundyFinalThumb} from './bundyfinal/scenes';
 import {Chapo, T as chapo} from './chapo/Video';
 import {ChapoThumb} from './chapo/scenes';
 import {Aquiry, T as aquiry} from './aquiry/Video';
@@ -87,6 +89,8 @@ const Root: React.FC = () => (
     <Composition id="VaujourThumb" component={VaujourThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Bundy" component={Bundy} durationInFrames={bundy.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="BundyThumb" component={BundyThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="BundyFinal" component={BundyFinal} durationInFrames={bundyFinal.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="BundyFinalThumb" component={BundyFinalThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Chapo" component={Chapo} durationInFrames={chapo.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="ChapoThumb" component={ChapoThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Aquiry" component={Aquiry} durationInFrames={aquiry.totalFrames} fps={FPS} width={1920} height={1080} />
