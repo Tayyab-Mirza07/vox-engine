@@ -1,0 +1,2552 @@
+{
+ "total": 165.305,
+ "lines": [
+  {
+   "index": 0,
+   "file": "titanic/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 7.811,
+   "sentences": [
+    {
+     "text": "Over two thousand people on board.",
+     "start": 0.25,
+     "end": 2.261,
+     "words": [
+      {
+       "w": "Over",
+       "start": 0.25,
+       "end": 0.549
+      },
+      {
+       "w": "two",
+       "start": 0.549,
+       "end": 0.794
+      },
+      {
+       "w": "thousand",
+       "start": 0.794,
+       "end": 1.31
+      },
+      {
+       "w": "people",
+       "start": 1.31,
+       "end": 1.718
+      },
+      {
+       "w": "on",
+       "start": 1.718,
+       "end": 1.908
+      },
+      {
+       "w": "board.",
+       "start": 1.908,
+       "end": 2.261
+      }
+     ]
+    },
+    {
+     "text": "Lifeboats for barely half of them.",
+     "start": 2.65,
+     "end": 4.423,
+     "words": [
+      {
+       "w": "Lifeboats",
+       "start": 2.65,
+       "end": 3.153
+      },
+      {
+       "w": "for",
+       "start": 3.153,
+       "end": 3.369
+      },
+      {
+       "w": "barely",
+       "start": 3.369,
+       "end": 3.729
+      },
+      {
+       "w": "half",
+       "start": 3.729,
+       "end": 3.992
+      },
+      {
+       "w": "of",
+       "start": 3.992,
+       "end": 4.16
+      },
+      {
+       "w": "them.",
+       "start": 4.16,
+       "end": 4.423
+      }
+     ]
+    },
+    {
+     "text": "And just two hours and forty minutes until the ship was gone.",
+     "start": 4.651,
+     "end": 8.061,
+     "words": [
+      {
+       "w": "And",
+       "start": 4.651,
+       "end": 4.88
+      },
+      {
+       "w": "just",
+       "start": 4.88,
+       "end": 5.16
+      },
+      {
+       "w": "two",
+       "start": 5.16,
+       "end": 5.389
+      },
+      {
+       "w": "hours",
+       "start": 5.389,
+       "end": 5.72
+      },
+      {
+       "w": "and",
+       "start": 5.72,
+       "end": 5.949
+      },
+      {
+       "w": "forty",
+       "start": 5.949,
+       "end": 6.28
+      },
+      {
+       "w": "minutes",
+       "start": 6.28,
+       "end": 6.712
+      },
+      {
+       "w": "until",
+       "start": 6.712,
+       "end": 7.043
+      },
+      {
+       "w": "the",
+       "start": 7.043,
+       "end": 7.272
+      },
+      {
+       "w": "ship",
+       "start": 7.272,
+       "end": 7.552
+      },
+      {
+       "w": "was",
+       "start": 7.552,
+       "end": 7.781
+      },
+      {
+       "w": "gone.",
+       "start": 7.781,
+       "end": 8.061
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "titanic/vo/line1.mp3",
+   "start": 8.661,
+   "dur": 2.273,
+   "sentences": [
+    {
+     "text": "This is the Titanic's final night.",
+     "start": 8.661,
+     "end": 10.933,
+     "words": [
+      {
+       "w": "This",
+       "start": 8.661,
+       "end": 9.008
+      },
+      {
+       "w": "is",
+       "start": 9.008,
+       "end": 9.229
+      },
+      {
+       "w": "the",
+       "start": 9.229,
+       "end": 9.513
+      },
+      {
+       "w": "Titanic's",
+       "start": 9.513,
+       "end": 10.113
+      },
+      {
+       "w": "final",
+       "start": 10.113,
+       "end": 10.523
+      },
+      {
+       "w": "night.",
+       "start": 10.523,
+       "end": 10.933
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "titanic/vo/line2.mp3",
+   "start": 11.533,
+   "dur": 8.96,
+   "sentences": [
+    {
+     "text": "April 14th, 1912.",
+     "start": 11.533,
+     "end": 13.606,
+     "words": [
+      {
+       "w": "April",
+       "start": 11.533,
+       "end": 11.936
+      },
+      {
+       "w": "14th,",
+       "start": 11.936,
+       "end": 12.647
+      },
+      {
+       "w": "1912.",
+       "start": 12.647,
+       "end": 13.606
+      }
+     ]
+    },
+    {
+     "text": "The North Atlantic.",
+     "start": 14.066,
+     "end": 15.009,
+     "words": [
+      {
+       "w": "The",
+       "start": 14.066,
+       "end": 14.273
+      },
+      {
+       "w": "North",
+       "start": 14.273,
+       "end": 14.572
+      },
+      {
+       "w": "Atlantic.",
+       "start": 14.572,
+       "end": 15.009
+      }
+     ]
+    },
+    {
+     "text": "The biggest ship in the world was racing toward New York at about 22 knots.",
+     "start": 15.644,
+     "end": 20.493,
+     "words": [
+      {
+       "w": "The",
+       "start": 15.644,
+       "end": 15.887
+      },
+      {
+       "w": "biggest",
+       "start": 15.887,
+       "end": 16.348
+      },
+      {
+       "w": "ship",
+       "start": 16.348,
+       "end": 16.646
+      },
+      {
+       "w": "in",
+       "start": 16.646,
+       "end": 16.836
+      },
+      {
+       "w": "the",
+       "start": 16.836,
+       "end": 17.08
+      },
+      {
+       "w": "world",
+       "start": 17.08,
+       "end": 17.432
+      },
+      {
+       "w": "was",
+       "start": 17.432,
+       "end": 17.676
+      },
+      {
+       "w": "racing",
+       "start": 17.676,
+       "end": 18.082
+      },
+      {
+       "w": "toward",
+       "start": 18.082,
+       "end": 18.488
+      },
+      {
+       "w": "New",
+       "start": 18.488,
+       "end": 18.732
+      },
+      {
+       "w": "York",
+       "start": 18.732,
+       "end": 19.03
+      },
+      {
+       "w": "at",
+       "start": 19.03,
+       "end": 19.22
+      },
+      {
+       "w": "about",
+       "start": 19.22,
+       "end": 19.572
+      },
+      {
+       "w": "22",
+       "start": 19.572,
+       "end": 20.141
+      },
+      {
+       "w": "knots.",
+       "start": 20.141,
+       "end": 20.493
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "titanic/vo/line3.mp3",
+   "start": 21.093,
+   "dur": 6.452,
+   "sentences": [
+    {
+     "text": "All day, other ships had sent warnings.",
+     "start": 21.093,
+     "end": 23.734,
+     "words": [
+      {
+       "w": "All",
+       "start": 21.093,
+       "end": 21.443
+      },
+      {
+       "w": "day,",
+       "start": 21.443,
+       "end": 21.793
+      },
+      {
+       "w": "other",
+       "start": 22.09,
+       "end": 22.419
+      },
+      {
+       "w": "ships",
+       "start": 22.419,
+       "end": 22.748
+      },
+      {
+       "w": "had",
+       "start": 22.748,
+       "end": 22.975
+      },
+      {
+       "w": "sent",
+       "start": 22.975,
+       "end": 23.253
+      },
+      {
+       "w": "warnings.",
+       "start": 23.253,
+       "end": 23.734
+      }
+     ]
+    },
+    {
+     "text": "Ice ahead.",
+     "start": 24.165,
+     "end": 24.801,
+     "words": [
+      {
+       "w": "Ice",
+       "start": 24.165,
+       "end": 24.425
+      },
+      {
+       "w": "ahead.",
+       "start": 24.425,
+       "end": 24.801
+      }
+     ]
+    },
+    {
+     "text": "Not every warning reached the bridge.",
+     "start": 25.481,
+     "end": 27.546,
+     "words": [
+      {
+       "w": "Not",
+       "start": 25.481,
+       "end": 25.713
+      },
+      {
+       "w": "every",
+       "start": 25.713,
+       "end": 26.048
+      },
+      {
+       "w": "warning",
+       "start": 26.048,
+       "end": 26.487
+      },
+      {
+       "w": "reached",
+       "start": 26.487,
+       "end": 26.926
+      },
+      {
+       "w": "the",
+       "start": 26.926,
+       "end": 27.158
+      },
+      {
+       "w": "bridge.",
+       "start": 27.158,
+       "end": 27.546
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "titanic/vo/line4.mp3",
+   "start": 28.146,
+   "dur": 8.385,
+   "sentences": [
+    {
+     "text": "At 11:40 that night, a lookout saw a dark shape straight ahead.",
+     "start": 28.146,
+     "end": 32.287,
+     "words": [
+      {
+       "w": "At",
+       "start": 28.146,
+       "end": 28.324
+      },
+      {
+       "w": "11:40",
+       "start": 28.324,
+       "end": 28.962
+      },
+      {
+       "w": "that",
+       "start": 28.962,
+       "end": 29.243
+      },
+      {
+       "w": "night,",
+       "start": 29.243,
+       "end": 29.574
+      },
+      {
+       "w": "a",
+       "start": 29.884,
+       "end": 30.015
+      },
+      {
+       "w": "lookout",
+       "start": 30.015,
+       "end": 30.459
+      },
+      {
+       "w": "saw",
+       "start": 30.459,
+       "end": 30.694
+      },
+      {
+       "w": "a",
+       "start": 30.694,
+       "end": 30.825
+      },
+      {
+       "w": "dark",
+       "start": 30.825,
+       "end": 31.112
+      },
+      {
+       "w": "shape",
+       "start": 31.112,
+       "end": 31.451
+      },
+      {
+       "w": "straight",
+       "start": 31.451,
+       "end": 31.947
+      },
+      {
+       "w": "ahead.",
+       "start": 31.947,
+       "end": 32.287
+      }
+     ]
+    },
+    {
+     "text": "He rang the bell three times.",
+     "start": 32.891,
+     "end": 34.706,
+     "words": [
+      {
+       "w": "He",
+       "start": 32.891,
+       "end": 33.089
+      },
+      {
+       "w": "rang",
+       "start": 33.089,
+       "end": 33.401
+      },
+      {
+       "w": "the",
+       "start": 33.401,
+       "end": 33.657
+      },
+      {
+       "w": "bell",
+       "start": 33.657,
+       "end": 33.969
+      },
+      {
+       "w": "three",
+       "start": 33.969,
+       "end": 34.337
+      },
+      {
+       "w": "times.",
+       "start": 34.337,
+       "end": 34.706
+      }
+     ]
+    },
+    {
+     "text": "Iceberg, right ahead!",
+     "start": 34.957,
+     "end": 36.531,
+     "words": [
+      {
+       "w": "Iceberg,",
+       "start": 34.957,
+       "end": 35.573
+      },
+      {
+       "w": "right",
+       "start": 35.726,
+       "end": 36.128
+      },
+      {
+       "w": "ahead!",
+       "start": 36.128,
+       "end": 36.531
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "titanic/vo/line5.mp3",
+   "start": 37.131,
+   "dur": 5.669,
+   "sentences": [
+    {
+     "text": "The ship began to turn.",
+     "start": 37.131,
+     "end": 38.623,
+     "words": [
+      {
+       "w": "The",
+       "start": 37.131,
+       "end": 37.394
+      },
+      {
+       "w": "ship",
+       "start": 37.394,
+       "end": 37.716
+      },
+      {
+       "w": "began",
+       "start": 37.716,
+       "end": 38.096
+      },
+      {
+       "w": "to",
+       "start": 38.096,
+       "end": 38.301
+      },
+      {
+       "w": "turn.",
+       "start": 38.301,
+       "end": 38.623
+      }
+     ]
+    },
+    {
+     "text": "But it was too late.",
+     "start": 39.161,
+     "end": 40.139,
+     "words": [
+      {
+       "w": "But",
+       "start": 39.161,
+       "end": 39.357
+      },
+      {
+       "w": "it",
+       "start": 39.357,
+       "end": 39.509
+      },
+      {
+       "w": "was",
+       "start": 39.509,
+       "end": 39.704
+      },
+      {
+       "w": "too",
+       "start": 39.704,
+       "end": 39.9
+      },
+      {
+       "w": "late.",
+       "start": 39.9,
+       "end": 40.139
+      }
+     ]
+    },
+    {
+     "text": "The iceberg scraped along her side.",
+     "start": 40.608,
+     "end": 42.799,
+     "words": [
+      {
+       "w": "The",
+       "start": 40.608,
+       "end": 40.867
+      },
+      {
+       "w": "iceberg",
+       "start": 40.867,
+       "end": 41.357
+      },
+      {
+       "w": "scraped",
+       "start": 41.357,
+       "end": 41.848
+      },
+      {
+       "w": "along",
+       "start": 41.848,
+       "end": 42.223
+      },
+      {
+       "w": "her",
+       "start": 42.223,
+       "end": 42.482
+      },
+      {
+       "w": "side.",
+       "start": 42.482,
+       "end": 42.799
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "titanic/vo/line6.mp3",
+   "start": 43.399,
+   "dur": 5.59,
+   "sentences": [
+    {
+     "text": "On deck, it felt like a small shudder.",
+     "start": 43.399,
+     "end": 45.792,
+     "words": [
+      {
+       "w": "On",
+       "start": 43.399,
+       "end": 43.604
+      },
+      {
+       "w": "deck,",
+       "start": 43.604,
+       "end": 43.925
+      },
+      {
+       "w": "it",
+       "start": 43.925,
+       "end": 44.129
+      },
+      {
+       "w": "felt",
+       "start": 44.129,
+       "end": 44.45
+      },
+      {
+       "w": "like",
+       "start": 44.45,
+       "end": 44.771
+      },
+      {
+       "w": "a",
+       "start": 44.771,
+       "end": 44.916
+      },
+      {
+       "w": "small",
+       "start": 44.916,
+       "end": 45.296
+      },
+      {
+       "w": "shudder.",
+       "start": 45.296,
+       "end": 45.792
+      }
+     ]
+    },
+    {
+     "text": "Some passengers even played with the chunks of ice.",
+     "start": 46.303,
+     "end": 48.99,
+     "words": [
+      {
+       "w": "Some",
+       "start": 46.303,
+       "end": 46.569
+      },
+      {
+       "w": "passengers",
+       "start": 46.569,
+       "end": 47.126
+      },
+      {
+       "w": "even",
+       "start": 47.126,
+       "end": 47.392
+      },
+      {
+       "w": "played",
+       "start": 47.392,
+       "end": 47.755
+      },
+      {
+       "w": "with",
+       "start": 47.755,
+       "end": 48.021
+      },
+      {
+       "w": "the",
+       "start": 48.021,
+       "end": 48.239
+      },
+      {
+       "w": "chunks",
+       "start": 48.239,
+       "end": 48.602
+      },
+      {
+       "w": "of",
+       "start": 48.602,
+       "end": 48.772
+      },
+      {
+       "w": "ice.",
+       "start": 48.772,
+       "end": 48.99
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "titanic/vo/line7.mp3",
+   "start": 49.59,
+   "dur": 3.736,
+   "sentences": [
+    {
+     "text": "But below the waterline, the sea was pouring in.",
+     "start": 49.59,
+     "end": 53.325,
+     "words": [
+      {
+       "w": "But",
+       "start": 49.59,
+       "end": 49.916
+      },
+      {
+       "w": "below",
+       "start": 49.916,
+       "end": 50.387
+      },
+      {
+       "w": "the",
+       "start": 50.387,
+       "end": 50.714
+      },
+      {
+       "w": "waterline,",
+       "start": 50.714,
+       "end": 51.475
+      },
+      {
+       "w": "the",
+       "start": 51.475,
+       "end": 51.802
+      },
+      {
+       "w": "sea",
+       "start": 51.802,
+       "end": 52.128
+      },
+      {
+       "w": "was",
+       "start": 52.128,
+       "end": 52.455
+      },
+      {
+       "w": "pouring",
+       "start": 52.455,
+       "end": 53.071
+      },
+      {
+       "w": "in.",
+       "start": 53.071,
+       "end": 53.325
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "titanic/vo/line8.mp3",
+   "start": 53.925,
+   "dur": 9.744,
+   "sentences": [
+    {
+     "text": "The ship's designer, Thomas Andrews, checked the damage.",
+     "start": 53.925,
+     "end": 57.246,
+     "words": [
+      {
+       "w": "The",
+       "start": 53.925,
+       "end": 54.158
+      },
+      {
+       "w": "ship's",
+       "start": 54.158,
+       "end": 54.494
+      },
+      {
+       "w": "designer,",
+       "start": 54.494,
+       "end": 54.986
+      },
+      {
+       "w": "Thomas",
+       "start": 55.164,
+       "end": 55.621
+      },
+      {
+       "w": "Andrews,",
+       "start": 55.621,
+       "end": 56.138
+      },
+      {
+       "w": "checked",
+       "start": 56.319,
+       "end": 56.703
+      },
+      {
+       "w": "the",
+       "start": 56.703,
+       "end": 56.907
+      },
+      {
+       "w": "damage.",
+       "start": 56.907,
+       "end": 57.246
+      }
+     ]
+    },
+    {
+     "text": "Then he told the captain the truth.",
+     "start": 57.817,
+     "end": 59.962,
+     "words": [
+      {
+       "w": "Then",
+       "start": 57.817,
+       "end": 58.123
+      },
+      {
+       "w": "he",
+       "start": 58.123,
+       "end": 58.318
+      },
+      {
+       "w": "told",
+       "start": 58.318,
+       "end": 58.625
+      },
+      {
+       "w": "the",
+       "start": 58.625,
+       "end": 58.875
+      },
+      {
+       "w": "captain",
+       "start": 58.875,
+       "end": 59.349
+      },
+      {
+       "w": "the",
+       "start": 59.349,
+       "end": 59.6
+      },
+      {
+       "w": "truth.",
+       "start": 59.6,
+       "end": 59.962
+      }
+     ]
+    },
+    {
+     "text": "The Titanic would sink, in an hour or two.",
+     "start": 60.52,
+     "end": 63.425,
+     "words": [
+      {
+       "w": "The",
+       "start": 60.52,
+       "end": 60.779
+      },
+      {
+       "w": "Titanic",
+       "start": 60.779,
+       "end": 61.269
+      },
+      {
+       "w": "would",
+       "start": 61.269,
+       "end": 61.644
+      },
+      {
+       "w": "sink,",
+       "start": 61.644,
+       "end": 61.961
+      },
+      {
+       "w": "in",
+       "start": 62.44,
+       "end": 62.608
+      },
+      {
+       "w": "an",
+       "start": 62.608,
+       "end": 62.776
+      },
+      {
+       "w": "hour",
+       "start": 62.776,
+       "end": 63.041
+      },
+      {
+       "w": "or",
+       "start": 63.041,
+       "end": 63.209
+      },
+      {
+       "w": "two.",
+       "start": 63.209,
+       "end": 63.425
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "titanic/vo/line9.mp3",
+   "start": 64.269,
+   "dur": 8.464,
+   "sentences": [
+    {
+     "text": "Just after midnight, the radio operators began calling for help.",
+     "start": 64.269,
+     "end": 69.451,
+     "words": [
+      {
+       "w": "Just",
+       "start": 64.269,
+       "end": 64.546
+      },
+      {
+       "w": "after",
+       "start": 64.546,
+       "end": 64.874
+      },
+      {
+       "w": "midnight,",
+       "start": 64.874,
+       "end": 65.352
+      },
+      {
+       "w": "the",
+       "start": 65.622,
+       "end": 65.992
+      },
+      {
+       "w": "radio",
+       "start": 65.992,
+       "end": 66.527
+      },
+      {
+       "w": "operators",
+       "start": 66.527,
+       "end": 67.392
+      },
+      {
+       "w": "began",
+       "start": 67.392,
+       "end": 67.928
+      },
+      {
+       "w": "calling",
+       "start": 67.928,
+       "end": 68.628
+      },
+      {
+       "w": "for",
+       "start": 68.628,
+       "end": 68.998
+      },
+      {
+       "w": "help.",
+       "start": 68.998,
+       "end": 69.451
+      }
+     ]
+    },
+    {
+     "text": "CQD.",
+     "start": 69.943,
+     "end": 71.221,
+     "words": [
+      {
+       "w": "CQD.",
+       "start": 69.943,
+       "end": 71.221
+      }
+     ]
+    },
+    {
+     "text": "Then the new signal, SOS.",
+     "start": 71.677,
+     "end": 72.732,
+     "words": [
+      {
+       "w": "Then",
+       "start": 71.677,
+       "end": 71.896
+      },
+      {
+       "w": "the",
+       "start": 71.896,
+       "end": 72.075
+      },
+      {
+       "w": "new",
+       "start": 72.075,
+       "end": 72.254
+      },
+      {
+       "w": "signal,",
+       "start": 72.254,
+       "end": 72.553
+      },
+      {
+       "w": "SOS.",
+       "start": 72.553,
+       "end": 72.732
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "titanic/vo/line10.mp3",
+   "start": 73.332,
+   "dur": 6.74,
+   "sentences": [
+    {
+     "text": "A ship called the Californian was less than twenty miles away.",
+     "start": 73.332,
+     "end": 76.836,
+     "words": [
+      {
+       "w": "A",
+       "start": 73.332,
+       "end": 73.462
+      },
+      {
+       "w": "ship",
+       "start": 73.462,
+       "end": 73.748
+      },
+      {
+       "w": "called",
+       "start": 73.748,
+       "end": 74.137
+      },
+      {
+       "w": "the",
+       "start": 74.137,
+       "end": 74.371
+      },
+      {
+       "w": "Californian",
+       "start": 74.371,
+       "end": 75.02
+      },
+      {
+       "w": "was",
+       "start": 75.02,
+       "end": 75.253
+      },
+      {
+       "w": "less",
+       "start": 75.253,
+       "end": 75.539
+      },
+      {
+       "w": "than",
+       "start": 75.539,
+       "end": 75.824
+      },
+      {
+       "w": "twenty",
+       "start": 75.824,
+       "end": 76.213
+      },
+      {
+       "w": "miles",
+       "start": 76.213,
+       "end": 76.551
+      },
+      {
+       "w": "away.",
+       "start": 76.551,
+       "end": 76.836
+      }
+     ]
+    },
+    {
+     "text": "But its radio operator had just gone to bed.",
+     "start": 77.314,
+     "end": 79.683,
+     "words": [
+      {
+       "w": "But",
+       "start": 77.314,
+       "end": 77.534
+      },
+      {
+       "w": "its",
+       "start": 77.534,
+       "end": 77.754
+      },
+      {
+       "w": "radio",
+       "start": 77.754,
+       "end": 78.071
+      },
+      {
+       "w": "operator",
+       "start": 78.071,
+       "end": 78.535
+      },
+      {
+       "w": "had",
+       "start": 78.535,
+       "end": 78.755
+      },
+      {
+       "w": "just",
+       "start": 78.755,
+       "end": 79.024
+      },
+      {
+       "w": "gone",
+       "start": 79.024,
+       "end": 79.292
+      },
+      {
+       "w": "to",
+       "start": 79.292,
+       "end": 79.463
+      },
+      {
+       "w": "bed.",
+       "start": 79.463,
+       "end": 79.683
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "titanic/vo/line11.mp3",
+   "start": 80.672,
+   "dur": 7.367,
+   "sentences": [
+    {
+     "text": "The Carpathia heard the call.",
+     "start": 80.672,
+     "end": 82.381,
+     "words": [
+      {
+       "w": "The",
+       "start": 80.672,
+       "end": 80.916
+      },
+      {
+       "w": "Carpathia",
+       "start": 80.916,
+       "end": 81.486
+      },
+      {
+       "w": "heard",
+       "start": 81.486,
+       "end": 81.839
+      },
+      {
+       "w": "the",
+       "start": 81.839,
+       "end": 82.083
+      },
+      {
+       "w": "call.",
+       "start": 82.083,
+       "end": 82.381
+      }
+     ]
+    },
+    {
+     "text": "But she was 58 miles away.",
+     "start": 82.938,
+     "end": 84.924,
+     "words": [
+      {
+       "w": "But",
+       "start": 82.938,
+       "end": 83.179
+      },
+      {
+       "w": "she",
+       "start": 83.179,
+       "end": 83.421
+      },
+      {
+       "w": "was",
+       "start": 83.421,
+       "end": 83.662
+      },
+      {
+       "w": "58",
+       "start": 83.662,
+       "end": 84.28
+      },
+      {
+       "w": "miles",
+       "start": 84.28,
+       "end": 84.629
+      },
+      {
+       "w": "away.",
+       "start": 84.629,
+       "end": 84.924
+      }
+     ]
+    },
+    {
+     "text": "Nearly four hours, at full speed.",
+     "start": 85.357,
+     "end": 88.039,
+     "words": [
+      {
+       "w": "Nearly",
+       "start": 85.357,
+       "end": 85.896
+      },
+      {
+       "w": "four",
+       "start": 85.896,
+       "end": 86.291
+      },
+      {
+       "w": "hours,",
+       "start": 86.291,
+       "end": 86.758
+      },
+      {
+       "w": "at",
+       "start": 86.966,
+       "end": 87.208
+      },
+      {
+       "w": "full",
+       "start": 87.208,
+       "end": 87.589
+      },
+      {
+       "w": "speed.",
+       "start": 87.589,
+       "end": 88.039
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "titanic/vo/line12.mp3",
+   "start": 88.639,
+   "dur": 3.762,
+   "sentences": [
+    {
+     "text": "The crew began lowering the lifeboats.",
+     "start": 88.639,
+     "end": 90.658,
+     "words": [
+      {
+       "w": "The",
+       "start": 88.639,
+       "end": 88.86
+      },
+      {
+       "w": "crew",
+       "start": 88.86,
+       "end": 89.131
+      },
+      {
+       "w": "began",
+       "start": 89.131,
+       "end": 89.451
+      },
+      {
+       "w": "lowering",
+       "start": 89.451,
+       "end": 89.919
+      },
+      {
+       "w": "the",
+       "start": 89.919,
+       "end": 90.141
+      },
+      {
+       "w": "lifeboats.",
+       "start": 90.141,
+       "end": 90.658
+      }
+     ]
+    },
+    {
+     "text": "Women and children first.",
+     "start": 91.151,
+     "end": 92.4,
+     "words": [
+      {
+       "w": "Women",
+       "start": 91.151,
+       "end": 91.452
+      },
+      {
+       "w": "and",
+       "start": 91.452,
+       "end": 91.66
+      },
+      {
+       "w": "children",
+       "start": 91.66,
+       "end": 92.099
+      },
+      {
+       "w": "first.",
+       "start": 92.099,
+       "end": 92.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "titanic/vo/line13.mp3",
+   "start": 93,
+   "dur": 5.172,
+   "sentences": [
+    {
+     "text": "The first boats left half empty.",
+     "start": 93,
+     "end": 94.954,
+     "words": [
+      {
+       "w": "The",
+       "start": 93,
+       "end": 93.251
+      },
+      {
+       "w": "first",
+       "start": 93.251,
+       "end": 93.614
+      },
+      {
+       "w": "boats",
+       "start": 93.614,
+       "end": 93.977
+      },
+      {
+       "w": "left",
+       "start": 93.977,
+       "end": 94.284
+      },
+      {
+       "w": "half",
+       "start": 94.284,
+       "end": 94.591
+      },
+      {
+       "w": "empty.",
+       "start": 94.591,
+       "end": 94.954
+      }
+     ]
+    },
+    {
+     "text": "Many people still didn't believe the ship could sink.",
+     "start": 95.473,
+     "end": 98.172,
+     "words": [
+      {
+       "w": "Many",
+       "start": 95.473,
+       "end": 95.736
+      },
+      {
+       "w": "people",
+       "start": 95.736,
+       "end": 96.094
+      },
+      {
+       "w": "still",
+       "start": 96.094,
+       "end": 96.405
+      },
+      {
+       "w": "didn't",
+       "start": 96.405,
+       "end": 96.715
+      },
+      {
+       "w": "believe",
+       "start": 96.715,
+       "end": 97.121
+      },
+      {
+       "w": "the",
+       "start": 97.121,
+       "end": 97.336
+      },
+      {
+       "w": "ship",
+       "start": 97.336,
+       "end": 97.599
+      },
+      {
+       "w": "could",
+       "start": 97.599,
+       "end": 97.91
+      },
+      {
+       "w": "sink.",
+       "start": 97.91,
+       "end": 98.172
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "titanic/vo/line14.mp3",
+   "start": 98.772,
+   "dur": 4.885,
+   "sentences": [
+    {
+     "text": "Distress rockets went up into the night.",
+     "start": 98.772,
+     "end": 100.949,
+     "words": [
+      {
+       "w": "Distress",
+       "start": 98.772,
+       "end": 99.248
+      },
+      {
+       "w": "rockets",
+       "start": 99.248,
+       "end": 99.673
+      },
+      {
+       "w": "went",
+       "start": 99.673,
+       "end": 99.948
+      },
+      {
+       "w": "up",
+       "start": 99.948,
+       "end": 100.123
+      },
+      {
+       "w": "into",
+       "start": 100.123,
+       "end": 100.398
+      },
+      {
+       "w": "the",
+       "start": 100.398,
+       "end": 100.623
+      },
+      {
+       "w": "night.",
+       "start": 100.623,
+       "end": 100.949
+      }
+     ]
+    },
+    {
+     "text": "On deck, the band kept playing.",
+     "start": 101.548,
+     "end": 103.657,
+     "words": [
+      {
+       "w": "On",
+       "start": 101.548,
+       "end": 101.76
+      },
+      {
+       "w": "deck,",
+       "start": 101.76,
+       "end": 102.094
+      },
+      {
+       "w": "the",
+       "start": 102.437,
+       "end": 102.666
+      },
+      {
+       "w": "band",
+       "start": 102.666,
+       "end": 102.946
+      },
+      {
+       "w": "kept",
+       "start": 102.946,
+       "end": 103.225
+      },
+      {
+       "w": "playing.",
+       "start": 103.225,
+       "end": 103.657
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "titanic/vo/line15.mp3",
+   "start": 104.257,
+   "dur": 6.348,
+   "sentences": [
+    {
+     "text": "One couple was offered a seat in a lifeboat.",
+     "start": 104.257,
+     "end": 106.881,
+     "words": [
+      {
+       "w": "One",
+       "start": 104.257,
+       "end": 104.501
+      },
+      {
+       "w": "couple",
+       "start": 104.501,
+       "end": 104.906
+      },
+      {
+       "w": "was",
+       "start": 104.906,
+       "end": 105.15
+      },
+      {
+       "w": "offered",
+       "start": 105.15,
+       "end": 105.61
+      },
+      {
+       "w": "a",
+       "start": 105.61,
+       "end": 105.745
+      },
+      {
+       "w": "seat",
+       "start": 105.745,
+       "end": 106.042
+      },
+      {
+       "w": "in",
+       "start": 106.042,
+       "end": 106.232
+      },
+      {
+       "w": "a",
+       "start": 106.232,
+       "end": 106.367
+      },
+      {
+       "w": "lifeboat.",
+       "start": 106.367,
+       "end": 106.881
+      }
+     ]
+    },
+    {
+     "text": "The wife refused to leave her husband.",
+     "start": 107.37,
+     "end": 109.201,
+     "words": [
+      {
+       "w": "The",
+       "start": 107.37,
+       "end": 107.569
+      },
+      {
+       "w": "wife",
+       "start": 107.569,
+       "end": 107.811
+      },
+      {
+       "w": "refused",
+       "start": 107.811,
+       "end": 108.186
+      },
+      {
+       "w": "to",
+       "start": 108.186,
+       "end": 108.341
+      },
+      {
+       "w": "leave",
+       "start": 108.341,
+       "end": 108.627
+      },
+      {
+       "w": "her",
+       "start": 108.627,
+       "end": 108.826
+      },
+      {
+       "w": "husband.",
+       "start": 108.826,
+       "end": 109.201
+      }
+     ]
+    },
+    {
+     "text": "They stayed together.",
+     "start": 109.734,
+     "end": 110.605,
+     "words": [
+      {
+       "w": "They",
+       "start": 109.734,
+       "end": 109.947
+      },
+      {
+       "w": "stayed",
+       "start": 109.947,
+       "end": 110.237
+      },
+      {
+       "w": "together.",
+       "start": 110.237,
+       "end": 110.605
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "titanic/vo/line16.mp3",
+   "start": 111.205,
+   "dur": 5.12,
+   "sentences": [
+    {
+     "text": "By two in the morning, the bow was underwater.",
+     "start": 111.205,
+     "end": 114.029,
+     "words": [
+      {
+       "w": "By",
+       "start": 111.205,
+       "end": 111.405
+      },
+      {
+       "w": "two",
+       "start": 111.405,
+       "end": 111.661
+      },
+      {
+       "w": "in",
+       "start": 111.661,
+       "end": 111.861
+      },
+      {
+       "w": "the",
+       "start": 111.861,
+       "end": 112.118
+      },
+      {
+       "w": "morning,",
+       "start": 112.118,
+       "end": 112.603
+      },
+      {
+       "w": "the",
+       "start": 112.603,
+       "end": 112.859
+      },
+      {
+       "w": "bow",
+       "start": 112.859,
+       "end": 113.116
+      },
+      {
+       "w": "was",
+       "start": 113.116,
+       "end": 113.373
+      },
+      {
+       "w": "underwater.",
+       "start": 113.373,
+       "end": 114.029
+      }
+     ]
+    },
+    {
+     "text": "And the last lifeboats were gone.",
+     "start": 114.527,
+     "end": 116.325,
+     "words": [
+      {
+       "w": "And",
+       "start": 114.527,
+       "end": 114.751
+      },
+      {
+       "w": "the",
+       "start": 114.751,
+       "end": 114.976
+      },
+      {
+       "w": "last",
+       "start": 114.976,
+       "end": 115.251
+      },
+      {
+       "w": "lifeboats",
+       "start": 115.251,
+       "end": 115.776
+      },
+      {
+       "w": "were",
+       "start": 115.776,
+       "end": 116.05
+      },
+      {
+       "w": "gone.",
+       "start": 116.05,
+       "end": 116.325
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "titanic/vo/line17.mp3",
+   "start": 116.925,
+   "dur": 3.344,
+   "sentences": [
+    {
+     "text": "More than 1,500 people were still on board.",
+     "start": 116.925,
+     "end": 120.269,
+     "words": [
+      {
+       "w": "More",
+       "start": 116.925,
+       "end": 117.253
+      },
+      {
+       "w": "than",
+       "start": 117.253,
+       "end": 117.582
+      },
+      {
+       "w": "1,500",
+       "start": 117.582,
+       "end": 118.507
+      },
+      {
+       "w": "people",
+       "start": 118.507,
+       "end": 118.955
+      },
+      {
+       "w": "were",
+       "start": 118.955,
+       "end": 119.284
+      },
+      {
+       "w": "still",
+       "start": 119.284,
+       "end": 119.672
+      },
+      {
+       "w": "on",
+       "start": 119.672,
+       "end": 119.881
+      },
+      {
+       "w": "board.",
+       "start": 119.881,
+       "end": 120.269
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "titanic/vo/line18.mp3",
+   "start": 120.869,
+   "dur": 4.206,
+   "sentences": [
+    {
+     "text": "The lights flickered, and went out.",
+     "start": 120.869,
+     "end": 122.834,
+     "words": [
+      {
+       "w": "The",
+       "start": 120.869,
+       "end": 121.072
+      },
+      {
+       "w": "lights",
+       "start": 121.072,
+       "end": 121.411
+      },
+      {
+       "w": "flickered,",
+       "start": 121.411,
+       "end": 121.886
+      },
+      {
+       "w": "and",
+       "start": 122.149,
+       "end": 122.361
+      },
+      {
+       "w": "went",
+       "start": 122.361,
+       "end": 122.621
+      },
+      {
+       "w": "out.",
+       "start": 122.621,
+       "end": 122.834
+      }
+     ]
+    },
+    {
+     "text": "Then the ship broke apart.",
+     "start": 123.331,
+     "end": 125.074,
+     "words": [
+      {
+       "w": "Then",
+       "start": 123.331,
+       "end": 123.667
+      },
+      {
+       "w": "the",
+       "start": 123.667,
+       "end": 123.943
+      },
+      {
+       "w": "ship",
+       "start": 123.943,
+       "end": 124.279
+      },
+      {
+       "w": "broke",
+       "start": 124.279,
+       "end": 124.677
+      },
+      {
+       "w": "apart.",
+       "start": 124.677,
+       "end": 125.074
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "titanic/vo/line19.mp3",
+   "start": 125.674,
+   "dur": 4.153,
+   "sentences": [
+    {
+     "text": "At 2:20 in the morning, the Titanic disappeared beneath the sea.",
+     "start": 125.674,
+     "end": 129.828,
+     "words": [
+      {
+       "w": "At",
+       "start": 125.674,
+       "end": 125.837
+      },
+      {
+       "w": "2:20",
+       "start": 125.837,
+       "end": 126.325
+      },
+      {
+       "w": "in",
+       "start": 126.325,
+       "end": 126.488
+      },
+      {
+       "w": "the",
+       "start": 126.488,
+       "end": 126.697
+      },
+      {
+       "w": "morning,",
+       "start": 126.697,
+       "end": 127.092
+      },
+      {
+       "w": "the",
+       "start": 127.431,
+       "end": 127.682
+      },
+      {
+       "w": "Titanic",
+       "start": 127.682,
+       "end": 128.156
+      },
+      {
+       "w": "disappeared",
+       "start": 128.156,
+       "end": 128.853
+      },
+      {
+       "w": "beneath",
+       "start": 128.853,
+       "end": 129.326
+      },
+      {
+       "w": "the",
+       "start": 129.326,
+       "end": 129.577
+      },
+      {
+       "w": "sea.",
+       "start": 129.577,
+       "end": 129.828
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "titanic/vo/line20.mp3",
+   "start": 130.428,
+   "dur": 4.415,
+   "sentences": [
+    {
+     "text": "The water was below freezing.",
+     "start": 130.428,
+     "end": 132.355,
+     "words": [
+      {
+       "w": "The",
+       "start": 130.428,
+       "end": 130.703
+      },
+      {
+       "w": "water",
+       "start": 130.703,
+       "end": 131.101
+      },
+      {
+       "w": "was",
+       "start": 131.101,
+       "end": 131.376
+      },
+      {
+       "w": "below",
+       "start": 131.376,
+       "end": 131.774
+      },
+      {
+       "w": "freezing.",
+       "start": 131.774,
+       "end": 132.355
+      }
+     ]
+    },
+    {
+     "text": "Most people in it lasted only minutes.",
+     "start": 132.545,
+     "end": 134.843,
+     "words": [
+      {
+       "w": "Most",
+       "start": 132.545,
+       "end": 132.85
+      },
+      {
+       "w": "people",
+       "start": 132.85,
+       "end": 133.265
+      },
+      {
+       "w": "in",
+       "start": 133.265,
+       "end": 133.459
+      },
+      {
+       "w": "it",
+       "start": 133.459,
+       "end": 133.653
+      },
+      {
+       "w": "lasted",
+       "start": 133.653,
+       "end": 134.068
+      },
+      {
+       "w": "only",
+       "start": 134.068,
+       "end": 134.372
+      },
+      {
+       "w": "minutes.",
+       "start": 134.372,
+       "end": 134.843
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "titanic/vo/line21.mp3",
+   "start": 135.443,
+   "dur": 2.926,
+   "sentences": [
+    {
+     "text": "Only one lifeboat went back to look for survivors.",
+     "start": 135.443,
+     "end": 138.368,
+     "words": [
+      {
+       "w": "Only",
+       "start": 135.443,
+       "end": 135.738
+      },
+      {
+       "w": "one",
+       "start": 135.738,
+       "end": 135.979
+      },
+      {
+       "w": "lifeboat",
+       "start": 135.979,
+       "end": 136.489
+      },
+      {
+       "w": "went",
+       "start": 136.489,
+       "end": 136.785
+      },
+      {
+       "w": "back",
+       "start": 136.785,
+       "end": 137.08
+      },
+      {
+       "w": "to",
+       "start": 137.08,
+       "end": 137.268
+      },
+      {
+       "w": "look",
+       "start": 137.268,
+       "end": 137.563
+      },
+      {
+       "w": "for",
+       "start": 137.563,
+       "end": 137.805
+      },
+      {
+       "w": "survivors.",
+       "start": 137.805,
+       "end": 138.368
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "file": "titanic/vo/line22.mp3",
+   "start": 138.968,
+   "dur": 5.407,
+   "sentences": [
+    {
+     "text": "At dawn, the Carpathia arrived.",
+     "start": 138.968,
+     "end": 141.084,
+     "words": [
+      {
+       "w": "At",
+       "start": 138.968,
+       "end": 139.228
+      },
+      {
+       "w": "dawn,",
+       "start": 139.228,
+       "end": 139.637
+      },
+      {
+       "w": "the",
+       "start": 139.795,
+       "end": 140.042
+      },
+      {
+       "w": "Carpathia",
+       "start": 140.042,
+       "end": 140.618
+      },
+      {
+       "w": "arrived.",
+       "start": 140.618,
+       "end": 141.084
+      }
+     ]
+    },
+    {
+     "text": "About 700 people were pulled from the boats.",
+     "start": 141.624,
+     "end": 144.376,
+     "words": [
+      {
+       "w": "About",
+       "start": 141.624,
+       "end": 141.938
+      },
+      {
+       "w": "700",
+       "start": 141.938,
+       "end": 142.589
+      },
+      {
+       "w": "people",
+       "start": 142.589,
+       "end": 142.952
+      },
+      {
+       "w": "were",
+       "start": 142.952,
+       "end": 143.217
+      },
+      {
+       "w": "pulled",
+       "start": 143.217,
+       "end": 143.579
+      },
+      {
+       "w": "from",
+       "start": 143.579,
+       "end": 143.845
+      },
+      {
+       "w": "the",
+       "start": 143.845,
+       "end": 144.062
+      },
+      {
+       "w": "boats.",
+       "start": 144.062,
+       "end": 144.376
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "file": "titanic/vo/line23.mp3",
+   "start": 144.976,
+   "dur": 8.725,
+   "sentences": [
+    {
+     "text": "The unsinkable ship lasted two hours and forty minutes.",
+     "start": 144.976,
+     "end": 148.542,
+     "words": [
+      {
+       "w": "The",
+       "start": 144.976,
+       "end": 145.245
+      },
+      {
+       "w": "unsinkable",
+       "start": 145.245,
+       "end": 145.935
+      },
+      {
+       "w": "ship",
+       "start": 145.935,
+       "end": 146.264
+      },
+      {
+       "w": "lasted",
+       "start": 146.264,
+       "end": 146.714
+      },
+      {
+       "w": "two",
+       "start": 146.714,
+       "end": 146.983
+      },
+      {
+       "w": "hours",
+       "start": 146.983,
+       "end": 147.373
+      },
+      {
+       "w": "and",
+       "start": 147.373,
+       "end": 147.643
+      },
+      {
+       "w": "forty",
+       "start": 147.643,
+       "end": 148.032
+      },
+      {
+       "w": "minutes.",
+       "start": 148.032,
+       "end": 148.542
+      }
+     ]
+    },
+    {
+     "text": "And because of that night, ships today must carry lifeboats for everyone on board.",
+     "start": 149.028,
+     "end": 153.701,
+     "words": [
+      {
+       "w": "And",
+       "start": 149.028,
+       "end": 149.192
+      },
+      {
+       "w": "because",
+       "start": 149.192,
+       "end": 149.5
+      },
+      {
+       "w": "of",
+       "start": 149.5,
+       "end": 149.627
+      },
+      {
+       "w": "that",
+       "start": 149.627,
+       "end": 149.827
+      },
+      {
+       "w": "night,",
+       "start": 149.827,
+       "end": 150.063
+      },
+      {
+       "w": "ships",
+       "start": 150.327,
+       "end": 150.696
+      },
+      {
+       "w": "today",
+       "start": 150.696,
+       "end": 151.064
+      },
+      {
+       "w": "must",
+       "start": 151.064,
+       "end": 151.376
+      },
+      {
+       "w": "carry",
+       "start": 151.376,
+       "end": 151.745
+      },
+      {
+       "w": "lifeboats",
+       "start": 151.745,
+       "end": 152.34
+      },
+      {
+       "w": "for",
+       "start": 152.34,
+       "end": 152.595
+      },
+      {
+       "w": "everyone",
+       "start": 152.595,
+       "end": 153.134
+      },
+      {
+       "w": "on",
+       "start": 153.134,
+       "end": 153.332
+      },
+      {
+       "w": "board.",
+       "start": 153.332,
+       "end": 153.701
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "file": "titanic/vo/line24.mp3",
+   "start": 154.301,
+   "dur": 9.404,
+   "sentences": [
+    {
+     "text": "Who was most to blame?",
+     "start": 154.301,
+     "end": 155.48,
+     "words": [
+      {
+       "w": "Who",
+       "start": 154.301,
+       "end": 154.517
+      },
+      {
+       "w": "was",
+       "start": 154.517,
+       "end": 154.734
+      },
+      {
+       "w": "most",
+       "start": 154.734,
+       "end": 154.999
+      },
+      {
+       "w": "to",
+       "start": 154.999,
+       "end": 155.167
+      },
+      {
+       "w": "blame?",
+       "start": 155.167,
+       "end": 155.48
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 155.939,
+     "end": 156.925,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 155.939,
+       "end": 156.143
+      },
+      {
+       "w": "me",
+       "start": 156.143,
+       "end": 156.274
+      },
+      {
+       "w": "in",
+       "start": 156.274,
+       "end": 156.404
+      },
+      {
+       "w": "the",
+       "start": 156.404,
+       "end": 156.571
+      },
+      {
+       "w": "comments.",
+       "start": 156.571,
+       "end": 156.925
+      }
+     ]
+    },
+    {
+     "text": "Then watch FINAL HOURS number one, Ted Bundy's last night.",
+     "start": 157.288,
+     "end": 161.408,
+     "words": [
+      {
+       "w": "Then",
+       "start": 157.288,
+       "end": 157.637
+      },
+      {
+       "w": "watch",
+       "start": 157.637,
+       "end": 158.049
+      },
+      {
+       "w": "FINAL",
+       "start": 158.049,
+       "end": 158.461
+      },
+      {
+       "w": "HOURS",
+       "start": 158.461,
+       "end": 158.874
+      },
+      {
+       "w": "number",
+       "start": 158.874,
+       "end": 159.349
+      },
+      {
+       "w": "one,",
+       "start": 159.349,
+       "end": 159.635
+      },
+      {
+       "w": "Ted",
+       "start": 159.965,
+       "end": 160.236
+      },
+      {
+       "w": "Bundy's",
+       "start": 160.236,
+       "end": 160.687
+      },
+      {
+       "w": "last",
+       "start": 160.687,
+       "end": 161.017
+      },
+      {
+       "w": "night.",
+       "start": 161.017,
+       "end": 161.408
+      }
+     ]
+    },
+    {
+     "text": "And follow for more final hours.",
+     "start": 161.791,
+     "end": 163.705,
+     "words": [
+      {
+       "w": "And",
+       "start": 161.791,
+       "end": 162.037
+      },
+      {
+       "w": "follow",
+       "start": 162.037,
+       "end": 162.447
+      },
+      {
+       "w": "for",
+       "start": 162.447,
+       "end": 162.693
+      },
+      {
+       "w": "more",
+       "start": 162.693,
+       "end": 162.994
+      },
+      {
+       "w": "final",
+       "start": 162.994,
+       "end": 163.349
+      },
+      {
+       "w": "hours.",
+       "start": 163.349,
+       "end": 163.705
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
