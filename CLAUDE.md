@@ -110,6 +110,10 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   script/visuals). ESCAPED cartoon style with calmer camera (new framing every 8 beats, punch 0.01) + clocks/countdown props;
   PD Florida DOC mugshot; victims never named or shown and the execution itself not shown; Kemper music re-used; 2:49;
   CTA to ESCAPED #5 Bundy; thumbnail `BundyFinalThumb`.
+- `Titanic` — FINAL HOURS #2: the Titanic's final 160 minutes (11:40 pm 14 Apr → 2:20 am 15 Apr 1912); `src/titanic/`,
+  `public/titanic/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style + 5 PD 1912 photos (departure, Marconi room, iceberg, lifeboat,
+  Stöwer painting) + a "ship's time" clock HUD anchored to documented times; Fitzgerald music re-used (atempo 0.982); 2:45;
+  CTA to FINAL HOURS #1; thumbnail `TitanicThumb`. Also `DBCooperThumbWide/Tall` (`src/dbcooper/thumbs.tsx`): AI storm-727 background + FBI sketch.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
