@@ -127,6 +127,13 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `public/watcher/{vo,ai,photos,cta,music.mp3}`. LEGEND vs TRUTH cartoon style + typed-letter cards (Special Elite, paraphrased quotes),
   drawn house/envelopes/DNA props + 3 labelled AI stills (house, letter on porch, figure in rain); family never named, real house not shown;
   Annabelle music re-used; 2:13; CTA to LEGEND vs TRUTH #1 Cropsey; thumbnail `WatcherThumb`.
+- `Pompeii` — FINAL HOURS #4: Vesuvius AD 79 (~1 pm eruption → pumice fall → column collapse after midnight → ~7 am surge; Pliny's
+  letters; Fiorelli casts 1863; 2018 October-date twist); `src/pompeii/`, `public/pompeii/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style
+  (drawn volcano with growing column/collapse, falling pumice, Roman town, bay map) + 8 real PD/CC photos (forum + Vesuvius, Via dell'Abbondanza,
+  2 plaster casts, Bryullov painting, Pliny statue, Kauffman engraving, labelled 1944 eruption photo) + "DAY 1 · 1:00 PM" eruption clock HUD;
+  MH370 music re-used (atempo 0.972); 2:55; CTA to FINAL HOURS #3 Chernobyl; thumbnail `PompeiiThumb`.
+  Wikimedia note: `thumb.wikimedia.org` is blocked by the proxy (so Special:FilePath?width= fails) — fetch
+  `upload.wikimedia.org/wikipedia/commons/thumb/<h0>/<h01>/<name>/1280px-<name>` instead (1600px returned errors).
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

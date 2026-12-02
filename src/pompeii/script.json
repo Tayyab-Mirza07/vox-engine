@@ -1,0 +1,58 @@
+{
+ "title": "Pompeii's Final Hours",
+ "series": "FINAL HOURS #4",
+ "style": "FINAL HOURS cartoon style + eruption clock HUD + real PD/CC photos (forum & Vesuvius, Via dell'Abbondanza, plaster casts, Pliny statue, Kauffman engraving, Bryullov painting, 1944 eruption USAAF photo)",
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "uFIXVu9mmnDZ7dTKCBTX",
+  "model": "eleven_v4"
+ },
+ "gap": 0.35,
+ "tail": 1.6,
+ "spoken": {
+  "AD 79": "A D seventy nine",
+  "17-year-old": "seventeen year old",
+  "1863": "eighteen sixty three",
+  "August 24th": "August twenty fourth",
+  "2018": "twenty eighteen",
+  "1944": "nineteen forty four"
+ },
+ "lines": [
+  "A whole city, buried alive in less than a day. And its people never even knew they lived next to a volcano.",
+  "These are the final hours of Pompeii.",
+  "AD 79. Pompeii is a busy Roman town of around eleven thousand people, on the Bay of Naples.",
+  "Above it rises a green mountain, covered in vineyards. Its name is Vesuvius. Nobody alive remembers it ever erupting.",
+  "Then, around one in the afternoon, the mountain exploded.",
+  "Across the bay, a 17-year-old named Pliny watched a giant cloud rise, shaped like an umbrella pine. His letters are the only eyewitness account we have.",
+  "The column climbed nearly twenty miles into the sky. Then, it began to rain stone.",
+  "Pumice fell on Pompeii, hour after hour. The sun disappeared. By evening, roofs were collapsing under the weight.",
+  "Thousands ran. They grabbed coins, jewelry, even pillows tied over their heads, and fled down the roads.",
+  "But many stayed, hiding indoors, waiting for it to stop. That choice would decide who lived, and who died.",
+  "Meanwhile, Pliny's uncle, the admiral Pliny the Elder, sailed warships straight toward the volcano to rescue people. He would never come home.",
+  "After midnight, the giant column collapsed. A burning avalanche of gas and ash raced down the mountain, faster than a car on a highway.",
+  "It hit Herculaneum first. In the boathouses by the shore, hundreds of people were waiting for a rescue that never came.",
+  "Pompeii was still standing. Then, at around seven in the morning, the surge reached the city walls.",
+  "It was over in minutes. Anyone still inside Pompeii died almost instantly.",
+  "Across the bay, the darkness swallowed the sky. Young Pliny and his mother ran for their lives. They survived. His uncle did not.",
+  "Pompeii vanished under up to twenty feet of ash and stone. For more than sixteen hundred years, the world forgot where it was.",
+  "Then, in 1863, an archaeologist named Giuseppe Fiorelli found empty hollows in the ash. The shapes of people. He filled them with plaster.",
+  "And the people of Pompeii came back, frozen in their final moment.",
+  "One more twist. For centuries, we said this happened on August 24th. But a charcoal note found in 2018 suggests it was actually October.",
+  "And Vesuvius is still active. It last erupted in 1944. Today, more than half a million people live in its danger zone.",
+  "Would you have run, or stayed? Tell me in the comments. Then watch FINAL HOURS number three, Chernobyl. And follow for more."
+ ],
+ "structure": {
+  "hook": "line 0: a whole city buried alive in less than a day; they never knew it was a volcano (cold open over a plaster cast)",
+  "5W1H": "who (people of Pompeii and Herculaneum; Pliny the Younger and Pliny the Elder; Fiorelli), what (eruption of Vesuvius), when (AD 79, ~1 pm day 1 to ~7 am day 2), where (Bay of Naples), how (Plinian column \u2192 pumice fall \u2192 pyroclastic surges), why (Vesuvius was not known to be a volcano; many sheltered instead of fleeing)",
+  "rehooks": [
+   "line 9: that choice would decide who lived and who died",
+   "line 11: after midnight the column collapsed",
+   "line 19: one more twist - the date"
+  ],
+  "tension": "lines 4-14",
+  "release": "line 15: young Pliny survived",
+  "payoff": "lines 17-20: the plaster casts; date twist; Vesuvius still active",
+  "cta": "line 21: comment question + FINAL HOURS #3 Chernobyl thumbnail + follow"
+ },
+ "notes": "Sources: Pliny the Younger, Letters 6.16 and 6.20 (to Tacitus); Sigurdsson et al. 1985 (eruption phases, ~18 h pumice fall, surges S1 at Herculaneum after midnight, S4/S5 at Pompeii ~6:30-8 am); Pompeii Archaeological Park (pop. ~11,000; casts by Giuseppe Fiorelli, 1863; Regio V charcoal inscription dated 17 Oct, announced 2018); Herculaneum boathouse skeletons (~300, excavated from 1980); INGV / Protezione Civile red zone (~700,000 residents); last eruption March 1944. Column height ~32 km (\u224820 mi); deposits up to ~6 m (\u224820 ft); systematic excavation from 1748."
+}
