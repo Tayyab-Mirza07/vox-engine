@@ -1,0 +1,43 @@
+{
+  "title": "The Legend of Cropsey Was Real",
+  "series": "LEGEND vs TRUTH #1",
+  "style": "FINAL HOURS cartoon beat-synced style + LEGEND/TRUTH split stamps + NYPL PD Willowbrook photo + 3 AI cinematic stills (labelled)",
+  "voice": {"provider": "elevenlabs", "voice_id": "uFIXVu9mmnDZ7dTKCBTX", "model": "eleven_v4"},
+  "gap": 0.6,
+  "tail": 1.6,
+  "spoken": {"1972": "nineteen seventy two", "1987": "nineteen eighty seven", "1988": "nineteen eighty eight", "1981": "nineteen eighty one", "2004": "two thousand four", "35": "thirty five", "12": "twelve"},
+  "lines": [
+    "Every kid on Staten Island knew the story. A madman named Cropsey lived in the tunnels under an old asylum, and took children who wandered off at night.",
+    "Then, children really started disappearing.",
+    "This is the legend of Cropsey. And the truth is worse.",
+    "Staten Island, New York. In the woods stood Willowbrook State School, a huge institution for children with disabilities.",
+    "In 1972, a TV reporter sneaked inside with a camera. What he filmed shocked America. Children left in filthy, overcrowded wards.",
+    "And around that place, a legend grew. Stay out of the woods, parents warned. Or Cropsey will get you.",
+    "Some kids said he had a hook for a hand. Others said an axe. That he lived in the tunnels beneath Willowbrook.",
+    "It sounded like a campfire story. Until 1987.",
+    "That summer, a 12 year old girl with Down syndrome disappeared from her neighborhood.",
+    "Hundreds of volunteers searched the woods, day after day.",
+    "After 35 days, they found her body, on the old Willowbrook grounds.",
+    "Nearby was a hidden camp in the woods. And the man living there had once worked inside Willowbrook.",
+    "His name was Andre Rand. Witnesses said they had seen the girl with him the day she vanished.",
+    "And he had already served time for attacking a child, years before.",
+    "The legend finally had a face.",
+    "In 1988, a jury found him guilty of kidnapping her. But they could not agree that he had killed her.",
+    "Then detectives looked back. In 1981, a seven year old girl had vanished on Staten Island too.",
+    "In 2004, Rand was convicted of kidnapping her as well. She has never been found.",
+    "He has never been convicted of murder. And he has always denied everything.",
+    "Today, Willowbrook is a college campus. But on Staten Island, parents still tell the story of Cropsey.",
+    "Because sometimes, the monster in the story is real.",
+    "Legend, or truth, which scares you more? Tell me in the comments. Then watch FINAL HOURS number one, Ted Bundy's last night. And follow for more."
+  ],
+  "structure": {
+    "hook": "lines 0-1: every kid knew the Cropsey story; then children really started disappearing (cold open)",
+    "5W1H": "who (Andre Rand, former Willowbrook employee; missing children, not named), what (kidnappings behind the Cropsey legend), when (1972 exposé; 1981; 1987; 1988 and 2004 convictions), where (Staten Island, Willowbrook State School woods), how (camp in the woods, witnesses, prior conviction), why (legend vs truth)",
+    "rehooks": ["line 7: it sounded like a campfire story, until 1987", "line 14: the legend finally had a face", "line 16: then detectives looked back"],
+    "tension": "lines 8-15",
+    "release": "lines 15-17: two kidnapping convictions",
+    "payoff": "lines 19-20: Willowbrook is a college; sometimes the monster is real",
+    "cta": "line 21: comment question + FINAL HOURS #1 Bundy thumbnail + follow"
+  },
+  "notes": "Sources: Wikipedia 'Andre Rand' and 'Willowbrook State School'; UPI 5 Aug 1987 'Vagrant charged in girl's disappearance'; UPI 17 Sep 1987 'Willowbrook finally shuts down'; History.com 'Willowbrook exposé'; NPR 2008 'Remembering an infamous New York institution'; documentary 'Cropsey' (2009). Facts: Willowbrook State School, Staten Island, institution for children with intellectual disabilities; Geraldo Rivera's WABC exposé aired 2 Feb 1972; closed 1987; site now College of Staten Island (CUNY, 1993). Andre Rand (born Frank Rushan) worked at Willowbrook in the late 1960s; had a 1969 conviction for attacking a child; lived in a makeshift camp in the woods near Willowbrook; July 1987 a 12-year-old girl with Down syndrome disappeared, found after 35 days on the Willowbrook grounds near his camp; 1988 convicted of first-degree kidnapping, jury hung on murder, 25 years to life; 2004 convicted of kidnapping a 7-year-old girl who vanished in 1981 (never found); never convicted of murder; denies guilt. Victims deliberately not named or shown. Rand shown only as a silhouette (no licensed photo)."
+}
