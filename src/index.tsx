@@ -39,6 +39,7 @@ import {BundyFinal, T as bundyFinal} from './bundyfinal/Video';
 import {BundyFinalThumb} from './bundyfinal/scenes';
 import {Titanic, T as titanic} from './titanic/Video';
 import {TitanicThumb} from './titanic/scenes';
+import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
 import {Chapo, T as chapo} from './chapo/Video';
 import {ChapoThumb} from './chapo/scenes';
 import {Aquiry, T as aquiry} from './aquiry/Video';
@@ -102,6 +103,7 @@ const Root: React.FC = () => (
     <Composition id="ChapoThumb" component={ChapoThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Aquiry" component={Aquiry} durationInFrames={aquiry.totalFrames} fps={FPS} width={1920} height={1080} />
     <Composition id="AquiryThumb" component={AquiryThumb} durationInFrames={1} fps={FPS} width={1920} height={1080} />
+    <Composition id="AquiryTeaser" component={AquiryTeaser} durationInFrames={TEASER_FRAMES} fps={FPS} width={1080} height={1920} />
     <Composition id="Magee" component={Magee} durationInFrames={magee.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="MageeThumb" component={MageeThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Isdal" component={Isdal} durationInFrames={isdal.totalFrames} fps={FPS} width={W} height={H} />
