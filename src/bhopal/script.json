@@ -1,0 +1,57 @@
+{
+ "title": "The Final Hours of Bhopal",
+ "series": "FINAL HOURS #5",
+ "style": "FINAL HOURS cartoon style + gas-clock HUD + 6 real CC BY-SA photos (UCIL plant 1985, ruins incl. Tank 610, memorial statue); victims never shown; Anderson only as a silhouette",
+ "voice": {
+  "provider": "elevenlabs",
+  "voice_id": "uFIXVu9mmnDZ7dTKCBTX",
+  "model": "eleven_v4"
+ },
+ "gap": 0.35,
+ "tail": 1.6,
+ "spoken": {
+  "December 2nd, 1984": "December second, nineteen eighty four",
+  "Tank 610": "Tank six ten",
+  "M-I-C": "M I C",
+  "1989": "nineteen eighty nine",
+  "2010": "twenty ten",
+  "2025": "twenty twenty five"
+ },
+ "lines": [
+  "Half a million people went to sleep in Bhopal. Before sunrise, the air itself had turned into poison.",
+  "These are the final hours of the Bhopal gas tragedy.",
+  "December 2nd, 1984. Bhopal, India. On the edge of the city stands a pesticide factory, owned by the American company Union Carbide.",
+  "Inside, a steel tank holds around forty tonnes of a chemical called methyl isocyanate. M-I-C. Even a small leak can kill.",
+  "The plant was losing money. Staff had been cut. And the cooling system that kept the tank cold had been switched off months earlier.",
+  "Around eleven at night, water got into Tank 610. To this day, nobody agrees exactly how.",
+  "Workers felt their eyes burning. The pressure kept rising. They decided to deal with it after their tea break.",
+  "Shortly after midnight, the tank began to boil. A white cloud burst out of the vent stack.",
+  "Every safety system that should have stopped it failed.",
+  "The gas scrubber didn't work. The flare tower was down for repairs. The water spray couldn't reach high enough.",
+  "The gas was heavier than air. It rolled low through the streets, into the slums right next to the factory, where families were asleep.",
+  "People woke up choking, their eyes on fire. They ran into the dark, and running only made them breathe in more.",
+  "The factory's public siren sounded, then was switched off.",
+  "Hospitals filled within hours. Doctors didn't even know what the gas was, or how to treat it.",
+  "By the time the leak stopped, around two in the morning, the cloud had spread across the city.",
+  "At sunrise, Bhopal woke up to silence.",
+  "The official death toll is about three thousand eight hundred. Other estimates say eight thousand died in the first weeks alone. It is still called the world's worst industrial disaster.",
+  "And the man in charge? Four days later, Union Carbide's chairman, Warren Anderson, flew to India. He was arrested, released on bail within hours, and flown out. He never came back.",
+  "In 1989, Union Carbide settled for four hundred seventy million dollars. Most survivors received only a few hundred dollars each.",
+  "In 2010, seven former Indian managers were finally convicted. Their sentence: two years.",
+  "In 2025, more than three hundred tonnes of toxic waste were finally trucked away. Survivors say the water is still poisoned.",
+  "Could this have been stopped? Tell me in the comments. Then watch FINAL HOURS number four, Pompeii. And follow for more."
+ ],
+ "structure": {
+  "hook": "line 0: half a million people went to sleep; before sunrise the air had turned into poison (cold open)",
+  "5W1H": "who (residents of Bhopal; UCIL workers; Union Carbide and chairman Warren Anderson), what (methyl isocyanate leak from Tank 610), when (night of 2-3 Dec 1984, ~11 pm to ~2 am), where (Union Carbide India Ltd pesticide plant, Bhopal), how (water entered the tank, runaway reaction, failed safety systems, heavy gas drifted over slums), why (cost cutting, disabled refrigeration, broken scrubber/flare, poor warning)",
+  "rehooks": [
+   "line 8: every safety system that should have stopped it failed",
+   "line 17: and the man in charge?"
+  ],
+  "tension": "lines 5-14",
+  "release": "line 15: at sunrise, silence",
+  "payoff": "lines 16-20: death toll, Anderson, settlement, 2010 sentence, 2025 waste removal",
+  "cta": "line 21: comment question + FINAL HOURS #4 Pompeii thumbnail + follow"
+ },
+ "notes": "Sources: Broughton 2005 (Environmental Health, 'The Bhopal disaster and its aftermath: a review'); Eckerman 2005; ICMR; Madhya Pradesh government (3,787 deaths official); Amnesty International 2004 (7,000-10,000 in first days); BBC/Reuters on Anderson arrest and bail 7 Dec 1984 (died 2014); 1989 Supreme Court settlement US$470m; 7 June 2010 Bhopal court convicted 7 former UCIL employees, 2-year sentences; Jan 2025 ~337 t waste moved to Pithampur for incineration. Facts: ~40 t MIC in tank E610; refrigeration shut down mid-1984; vent gas scrubber not working, flare tower out of service, water curtain too low; leak began shortly after midnight and lasted ~2 h; >500,000 exposed. Victims never shown; no Pablo Bartholomew photo (copyrighted)."
+}

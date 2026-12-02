@@ -134,6 +134,11 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   MH370 music re-used (atempo 0.972); 2:55; CTA to FINAL HOURS #3 Chernobyl; thumbnail `PompeiiThumb`.
   Wikimedia note: `thumb.wikimedia.org` is blocked by the proxy (so Special:FilePath?width= fails) — fetch
   `upload.wikimedia.org/wikipedia/commons/thumb/<h0>/<h01>/<name>/1280px-<name>` instead (1600px returned errors).
+- `Bhopal` — FINAL HOURS #5: the Bhopal gas tragedy (2–3 Dec 1984: ~11 pm water into Tank 610 → MIC leak after midnight → siren
+  switched off → leak stops ~2 am → sunrise; toll, Anderson, 1989 $470M settlement, 2010 verdict, 2025 waste removal); `src/bhopal/`,
+  `public/bhopal/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style (drawn plant + vent plume, Tank 610 with pressure gauge, low rolling
+  gas `Fog`, slum rows, siren, hospital) + 6 CC BY-SA photos (1985 plant, abandoned plant, memorial) + "☣ 2 DEC · 11:00 PM" clock HUD;
+  victims never shown, Anderson only a silhouette; Isdal music re-used (atempo 1.041); 2:46; CTA to FINAL HOURS #4 Pompeii; thumbnail `BhopalThumb`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
