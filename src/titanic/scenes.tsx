@@ -55,7 +55,7 @@ const Liner: React.FC<{w: number; lit?: number; color?: string; tilt?: number; s
     </svg>
   );
 };
-const Waves: React.FC<{top: number; color?: string; h?: number}> = ({top, color = SEA, h = 900}) => {
+export const Waves: React.FC<{top: number; color?: string; h?: number}> = ({top, color = SEA, h = 900}) => {
   const frame = useCurrentFrame();
   const o = (frame * 2) % 120;
   return (
@@ -72,25 +72,25 @@ const Berg: React.FC<{w: number}> = ({w}) => (
     <path d="M130 40 L150 130 L120 230 M200 60 L210 150" stroke="#8fb6c6" strokeWidth={6} fill="none" />
   </svg>
 );
-const Stars: React.FC = () => (
+export const Stars: React.FC = () => (
   <AbsoluteFill>
     {Array.from({length: 60}, (_, i) => <div key={i} style={{position: 'absolute', left: (i * 137) % 1080, top: (i * 89) % 900, width: 4, height: 4, borderRadius: 2, background: '#fff', opacity: 0.3 + (i % 5) * 0.12}} />)}
   </AbsoluteFill>
 );
 /** Row of lifeboats; `full` boats drawn filled. */
-const BoatIcon: React.FC<{w: number; fill?: number; color?: string}> = ({w, fill = 0, color = CREAM}) => (
+export const BoatIcon: React.FC<{w: number; fill?: number; color?: string}> = ({w, fill = 0, color = CREAM}) => (
   <svg width={w} height={w * 0.4} viewBox="0 0 100 40">
     <path d="M4 10 L96 10 Q88 38 50 38 Q12 38 4 10 Z" fill={color} stroke={INK} strokeWidth={4} />
     {fill > 0 ? Array.from({length: Math.round(fill * 8)}, (_, i) => <circle key={i} cx={14 + i * 10} cy={6} r={4} fill={INK} />) : null}
   </svg>
 );
-const Counter: React.FC<{at: number; to: number; dur?: number; prefix?: string; suffix?: string; size?: number; color?: string}> = ({at, to, dur = 30, prefix = '', suffix = '', size = 200, color = GOLD}) => {
+export const Counter: React.FC<{at: number; to: number; dur?: number; prefix?: string; suffix?: string; size?: number; color?: string}> = ({at, to, dur = 30, prefix = '', suffix = '', size = 200, color = GOLD}) => {
   const frame = useCurrentFrame();
   if (frame < at) return null;
   const v = Math.round(lerp(0, to, p(frame, at, dur)));
   return <div style={{fontFamily: DISPLAY, fontSize: size, lineHeight: 1, color, textShadow: `10px 10px 0 ${INK}`, ...pop(frame, at)}}>{prefix}{v.toLocaleString('en-US')}{suffix}</div>;
 };
-const Stamp: React.FC<{at: number; text: string; y: number; size?: number; color?: string; r?: number}> = ({at, text, y, size = 130, color = RED, r = -8}) => {
+export const Stamp: React.FC<{at: number; text: string; y: number; size?: number; color?: string; r?: number}> = ({at, text, y, size = 130, color = RED, r = -8}) => {
   const frame = useCurrentFrame();
   if (frame < at) return null;
   return (
@@ -99,7 +99,7 @@ const Stamp: React.FC<{at: number; text: string; y: number; size?: number; color
     </div>
   );
 };
-const Burst: React.FC<{x: number; y: number; at: number; color?: string}> = ({x, y, at, color = '#fff6d0'}) => {
+export const Burst: React.FC<{x: number; y: number; at: number; color?: string}> = ({x, y, at, color = '#fff6d0'}) => {
   const frame = useCurrentFrame();
   if (frame < at) return null;
   const t = p(frame, at, 20);
@@ -113,13 +113,13 @@ const Burst: React.FC<{x: number; y: number; at: number; color?: string}> = ({x,
   );
 };
 /** Simple ocean chart with labelled dots. */
-const Chart: React.FC<{children?: React.ReactNode}> = ({children}) => (
+export const Chart: React.FC<{children?: React.ReactNode}> = ({children}) => (
   <div style={{position: 'absolute', left: 60, top: 380, width: 960, height: 760, background: '#0f2740', border: `10px solid ${INK}`, boxShadow: `14px 14px 0 ${INK}`, overflow: 'hidden'}}>
     <AbsoluteFill style={{backgroundImage: 'linear-gradient(#ffffff12 2px, transparent 2px), linear-gradient(90deg, #ffffff12 2px, transparent 2px)', backgroundSize: '80px 80px'}} />
     {children}
   </div>
 );
-const Dot: React.FC<{x: number; y: number; label: string; color?: string; at?: number; side?: 'left' | 'right'}> = ({x, y, label, color = RED, at = 0, side = 'right'}) => {
+export const Dot: React.FC<{x: number; y: number; label: string; color?: string; at?: number; side?: 'left' | 'right'}> = ({x, y, label, color = RED, at = 0, side = 'right'}) => {
   const frame = useCurrentFrame();
   if (frame < at) return null;
   return (

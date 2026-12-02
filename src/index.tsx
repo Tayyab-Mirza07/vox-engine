@@ -39,6 +39,8 @@ import {BundyFinal, T as bundyFinal} from './bundyfinal/Video';
 import {BundyFinalThumb} from './bundyfinal/scenes';
 import {Titanic, T as titanic} from './titanic/Video';
 import {TitanicThumb} from './titanic/scenes';
+import {Chernobyl, T as chernobyl} from './chernobyl/Video';
+import {ChernobylThumb} from './chernobyl/scenes';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
 import {Chapo, T as chapo} from './chapo/Video';
 import {ChapoThumb} from './chapo/scenes';
@@ -99,6 +101,8 @@ const Root: React.FC = () => (
     <Composition id="BundyFinalThumb" component={BundyFinalThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Titanic" component={Titanic} durationInFrames={titanic.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="TitanicThumb" component={TitanicThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Chernobyl" component={Chernobyl} durationInFrames={chernobyl.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="ChernobylThumb" component={ChernobylThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Chapo" component={Chapo} durationInFrames={chapo.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="ChapoThumb" component={ChapoThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Aquiry" component={Aquiry} durationInFrames={aquiry.totalFrames} fps={FPS} width={1920} height={1080} />
