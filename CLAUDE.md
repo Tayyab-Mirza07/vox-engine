@@ -114,6 +114,11 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `public/titanic/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style + 5 PD 1912 photos (departure, Marconi room, iceberg, lifeboat,
   Stöwer painting) + a "ship's time" clock HUD anchored to documented times; Fitzgerald music re-used (atempo 0.982); 2:45;
   CTA to FINAL HOURS #1; thumbnail `TitanicThumb`. Also `DBCooperThumbWide/Tall` (`src/dbcooper/thumbs.tsx`): AI storm-727 background + FBI sketch.
+- `Chernobyl` — FINAL HOURS #3: Chernobyl's final night (25–26 Apr 1986, 1:23:04 test → AZ-5 → explosions → Pripyat evacuation);
+  `src/chernobyl/`, `public/chernobyl/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style (gauge, control rods with graphite tips,
+  AZ-5 button, plant silhouette) + IAEA CC BY-SA reactor photo + 2 CC0 photos + a "control room" HH:MM:SS clock HUD; operators not
+  named; Dyatlov music re-used; 2:40; CTA to FINAL HOURS #2; thumbnail `ChernobylThumb`. (Bundy Final Hours #1 got 90.5% APV at 2:49.)
+  `AquiryTeaser` (`src/aquiry/Teaser.tsx`): 1:11 vertical cut of the long video with big captions + "full documentary" CTA.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
