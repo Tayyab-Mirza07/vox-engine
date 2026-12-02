@@ -123,6 +123,10 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   legend → Willowbrook State School → Andre Rand's 1988/2004 kidnapping convictions; `src/cropsey/`, `public/cropsey/{vo,ai,photos,cta,music.mp3}`.
   FINAL HOURS cartoon style + LEGEND/TRUTH split stamps + NYPL PD Willowbrook photo + 3 labelled AI stills; child victims never named or
   shown (blank missing posters), Rand only a silhouette; Kemper music re-used; 2:25; CTA to FINAL HOURS #1; thumbnail `CropseyThumb`.
+- `Watcher` — LEGEND vs TRUTH #2: The Watcher letters (Westfield NJ, 2014 → sold 2019 → 2022 TV series; never solved); `src/watcher/`,
+  `public/watcher/{vo,ai,photos,cta,music.mp3}`. LEGEND vs TRUTH cartoon style + typed-letter cards (Special Elite, paraphrased quotes),
+  drawn house/envelopes/DNA props + 3 labelled AI stills (house, letter on porch, figure in rain); family never named, real house not shown;
+  Annabelle music re-used; 2:13; CTA to LEGEND vs TRUTH #1 Cropsey; thumbnail `WatcherThumb`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

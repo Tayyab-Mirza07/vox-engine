@@ -1,0 +1,40 @@
+{
+  "title": "The Watcher Was Never Caught",
+  "series": "LEGEND vs TRUTH #2",
+  "style": "LEGEND vs TRUTH (Cropsey) style + typed-letter quotes + 3 labelled AI stills; family not named; no photo of the real house",
+  "voice": {"provider": "elevenlabs", "voice_id": "uFIXVu9mmnDZ7dTKCBTX", "model": "eleven_v4"},
+  "gap": 0.6,
+  "tail": 1.6,
+  "spoken": {"2014": "twenty fourteen", "2019": "twenty nineteen", "2022": "twenty twenty two", "1920s": "nineteen twenties", "1960s": "nineteen sixties", "1905": "nineteen oh five"},
+  "lines": [
+    "Just days after they bought their dream house, a letter arrived. It said, my family has watched this house for decades. And now, it is my time.",
+    "It was signed, The Watcher.",
+    "This is the legend of the Watcher house. And the truth is even stranger.",
+    "June 2014. Westfield, New Jersey. A young couple with three children bought a big old house from 1905, on a quiet, wealthy street.",
+    "Before they had even moved in, the first letter came. It welcomed them to the neighborhood. Then it turned strange.",
+    "The writer said the house had been watched for generations. By his grandfather in the 1920s. By his father in the 1960s. And now, by him.",
+    "It asked about the children. Which bedrooms they would sleep in. It said the house was waiting for their young blood.",
+    "Then a second letter came. And a third. The Watcher knew the children's names. He knew what work was being done inside.",
+    "The family never moved in. Not for a single night.",
+    "Police investigated. They tested an envelope for DNA. It led nowhere.",
+    "Neighbors were questioned. Nothing could be proven.",
+    "Then the story went viral. And some people turned on the family itself, accusing them of making it all up.",
+    "Police never named a suspect. And the family kept paying for a house they were too afraid to live in.",
+    "In 2019, they finally sold it, for about four hundred thousand dollars less than they paid.",
+    "In 2022, it became a TV series, full of secret tunnels and strange cults.",
+    "The real story has none of that. No ghost. No tunnels. Just a person who knew exactly where they lived.",
+    "And to this day, nobody knows who The Watcher is.",
+    "Somewhere in that town, someone may still be watching.",
+    "Legend, or truth, which scares you more? Tell me in the comments. Then watch LEGEND versus TRUTH number one, Cropsey. And follow for more."
+  ],
+  "structure": {
+    "hook": "line 0: days after buying their dream house, a letter: my family has watched this house for decades (cold open)",
+    "5W1H": "who (a family of five, not named; an unknown letter writer), what (anonymous letters signed The Watcher), when (June 2014 purchase; letters 2014-15; sold July 2019; TV series 2022), where (Westfield, New Jersey), how (typed letters mentioning generations of watching, the children, the renovations), why (motive unknown)",
+    "rehooks": ["line 7: then a second letter came, and a third", "line 11: some people turned on the family itself", "line 15: the real story has none of that"],
+    "tension": "lines 4-12",
+    "release": "line 13: they finally sold it",
+    "payoff": "lines 16-17: nobody knows who The Watcher is; someone may still be watching",
+    "cta": "line 18: comment question + LEGEND vs TRUTH #1 Cropsey thumbnail + follow"
+  },
+  "notes": "Sources: Patch (Westfield, 2019), NBC New York (2019), Bloomberg (8 Aug 2019), Today.com (2022), Boston.com (2019), New York Magazine 'The Haunting of a Dream House' (2018). Facts: house at 657 Boulevard, Westfield NJ, a 1905 Dutch colonial, bought June 2014 for $1,355,657 by a couple with three young children; letters signed 'The Watcher' began soon after the purchase, mentioning the writer's father and grandfather watching the house, the 'young blood', the children and renovations; at least three letters to the family; the family never moved in; police investigated, DNA from an envelope did not identify anyone; neighbours questioned, no charges; some locals accused the family of a hoax; sold July 2019 for ~$959,000 (~$400,000 loss); Netflix series 'The Watcher' (2022) is a dramatisation. Family deliberately not named; no photo of the real house used (AI illustrations instead)."
+}
