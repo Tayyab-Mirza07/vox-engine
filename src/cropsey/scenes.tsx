@@ -487,6 +487,7 @@ export const CropseyThumb: React.FC = () => (
       <div style={{fontFamily: DISPLAY, fontSize: 110, color: CREAM, background: RED, padding: '0 30px', border: `6px solid ${INK}`, transform: 'rotate(-4deg)'}}>LEGEND</div>
       <div style={{fontFamily: DISPLAY, fontSize: 110, color: INK, background: GOLD, padding: '0 30px', border: `6px solid ${INK}`, transform: 'rotate(3deg)'}}>TRUTH</div>
     </div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1330, textAlign: 'center', fontFamily: DISPLAY, fontSize: 96, color: CREAM, textShadow: `8px 8px 0 ${INK}`}}>STATEN ISLAND · <span style={{color: RED}}>1987</span></div>
     <div style={{position: 'absolute', left: 0, right: 0, bottom: 150, textAlign: 'center'}}>
       <span style={{fontFamily: DISPLAY, fontSize: 64, color: GOLD, background: INK, padding: '6px 30px', border: `6px solid ${GOLD}`}}>LEGEND vs TRUTH #1</span>
     </div>

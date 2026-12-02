@@ -119,6 +119,10 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   AZ-5 button, plant silhouette) + IAEA CC BY-SA reactor photo + 2 CC0 photos + a "control room" HH:MM:SS clock HUD; operators not
   named; Dyatlov music re-used; 2:40; CTA to FINAL HOURS #2; thumbnail `ChernobylThumb`. (Bundy Final Hours #1 got 90.5% APV at 2:49.)
   `AquiryTeaser` (`src/aquiry/Teaser.tsx`): 1:11 vertical cut of the long video with big captions + "full documentary" CTA.
+- `Cropsey` — LEGEND vs TRUTH #1 (new series, tested after vidIQ showed "urban legends explained" 112K/mo, low competition): the Cropsey
+  legend → Willowbrook State School → Andre Rand's 1988/2004 kidnapping convictions; `src/cropsey/`, `public/cropsey/{vo,ai,photos,cta,music.mp3}`.
+  FINAL HOURS cartoon style + LEGEND/TRUTH split stamps + NYPL PD Willowbrook photo + 3 labelled AI stills; child victims never named or
+  shown (blank missing posters), Rand only a silhouette; Kemper music re-used; 2:25; CTA to FINAL HOURS #1; thumbnail `CropseyThumb`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
