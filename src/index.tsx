@@ -49,6 +49,8 @@ import {Pompeii, T as pompeii} from './pompeii/Video';
 import {PompeiiThumb} from './pompeii/scenes';
 import {Bhopal, T as bhopal} from './bhopal/Video';
 import {BhopalThumb} from './bhopal/scenes';
+import {Kursk, T as kursk} from './kursk/Video';
+import {KurskThumb} from './kursk/scenes';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
 import {Chapo, T as chapo} from './chapo/Video';
 import {ChapoThumb} from './chapo/scenes';
@@ -119,6 +121,8 @@ const Root: React.FC = () => (
     <Composition id="PompeiiThumb" component={PompeiiThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Bhopal" component={Bhopal} durationInFrames={bhopal.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="BhopalThumb" component={BhopalThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Kursk" component={Kursk} durationInFrames={kursk.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="KurskThumb" component={KurskThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Chapo" component={Chapo} durationInFrames={chapo.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="ChapoThumb" component={ChapoThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Aquiry" component={Aquiry} durationInFrames={aquiry.totalFrames} fps={FPS} width={1920} height={1080} />

@@ -139,6 +139,13 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `public/bhopal/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style (drawn plant + vent plume, Tank 610 with pressure gauge, low rolling
   gas `Fog`, slum rows, siren, hospital) + 6 CC BY-SA photos (1985 plant, abandoned plant, memorial) + "☣ 2 DEC · 11:00 PM" clock HUD;
   victims never shown, Anderson only a silhouette; Isdal music re-used (atempo 1.041); 2:46; CTA to FINAL HOURS #4 Pompeii; thumbnail `BhopalThumb`.
+- `Kursk` — FINAL HOURS #6: the K-141 Kursk (12 Aug 2000: 11:28 torpedo HTP blast → +2:15 warheads → seabed 108 m → 23 men in
+  compartment 9, the 13:15 note → slow alarm, failed rescue subs, foreign help refused, Putin on vacation → 21 Aug Norwegian divers →
+  "It sank" → official torpedo vs collision theory → 2001 raising); `src/kursk/`, `public/kursk/{vo,photos,cta,music.mp3}`. FINAL HOURS
+  cartoon style (underwater `Under` backdrop, `Sub` cutaway with 9 compartments, typed `Note` card, rescue sub, O₂ gauge, TV) + 5 PD/CC
+  photos (DoD Oscar-class, museum model, NORSAR seismogram, Moscow memorial, 2023 ceremony) + "⚓ 12 AUG 2000 · 11:28 AM" clock HUD;
+  officer not named, no crew photos; Flannan music re-used (atempo 1.028); 2:43; CTA to FINAL HOURS #5 Bhopal; thumbnail `KurskThumb`.
+  Script lines in script.json must not contain Eleven v4 tags (only the TTS prompts do) or they show in captions.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
