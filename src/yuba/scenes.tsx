@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {Cues, lerp, p} from '../lib';
-import {BigNum, Card, Car, Chip, edge, enter, Exhibit, F, Halftone, Head, HI, INK, linear, OVER, Paper, Person, Pin, Pine, radial, RED, Redact, Route, Snow, SNOW, Specks, Stamp, Trailer} from '../dossier/kit';
+import {BigNum, Card, Car, Chip, edge, enter, Exhibit, F, Halftone, Head, HI, INK, OVER, Paper, Person, Pin, Pine, radial, RED, Redact, Route, Snow, SNOW, Specks, Stamp, Trailer} from '../dossier/kit';
 
 export type SceneProps = {cue: Cues; beat: (f: number) => number};
 export {RED};
@@ -43,7 +43,7 @@ export const Hook: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper night />
-      <Halftone field={edge(380, 0.9)} color={NIGHT_DOTS} blend={false} />
+      <Halftone field={edge(200, 0.45)} color={NIGHT_DOTS} blend={false} />
       {between(frame, 0, car) ? (
         <>
           <Head text="5 friends" at={2} x={60} y={250} size={128} color={PAPER_T} shadow={RED} />
@@ -63,7 +63,6 @@ export const Hook: React.FC<SceneProps> = ({cue}) => {
       ) : null}
       {frame >= four ? (
         <>
-          <Halftone field={radial(540, 1000, 900, 0.5)} color={NIGHT_DOTS} blend={false} />
           {[0, 1, 2, 3].map((i) => <Person key={i} x={150 + i * 175} y={1330} s={0.85} at={four + i * 2} fill="#59627d" num={`${i + 1}`} />)}
           <Chip x={110} y={1370} at={four + 8} bg={PAPER_T} fg={INK} size={34}>4 FOUND DEAD</Chip>
           {frame >= fifth ? <Person x={890} y={1330} s={0.95} at={fifth} ghost line={PAPER_T} /> : null}
@@ -85,7 +84,6 @@ export const TitleCard: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={radial(540, 820, 760, 0.85)} color={HI} />
       <div style={{position: 'absolute', left: 70, top: 300 + (1 - slide) * 900, width: 940, height: 1000, transform: 'rotate(-2deg)'}}>
         <div style={{position: 'absolute', left: 0, top: 0, width: 360, height: 90, background: '#d9b874', border: `8px solid ${INK}`, borderBottom: 'none', borderRadius: '20px 20px 0 0'}} />
         <div style={{position: 'absolute', left: 0, top: 80, width: 940, height: 920, background: '#e3c587', border: `8px solid ${INK}`, borderRadius: '0 20px 20px 20px', boxShadow: `16px 16px 0 ${OVER}`}} />
@@ -110,7 +108,6 @@ export const DateCard: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={edge(300, 0.6)} color={OVER} />
       {frame < col ? (
         <>
           <BigNum text="FEB 24" id="d24" at={2} y={470} size={250} />
@@ -138,7 +135,6 @@ export const Team: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={radial(540, 1050, 820, 1)} color={HI} />
       <Head text="Their own team" at={2} x={60} y={230} size={120} />
       <Chip x={60} y={500} at={cue.w('next')} size={40} bg={RED}>BIG GAME: NEXT DAY</Chip>
       {[0, 1, 2, 3, 4].map((i) => <Person key={i} x={160 + i * 190} y={1340} s={0.95} at={6 + i * 3} num={`${i + 1}`} bob={10} />)}
@@ -162,7 +158,6 @@ export const Market: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={linear(900, 1500, 0.8)} color={OVER} />
       {frame < drive + 8 ? (
         <Card x={240} y={250} w={600} at={2} rot={2}>
           <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 40, color: INK, lineHeight: 1.6}}>
@@ -190,7 +185,7 @@ export const Never: React.FC<SceneProps> = () => {
   return (
     <AbsoluteFill>
       <Paper night />
-      <Halftone field={edge(420, 1)} color={NIGHT_DOTS} blend={false} />
+      <Halftone field={edge(200, 0.45)} color={NIGHT_DOTS} blend={false} />
       <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
         <path d="M540 820 L120 1480 M540 820 L960 1480" stroke={SNOW} strokeWidth={8} opacity={0.5} />
         <path d="M540 820 L540 1480" stroke={HI} strokeWidth={8} strokeDasharray="40 40" strokeDashoffset={-frame * 4} opacity={0.6} />
@@ -205,7 +200,6 @@ export const Never: React.FC<SceneProps> = () => {
 export const Found: React.FC<SceneProps> = ({cue}) => (
   <AbsoluteFill>
     <Paper />
-    <Halftone field={radial(540, 1150, 700, 0.7)} color={OVER} />
     <Head text="4 days later" at={2} x={60} y={210} size={130} />
     <Chip x={60} y={500} at={8} size={34}>FEB 28, 1978 · FOUND BY A FOREST RANGER</Chip>
     <Ground y={1190} />
@@ -255,7 +249,6 @@ export const Keys: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={edge(300, 0.7)} color={OVER} />
       <Card x={70} y={180} w={940} h={420} at={2} rot={-1}>
         <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 30, color: INK}}>EXHIBIT 2 · THE CAR</div>
         <svg width={260} height={260} viewBox="0 0 260 260" style={{position: 'absolute', left: 40, top: 90}}>
@@ -286,7 +279,6 @@ export const Keys: React.FC<SceneProps> = ({cue}) => {
 export const Families: React.FC<SceneProps> = ({cue}) => (
   <AbsoluteFill>
     <Paper />
-    <Halftone field={edge(460, 1)} color={OVER} />
     <Card x={90} y={230} w={900} at={2} rot={-1.5} bg="#fff7d6">
       <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 30, color: RED}}>THE FAMILIES SAID</div>
       <div style={{fontFamily: F.head, fontSize: 70, color: INK, lineHeight: 1.1, marginTop: 10}}>THEY WOULD NEVER JUST WANDER OFF.</div>
@@ -305,7 +297,6 @@ export const Witness: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={radial(540, 700, 650, 0.8)} color={RED} />
       <Head text="The witness" at={2} x={60} y={210} size={140} />
       <Chip x={60} y={520} at={cue.w('same')} size={36}>SAME NIGHT · SAME MOUNTAIN ROAD</Chip>
       <Ground y={1200} />
@@ -335,7 +326,7 @@ export const Lights: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper night />
-      <Halftone field={edge(400, 1)} color={NIGHT_DOTS} blend={false} />
+      <Halftone field={edge(200, 0.45)} color={NIGHT_DOTS} blend={false} />
       <Forest y={1250} night n={7} />
       <Chip x={60} y={180} at={2} bg={PAPER_T} fg={INK} size={34}>HIS ACCOUNT · NEVER CONFIRMED</Chip>
       {on > 0 ? (
@@ -370,7 +361,6 @@ export const SnowScene: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={linear(300, 1400, 0.6)} color={OVER} />
       <Ground y={1200} />
       <Forest y={1230} />
       <Car x={540} y={1270} s={0.8} at={0} />
@@ -394,7 +384,6 @@ export const June: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={radial(540, 520, 600, 0.8)} color={HI} />
       <BigNum text="JUNE 4" id="j4" at={2} y={480} size={240} />
       <Chip x={60} y={530} at={8} size={36}>1978 · THE SNOW MELTS</Chip>
       {frame >= tw ? (
@@ -425,7 +414,6 @@ export const Inside: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={edge(320, 0.8)} color={OVER} />
       <Head text="Inside" at={2} x={60} y={190} size={140} />
       <Chip x={60} y={370} at={6} size={34}>EXHIBIT 4 · THE TRAILER</Chip>
       <svg width={1080} height={520} viewBox="0 0 1080 520" style={{position: 'absolute', left: 0, top: 420}}>
@@ -470,7 +458,7 @@ export const Explain: React.FC<SceneProps> = ({cue}) => {
     <AbsoluteFill>
       <Paper />
       <div style={{position: 'absolute', inset: 0, transform: `scale(${z})`}}>
-        <Halftone field={radial(540, 900, 700, 1)} color={INK} step={26} />
+        <Halftone field={radial(540, 900, 420, 0.7)} color={INK} step={26} />
       </div>
       <Card x={80} y={250} w={920} h={820} at={0} rot={-1}>
         <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 34, color: RED}}>FINDINGS · TRAILER SITE</div>
@@ -492,7 +480,6 @@ export const Shed: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={edge(300, 0.7)} color={OVER} />
       <Head text="The shed outside" at={2} x={60} y={190} size={110} />
       <Card x={70} y={420} w={560} h={640} at={cue.w('food') - 6} rot={-1} pad={18}>
         <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 30, color: INK}}>LOCKER · FOOD</div>
@@ -531,7 +518,6 @@ export const Three: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={linear(500, 1300, 0.7)} color={OVER} />
       <Ground y={1080} />
       <Forest y={1110} n={6} />
       {[[260, 1360], [560, 1300], [820, 1420]].map(([x, y], i) => (frame >= t + i * 5 ? <Pin key={i} x={x} y={y} label={`#${i + 2}`} at={t + i * 5} color={INK} /> : null))}
@@ -560,7 +546,6 @@ export const Shoes: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={radial(540, 1000, 600, 1)} color={HI} />
       <Chip x={60} y={200} at={2} size={36}>EXHIBIT 5 · FOUND IN THE TRAILER</Chip>
       <Head text="A pair of shoes" at={4} x={60} y={290} size={120} />
       {frame >= sh ? shoe(130, false) : null}
@@ -583,7 +568,7 @@ export const NeverFound: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper night />
-      <Halftone field={edge(420, 1)} color={NIGHT_DOTS} blend={false} />
+      <Halftone field={edge(200, 0.45)} color={NIGHT_DOTS} blend={false} />
       <Card x={180} y={180} w={720} h={1000} at={0} rot={-1.5} bg={PAPER_T}>
         <div style={{fontFamily: F.head, fontSize: 130, color: RED, textAlign: 'center', lineHeight: 1}}>MISSING</div>
         <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 30, color: INK, textAlign: 'center', marginTop: 10}}>SINCE FEB 24, 1978</div>
@@ -625,7 +610,6 @@ export const Ending: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Halftone field={radial(540, 860, 760, 0.9)} color={HI} />
       <Head text="What" at={2} x={60} y={130} size={110} align="center" />
       <Head text="happened?" at={8} x={60} y={250} size={110} align="center" />
       <Chip x={330} y={400} at={cue.w('comments')} size={44} bg={RED}>COMMENT BELOW ↓</Chip>
@@ -649,7 +633,6 @@ export const Ending: React.FC<SceneProps> = ({cue}) => {
 export const YubaThumb: React.FC = () => (
   <AbsoluteFill>
     <Paper night />
-    <Halftone field={radial(540, 1250, 900, 1)} color={NIGHT_DOTS} blend={false} />
     <Halftone field={radial(540, 1120, 360, 0.8)} color={HI} blend={false} step={20} />
     <div style={{position: 'absolute', left: 60, top: 120, fontFamily: F.head, fontSize: 210, lineHeight: 0.95, color: PAPER_T, textShadow: `10px 10px 0 ${RED}`}}>5 WENT<br />OUT.</div>
     {[0, 1, 2, 3].map((i) => <Person key={i} x={150 + i * 175} y={1400} s={0.95} fill={OVER} num={`${i + 1}`} at={-30} />)}

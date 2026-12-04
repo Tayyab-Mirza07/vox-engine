@@ -163,6 +163,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `Exhibit` duotone photos, `CaptionBar` pill captions, `DotWipe` transitions, faceless `Person`, `Car`, `Trailer`, `Pin`/`Route` maps, case HUD).
   The five men are never named or pictured (numbered faceless figures); 4 PD/CC0 photos (USFS Region 5, Chico State); Dyatlov music re-used
   (atempo 1.024); 2:38; CTA to Flight 19; thumbnail `YubaThumb`. Use this kit for future "N vanished" / case-file episodes.
+  Halftone rule (owner feedback 4 Dec 2026, "jaha need nahi hai waha bhi"): no halftone dot backgrounds on normal scenes —
+  plain paper by default; dots only on `BigNum` numerals, light glows (headlights) and a light edge vignette on 3–4 night scenes;
+  `Exhibit` photo dot overlay kept at opacity 0.07.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

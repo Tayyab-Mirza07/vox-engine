@@ -211,7 +211,7 @@ export const Exhibit: React.FC<{src: string; label: string; credit: string; at?:
           <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${z})`, filter: 'grayscale(1) contrast(1.25) brightness(1.05)', mixBlendMode: 'multiply'}} />
           <div style={{position: 'absolute', inset: 0, background: PAPER, mixBlendMode: 'multiply', opacity: 0.9}} />
           <div style={{position: 'absolute', inset: 0, background: OVER, mixBlendMode: 'screen', opacity: 0.12}} />
-          <Halftone field={() => 0.35} color={INK} step={9} k={0.5} w={w} h={h} opacity={0.22} />
+          <Halftone field={() => 0.3} color={INK} step={9} k={0.5} w={w} h={h} opacity={0.07} />
         </div>
         <div style={{position: 'absolute', left: -14, top: -26, fontFamily: F.mono, fontWeight: 800, fontSize: 30, color: PAPER, background: INK, padding: '4px 14px', boxShadow: `5px 5px 0 ${RED}`}}>{label}</div>
         <div style={{position: 'absolute', right: 40, top: -22, width: 150, height: 44, background: '#e8d9a8cc', transform: 'rotate(4deg)', border: '2px solid #c9b47a'}} />
