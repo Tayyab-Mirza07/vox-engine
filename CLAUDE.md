@@ -41,6 +41,17 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   Pick topics from vidIQ data (US/UK audience; "N people vanished / never found" performs best). Budget ≈3.3K ElevenLabs
   credits per Short (voice ~2.6K + 4 stills ~0.8K) → ~100K/month.
 - The owner writes in Roman Urdu/Hinglish; reply in the same.
+- **Production skills (from 4 Dec 2026, owner request — use them for every new video):** clone read-only at session start
+  (`GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/Tayyab-Mirza07/<repo> /home/user/tayyab-mirza07/<repo>`):
+  - `lemo-opuscar` — 99 code-made film styles (`styles/README.md` index, each `styles/<slug>/STYLE.md`; follow `AGENTS.md`/`DIRECTOR.md`).
+    Render vertical with `--size 1080x1920`. Pick one style per series: Halftone Dossier (`halftone-dossier`) for "N vanished"/case files,
+    Visual Investigation (`visual-investigation`) for FINAL HOURS (one clock, sources meet), Archive Light Table (`archive-lighttable`)
+    for PD-photo history/ESCAPED, Radar Sweep (`dark-documentary`) for sea/air disappearances, Liminal Found Footage (`backrooms`) for
+    LEGEND vs TRUTH. Their rules on real disasters apply (no slow-mo catastrophe, casualties as counts). Don't reuse a style's demo topic.
+  - `documentaire-motion-design` — Remotion documentary kit (French): one idea per scene, elements appear on the spoken word
+    (`instantDuMot`), contact-sheet check at ~80 % of every scene before rendering, YouTube chapters from real durations.
+  - `VoiceStudio` — local TTS/transcription server (`http://localhost:3900`); needs the owner's PC (Remote Control) or a running backend.
+    ElevenLabs stays the narrator voice; use VoiceStudio for word-level transcription/caption timing when it is reachable.
 
 ## Episodes
 
