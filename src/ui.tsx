@@ -164,7 +164,7 @@ export const CutFlash: React.FC<{accent?: string}> = ({accent = C.green}) => {
 type Chunk = {start: number; end: number; words: {w: string; start: number; end: number}[]};
 
 // Break the narration into 1–3 word caption chunks, splitting at punctuation.
-const chunkLines = (lines: Line[]): Chunk[] =>
+export const chunkLines = (lines: Line[]): Chunk[] =>
   lines.flatMap((line) =>
     line.sentences.flatMap((s) => {
       const chunks: Chunk[] = [];

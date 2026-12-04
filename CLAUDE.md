@@ -157,6 +157,12 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   photos (DoD Oscar-class, museum model, NORSAR seismogram, Moscow memorial, 2023 ceremony) + "⚓ 12 AUG 2000 · 11:28 AM" clock HUD;
   officer not named, no crew photos; Flannan music re-used (atempo 1.028); 2:43; CTA to FINAL HOURS #5 Bhopal; thumbnail `KurskThumb`.
   Script lines in script.json must not contain Eleven v4 tags (only the TTS prompts do) or they show in captions.
+- `Yuba` — N VANISHED: the Yuba County Five (24 Feb 1978 → car found 28 Feb ~70 mi off route → trailer 4 Jun → fifth man never found);
+  `src/yuba/`, `public/yuba/{vo,photos,cta,music.mp3}`. First episode in the **Halftone Dossier** style (lemo-opuscar grammar rebuilt in
+  Remotion as the reusable kit `src/dossier/kit.tsx`: paper + specks, halftone `Halftone` fields, per-char `Head`, `BigNum`, slamming `Stamp`,
+  `Exhibit` duotone photos, `CaptionBar` pill captions, `DotWipe` transitions, faceless `Person`, `Car`, `Trailer`, `Pin`/`Route` maps, case HUD).
+  The five men are never named or pictured (numbered faceless figures); 4 PD/CC0 photos (USFS Region 5, Chico State); Dyatlov music re-used
+  (atempo 1.024); 2:38; CTA to Flight 19; thumbnail `YubaThumb`. Use this kit for future "N vanished" / case-file episodes.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
