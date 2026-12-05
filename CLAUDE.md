@@ -180,6 +180,12 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   grid, Anton/Inter); women never named or pictured (faceless figures), kidnapper claim unnamed; drawn `House`/`Purse`/porch light/garage
   props; 3 CC/PD photos (Springfield skyline, message tape, Navy GPR labelled example); Sodder music re-used (trimmed); CTA to Yuba;
   thumbnail `SpringfieldThumb`.
+- `Roanoke` — N VANISHED: the Lost Colony of Roanoke (1587 landing of 115 settlers → White sails home → Armada delay → 18 Aug 1590 return,
+  houses dismantled, "CRO" on a tree + "CROATOAN" on a fort post, no cross → storm drives White back → Hatteras digs; finds not peer-reviewed);
+  `src/roanoke/`, `public/roanoke/{vo,photos,cta,music.mp3}`. Dossier kit + drawn props (`Carved` post/tree, `Ship`, `Waves`, `Fort` palisade,
+  `Crowd` of 115 figures, Atlantic map); 7 PD/CC images (de Bry 1590, White's Secotan watercolour + La Virginea Pars map, Sheppard Virginia Dare
+  + CROATOAN engravings, Loutherbourg Armada, Fort Raleigh CC BY 4.0); VO sped up with atempo 1.04 to fit 2:14; Annabelle music re-used;
+  CTA to Springfield Three; thumbnail `RoanokeThumb`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
