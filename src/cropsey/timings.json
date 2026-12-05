@@ -1,0 +1,2165 @@
+{
+ "total": 145.01,
+ "lines": [
+  {
+   "index": 0,
+   "file": "cropsey/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 8.699,
+   "sentences": [
+    {
+     "text": "Every kid on Staten Island knew the story.",
+     "start": 0.25,
+     "end": 2.612,
+     "words": [
+      {
+       "w": "Every",
+       "start": 0.25,
+       "end": 0.584
+      },
+      {
+       "w": "kid",
+       "start": 0.584,
+       "end": 0.815
+      },
+      {
+       "w": "on",
+       "start": 0.815,
+       "end": 0.995
+      },
+      {
+       "w": "Staten",
+       "start": 0.995,
+       "end": 1.38
+      },
+      {
+       "w": "Island",
+       "start": 1.38,
+       "end": 1.765
+      },
+      {
+       "w": "knew",
+       "start": 1.765,
+       "end": 2.047
+      },
+      {
+       "w": "the",
+       "start": 2.047,
+       "end": 2.278
+      },
+      {
+       "w": "story.",
+       "start": 2.278,
+       "end": 2.612
+      }
+     ]
+    },
+    {
+     "text": "A madman named Cropsey lived in the tunnels under an old asylum, and took children who wandered off at night.",
+     "start": 2.876,
+     "end": 8.949,
+     "words": [
+      {
+       "w": "A",
+       "start": 2.876,
+       "end": 3.005
+      },
+      {
+       "w": "madman",
+       "start": 3.005,
+       "end": 3.391
+      },
+      {
+       "w": "named",
+       "start": 3.391,
+       "end": 3.725
+      },
+      {
+       "w": "Cropsey",
+       "start": 3.725,
+       "end": 4.163
+      },
+      {
+       "w": "lived",
+       "start": 4.163,
+       "end": 4.497
+      },
+      {
+       "w": "in",
+       "start": 4.497,
+       "end": 4.677
+      },
+      {
+       "w": "the",
+       "start": 4.677,
+       "end": 4.909
+      },
+      {
+       "w": "tunnels",
+       "start": 4.909,
+       "end": 5.346
+      },
+      {
+       "w": "under",
+       "start": 5.346,
+       "end": 5.681
+      },
+      {
+       "w": "an",
+       "start": 5.681,
+       "end": 5.861
+      },
+      {
+       "w": "old",
+       "start": 5.861,
+       "end": 6.093
+      },
+      {
+       "w": "asylum,",
+       "start": 6.093,
+       "end": 6.479
+      },
+      {
+       "w": "and",
+       "start": 6.479,
+       "end": 6.71
+      },
+      {
+       "w": "took",
+       "start": 6.71,
+       "end": 6.993
+      },
+      {
+       "w": "children",
+       "start": 6.993,
+       "end": 7.482
+      },
+      {
+       "w": "who",
+       "start": 7.482,
+       "end": 7.714
+      },
+      {
+       "w": "wandered",
+       "start": 7.714,
+       "end": 8.203
+      },
+      {
+       "w": "off",
+       "start": 8.203,
+       "end": 8.434
+      },
+      {
+       "w": "at",
+       "start": 8.434,
+       "end": 8.614
+      },
+      {
+       "w": "night.",
+       "start": 8.614,
+       "end": 8.949
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "cropsey/vo/line1.mp3",
+   "start": 9.549,
+   "dur": 3.5,
+   "sentences": [
+    {
+     "text": "Then, children really started disappearing.",
+     "start": 9.549,
+     "end": 12.696,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 9.549,
+       "end": 10.15
+      },
+      {
+       "w": "children",
+       "start": 10.494,
+       "end": 11.031
+      },
+      {
+       "w": "really",
+       "start": 11.031,
+       "end": 11.454
+      },
+      {
+       "w": "started",
+       "start": 11.454,
+       "end": 11.934
+      },
+      {
+       "w": "disappearing.",
+       "start": 11.934,
+       "end": 12.696
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "cropsey/vo/line2.mp3",
+   "start": 13.649,
+   "dur": 4.441,
+   "sentences": [
+    {
+     "text": "This is the legend of Cropsey.",
+     "start": 13.649,
+     "end": 15.807,
+     "words": [
+      {
+       "w": "This",
+       "start": 13.649,
+       "end": 14.009
+      },
+      {
+       "w": "is",
+       "start": 14.009,
+       "end": 14.238
+      },
+      {
+       "w": "the",
+       "start": 14.238,
+       "end": 14.532
+      },
+      {
+       "w": "legend",
+       "start": 14.532,
+       "end": 15.022
+      },
+      {
+       "w": "of",
+       "start": 15.022,
+       "end": 15.251
+      },
+      {
+       "w": "Cropsey.",
+       "start": 15.251,
+       "end": 15.807
+      }
+     ]
+    },
+    {
+     "text": "And the truth is worse.",
+     "start": 16.468,
+     "end": 18.09,
+     "words": [
+      {
+       "w": "And",
+       "start": 16.468,
+       "end": 16.754
+      },
+      {
+       "w": "the",
+       "start": 16.754,
+       "end": 17.041
+      },
+      {
+       "w": "truth",
+       "start": 17.041,
+       "end": 17.454
+      },
+      {
+       "w": "is",
+       "start": 17.454,
+       "end": 17.677
+      },
+      {
+       "w": "worse.",
+       "start": 17.677,
+       "end": 18.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "cropsey/vo/line3.mp3",
+   "start": 18.69,
+   "dur": 7.784,
+   "sentences": [
+    {
+     "text": "Staten Island, New York.",
+     "start": 18.69,
+     "end": 20.225,
+     "words": [
+      {
+       "w": "Staten",
+       "start": 18.69,
+       "end": 19.15
+      },
+      {
+       "w": "Island,",
+       "start": 19.15,
+       "end": 19.611
+      },
+      {
+       "w": "New",
+       "start": 19.611,
+       "end": 19.887
+      },
+      {
+       "w": "York.",
+       "start": 19.887,
+       "end": 20.225
+      }
+     ]
+    },
+    {
+     "text": "In the woods stood Willowbrook State School, a huge institution for children with disabilities.",
+     "start": 20.772,
+     "end": 26.474,
+     "words": [
+      {
+       "w": "In",
+       "start": 20.772,
+       "end": 20.954
+      },
+      {
+       "w": "the",
+       "start": 20.954,
+       "end": 21.188
+      },
+      {
+       "w": "woods",
+       "start": 21.188,
+       "end": 21.526
+      },
+      {
+       "w": "stood",
+       "start": 21.526,
+       "end": 21.864
+      },
+      {
+       "w": "Willowbrook",
+       "start": 21.864,
+       "end": 22.513
+      },
+      {
+       "w": "State",
+       "start": 22.513,
+       "end": 22.851
+      },
+      {
+       "w": "School,",
+       "start": 22.851,
+       "end": 23.241
+      },
+      {
+       "w": "a",
+       "start": 23.608,
+       "end": 23.742
+      },
+      {
+       "w": "huge",
+       "start": 23.742,
+       "end": 24.036
+      },
+      {
+       "w": "institution",
+       "start": 24.036,
+       "end": 24.706
+      },
+      {
+       "w": "for",
+       "start": 24.706,
+       "end": 24.947
+      },
+      {
+       "w": "children",
+       "start": 24.947,
+       "end": 25.456
+      },
+      {
+       "w": "with",
+       "start": 25.456,
+       "end": 25.751
+      },
+      {
+       "w": "disabilities.",
+       "start": 25.751,
+       "end": 26.474
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "cropsey/vo/line4.mp3",
+   "start": 27.074,
+   "dur": 10.58,
+   "sentences": [
+    {
+     "text": "In 1972, a TV reporter sneaked inside with a camera.",
+     "start": 27.074,
+     "end": 31.416,
+     "words": [
+      {
+       "w": "In",
+       "start": 27.074,
+       "end": 27.286
+      },
+      {
+       "w": "1972,",
+       "start": 27.286,
+       "end": 28.464
+      },
+      {
+       "w": "a",
+       "start": 28.73,
+       "end": 28.873
+      },
+      {
+       "w": "TV",
+       "start": 28.873,
+       "end": 29.073
+      },
+      {
+       "w": "reporter",
+       "start": 29.073,
+       "end": 29.616
+      },
+      {
+       "w": "sneaked",
+       "start": 29.616,
+       "end": 30.102
+      },
+      {
+       "w": "inside",
+       "start": 30.102,
+       "end": 30.53
+      },
+      {
+       "w": "with",
+       "start": 30.53,
+       "end": 30.844
+      },
+      {
+       "w": "a",
+       "start": 30.844,
+       "end": 30.987
+      },
+      {
+       "w": "camera.",
+       "start": 30.987,
+       "end": 31.416
+      }
+     ]
+    },
+    {
+     "text": "What he filmed shocked America.",
+     "start": 32.017,
+     "end": 33.989,
+     "words": [
+      {
+       "w": "What",
+       "start": 32.017,
+       "end": 32.341
+      },
+      {
+       "w": "he",
+       "start": 32.341,
+       "end": 32.547
+      },
+      {
+       "w": "filmed",
+       "start": 32.547,
+       "end": 32.988
+      },
+      {
+       "w": "shocked",
+       "start": 32.988,
+       "end": 33.489
+      },
+      {
+       "w": "America.",
+       "start": 33.489,
+       "end": 33.989
+      }
+     ]
+    },
+    {
+     "text": "Children left in filthy, overcrowded wards.",
+     "start": 34.502,
+     "end": 37.654,
+     "words": [
+      {
+       "w": "Children",
+       "start": 34.502,
+       "end": 35.167
+      },
+      {
+       "w": "left",
+       "start": 35.167,
+       "end": 35.553
+      },
+      {
+       "w": "in",
+       "start": 35.553,
+       "end": 35.798
+      },
+      {
+       "w": "filthy,",
+       "start": 35.798,
+       "end": 36.323
+      },
+      {
+       "w": "overcrowded",
+       "start": 36.323,
+       "end": 37.199
+      },
+      {
+       "w": "wards.",
+       "start": 37.199,
+       "end": 37.654
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "cropsey/vo/line5.mp3",
+   "start": 38.254,
+   "dur": 7.001,
+   "sentences": [
+    {
+     "text": "And around that place, a legend grew.",
+     "start": 38.254,
+     "end": 40.586,
+     "words": [
+      {
+       "w": "And",
+       "start": 38.254,
+       "end": 38.52
+      },
+      {
+       "w": "around",
+       "start": 38.52,
+       "end": 38.963
+      },
+      {
+       "w": "that",
+       "start": 38.963,
+       "end": 39.287
+      },
+      {
+       "w": "place,",
+       "start": 39.287,
+       "end": 39.671
+      },
+      {
+       "w": "a",
+       "start": 39.671,
+       "end": 39.819
+      },
+      {
+       "w": "legend",
+       "start": 39.819,
+       "end": 40.261
+      },
+      {
+       "w": "grew.",
+       "start": 40.261,
+       "end": 40.586
+      }
+     ]
+    },
+    {
+     "text": "Stay out of the woods, parents warned.",
+     "start": 41.125,
+     "end": 43.36,
+     "words": [
+      {
+       "w": "Stay",
+       "start": 41.125,
+       "end": 41.411
+      },
+      {
+       "w": "out",
+       "start": 41.411,
+       "end": 41.646
+      },
+      {
+       "w": "of",
+       "start": 41.646,
+       "end": 41.828
+      },
+      {
+       "w": "the",
+       "start": 41.828,
+       "end": 42.062
+      },
+      {
+       "w": "woods,",
+       "start": 42.062,
+       "end": 42.4
+      },
+      {
+       "w": "parents",
+       "start": 42.661,
+       "end": 43.033
+      },
+      {
+       "w": "warned.",
+       "start": 43.033,
+       "end": 43.36
+      }
+     ]
+    },
+    {
+     "text": "Or Cropsey will get you.",
+     "start": 43.796,
+     "end": 45.255,
+     "words": [
+      {
+       "w": "Or",
+       "start": 43.796,
+       "end": 43.989
+      },
+      {
+       "w": "Cropsey",
+       "start": 43.989,
+       "end": 44.457
+      },
+      {
+       "w": "will",
+       "start": 44.457,
+       "end": 44.76
+      },
+      {
+       "w": "get",
+       "start": 44.76,
+       "end": 45.007
+      },
+      {
+       "w": "you.",
+       "start": 45.007,
+       "end": 45.255
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "cropsey/vo/line6.mp3",
+   "start": 45.855,
+   "dur": 6.766,
+   "sentences": [
+    {
+     "text": "Some kids said he had a hook for a hand.",
+     "start": 45.855,
+     "end": 48.041,
+     "words": [
+      {
+       "w": "Some",
+       "start": 45.855,
+       "end": 46.122
+      },
+      {
+       "w": "kids",
+       "start": 46.122,
+       "end": 46.389
+      },
+      {
+       "w": "said",
+       "start": 46.389,
+       "end": 46.657
+      },
+      {
+       "w": "he",
+       "start": 46.657,
+       "end": 46.827
+      },
+      {
+       "w": "had",
+       "start": 46.827,
+       "end": 47.045
+      },
+      {
+       "w": "a",
+       "start": 47.045,
+       "end": 47.167
+      },
+      {
+       "w": "hook",
+       "start": 47.167,
+       "end": 47.434
+      },
+      {
+       "w": "for",
+       "start": 47.434,
+       "end": 47.653
+      },
+      {
+       "w": "a",
+       "start": 47.653,
+       "end": 47.774
+      },
+      {
+       "w": "hand.",
+       "start": 47.774,
+       "end": 48.041
+      }
+     ]
+    },
+    {
+     "text": "Others said an axe.",
+     "start": 48.519,
+     "end": 49.766,
+     "words": [
+      {
+       "w": "Others",
+       "start": 48.519,
+       "end": 48.965
+      },
+      {
+       "w": "said",
+       "start": 48.965,
+       "end": 49.291
+      },
+      {
+       "w": "an",
+       "start": 49.291,
+       "end": 49.499
+      },
+      {
+       "w": "axe.",
+       "start": 49.499,
+       "end": 49.766
+      }
+     ]
+    },
+    {
+     "text": "That he lived in the tunnels beneath Willowbrook.",
+     "start": 50.321,
+     "end": 52.621,
+     "words": [
+      {
+       "w": "That",
+       "start": 50.321,
+       "end": 50.56
+      },
+      {
+       "w": "he",
+       "start": 50.56,
+       "end": 50.712
+      },
+      {
+       "w": "lived",
+       "start": 50.712,
+       "end": 50.994
+      },
+      {
+       "w": "in",
+       "start": 50.994,
+       "end": 51.145
+      },
+      {
+       "w": "the",
+       "start": 51.145,
+       "end": 51.341
+      },
+      {
+       "w": "tunnels",
+       "start": 51.341,
+       "end": 51.709
+      },
+      {
+       "w": "beneath",
+       "start": 51.709,
+       "end": 52.078
+      },
+      {
+       "w": "Willowbrook.",
+       "start": 52.078,
+       "end": 52.621
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "cropsey/vo/line7.mp3",
+   "start": 53.221,
+   "dur": 4.624,
+   "sentences": [
+    {
+     "text": "It sounded like a campfire story.",
+     "start": 53.221,
+     "end": 55.202,
+     "words": [
+      {
+       "w": "It",
+       "start": 53.221,
+       "end": 53.413
+      },
+      {
+       "w": "sounded",
+       "start": 53.413,
+       "end": 53.881
+      },
+      {
+       "w": "like",
+       "start": 53.881,
+       "end": 54.184
+      },
+      {
+       "w": "a",
+       "start": 54.184,
+       "end": 54.321
+      },
+      {
+       "w": "campfire",
+       "start": 54.321,
+       "end": 54.844
+      },
+      {
+       "w": "story.",
+       "start": 54.844,
+       "end": 55.202
+      }
+     ]
+    },
+    {
+     "text": "Until 1987.",
+     "start": 56.193,
+     "end": 57.844,
+     "words": [
+      {
+       "w": "Until",
+       "start": 56.193,
+       "end": 56.591
+      },
+      {
+       "w": "1987.",
+       "start": 56.591,
+       "end": 57.844
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "cropsey/vo/line8.mp3",
+   "start": 58.444,
+   "dur": 4.885,
+   "sentences": [
+    {
+     "text": "That summer, a 12 year old girl with Down syndrome disappeared from her neighborhood.",
+     "start": 58.444,
+     "end": 63.329,
+     "words": [
+      {
+       "w": "That",
+       "start": 58.444,
+       "end": 58.743
+      },
+      {
+       "w": "summer,",
+       "start": 58.743,
+       "end": 59.151
+      },
+      {
+       "w": "a",
+       "start": 59.422,
+       "end": 59.541
+      },
+      {
+       "w": "12",
+       "start": 59.541,
+       "end": 59.898
+      },
+      {
+       "w": "year",
+       "start": 59.898,
+       "end": 60.16
+      },
+      {
+       "w": "old",
+       "start": 60.16,
+       "end": 60.375
+      },
+      {
+       "w": "girl",
+       "start": 60.375,
+       "end": 60.637
+      },
+      {
+       "w": "with",
+       "start": 60.637,
+       "end": 60.899
+      },
+      {
+       "w": "Down",
+       "start": 60.899,
+       "end": 61.161
+      },
+      {
+       "w": "syndrome",
+       "start": 61.161,
+       "end": 61.614
+      },
+      {
+       "w": "disappeared",
+       "start": 61.614,
+       "end": 62.209
+      },
+      {
+       "w": "from",
+       "start": 62.209,
+       "end": 62.471
+      },
+      {
+       "w": "her",
+       "start": 62.471,
+       "end": 62.686
+      },
+      {
+       "w": "neighborhood.",
+       "start": 62.686,
+       "end": 63.329
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "cropsey/vo/line9.mp3",
+   "start": 63.929,
+   "dur": 3.788,
+   "sentences": [
+    {
+     "text": "Hundreds of volunteers searched the woods, day after day.",
+     "start": 63.929,
+     "end": 67.717,
+     "words": [
+      {
+       "w": "Hundreds",
+       "start": 63.929,
+       "end": 64.423
+      },
+      {
+       "w": "of",
+       "start": 64.423,
+       "end": 64.605
+      },
+      {
+       "w": "volunteers",
+       "start": 64.605,
+       "end": 65.203
+      },
+      {
+       "w": "searched",
+       "start": 65.203,
+       "end": 65.696
+      },
+      {
+       "w": "the",
+       "start": 65.696,
+       "end": 65.93
+      },
+      {
+       "w": "woods,",
+       "start": 65.93,
+       "end": 66.268
+      },
+      {
+       "w": "day",
+       "start": 66.445,
+       "end": 66.814
+      },
+      {
+       "w": "after",
+       "start": 66.814,
+       "end": 67.348
+      },
+      {
+       "w": "day.",
+       "start": 67.348,
+       "end": 67.717
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "cropsey/vo/line10.mp3",
+   "start": 68.317,
+   "dur": 4.833,
+   "sentences": [
+    {
+     "text": "After 35 days, they found her body, on the old Willowbrook grounds.",
+     "start": 68.317,
+     "end": 73.15,
+     "words": [
+      {
+       "w": "After",
+       "start": 68.317,
+       "end": 68.715
+      },
+      {
+       "w": "35",
+       "start": 68.715,
+       "end": 69.418
+      },
+      {
+       "w": "days,",
+       "start": 69.418,
+       "end": 69.754
+      },
+      {
+       "w": "they",
+       "start": 69.754,
+       "end": 70.105
+      },
+      {
+       "w": "found",
+       "start": 70.105,
+       "end": 70.519
+      },
+      {
+       "w": "her",
+       "start": 70.519,
+       "end": 70.805
+      },
+      {
+       "w": "body,",
+       "start": 70.805,
+       "end": 71.156
+      },
+      {
+       "w": "on",
+       "start": 71.547,
+       "end": 71.715
+      },
+      {
+       "w": "the",
+       "start": 71.715,
+       "end": 71.93
+      },
+      {
+       "w": "old",
+       "start": 71.93,
+       "end": 72.145
+      },
+      {
+       "w": "Willowbrook",
+       "start": 72.145,
+       "end": 72.743
+      },
+      {
+       "w": "grounds.",
+       "start": 72.743,
+       "end": 73.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "cropsey/vo/line11.mp3",
+   "start": 73.75,
+   "dur": 5.956,
+   "sentences": [
+    {
+     "text": "Nearby was a hidden camp in the woods.",
+     "start": 73.75,
+     "end": 76.121,
+     "words": [
+      {
+       "w": "Nearby",
+       "start": 73.75,
+       "end": 74.173
+      },
+      {
+       "w": "was",
+       "start": 74.173,
+       "end": 74.427
+      },
+      {
+       "w": "a",
+       "start": 74.427,
+       "end": 74.568
+      },
+      {
+       "w": "hidden",
+       "start": 74.568,
+       "end": 74.992
+      },
+      {
+       "w": "camp",
+       "start": 74.992,
+       "end": 75.302
+      },
+      {
+       "w": "in",
+       "start": 75.302,
+       "end": 75.5
+      },
+      {
+       "w": "the",
+       "start": 75.5,
+       "end": 75.754
+      },
+      {
+       "w": "woods.",
+       "start": 75.754,
+       "end": 76.121
+      }
+     ]
+    },
+    {
+     "text": "And the man living there had once worked inside Willowbrook.",
+     "start": 76.605,
+     "end": 79.706,
+     "words": [
+      {
+       "w": "And",
+       "start": 76.605,
+       "end": 76.819
+      },
+      {
+       "w": "the",
+       "start": 76.819,
+       "end": 77.034
+      },
+      {
+       "w": "man",
+       "start": 77.034,
+       "end": 77.249
+      },
+      {
+       "w": "living",
+       "start": 77.249,
+       "end": 77.606
+      },
+      {
+       "w": "there",
+       "start": 77.606,
+       "end": 77.916
+      },
+      {
+       "w": "had",
+       "start": 77.916,
+       "end": 78.131
+      },
+      {
+       "w": "once",
+       "start": 78.131,
+       "end": 78.394
+      },
+      {
+       "w": "worked",
+       "start": 78.394,
+       "end": 78.751
+      },
+      {
+       "w": "inside",
+       "start": 78.751,
+       "end": 79.109
+      },
+      {
+       "w": "Willowbrook.",
+       "start": 79.109,
+       "end": 79.706
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "cropsey/vo/line12.mp3",
+   "start": 80.306,
+   "dur": 5.825,
+   "sentences": [
+    {
+     "text": "His name was Andre Rand.",
+     "start": 80.306,
+     "end": 82.28,
+     "words": [
+      {
+       "w": "His",
+       "start": 80.306,
+       "end": 80.641
+      },
+      {
+       "w": "name",
+       "start": 80.641,
+       "end": 81.051
+      },
+      {
+       "w": "was",
+       "start": 81.051,
+       "end": 81.386
+      },
+      {
+       "w": "Andre",
+       "start": 81.386,
+       "end": 81.87
+      },
+      {
+       "w": "Rand.",
+       "start": 81.87,
+       "end": 82.28
+      }
+     ]
+    },
+    {
+     "text": "Witnesses said they had seen the girl with him the day she vanished.",
+     "start": 82.893,
+     "end": 86.131,
+     "words": [
+      {
+       "w": "Witnesses",
+       "start": 82.893,
+       "end": 83.349
+      },
+      {
+       "w": "said",
+       "start": 83.349,
+       "end": 83.588
+      },
+      {
+       "w": "they",
+       "start": 83.588,
+       "end": 83.827
+      },
+      {
+       "w": "had",
+       "start": 83.827,
+       "end": 84.023
+      },
+      {
+       "w": "seen",
+       "start": 84.023,
+       "end": 84.262
+      },
+      {
+       "w": "the",
+       "start": 84.262,
+       "end": 84.457
+      },
+      {
+       "w": "girl",
+       "start": 84.457,
+       "end": 84.696
+      },
+      {
+       "w": "with",
+       "start": 84.696,
+       "end": 84.935
+      },
+      {
+       "w": "him",
+       "start": 84.935,
+       "end": 85.131
+      },
+      {
+       "w": "the",
+       "start": 85.131,
+       "end": 85.327
+      },
+      {
+       "w": "day",
+       "start": 85.327,
+       "end": 85.522
+      },
+      {
+       "w": "she",
+       "start": 85.522,
+       "end": 85.718
+      },
+      {
+       "w": "vanished.",
+       "start": 85.718,
+       "end": 86.131
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "cropsey/vo/line13.mp3",
+   "start": 86.731,
+   "dur": 4.31,
+   "sentences": [
+    {
+     "text": "And he had already served time for attacking a child, years before.",
+     "start": 86.731,
+     "end": 91.041,
+     "words": [
+      {
+       "w": "And",
+       "start": 86.731,
+       "end": 86.969
+      },
+      {
+       "w": "he",
+       "start": 86.969,
+       "end": 87.155
+      },
+      {
+       "w": "had",
+       "start": 87.155,
+       "end": 87.394
+      },
+      {
+       "w": "already",
+       "start": 87.394,
+       "end": 87.844
+      },
+      {
+       "w": "served",
+       "start": 87.844,
+       "end": 88.242
+      },
+      {
+       "w": "time",
+       "start": 88.242,
+       "end": 88.534
+      },
+      {
+       "w": "for",
+       "start": 88.534,
+       "end": 88.772
+      },
+      {
+       "w": "attacking",
+       "start": 88.772,
+       "end": 89.329
+      },
+      {
+       "w": "a",
+       "start": 89.329,
+       "end": 89.462
+      },
+      {
+       "w": "child,",
+       "start": 89.462,
+       "end": 89.806
+      },
+      {
+       "w": "years",
+       "start": 90.036,
+       "end": 90.503
+      },
+      {
+       "w": "before.",
+       "start": 90.503,
+       "end": 91.041
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "cropsey/vo/line14.mp3",
+   "start": 91.641,
+   "dur": 2.142,
+   "sentences": [
+    {
+     "text": "The legend finally had a face.",
+     "start": 91.641,
+     "end": 93.783,
+     "words": [
+      {
+       "w": "The",
+       "start": 91.641,
+       "end": 91.933
+      },
+      {
+       "w": "legend",
+       "start": 91.933,
+       "end": 92.42
+      },
+      {
+       "w": "finally",
+       "start": 92.42,
+       "end": 92.972
+      },
+      {
+       "w": "had",
+       "start": 92.972,
+       "end": 93.264
+      },
+      {
+       "w": "a",
+       "start": 93.264,
+       "end": 93.426
+      },
+      {
+       "w": "face.",
+       "start": 93.426,
+       "end": 93.783
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "cropsey/vo/line15.mp3",
+   "start": 94.383,
+   "dur": 6.452,
+   "sentences": [
+    {
+     "text": "In 1988, a jury found him guilty of kidnapping her.",
+     "start": 94.383,
+     "end": 98.278,
+     "words": [
+      {
+       "w": "In",
+       "start": 94.383,
+       "end": 94.56
+      },
+      {
+       "w": "1988,",
+       "start": 94.56,
+       "end": 95.598
+      },
+      {
+       "w": "a",
+       "start": 95.809,
+       "end": 95.943
+      },
+      {
+       "w": "jury",
+       "start": 95.943,
+       "end": 96.238
+      },
+      {
+       "w": "found",
+       "start": 96.238,
+       "end": 96.587
+      },
+      {
+       "w": "him",
+       "start": 96.587,
+       "end": 96.829
+      },
+      {
+       "w": "guilty",
+       "start": 96.829,
+       "end": 97.231
+      },
+      {
+       "w": "of",
+       "start": 97.231,
+       "end": 97.419
+      },
+      {
+       "w": "kidnapping",
+       "start": 97.419,
+       "end": 98.037
+      },
+      {
+       "w": "her.",
+       "start": 98.037,
+       "end": 98.278
+      }
+     ]
+    },
+    {
+     "text": "But they could not agree that he had killed her.",
+     "start": 98.73,
+     "end": 100.835,
+     "words": [
+      {
+       "w": "But",
+       "start": 98.73,
+       "end": 98.909
+      },
+      {
+       "w": "they",
+       "start": 98.909,
+       "end": 99.127
+      },
+      {
+       "w": "could",
+       "start": 99.127,
+       "end": 99.385
+      },
+      {
+       "w": "not",
+       "start": 99.385,
+       "end": 99.564
+      },
+      {
+       "w": "agree",
+       "start": 99.564,
+       "end": 99.822
+      },
+      {
+       "w": "that",
+       "start": 99.822,
+       "end": 100.041
+      },
+      {
+       "w": "he",
+       "start": 100.041,
+       "end": 100.18
+      },
+      {
+       "w": "had",
+       "start": 100.18,
+       "end": 100.359
+      },
+      {
+       "w": "killed",
+       "start": 100.359,
+       "end": 100.657
+      },
+      {
+       "w": "her.",
+       "start": 100.657,
+       "end": 100.835
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "cropsey/vo/line16.mp3",
+   "start": 101.435,
+   "dur": 7.079,
+   "sentences": [
+    {
+     "text": "Then detectives looked back.",
+     "start": 101.435,
+     "end": 103.267,
+     "words": [
+      {
+       "w": "Then",
+       "start": 101.435,
+       "end": 101.771
+      },
+      {
+       "w": "detectives",
+       "start": 101.771,
+       "end": 102.473
+      },
+      {
+       "w": "looked",
+       "start": 102.473,
+       "end": 102.931
+      },
+      {
+       "w": "back.",
+       "start": 102.931,
+       "end": 103.267
+      }
+     ]
+    },
+    {
+     "text": "In 1981, a seven year old girl had vanished on Staten Island too.",
+     "start": 103.8,
+     "end": 108.514,
+     "words": [
+      {
+       "w": "In",
+       "start": 103.8,
+       "end": 103.999
+      },
+      {
+       "w": "1981,",
+       "start": 103.999,
+       "end": 105.052
+      },
+      {
+       "w": "a",
+       "start": 105.279,
+       "end": 105.41
+      },
+      {
+       "w": "seven",
+       "start": 105.41,
+       "end": 105.752
+      },
+      {
+       "w": "year",
+       "start": 105.752,
+       "end": 106.041
+      },
+      {
+       "w": "old",
+       "start": 106.041,
+       "end": 106.278
+      },
+      {
+       "w": "girl",
+       "start": 106.278,
+       "end": 106.568
+      },
+      {
+       "w": "had",
+       "start": 106.568,
+       "end": 106.804
+      },
+      {
+       "w": "vanished",
+       "start": 106.804,
+       "end": 107.304
+      },
+      {
+       "w": "on",
+       "start": 107.304,
+       "end": 107.488
+      },
+      {
+       "w": "Staten",
+       "start": 107.488,
+       "end": 107.883
+      },
+      {
+       "w": "Island",
+       "start": 107.883,
+       "end": 108.278
+      },
+      {
+       "w": "too.",
+       "start": 108.278,
+       "end": 108.514
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "cropsey/vo/line17.mp3",
+   "start": 109.114,
+   "dur": 5.799,
+   "sentences": [
+    {
+     "text": "In 2004, Rand was convicted of kidnapping her as well.",
+     "start": 109.114,
+     "end": 113.035,
+     "words": [
+      {
+       "w": "In",
+       "start": 109.114,
+       "end": 109.322
+      },
+      {
+       "w": "2004,",
+       "start": 109.322,
+       "end": 110.301
+      },
+      {
+       "w": "Rand",
+       "start": 110.626,
+       "end": 110.897
+      },
+      {
+       "w": "was",
+       "start": 110.897,
+       "end": 111.118
+      },
+      {
+       "w": "convicted",
+       "start": 111.118,
+       "end": 111.634
+      },
+      {
+       "w": "of",
+       "start": 111.634,
+       "end": 111.806
+      },
+      {
+       "w": "kidnapping",
+       "start": 111.806,
+       "end": 112.372
+      },
+      {
+       "w": "her",
+       "start": 112.372,
+       "end": 112.593
+      },
+      {
+       "w": "as",
+       "start": 112.593,
+       "end": 112.765
+      },
+      {
+       "w": "well.",
+       "start": 112.765,
+       "end": 113.035
+      }
+     ]
+    },
+    {
+     "text": "She has never been found.",
+     "start": 113.551,
+     "end": 114.914,
+     "words": [
+      {
+       "w": "She",
+       "start": 113.551,
+       "end": 113.774
+      },
+      {
+       "w": "has",
+       "start": 113.774,
+       "end": 113.997
+      },
+      {
+       "w": "never",
+       "start": 113.997,
+       "end": 114.319
+      },
+      {
+       "w": "been",
+       "start": 114.319,
+       "end": 114.592
+      },
+      {
+       "w": "found.",
+       "start": 114.592,
+       "end": 114.914
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "cropsey/vo/line18.mp3",
+   "start": 115.514,
+   "dur": 5.094,
+   "sentences": [
+    {
+     "text": "He has never been convicted of murder.",
+     "start": 115.514,
+     "end": 117.513,
+     "words": [
+      {
+       "w": "He",
+       "start": 115.514,
+       "end": 115.682
+      },
+      {
+       "w": "has",
+       "start": 115.682,
+       "end": 115.899
+      },
+      {
+       "w": "never",
+       "start": 115.899,
+       "end": 116.212
+      },
+      {
+       "w": "been",
+       "start": 116.212,
+       "end": 116.477
+      },
+      {
+       "w": "convicted",
+       "start": 116.477,
+       "end": 116.983
+      },
+      {
+       "w": "of",
+       "start": 116.983,
+       "end": 117.152
+      },
+      {
+       "w": "murder.",
+       "start": 117.152,
+       "end": 117.513
+      }
+     ]
+    },
+    {
+     "text": "And he has always denied everything.",
+     "start": 117.881,
+     "end": 120.608,
+     "words": [
+      {
+       "w": "And",
+       "start": 117.881,
+       "end": 118.195
+      },
+      {
+       "w": "he",
+       "start": 118.195,
+       "end": 118.44
+      },
+      {
+       "w": "has",
+       "start": 118.44,
+       "end": 118.755
+      },
+      {
+       "w": "always",
+       "start": 118.755,
+       "end": 119.279
+      },
+      {
+       "w": "denied",
+       "start": 119.279,
+       "end": 119.803
+      },
+      {
+       "w": "everything.",
+       "start": 119.803,
+       "end": 120.608
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "cropsey/vo/line19.mp3",
+   "start": 121.208,
+   "dur": 6.975,
+   "sentences": [
+    {
+     "text": "Today, Willowbrook is a college campus.",
+     "start": 121.208,
+     "end": 123.721,
+     "words": [
+      {
+       "w": "Today,",
+       "start": 121.208,
+       "end": 121.719
+      },
+      {
+       "w": "Willowbrook",
+       "start": 121.922,
+       "end": 122.574
+      },
+      {
+       "w": "is",
+       "start": 122.574,
+       "end": 122.756
+      },
+      {
+       "w": "a",
+       "start": 122.756,
+       "end": 122.887
+      },
+      {
+       "w": "college",
+       "start": 122.887,
+       "end": 123.33
+      },
+      {
+       "w": "campus.",
+       "start": 123.33,
+       "end": 123.721
+      }
+     ]
+    },
+    {
+     "text": "But on Staten Island, parents still tell the story of Cropsey.",
+     "start": 124.18,
+     "end": 128.182,
+     "words": [
+      {
+       "w": "But",
+       "start": 124.18,
+       "end": 124.399
+      },
+      {
+       "w": "on",
+       "start": 124.399,
+       "end": 124.569
+      },
+      {
+       "w": "Staten",
+       "start": 124.569,
+       "end": 124.933
+      },
+      {
+       "w": "Island,",
+       "start": 124.933,
+       "end": 125.298
+      },
+      {
+       "w": "parents",
+       "start": 125.611,
+       "end": 126.114
+      },
+      {
+       "w": "still",
+       "start": 126.114,
+       "end": 126.498
+      },
+      {
+       "w": "tell",
+       "start": 126.498,
+       "end": 126.823
+      },
+      {
+       "w": "the",
+       "start": 126.823,
+       "end": 127.089
+      },
+      {
+       "w": "story",
+       "start": 127.089,
+       "end": 127.473
+      },
+      {
+       "w": "of",
+       "start": 127.473,
+       "end": 127.68
+      },
+      {
+       "w": "Cropsey.",
+       "start": 127.68,
+       "end": 128.182
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "cropsey/vo/line20.mp3",
+   "start": 128.782,
+   "dur": 3.474,
+   "sentences": [
+    {
+     "text": "Because sometimes, the monster in the story is real.",
+     "start": 128.782,
+     "end": 132.257,
+     "words": [
+      {
+       "w": "Because",
+       "start": 128.782,
+       "end": 129.314
+      },
+      {
+       "w": "sometimes,",
+       "start": 129.314,
+       "end": 129.972
+      },
+      {
+       "w": "the",
+       "start": 129.972,
+       "end": 130.253
+      },
+      {
+       "w": "monster",
+       "start": 130.253,
+       "end": 130.785
+      },
+      {
+       "w": "in",
+       "start": 130.785,
+       "end": 131.005
+      },
+      {
+       "w": "the",
+       "start": 131.005,
+       "end": 131.286
+      },
+      {
+       "w": "story",
+       "start": 131.286,
+       "end": 131.693
+      },
+      {
+       "w": "is",
+       "start": 131.693,
+       "end": 131.912
+      },
+      {
+       "w": "real.",
+       "start": 131.912,
+       "end": 132.257
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "cropsey/vo/line21.mp3",
+   "start": 132.857,
+   "dur": 10.553,
+   "sentences": [
+    {
+     "text": "Legend, or truth, which scares you more?",
+     "start": 132.857,
+     "end": 135.824,
+     "words": [
+      {
+       "w": "Legend,",
+       "start": 132.857,
+       "end": 133.329
+      },
+      {
+       "w": "or",
+       "start": 133.729,
+       "end": 133.962
+      },
+      {
+       "w": "truth,",
+       "start": 133.962,
+       "end": 134.393
+      },
+      {
+       "w": "which",
+       "start": 134.801,
+       "end": 135.078
+      },
+      {
+       "w": "scares",
+       "start": 135.078,
+       "end": 135.398
+      },
+      {
+       "w": "you",
+       "start": 135.398,
+       "end": 135.59
+      },
+      {
+       "w": "more?",
+       "start": 135.59,
+       "end": 135.824
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 136.381,
+     "end": 137.403,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 136.381,
+       "end": 136.593
+      },
+      {
+       "w": "me",
+       "start": 136.593,
+       "end": 136.728
+      },
+      {
+       "w": "in",
+       "start": 136.728,
+       "end": 136.863
+      },
+      {
+       "w": "the",
+       "start": 136.863,
+       "end": 137.036
+      },
+      {
+       "w": "comments.",
+       "start": 137.036,
+       "end": 137.403
+      }
+     ]
+    },
+    {
+     "text": "Then watch FINAL HOURS number one, Ted Bundy's last night.",
+     "start": 137.812,
+     "end": 141.826,
+     "words": [
+      {
+       "w": "Then",
+       "start": 137.812,
+       "end": 138.148
+      },
+      {
+       "w": "watch",
+       "start": 138.148,
+       "end": 138.544
+      },
+      {
+       "w": "FINAL",
+       "start": 138.544,
+       "end": 138.94
+      },
+      {
+       "w": "HOURS",
+       "start": 138.94,
+       "end": 139.337
+      },
+      {
+       "w": "number",
+       "start": 139.337,
+       "end": 139.794
+      },
+      {
+       "w": "one,",
+       "start": 139.794,
+       "end": 140.068
+      },
+      {
+       "w": "Ted",
+       "start": 140.409,
+       "end": 140.675
+      },
+      {
+       "w": "Bundy's",
+       "start": 140.675,
+       "end": 141.118
+      },
+      {
+       "w": "last",
+       "start": 141.118,
+       "end": 141.443
+      },
+      {
+       "w": "night.",
+       "start": 141.443,
+       "end": 141.826
+      }
+     ]
+    },
+    {
+     "text": "And follow for more.",
+     "start": 142.256,
+     "end": 143.206,
+     "words": [
+      {
+       "w": "And",
+       "start": 142.256,
+       "end": 142.45
+      },
+      {
+       "w": "follow",
+       "start": 142.45,
+       "end": 142.774
+      },
+      {
+       "w": "for",
+       "start": 142.774,
+       "end": 142.968
+      },
+      {
+       "w": "more.",
+       "start": 142.968,
+       "end": 143.206
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

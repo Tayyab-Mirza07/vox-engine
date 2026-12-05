@@ -1,0 +1,39 @@
+{
+  "title": "He Lost 30 Pounds to Escape Through the Ceiling",
+  "series": "ESCAPED #5",
+  "style": "ESCAPED cartoon beat-synced style; PD Florida DOC mugshot; victims never named or shown",
+  "voice": {"provider": "elevenlabs", "voice_id": "uFIXVu9mmnDZ7dTKCBTX", "model": "eleven_v4"},
+  "gap": 0.75,
+  "tail": 1.6,
+  "spoken": {"1977": "nineteen seventy seven", "1978": "nineteen seventy eight", "1989": "nineteen eighty nine", "30th": "thirtieth"},
+  "lines": [
+    "A killer starved himself for months. Just to fit through a hole in his jail ceiling.",
+    "His name was Ted Bundy. One of the most notorious serial killers in American history.",
+    "June 1977. Aspen, Colorado. Bundy was acting as his own lawyer, so he was allowed into the courthouse law library.",
+    "Then he jumped from a second floor window, and ran into the mountains.",
+    "He was free for six days, until a deputy spotted a car weaving on the road. It was Bundy.",
+    "They moved him to the Garfield County jail in Glenwood Springs. But he was already planning again.",
+    "Above his cell, there was a light fixture in the ceiling. A hole about one foot square.",
+    "Too small for him. So he made himself smaller. He ate less and less, and lost about thirty pounds.",
+    "He got a hacksaw blade, and night after night, he worked on that ceiling.",
+    "December 30th, 1977. Bundy squeezed through the hole, and crawled into the darkness above.",
+    "He found his way out of the building, and walked into the snow.",
+    "Nobody noticed he was gone until the next day.",
+    "By then, he was halfway across the country. Chicago. Michigan. Then Florida.",
+    "And in Florida, he killed again.",
+    "February 1978. Pensacola. An officer stopped a stolen orange Volkswagen. Behind the wheel was Ted Bundy.",
+    "This time, there was no escape. He was executed in 1989.",
+    "One small hole in a ceiling. And all the lives it cost.",
+    "Should that jail have stopped him? Tell me in the comments. Then watch ESCAPED number four, the wife who learned to fly a helicopter. And follow for more escapes."
+  ],
+  "structure": {
+    "hook": "line 0: a killer starved himself to fit through a hole in his jail ceiling (cold open)",
+    "5W1H": "who (Ted Bundy), what (two escapes: courthouse window, ceiling hole), when (7 Jun 1977; 30 Dec 1977; 15 Feb 1978; 1989), where (Aspen; Garfield County jail, Glenwood Springs; Chicago, Michigan, Florida; Pensacola), how (law-library access, weight loss, hacksaw blade, light-fixture hole), why (to evade trial)",
+    "rehooks": ["line 3: he jumped from a second-floor window", "line 7: so he made himself smaller", "line 13: in Florida, he killed again"],
+    "tension": "lines 5-12",
+    "release": "line 14: caught in a stolen orange Volkswagen in Pensacola",
+    "payoff": "lines 15-16: executed 1989; the cost of one hole in a ceiling",
+    "cta": "line 17: comment question + ESCAPED #4 Vaujour Short (thumbnail) + follow line"
+  },
+  "notes": "Sources: Oxygen 'How did Ted Bundy escape from authorities — twice?'; ABC/GMA 'Notorious serial killer Ted Bundy escape custody'; CBS News long-lost Bundy photos found in Colorado safe; Denver Gazette 'Looking back: infamous serial killer escapes custody twice in Colorado mountains'; Denver Public Library history comments; Grunge 'Inside Ted Bundy's escapes'. Facts: 7 Jun 1977 jumped from 2nd-floor law-library window, Pitkin County Courthouse, Aspen (allowed in library because he represented himself); recaptured ~6 days later driving erratically near Aspen; 30 Dec 1977 escaped Garfield County Jail, Glenwood Springs, through a ~1 ft square light-fixture hole after deliberately losing weight (30-35 lb per sources) and using a hacksaw blade; not noticed until about noon next day; route Chicago -> Ann Arbor -> Atlanta -> Tallahassee; killed again in Florida; arrested 15 Feb 1978 in Pensacola in a stolen orange VW; executed 24 Jan 1989. Victims deliberately not named or shown."
+}

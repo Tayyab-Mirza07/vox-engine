@@ -1,0 +1,2074 @@
+{
+ "total": 133.074,
+ "lines": [
+  {
+   "index": 0,
+   "file": "watcher/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 9.718,
+   "sentences": [
+    {
+     "text": "Just days after they bought their dream house, a letter arrived.",
+     "start": 0.25,
+     "end": 3.873,
+     "words": [
+      {
+       "w": "Just",
+       "start": 0.25,
+       "end": 0.541
+      },
+      {
+       "w": "days",
+       "start": 0.541,
+       "end": 0.832
+      },
+      {
+       "w": "after",
+       "start": 0.832,
+       "end": 1.176
+      },
+      {
+       "w": "they",
+       "start": 1.176,
+       "end": 1.466
+      },
+      {
+       "w": "bought",
+       "start": 1.466,
+       "end": 1.863
+      },
+      {
+       "w": "their",
+       "start": 1.863,
+       "end": 2.207
+      },
+      {
+       "w": "dream",
+       "start": 2.207,
+       "end": 2.551
+      },
+      {
+       "w": "house,",
+       "start": 2.551,
+       "end": 2.895
+      },
+      {
+       "w": "a",
+       "start": 2.895,
+       "end": 3.027
+      },
+      {
+       "w": "letter",
+       "start": 3.027,
+       "end": 3.423
+      },
+      {
+       "w": "arrived.",
+       "start": 3.423,
+       "end": 3.873
+      }
+     ]
+    },
+    {
+     "text": "It said, my family has watched this house for decades.",
+     "start": 4.34,
+     "end": 7.779,
+     "words": [
+      {
+       "w": "It",
+       "start": 4.34,
+       "end": 4.508
+      },
+      {
+       "w": "said,",
+       "start": 4.508,
+       "end": 4.772
+      },
+      {
+       "w": "my",
+       "start": 5.254,
+       "end": 5.434
+      },
+      {
+       "w": "family",
+       "start": 5.434,
+       "end": 5.821
+      },
+      {
+       "w": "has",
+       "start": 5.821,
+       "end": 6.053
+      },
+      {
+       "w": "watched",
+       "start": 6.053,
+       "end": 6.491
+      },
+      {
+       "w": "this",
+       "start": 6.491,
+       "end": 6.774
+      },
+      {
+       "w": "house",
+       "start": 6.774,
+       "end": 7.109
+      },
+      {
+       "w": "for",
+       "start": 7.109,
+       "end": 7.341
+      },
+      {
+       "w": "decades.",
+       "start": 7.341,
+       "end": 7.779
+      }
+     ]
+    },
+    {
+     "text": "And now, it is my time.",
+     "start": 8.141,
+     "end": 9.968,
+     "words": [
+      {
+       "w": "And",
+       "start": 8.141,
+       "end": 8.396
+      },
+      {
+       "w": "now,",
+       "start": 8.396,
+       "end": 8.652
+      },
+      {
+       "w": "it",
+       "start": 9.076,
+       "end": 9.271
+      },
+      {
+       "w": "is",
+       "start": 9.271,
+       "end": 9.466
+      },
+      {
+       "w": "my",
+       "start": 9.466,
+       "end": 9.661
+      },
+      {
+       "w": "time.",
+       "start": 9.661,
+       "end": 9.968
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "watcher/vo/line1.mp3",
+   "start": 10.568,
+   "dur": 2.534,
+   "sentences": [
+    {
+     "text": "It was signed, The Watcher.",
+     "start": 10.568,
+     "end": 13.101,
+     "words": [
+      {
+       "w": "It",
+       "start": 10.568,
+       "end": 10.879
+      },
+      {
+       "w": "was",
+       "start": 10.879,
+       "end": 11.279
+      },
+      {
+       "w": "signed,",
+       "start": 11.279,
+       "end": 11.946
+      },
+      {
+       "w": "The",
+       "start": 11.946,
+       "end": 12.346
+      },
+      {
+       "w": "Watcher.",
+       "start": 12.346,
+       "end": 13.101
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "watcher/vo/line2.mp3",
+   "start": 13.701,
+   "dur": 5.12,
+   "sentences": [
+    {
+     "text": "This is the legend of the Watcher house.",
+     "start": 13.701,
+     "end": 16.112,
+     "words": [
+      {
+       "w": "This",
+       "start": 13.701,
+       "end": 14.003
+      },
+      {
+       "w": "is",
+       "start": 14.003,
+       "end": 14.194
+      },
+      {
+       "w": "the",
+       "start": 14.194,
+       "end": 14.441
+      },
+      {
+       "w": "legend",
+       "start": 14.441,
+       "end": 14.852
+      },
+      {
+       "w": "of",
+       "start": 14.852,
+       "end": 15.044
+      },
+      {
+       "w": "the",
+       "start": 15.044,
+       "end": 15.29
+      },
+      {
+       "w": "Watcher",
+       "start": 15.29,
+       "end": 15.756
+      },
+      {
+       "w": "house.",
+       "start": 15.756,
+       "end": 16.112
+      }
+     ]
+    },
+    {
+     "text": "And the truth is even stranger.",
+     "start": 16.649,
+     "end": 18.821,
+     "words": [
+      {
+       "w": "And",
+       "start": 16.649,
+       "end": 16.937
+      },
+      {
+       "w": "the",
+       "start": 16.937,
+       "end": 17.224
+      },
+      {
+       "w": "truth",
+       "start": 17.224,
+       "end": 17.639
+      },
+      {
+       "w": "is",
+       "start": 17.639,
+       "end": 17.863
+      },
+      {
+       "w": "even",
+       "start": 17.863,
+       "end": 18.214
+      },
+      {
+       "w": "stranger.",
+       "start": 18.214,
+       "end": 18.821
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "watcher/vo/line3.mp3",
+   "start": 19.421,
+   "dur": 9.77,
+   "sentences": [
+    {
+     "text": "June 2014.",
+     "start": 19.421,
+     "end": 20.823,
+     "words": [
+      {
+       "w": "June",
+       "start": 19.421,
+       "end": 19.789
+      },
+      {
+       "w": "2014.",
+       "start": 19.789,
+       "end": 20.823
+      }
+     ]
+    },
+    {
+     "text": "Westfield, New Jersey.",
+     "start": 21.248,
+     "end": 22.454,
+     "words": [
+      {
+       "w": "Westfield,",
+       "start": 21.248,
+       "end": 21.811
+      },
+      {
+       "w": "New",
+       "start": 21.811,
+       "end": 22.052
+      },
+      {
+       "w": "Jersey.",
+       "start": 22.052,
+       "end": 22.454
+      }
+     ]
+    },
+    {
+     "text": "A young couple with three children bought a big old house from 1905, on a quiet, wealthy street.",
+     "start": 23.058,
+     "end": 29.191,
+     "words": [
+      {
+       "w": "A",
+       "start": 23.058,
+       "end": 23.184
+      },
+      {
+       "w": "young",
+       "start": 23.184,
+       "end": 23.514
+      },
+      {
+       "w": "couple",
+       "start": 23.514,
+       "end": 23.894
+      },
+      {
+       "w": "with",
+       "start": 23.894,
+       "end": 24.173
+      },
+      {
+       "w": "three",
+       "start": 24.173,
+       "end": 24.502
+      },
+      {
+       "w": "children",
+       "start": 24.502,
+       "end": 24.983
+      },
+      {
+       "w": "bought",
+       "start": 24.983,
+       "end": 25.364
+      },
+      {
+       "w": "a",
+       "start": 25.364,
+       "end": 25.49
+      },
+      {
+       "w": "big",
+       "start": 25.49,
+       "end": 25.718
+      },
+      {
+       "w": "old",
+       "start": 25.718,
+       "end": 25.946
+      },
+      {
+       "w": "house",
+       "start": 25.946,
+       "end": 26.276
+      },
+      {
+       "w": "from",
+       "start": 26.276,
+       "end": 26.555
+      },
+      {
+       "w": "1905,",
+       "start": 26.555,
+       "end": 27.34
+      },
+      {
+       "w": "on",
+       "start": 27.501,
+       "end": 27.682
+      },
+      {
+       "w": "a",
+       "start": 27.682,
+       "end": 27.811
+      },
+      {
+       "w": "quiet,",
+       "start": 27.811,
+       "end": 28.147
+      },
+      {
+       "w": "wealthy",
+       "start": 28.327,
+       "end": 28.786
+      },
+      {
+       "w": "street.",
+       "start": 28.786,
+       "end": 29.191
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "watcher/vo/line4.mp3",
+   "start": 29.791,
+   "dur": 7.314,
+   "sentences": [
+    {
+     "text": "Before they had even moved in, the first letter came.",
+     "start": 29.791,
+     "end": 32.796,
+     "words": [
+      {
+       "w": "Before",
+       "start": 29.791,
+       "end": 30.166
+      },
+      {
+       "w": "they",
+       "start": 30.166,
+       "end": 30.441
+      },
+      {
+       "w": "had",
+       "start": 30.441,
+       "end": 30.667
+      },
+      {
+       "w": "even",
+       "start": 30.667,
+       "end": 30.942
+      },
+      {
+       "w": "moved",
+       "start": 30.942,
+       "end": 31.267
+      },
+      {
+       "w": "in,",
+       "start": 31.267,
+       "end": 31.442
+      },
+      {
+       "w": "the",
+       "start": 31.649,
+       "end": 31.864
+      },
+      {
+       "w": "first",
+       "start": 31.864,
+       "end": 32.175
+      },
+      {
+       "w": "letter",
+       "start": 32.175,
+       "end": 32.533
+      },
+      {
+       "w": "came.",
+       "start": 32.533,
+       "end": 32.796
+      }
+     ]
+    },
+    {
+     "text": "It welcomed them to the neighborhood.",
+     "start": 33.344,
+     "end": 34.774,
+     "words": [
+      {
+       "w": "It",
+       "start": 33.344,
+       "end": 33.469
+      },
+      {
+       "w": "welcomed",
+       "start": 33.469,
+       "end": 33.808
+      },
+      {
+       "w": "them",
+       "start": 33.808,
+       "end": 34.005
+      },
+      {
+       "w": "to",
+       "start": 34.005,
+       "end": 34.13
+      },
+      {
+       "w": "the",
+       "start": 34.13,
+       "end": 34.291
+      },
+      {
+       "w": "neighborhood.",
+       "start": 34.291,
+       "end": 34.774
+      }
+     ]
+    },
+    {
+     "text": "Then it turned strange.",
+     "start": 35.347,
+     "end": 37.106,
+     "words": [
+      {
+       "w": "Then",
+       "start": 35.347,
+       "end": 35.734
+      },
+      {
+       "w": "it",
+       "start": 35.734,
+       "end": 35.98
+      },
+      {
+       "w": "turned",
+       "start": 35.98,
+       "end": 36.508
+      },
+      {
+       "w": "strange.",
+       "start": 36.508,
+       "end": 37.106
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "watcher/vo/line5.mp3",
+   "start": 37.706,
+   "dur": 10.344,
+   "sentences": [
+    {
+     "text": "The writer said the house had been watched for generations.",
+     "start": 37.706,
+     "end": 40.905,
+     "words": [
+      {
+       "w": "The",
+       "start": 37.706,
+       "end": 37.93
+      },
+      {
+       "w": "writer",
+       "start": 37.93,
+       "end": 38.305
+      },
+      {
+       "w": "said",
+       "start": 38.305,
+       "end": 38.58
+      },
+      {
+       "w": "the",
+       "start": 38.58,
+       "end": 38.805
+      },
+      {
+       "w": "house",
+       "start": 38.805,
+       "end": 39.13
+      },
+      {
+       "w": "had",
+       "start": 39.13,
+       "end": 39.355
+      },
+      {
+       "w": "been",
+       "start": 39.355,
+       "end": 39.63
+      },
+      {
+       "w": "watched",
+       "start": 39.63,
+       "end": 40.055
+      },
+      {
+       "w": "for",
+       "start": 40.055,
+       "end": 40.28
+      },
+      {
+       "w": "generations.",
+       "start": 40.28,
+       "end": 40.905
+      }
+     ]
+    },
+    {
+     "text": "By his grandfather in the 1920s.",
+     "start": 41.316,
+     "end": 43.665,
+     "words": [
+      {
+       "w": "By",
+       "start": 41.316,
+       "end": 41.494
+      },
+      {
+       "w": "his",
+       "start": 41.494,
+       "end": 41.724
+      },
+      {
+       "w": "grandfather",
+       "start": 41.724,
+       "end": 42.363
+      },
+      {
+       "w": "in",
+       "start": 42.363,
+       "end": 42.542
+      },
+      {
+       "w": "the",
+       "start": 42.542,
+       "end": 42.771
+      },
+      {
+       "w": "1920s.",
+       "start": 42.771,
+       "end": 43.665
+      }
+     ]
+    },
+    {
+     "text": "By his father in the 1960s.",
+     "start": 44.107,
+     "end": 46.327,
+     "words": [
+      {
+       "w": "By",
+       "start": 44.107,
+       "end": 44.301
+      },
+      {
+       "w": "his",
+       "start": 44.301,
+       "end": 44.551
+      },
+      {
+       "w": "father",
+       "start": 44.551,
+       "end": 44.967
+      },
+      {
+       "w": "in",
+       "start": 44.967,
+       "end": 45.161
+      },
+      {
+       "w": "the",
+       "start": 45.161,
+       "end": 45.411
+      },
+      {
+       "w": "1960s.",
+       "start": 45.411,
+       "end": 46.327
+      }
+     ]
+    },
+    {
+     "text": "And now, by him.",
+     "start": 46.676,
+     "end": 48.05,
+     "words": [
+      {
+       "w": "And",
+       "start": 46.676,
+       "end": 46.933
+      },
+      {
+       "w": "now,",
+       "start": 46.933,
+       "end": 47.189
+      },
+      {
+       "w": "by",
+       "start": 47.591,
+       "end": 47.792
+      },
+      {
+       "w": "him.",
+       "start": 47.792,
+       "end": 48.05
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "watcher/vo/line6.mp3",
+   "start": 48.65,
+   "dur": 6.661,
+   "sentences": [
+    {
+     "text": "It asked about the children.",
+     "start": 48.65,
+     "end": 50.109,
+     "words": [
+      {
+       "w": "It",
+       "start": 48.65,
+       "end": 48.817
+      },
+      {
+       "w": "asked",
+       "start": 48.817,
+       "end": 49.128
+      },
+      {
+       "w": "about",
+       "start": 49.128,
+       "end": 49.439
+      },
+      {
+       "w": "the",
+       "start": 49.439,
+       "end": 49.655
+      },
+      {
+       "w": "children.",
+       "start": 49.655,
+       "end": 50.109
+      }
+     ]
+    },
+    {
+     "text": "Which bedrooms they would sleep in.",
+     "start": 50.517,
+     "end": 52.052,
+     "words": [
+      {
+       "w": "Which",
+       "start": 50.517,
+       "end": 50.78
+      },
+      {
+       "w": "bedrooms",
+       "start": 50.78,
+       "end": 51.163
+      },
+      {
+       "w": "they",
+       "start": 51.163,
+       "end": 51.386
+      },
+      {
+       "w": "would",
+       "start": 51.386,
+       "end": 51.648
+      },
+      {
+       "w": "sleep",
+       "start": 51.648,
+       "end": 51.911
+      },
+      {
+       "w": "in.",
+       "start": 51.911,
+       "end": 52.052
+      }
+     ]
+    },
+    {
+     "text": "It said the house was waiting for their young blood.",
+     "start": 52.596,
+     "end": 55.311,
+     "words": [
+      {
+       "w": "It",
+       "start": 52.596,
+       "end": 52.763
+      },
+      {
+       "w": "said",
+       "start": 52.763,
+       "end": 53.025
+      },
+      {
+       "w": "the",
+       "start": 53.025,
+       "end": 53.239
+      },
+      {
+       "w": "house",
+       "start": 53.239,
+       "end": 53.549
+      },
+      {
+       "w": "was",
+       "start": 53.549,
+       "end": 53.763
+      },
+      {
+       "w": "waiting",
+       "start": 53.763,
+       "end": 54.168
+      },
+      {
+       "w": "for",
+       "start": 54.168,
+       "end": 54.382
+      },
+      {
+       "w": "their",
+       "start": 54.382,
+       "end": 54.692
+      },
+      {
+       "w": "young",
+       "start": 54.692,
+       "end": 55.002
+      },
+      {
+       "w": "blood.",
+       "start": 55.002,
+       "end": 55.311
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "watcher/vo/line7.mp3",
+   "start": 55.911,
+   "dur": 8.568,
+   "sentences": [
+    {
+     "text": "Then a second letter came.",
+     "start": 55.911,
+     "end": 57.705,
+     "words": [
+      {
+       "w": "Then",
+       "start": 55.911,
+       "end": 56.257
+      },
+      {
+       "w": "a",
+       "start": 56.257,
+       "end": 56.415
+      },
+      {
+       "w": "second",
+       "start": 56.415,
+       "end": 56.887
+      },
+      {
+       "w": "letter",
+       "start": 56.887,
+       "end": 57.359
+      },
+      {
+       "w": "came.",
+       "start": 57.359,
+       "end": 57.705
+      }
+     ]
+    },
+    {
+     "text": "And a third.",
+     "start": 58.122,
+     "end": 59.069,
+     "words": [
+      {
+       "w": "And",
+       "start": 58.122,
+       "end": 58.438
+      },
+      {
+       "w": "a",
+       "start": 58.438,
+       "end": 58.613
+      },
+      {
+       "w": "third.",
+       "start": 58.613,
+       "end": 59.069
+      }
+     ]
+    },
+    {
+     "text": "The Watcher knew the children's names.",
+     "start": 59.644,
+     "end": 61.696,
+     "words": [
+      {
+       "w": "The",
+       "start": 59.644,
+       "end": 59.875
+      },
+      {
+       "w": "Watcher",
+       "start": 59.875,
+       "end": 60.311
+      },
+      {
+       "w": "knew",
+       "start": 60.311,
+       "end": 60.593
+      },
+      {
+       "w": "the",
+       "start": 60.593,
+       "end": 60.824
+      },
+      {
+       "w": "children's",
+       "start": 60.824,
+       "end": 61.362
+      },
+      {
+       "w": "names.",
+       "start": 61.362,
+       "end": 61.696
+      }
+     ]
+    },
+    {
+     "text": "He knew what work was being done inside.",
+     "start": 62.086,
+     "end": 64.479,
+     "words": [
+      {
+       "w": "He",
+       "start": 62.086,
+       "end": 62.276
+      },
+      {
+       "w": "knew",
+       "start": 62.276,
+       "end": 62.576
+      },
+      {
+       "w": "what",
+       "start": 62.576,
+       "end": 62.875
+      },
+      {
+       "w": "work",
+       "start": 62.875,
+       "end": 63.174
+      },
+      {
+       "w": "was",
+       "start": 63.174,
+       "end": 63.419
+      },
+      {
+       "w": "being",
+       "start": 63.419,
+       "end": 63.772
+      },
+      {
+       "w": "done",
+       "start": 63.772,
+       "end": 64.071
+      },
+      {
+       "w": "inside.",
+       "start": 64.071,
+       "end": 64.479
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "watcher/vo/line8.mp3",
+   "start": 65.079,
+   "dur": 3.527,
+   "sentences": [
+    {
+     "text": "The family never moved in.",
+     "start": 65.079,
+     "end": 66.731,
+     "words": [
+      {
+       "w": "The",
+       "start": 65.079,
+       "end": 65.34
+      },
+      {
+       "w": "family",
+       "start": 65.34,
+       "end": 65.775
+      },
+      {
+       "w": "never",
+       "start": 65.775,
+       "end": 66.151
+      },
+      {
+       "w": "moved",
+       "start": 66.151,
+       "end": 66.528
+      },
+      {
+       "w": "in.",
+       "start": 66.528,
+       "end": 66.731
+      }
+     ]
+    },
+    {
+     "text": "Not for a single night.",
+     "start": 67.227,
+     "end": 68.606,
+     "words": [
+      {
+       "w": "Not",
+       "start": 67.227,
+       "end": 67.47
+      },
+      {
+       "w": "for",
+       "start": 67.47,
+       "end": 67.714
+      },
+      {
+       "w": "a",
+       "start": 67.714,
+       "end": 67.849
+      },
+      {
+       "w": "single",
+       "start": 67.849,
+       "end": 68.254
+      },
+      {
+       "w": "night.",
+       "start": 68.254,
+       "end": 68.606
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "watcher/vo/line9.mp3",
+   "start": 69.206,
+   "dur": 5.329,
+   "sentences": [
+    {
+     "text": "Police investigated.",
+     "start": 69.206,
+     "end": 70.463,
+     "words": [
+      {
+       "w": "Police",
+       "start": 69.206,
+       "end": 69.655
+      },
+      {
+       "w": "investigated.",
+       "start": 69.655,
+       "end": 70.463
+      }
+     ]
+    },
+    {
+     "text": "They tested an envelope for DNA.",
+     "start": 70.926,
+     "end": 72.964,
+     "words": [
+      {
+       "w": "They",
+       "start": 70.926,
+       "end": 71.247
+      },
+      {
+       "w": "tested",
+       "start": 71.247,
+       "end": 71.683
+      },
+      {
+       "w": "an",
+       "start": 71.683,
+       "end": 71.887
+      },
+      {
+       "w": "envelope",
+       "start": 71.887,
+       "end": 72.44
+      },
+      {
+       "w": "for",
+       "start": 72.44,
+       "end": 72.702
+      },
+      {
+       "w": "DNA.",
+       "start": 72.702,
+       "end": 72.964
+      }
+     ]
+    },
+    {
+     "text": "It led nowhere.",
+     "start": 73.495,
+     "end": 74.535,
+     "words": [
+      {
+       "w": "It",
+       "start": 73.495,
+       "end": 73.715
+      },
+      {
+       "w": "led",
+       "start": 73.715,
+       "end": 73.999
+      },
+      {
+       "w": "nowhere.",
+       "start": 73.999,
+       "end": 74.535
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "watcher/vo/line10.mp3",
+   "start": 75.135,
+   "dur": 3.056,
+   "sentences": [
+    {
+     "text": "Neighbors were questioned.",
+     "start": 75.135,
+     "end": 76.381,
+     "words": [
+      {
+       "w": "Neighbors",
+       "start": 75.135,
+       "end": 75.611
+      },
+      {
+       "w": "were",
+       "start": 75.611,
+       "end": 75.86
+      },
+      {
+       "w": "questioned.",
+       "start": 75.86,
+       "end": 76.381
+      }
+     ]
+    },
+    {
+     "text": "Nothing could be proven.",
+     "start": 76.905,
+     "end": 78.191,
+     "words": [
+      {
+       "w": "Nothing",
+       "start": 76.905,
+       "end": 77.326
+      },
+      {
+       "w": "could",
+       "start": 77.326,
+       "end": 77.647
+      },
+      {
+       "w": "be",
+       "start": 77.647,
+       "end": 77.82
+      },
+      {
+       "w": "proven.",
+       "start": 77.82,
+       "end": 78.191
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "watcher/vo/line11.mp3",
+   "start": 78.791,
+   "dur": 7.001,
+   "sentences": [
+    {
+     "text": "Then the story went viral.",
+     "start": 78.791,
+     "end": 80.841,
+     "words": [
+      {
+       "w": "Then",
+       "start": 78.791,
+       "end": 79.187
+      },
+      {
+       "w": "the",
+       "start": 79.187,
+       "end": 79.51
+      },
+      {
+       "w": "story",
+       "start": 79.51,
+       "end": 79.978
+      },
+      {
+       "w": "went",
+       "start": 79.978,
+       "end": 80.374
+      },
+      {
+       "w": "viral.",
+       "start": 80.374,
+       "end": 80.841
+      }
+     ]
+    },
+    {
+     "text": "And some people turned on the family itself, accusing them of making it all up.",
+     "start": 81.339,
+     "end": 85.792,
+     "words": [
+      {
+       "w": "And",
+       "start": 81.339,
+       "end": 81.559
+      },
+      {
+       "w": "some",
+       "start": 81.559,
+       "end": 81.828
+      },
+      {
+       "w": "people",
+       "start": 81.828,
+       "end": 82.195
+      },
+      {
+       "w": "turned",
+       "start": 82.195,
+       "end": 82.562
+      },
+      {
+       "w": "on",
+       "start": 82.562,
+       "end": 82.734
+      },
+      {
+       "w": "the",
+       "start": 82.734,
+       "end": 82.954
+      },
+      {
+       "w": "family",
+       "start": 82.954,
+       "end": 83.321
+      },
+      {
+       "w": "itself,",
+       "start": 83.321,
+       "end": 83.688
+      },
+      {
+       "w": "accusing",
+       "start": 83.919,
+       "end": 84.394
+      },
+      {
+       "w": "them",
+       "start": 84.394,
+       "end": 84.668
+      },
+      {
+       "w": "of",
+       "start": 84.668,
+       "end": 84.843
+      },
+      {
+       "w": "making",
+       "start": 84.843,
+       "end": 85.218
+      },
+      {
+       "w": "it",
+       "start": 85.218,
+       "end": 85.393
+      },
+      {
+       "w": "all",
+       "start": 85.393,
+       "end": 85.617
+      },
+      {
+       "w": "up.",
+       "start": 85.617,
+       "end": 85.792
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "watcher/vo/line12.mp3",
+   "start": 86.392,
+   "dur": 6.087,
+   "sentences": [
+    {
+     "text": "Police never named a suspect.",
+     "start": 86.392,
+     "end": 88.264,
+     "words": [
+      {
+       "w": "Police",
+       "start": 86.392,
+       "end": 86.838
+      },
+      {
+       "w": "never",
+       "start": 86.838,
+       "end": 87.224
+      },
+      {
+       "w": "named",
+       "start": 87.224,
+       "end": 87.61
+      },
+      {
+       "w": "a",
+       "start": 87.61,
+       "end": 87.759
+      },
+      {
+       "w": "suspect.",
+       "start": 87.759,
+       "end": 88.264
+      }
+     ]
+    },
+    {
+     "text": "And the family kept paying for a house they were too afraid to live in.",
+     "start": 88.761,
+     "end": 92.479,
+     "words": [
+      {
+       "w": "And",
+       "start": 88.761,
+       "end": 88.974
+      },
+      {
+       "w": "the",
+       "start": 88.974,
+       "end": 89.187
+      },
+      {
+       "w": "family",
+       "start": 89.187,
+       "end": 89.542
+      },
+      {
+       "w": "kept",
+       "start": 89.542,
+       "end": 89.803
+      },
+      {
+       "w": "paying",
+       "start": 89.803,
+       "end": 90.158
+      },
+      {
+       "w": "for",
+       "start": 90.158,
+       "end": 90.371
+      },
+      {
+       "w": "a",
+       "start": 90.371,
+       "end": 90.489
+      },
+      {
+       "w": "house",
+       "start": 90.489,
+       "end": 90.797
+      },
+      {
+       "w": "they",
+       "start": 90.797,
+       "end": 91.058
+      },
+      {
+       "w": "were",
+       "start": 91.058,
+       "end": 91.318
+      },
+      {
+       "w": "too",
+       "start": 91.318,
+       "end": 91.531
+      },
+      {
+       "w": "afraid",
+       "start": 91.531,
+       "end": 91.887
+      },
+      {
+       "w": "to",
+       "start": 91.887,
+       "end": 92.052
+      },
+      {
+       "w": "live",
+       "start": 92.052,
+       "end": 92.313
+      },
+      {
+       "w": "in.",
+       "start": 92.313,
+       "end": 92.479
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "watcher/vo/line13.mp3",
+   "start": 93.079,
+   "dur": 6.165,
+   "sentences": [
+    {
+     "text": "In 2019, they finally sold it, for about four hundred thousand dollars less than they paid.",
+     "start": 93.079,
+     "end": 99.243,
+     "words": [
+      {
+       "w": "In",
+       "start": 93.079,
+       "end": 93.287
+      },
+      {
+       "w": "2019,",
+       "start": 93.287,
+       "end": 94.212
+      },
+      {
+       "w": "they",
+       "start": 94.406,
+       "end": 94.692
+      },
+      {
+       "w": "finally",
+       "start": 94.692,
+       "end": 95.134
+      },
+      {
+       "w": "sold",
+       "start": 95.134,
+       "end": 95.42
+      },
+      {
+       "w": "it,",
+       "start": 95.42,
+       "end": 95.602
+      },
+      {
+       "w": "for",
+       "start": 95.964,
+       "end": 96.191
+      },
+      {
+       "w": "about",
+       "start": 96.191,
+       "end": 96.519
+      },
+      {
+       "w": "four",
+       "start": 96.519,
+       "end": 96.796
+      },
+      {
+       "w": "hundred",
+       "start": 96.796,
+       "end": 97.225
+      },
+      {
+       "w": "thousand",
+       "start": 97.225,
+       "end": 97.704
+      },
+      {
+       "w": "dollars",
+       "start": 97.704,
+       "end": 98.133
+      },
+      {
+       "w": "less",
+       "start": 98.133,
+       "end": 98.411
+      },
+      {
+       "w": "than",
+       "start": 98.411,
+       "end": 98.688
+      },
+      {
+       "w": "they",
+       "start": 98.688,
+       "end": 98.966
+      },
+      {
+       "w": "paid.",
+       "start": 98.966,
+       "end": 99.243
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "watcher/vo/line14.mp3",
+   "start": 99.843,
+   "dur": 5.904,
+   "sentences": [
+    {
+     "text": "In 2022, it became a TV series, full of secret tunnels and strange cults.",
+     "start": 99.843,
+     "end": 105.747,
+     "words": [
+      {
+       "w": "In",
+       "start": 99.843,
+       "end": 100.05
+      },
+      {
+       "w": "2022,",
+       "start": 100.05,
+       "end": 101.024
+      },
+      {
+       "w": "it",
+       "start": 101.174,
+       "end": 101.391
+      },
+      {
+       "w": "became",
+       "start": 101.391,
+       "end": 101.855
+      },
+      {
+       "w": "a",
+       "start": 101.855,
+       "end": 102.01
+      },
+      {
+       "w": "TV",
+       "start": 102.01,
+       "end": 102.227
+      },
+      {
+       "w": "series,",
+       "start": 102.227,
+       "end": 102.691
+      },
+      {
+       "w": "full",
+       "start": 102.9,
+       "end": 103.252
+      },
+      {
+       "w": "of",
+       "start": 103.252,
+       "end": 103.476
+      },
+      {
+       "w": "secret",
+       "start": 103.476,
+       "end": 103.956
+      },
+      {
+       "w": "tunnels",
+       "start": 103.956,
+       "end": 104.5
+      },
+      {
+       "w": "and",
+       "start": 104.5,
+       "end": 104.788
+      },
+      {
+       "w": "strange",
+       "start": 104.788,
+       "end": 105.331
+      },
+      {
+       "w": "cults.",
+       "start": 105.331,
+       "end": 105.747
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "watcher/vo/line15.mp3",
+   "start": 106.347,
+   "dur": 7.027,
+   "sentences": [
+    {
+     "text": "The real story has none of that.",
+     "start": 106.347,
+     "end": 108.276,
+     "words": [
+      {
+       "w": "The",
+       "start": 106.347,
+       "end": 106.592
+      },
+      {
+       "w": "real",
+       "start": 106.592,
+       "end": 106.89
+      },
+      {
+       "w": "story",
+       "start": 106.89,
+       "end": 107.244
+      },
+      {
+       "w": "has",
+       "start": 107.244,
+       "end": 107.488
+      },
+      {
+       "w": "none",
+       "start": 107.488,
+       "end": 107.787
+      },
+      {
+       "w": "of",
+       "start": 107.787,
+       "end": 107.977
+      },
+      {
+       "w": "that.",
+       "start": 107.977,
+       "end": 108.276
+      }
+     ]
+    },
+    {
+     "text": "No ghost.",
+     "start": 108.675,
+     "end": 109.407,
+     "words": [
+      {
+       "w": "No",
+       "start": 108.675,
+       "end": 108.931
+      },
+      {
+       "w": "ghost.",
+       "start": 108.931,
+       "end": 109.407
+      }
+     ]
+    },
+    {
+     "text": "No tunnels.",
+     "start": 109.577,
+     "end": 110.32,
+     "words": [
+      {
+       "w": "No",
+       "start": 109.577,
+       "end": 109.794
+      },
+      {
+       "w": "tunnels.",
+       "start": 109.794,
+       "end": 110.32
+      }
+     ]
+    },
+    {
+     "text": "Just a person who knew exactly where they lived.",
+     "start": 110.773,
+     "end": 113.374,
+     "words": [
+      {
+       "w": "Just",
+       "start": 110.773,
+       "end": 111.045
+      },
+      {
+       "w": "a",
+       "start": 111.045,
+       "end": 111.169
+      },
+      {
+       "w": "person",
+       "start": 111.169,
+       "end": 111.541
+      },
+      {
+       "w": "who",
+       "start": 111.541,
+       "end": 111.764
+      },
+      {
+       "w": "knew",
+       "start": 111.764,
+       "end": 112.036
+      },
+      {
+       "w": "exactly",
+       "start": 112.036,
+       "end": 112.457
+      },
+      {
+       "w": "where",
+       "start": 112.457,
+       "end": 112.779
+      },
+      {
+       "w": "they",
+       "start": 112.779,
+       "end": 113.052
+      },
+      {
+       "w": "lived.",
+       "start": 113.052,
+       "end": 113.374
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "watcher/vo/line16.mp3",
+   "start": 113.974,
+   "dur": 3.422,
+   "sentences": [
+    {
+     "text": "And to this day, nobody knows who The Watcher is.",
+     "start": 113.974,
+     "end": 117.396,
+     "words": [
+      {
+       "w": "And",
+       "start": 113.974,
+       "end": 114.213
+      },
+      {
+       "w": "to",
+       "start": 114.213,
+       "end": 114.399
+      },
+      {
+       "w": "this",
+       "start": 114.399,
+       "end": 114.692
+      },
+      {
+       "w": "day,",
+       "start": 114.692,
+       "end": 114.931
+      },
+      {
+       "w": "nobody",
+       "start": 115.299,
+       "end": 115.748
+      },
+      {
+       "w": "knows",
+       "start": 115.748,
+       "end": 116.138
+      },
+      {
+       "w": "who",
+       "start": 116.138,
+       "end": 116.407
+      },
+      {
+       "w": "The",
+       "start": 116.407,
+       "end": 116.677
+      },
+      {
+       "w": "Watcher",
+       "start": 116.677,
+       "end": 117.186
+      },
+      {
+       "w": "is.",
+       "start": 117.186,
+       "end": 117.396
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "watcher/vo/line17.mp3",
+   "start": 117.996,
+   "dur": 3.291,
+   "sentences": [
+    {
+     "text": "Somewhere in that town, someone may still be watching.",
+     "start": 117.996,
+     "end": 121.288,
+     "words": [
+      {
+       "w": "Somewhere",
+       "start": 117.996,
+       "end": 118.575
+      },
+      {
+       "w": "in",
+       "start": 118.575,
+       "end": 118.767
+      },
+      {
+       "w": "that",
+       "start": 118.767,
+       "end": 119.07
+      },
+      {
+       "w": "town,",
+       "start": 119.07,
+       "end": 119.373
+      },
+      {
+       "w": "someone",
+       "start": 119.741,
+       "end": 120.145
+      },
+      {
+       "w": "may",
+       "start": 120.145,
+       "end": 120.359
+      },
+      {
+       "w": "still",
+       "start": 120.359,
+       "end": 120.669
+      },
+      {
+       "w": "be",
+       "start": 120.669,
+       "end": 120.835
+      },
+      {
+       "w": "watching.",
+       "start": 120.835,
+       "end": 121.288
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "watcher/vo/line18.mp3",
+   "start": 121.888,
+   "dur": 9.587,
+   "sentences": [
+    {
+     "text": "Legend, or truth, which scares you more?",
+     "start": 121.888,
+     "end": 124.799,
+     "words": [
+      {
+       "w": "Legend,",
+       "start": 121.888,
+       "end": 122.39
+      },
+      {
+       "w": "or",
+       "start": 122.737,
+       "end": 122.966
+      },
+      {
+       "w": "truth,",
+       "start": 122.966,
+       "end": 123.39
+      },
+      {
+       "w": "which",
+       "start": 123.8,
+       "end": 124.07
+      },
+      {
+       "w": "scares",
+       "start": 124.07,
+       "end": 124.383
+      },
+      {
+       "w": "you",
+       "start": 124.383,
+       "end": 124.57
+      },
+      {
+       "w": "more?",
+       "start": 124.57,
+       "end": 124.799
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 125.266,
+     "end": 126.187,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 125.266,
+       "end": 125.457
+      },
+      {
+       "w": "me",
+       "start": 125.457,
+       "end": 125.579
+      },
+      {
+       "w": "in",
+       "start": 125.579,
+       "end": 125.7
+      },
+      {
+       "w": "the",
+       "start": 125.7,
+       "end": 125.857
+      },
+      {
+       "w": "comments.",
+       "start": 125.857,
+       "end": 126.187
+      }
+     ]
+    },
+    {
+     "text": "Then watch LEGEND versus TRUTH number one, Cropsey.",
+     "start": 126.543,
+     "end": 130.025,
+     "words": [
+      {
+       "w": "Then",
+       "start": 126.543,
+       "end": 126.863
+      },
+      {
+       "w": "watch",
+       "start": 126.863,
+       "end": 127.24
+      },
+      {
+       "w": "LEGEND",
+       "start": 127.24,
+       "end": 127.676
+      },
+      {
+       "w": "versus",
+       "start": 127.676,
+       "end": 128.112
+      },
+      {
+       "w": "TRUTH",
+       "start": 128.112,
+       "end": 128.489
+      },
+      {
+       "w": "number",
+       "start": 128.489,
+       "end": 128.925
+      },
+      {
+       "w": "one,",
+       "start": 128.925,
+       "end": 129.187
+      },
+      {
+       "w": "Cropsey.",
+       "start": 129.493,
+       "end": 130.025
+      }
+     ]
+    },
+    {
+     "text": "And follow for more.",
+     "start": 130.454,
+     "end": 131.474,
+     "words": [
+      {
+       "w": "And",
+       "start": 130.454,
+       "end": 130.663
+      },
+      {
+       "w": "follow",
+       "start": 130.663,
+       "end": 131.011
+      },
+      {
+       "w": "for",
+       "start": 131.011,
+       "end": 131.219
+      },
+      {
+       "w": "more.",
+       "start": 131.219,
+       "end": 131.474
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

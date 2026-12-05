@@ -1,0 +1,39 @@
+{
+  "title": "His Wife Learned to Fly a Helicopter to Break Him Out of Prison",
+  "series": "ESCAPED #4",
+  "style": "ESCAPED cartoon beat-synced style (Dillinger/McNair/Choi helpers); real La Santé photos; couple shown as silhouettes",
+  "voice": {"provider": "elevenlabs", "voice_id": "uFIXVu9mmnDZ7dTKCBTX", "model": "eleven_v4"},
+  "gap": 0.75,
+  "tail": 1.6,
+  "spoken": {"1986": "nineteen eighty six", "1979": "nineteen seventy nine", "2003": "two thousand three", "26th": "twenty sixth"},
+  "lines": [
+    "His wife secretly learned to fly a helicopter. Just to pluck him off the roof of a Paris prison.",
+    "May 26th, 1986. La Santé prison, Paris. One of the toughest jails in France.",
+    "Inside was Michel Vaujour. An armed robber, and already one of France's most famous escape artists.",
+    "Back in 1979, he had walked out of a prison with a fake gun, carved from a bar of soap.",
+    "Outside, his wife Nadine had a plan. For months, she took helicopter flying lessons. Nobody knew why.",
+    "That Monday morning, she rented a helicopter, and flew straight toward the prison.",
+    "Inside, Michel made his move. In his hand, a pistol. In his pockets, grenades.",
+    "The guards backed away. He forced his way up to the roof.",
+    "But the grenades were nectarines. Painted green. And the gun was fake.",
+    "Above the roof, Nadine held the helicopter steady. A rope dropped down. Michel climbed. And they were gone.",
+    "France was stunned. A brand new pilot had just beaten one of the toughest prisons in the country.",
+    "But this love story doesn't end in the sky.",
+    "Months later, Michel was caught in another bank robbery in Paris. Police opened fire. He was shot in the head.",
+    "He fell into a coma. Somehow, he survived, partly paralyzed.",
+    "That September, police found Nadine hiding in a safe house in the south west of France.",
+    "Michel went back behind bars. This time, there would be no helicopter.",
+    "Then, in 2003, the man who had escaped again and again finally walked out the front door. On parole.",
+    "Love, or madness? Tell me in the comments. Then watch ESCAPED number three, the man who slipped through a six inch food slot. And follow for more escapes."
+  ],
+  "structure": {
+    "hook": "line 0: his wife secretly learned to fly a helicopter to pluck him off a Paris prison roof (cold open)",
+    "5W1H": "who (Michel and Nadine Vaujour), what (helicopter escape), when (26 May 1986; 1979 soap gun; Sept 1986 recapture; 2003 parole), where (La Santé, Paris; southwest France), how (flying lessons, rented helicopter, fake gun + painted nectarines, rope), why (love / freedom)",
+    "rehooks": ["line 6: Michel made his move", "line 8: the grenades were nectarines", "line 11: this love story doesn't end in the sky"],
+    "tension": "lines 4-9",
+    "release": "line 9: they were gone",
+    "payoff": "lines 12-16: shot in the head, Nadine caught, released on parole in 2003 through the front door",
+    "cta": "line 17: comment question + ESCAPED #3 Choi Short (thumbnail) + follow line"
+  },
+  "notes": "Sources: UPI 26 May 1986 'Helicopter plucks prisoner off roof in air escape'; Time 'France: The Helicopter Caper' (1986) and Time 1986 article on the wig-gang bank robbery shooting; Wikipedia 'List of helicopter prison escapes'; Grunge, NowToLove, Vistazo, Diario Uno, Medyascope retellings. Facts: 26 May 1986 ~10:45 a.m. (Monday), La Santé, Paris; his 4th escape since 1973 (1979: fake gun sculpted from soap); reached the roof with a fake pistol and nectarines painted green as grenades; Nadine took months of helicopter lessons, rented a helicopter, hovered over the roof while he climbed a line; Sept 1986 bank robbery in Paris (wig gang), shot in the head, coma, partly paralysed; Nadine arrested at a safehouse in southwest France (27 Sep 1986 per one source); released on parole 2003; 2009 documentary 'Ne me libérez pas, je m'en charge'. Conflicting: sentence length (18 vs 28 years), length of Nadine's training (months vs 3 years), licence status — script avoids these numbers."
+}

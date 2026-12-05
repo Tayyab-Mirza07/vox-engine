@@ -1,0 +1,51 @@
+{
+  "title": "The Lost Colony of Roanoke",
+  "series": "N VANISHED",
+  "style": "Halftone Dossier kit (src/dossier/kit.tsx) with the 5 Dec 2026 design rules (Title/Kicker grid, Anton/Inter/mono) + real PD 1580s art (John White watercolours/map, de Bry engraving, 19th-c CROATOAN illustration)",
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "uFIXVu9mmnDZ7dTKCBTX",
+    "model": "eleven_v4"
+  },
+  "gap": 0.25,
+  "tail": 1.6,
+  "spoken": {
+    "1587": "fifteen eighty seven",
+    "1590": "fifteen ninety",
+    "115": "one hundred fifteen",
+    "August 18th": "August eighteenth"
+  },
+  "lines": [
+    "A father sailed back across the ocean to find his daughter and his granddaughter. One hundred fifteen people were waiting for him. Every single one was gone. All they left was one word, carved into a post.",
+    "This is the Lost Colony of Roanoke.",
+    "1587. One hundred fifteen English settlers land on Roanoke Island, in what's now North Carolina. Men, women, and children.",
+    "Their governor is an artist named John White. Weeks later, his daughter gives birth. Virginia Dare, the first English child born in the Americas.",
+    "But the colony is running out of supplies. So White sails home to England for help.",
+    "He doesn't come back for three years.",
+    "War breaks out with Spain. Every English ship is held back to fight the Spanish Armada.",
+    "August 18th, 1590. White finally lands on Roanoke. It's his granddaughter's third birthday.",
+    "The houses are gone, taken apart. The fort is empty. No bodies. No graves. No sign of a fight.",
+    "Before he left, they made a deal. If they moved, carve the name of the place. If they were in danger, carve a cross.",
+    "On a tree, three letters. C, R, O. On a post of the fort, one word. Croatoan. And no cross.",
+    "Croatoan was an island about fifty miles south, home to a friendly tribe. White sets sail to find them. But a storm hits, and his ship is driven back to England.",
+    "He never sees Roanoke again.",
+    "For four hundred years, nobody knew. Then archaeologists started digging on Hatteras Island, the old Croatoan. They found English metal, weapon parts, and signs of English blacksmithing, from the right time.",
+    "Some say the colonists moved there, and became part of the tribe. Others say the proof still isn't there.",
+    "So did one hundred fifteen people vanish? Or did they walk into a new life, and leave one word behind?",
+    "What do you think Croatoan meant? Tell me in the comments. Then watch the Springfield Three, three women gone in one night. And follow for a new mystery every day."
+  ],
+  "structure": {
+    "hook": "0: grandfather returns, 115 gone, one carved word (normal-to-intense, not whispered)",
+    "title": "1",
+    "5W1H": "who: 115 English colonists, governor John White, Virginia Dare; what: vanished; when: 1587-1590; where: Roanoke Island, NC; why/how: CROATOAN / Hatteras assimilation theory",
+    "rehooks": [
+      "5: 'He doesn't come back for three years' (~30 s)",
+      "10: the agreed signal -> CRO / CROATOAN, no cross (~60 s)",
+      "13: Hatteras digs (~85 s)"
+    ],
+    "tension_release": "colony founded -> White leaves -> Armada delay -> empty fort -> the word -> storm -> 400 years -> Hatteras evidence",
+    "payoff": "13-15: Hatteras finds; assimilation vs not proven",
+    "cta": "16: comment + Springfield Three + follow"
+  },
+  "notes": "Sources (search snippets): NPS Fort Raleigh '1590 Voyage' and 'Major Theories'; History.com 'What happened to the Lost Colony'; National Geographic; Britannica; NC DNCR; Wikipedia 'Roanoke Colony' / 'The Lost Colony and Hatteras Island'; Fox News & Fodor's Jan 2026 on Horton & Dawson Hatteras finds (hammerscale, weapon parts, not peer-reviewed). White's 1590 narrative (Hakluyt): CRO on a tree, CROATOAN on a palisade post, no cross (the agreed distress sign). Colonist count varies 112-121; 115 used (History.com)."
+}

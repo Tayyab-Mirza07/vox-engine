@@ -1,0 +1,2153 @@
+{
+ "total": 134.085,
+ "lines": [
+  {
+   "index": 0,
+   "file": "roanoke/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 12.434,
+   "sentences": [
+    {
+     "text": "A father sailed back across the ocean to find his daughter and his granddaughter.",
+     "start": 0.25,
+     "end": 4.376,
+     "words": [
+      {
+       "w": "A",
+       "start": 0.25,
+       "end": 0.367
+      },
+      {
+       "w": "father",
+       "start": 0.367,
+       "end": 0.719
+      },
+      {
+       "w": "sailed",
+       "start": 0.719,
+       "end": 1.07
+      },
+      {
+       "w": "back",
+       "start": 1.07,
+       "end": 1.328
+      },
+      {
+       "w": "across",
+       "start": 1.328,
+       "end": 1.68
+      },
+      {
+       "w": "the",
+       "start": 1.68,
+       "end": 1.891
+      },
+      {
+       "w": "ocean",
+       "start": 1.891,
+       "end": 2.196
+      },
+      {
+       "w": "to",
+       "start": 2.196,
+       "end": 2.36
+      },
+      {
+       "w": "find",
+       "start": 2.36,
+       "end": 2.618
+      },
+      {
+       "w": "his",
+       "start": 2.618,
+       "end": 2.829
+      },
+      {
+       "w": "daughter",
+       "start": 2.829,
+       "end": 3.274
+      },
+      {
+       "w": "and",
+       "start": 3.274,
+       "end": 3.485
+      },
+      {
+       "w": "his",
+       "start": 3.485,
+       "end": 3.696
+      },
+      {
+       "w": "granddaughter.",
+       "start": 3.696,
+       "end": 4.376
+      }
+     ]
+    },
+    {
+     "text": "One hundred fifteen people were waiting for him.",
+     "start": 4.745,
+     "end": 7.191,
+     "words": [
+      {
+       "w": "One",
+       "start": 4.745,
+       "end": 4.957
+      },
+      {
+       "w": "hundred",
+       "start": 4.957,
+       "end": 5.357
+      },
+      {
+       "w": "fifteen",
+       "start": 5.357,
+       "end": 5.756
+      },
+      {
+       "w": "people",
+       "start": 5.756,
+       "end": 6.109
+      },
+      {
+       "w": "were",
+       "start": 6.109,
+       "end": 6.368
+      },
+      {
+       "w": "waiting",
+       "start": 6.368,
+       "end": 6.768
+      },
+      {
+       "w": "for",
+       "start": 6.768,
+       "end": 6.979
+      },
+      {
+       "w": "him.",
+       "start": 6.979,
+       "end": 7.191
+      }
+     ]
+    },
+    {
+     "text": "Every single one was gone.",
+     "start": 7.598,
+     "end": 9.294,
+     "words": [
+      {
+       "w": "Every",
+       "start": 7.598,
+       "end": 7.985
+      },
+      {
+       "w": "single",
+       "start": 7.985,
+       "end": 8.431
+      },
+      {
+       "w": "one",
+       "start": 8.431,
+       "end": 8.699
+      },
+      {
+       "w": "was",
+       "start": 8.699,
+       "end": 8.967
+      },
+      {
+       "w": "gone.",
+       "start": 8.967,
+       "end": 9.294
+      }
+     ]
+    },
+    {
+     "text": "All they left was one word, carved into a post.",
+     "start": 9.674,
+     "end": 12.684,
+     "words": [
+      {
+       "w": "All",
+       "start": 9.674,
+       "end": 9.904
+      },
+      {
+       "w": "they",
+       "start": 9.904,
+       "end": 10.185
+      },
+      {
+       "w": "left",
+       "start": 10.185,
+       "end": 10.466
+      },
+      {
+       "w": "was",
+       "start": 10.466,
+       "end": 10.696
+      },
+      {
+       "w": "one",
+       "start": 10.696,
+       "end": 10.926
+      },
+      {
+       "w": "word,",
+       "start": 10.926,
+       "end": 11.207
+      },
+      {
+       "w": "carved",
+       "start": 11.425,
+       "end": 11.874
+      },
+      {
+       "w": "into",
+       "start": 11.874,
+       "end": 12.204
+      },
+      {
+       "w": "a",
+       "start": 12.204,
+       "end": 12.354
+      },
+      {
+       "w": "post.",
+       "start": 12.354,
+       "end": 12.684
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "roanoke/vo/line1.mp3",
+   "start": 12.934,
+   "dur": 2.508,
+   "sentences": [
+    {
+     "text": "This is the Lost Colony of Roanoke.",
+     "start": 12.934,
+     "end": 15.442,
+     "words": [
+      {
+       "w": "This",
+       "start": 12.934,
+       "end": 13.293
+      },
+      {
+       "w": "is",
+       "start": 13.293,
+       "end": 13.521
+      },
+      {
+       "w": "the",
+       "start": 13.521,
+       "end": 13.814
+      },
+      {
+       "w": "Lost",
+       "start": 13.814,
+       "end": 14.172
+      },
+      {
+       "w": "Colony",
+       "start": 14.172,
+       "end": 14.66
+      },
+      {
+       "w": "of",
+       "start": 14.66,
+       "end": 14.888
+      },
+      {
+       "w": "Roanoke.",
+       "start": 14.888,
+       "end": 15.442
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "roanoke/vo/line2.mp3",
+   "start": 15.692,
+   "dur": 9.456,
+   "sentences": [
+    {
+     "text": "1587.",
+     "start": 15.692,
+     "end": 16.956,
+     "words": [
+      {
+       "w": "1587.",
+       "start": 15.692,
+       "end": 16.956
+      }
+     ]
+    },
+    {
+     "text": "One hundred fifteen English settlers land on Roanoke Island, in what's now North Carolina.",
+     "start": 17.517,
+     "end": 22.796,
+     "words": [
+      {
+       "w": "One",
+       "start": 17.517,
+       "end": 17.767
+      },
+      {
+       "w": "hundred",
+       "start": 17.767,
+       "end": 18.239
+      },
+      {
+       "w": "fifteen",
+       "start": 18.239,
+       "end": 18.711
+      },
+      {
+       "w": "English",
+       "start": 18.711,
+       "end": 19.183
+      },
+      {
+       "w": "settlers",
+       "start": 19.183,
+       "end": 19.71
+      },
+      {
+       "w": "land",
+       "start": 19.71,
+       "end": 20.015
+      },
+      {
+       "w": "on",
+       "start": 20.015,
+       "end": 20.21
+      },
+      {
+       "w": "Roanoke",
+       "start": 20.21,
+       "end": 20.681
+      },
+      {
+       "w": "Island,",
+       "start": 20.681,
+       "end": 21.098
+      },
+      {
+       "w": "in",
+       "start": 21.288,
+       "end": 21.461
+      },
+      {
+       "w": "what's",
+       "start": 21.461,
+       "end": 21.782
+      },
+      {
+       "w": "now",
+       "start": 21.782,
+       "end": 22.005
+      },
+      {
+       "w": "North",
+       "start": 22.005,
+       "end": 22.326
+      },
+      {
+       "w": "Carolina.",
+       "start": 22.326,
+       "end": 22.796
+      }
+     ]
+    },
+    {
+     "text": "Men, women, and children.",
+     "start": 23.329,
+     "end": 25.148,
+     "words": [
+      {
+       "w": "Men,",
+       "start": 23.329,
+       "end": 23.723
+      },
+      {
+       "w": "women,",
+       "start": 23.904,
+       "end": 24.13
+      },
+      {
+       "w": "and",
+       "start": 24.13,
+       "end": 24.457
+      },
+      {
+       "w": "children.",
+       "start": 24.457,
+       "end": 25.148
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "roanoke/vo/line3.mp3",
+   "start": 25.398,
+   "dur": 9.43,
+   "sentences": [
+    {
+     "text": "Their governor is an artist named John White.",
+     "start": 25.398,
+     "end": 27.833,
+     "words": [
+      {
+       "w": "Their",
+       "start": 25.398,
+       "end": 25.721
+      },
+      {
+       "w": "governor",
+       "start": 25.721,
+       "end": 26.193
+      },
+      {
+       "w": "is",
+       "start": 26.193,
+       "end": 26.367
+      },
+      {
+       "w": "an",
+       "start": 26.367,
+       "end": 26.541
+      },
+      {
+       "w": "artist",
+       "start": 26.541,
+       "end": 26.914
+      },
+      {
+       "w": "named",
+       "start": 26.914,
+       "end": 27.237
+      },
+      {
+       "w": "John",
+       "start": 27.237,
+       "end": 27.51
+      },
+      {
+       "w": "White.",
+       "start": 27.51,
+       "end": 27.833
+      }
+     ]
+    },
+    {
+     "text": "Weeks later, his daughter gives birth.",
+     "start": 28.362,
+     "end": 30.462,
+     "words": [
+      {
+       "w": "Weeks",
+       "start": 28.362,
+       "end": 28.735
+      },
+      {
+       "w": "later,",
+       "start": 28.735,
+       "end": 29.108
+      },
+      {
+       "w": "his",
+       "start": 29.282,
+       "end": 29.479
+      },
+      {
+       "w": "daughter",
+       "start": 29.479,
+       "end": 29.894
+      },
+      {
+       "w": "gives",
+       "start": 29.894,
+       "end": 30.178
+      },
+      {
+       "w": "birth.",
+       "start": 30.178,
+       "end": 30.462
+      }
+     ]
+    },
+    {
+     "text": "Virginia Dare, the first English child born in the Americas.",
+     "start": 30.882,
+     "end": 34.829,
+     "words": [
+      {
+       "w": "Virginia",
+       "start": 30.882,
+       "end": 31.509
+      },
+      {
+       "w": "Dare,",
+       "start": 31.509,
+       "end": 31.873
+      },
+      {
+       "w": "the",
+       "start": 32.151,
+       "end": 32.396
+      },
+      {
+       "w": "first",
+       "start": 32.396,
+       "end": 32.752
+      },
+      {
+       "w": "English",
+       "start": 32.752,
+       "end": 33.216
+      },
+      {
+       "w": "child",
+       "start": 33.216,
+       "end": 33.572
+      },
+      {
+       "w": "born",
+       "start": 33.572,
+       "end": 33.872
+      },
+      {
+       "w": "in",
+       "start": 33.872,
+       "end": 34.063
+      },
+      {
+       "w": "the",
+       "start": 34.063,
+       "end": 34.309
+      },
+      {
+       "w": "Americas.",
+       "start": 34.309,
+       "end": 34.829
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "roanoke/vo/line4.mp3",
+   "start": 35.079,
+   "dur": 4.989,
+   "sentences": [
+    {
+     "text": "But the colony is running out of supplies.",
+     "start": 35.079,
+     "end": 37.283,
+     "words": [
+      {
+       "w": "But",
+       "start": 35.079,
+       "end": 35.294
+      },
+      {
+       "w": "the",
+       "start": 35.294,
+       "end": 35.51
+      },
+      {
+       "w": "colony",
+       "start": 35.51,
+       "end": 35.869
+      },
+      {
+       "w": "is",
+       "start": 35.869,
+       "end": 36.037
+      },
+      {
+       "w": "running",
+       "start": 36.037,
+       "end": 36.445
+      },
+      {
+       "w": "out",
+       "start": 36.445,
+       "end": 36.66
+      },
+      {
+       "w": "of",
+       "start": 36.66,
+       "end": 36.828
+      },
+      {
+       "w": "supplies.",
+       "start": 36.828,
+       "end": 37.283
+      }
+     ]
+    },
+    {
+     "text": "So White sails home to England for help.",
+     "start": 37.678,
+     "end": 40.068,
+     "words": [
+      {
+       "w": "So",
+       "start": 37.678,
+       "end": 37.868
+      },
+      {
+       "w": "White",
+       "start": 37.868,
+       "end": 38.221
+      },
+      {
+       "w": "sails",
+       "start": 38.221,
+       "end": 38.574
+      },
+      {
+       "w": "home",
+       "start": 38.574,
+       "end": 38.873
+      },
+      {
+       "w": "to",
+       "start": 38.873,
+       "end": 39.063
+      },
+      {
+       "w": "England",
+       "start": 39.063,
+       "end": 39.525
+      },
+      {
+       "w": "for",
+       "start": 39.525,
+       "end": 39.769
+      },
+      {
+       "w": "help.",
+       "start": 39.769,
+       "end": 40.068
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "roanoke/vo/line5.mp3",
+   "start": 40.318,
+   "dur": 3.291,
+   "sentences": [
+    {
+     "text": "He doesn't come back for three years.",
+     "start": 40.318,
+     "end": 43.609,
+     "words": [
+      {
+       "w": "He",
+       "start": 40.318,
+       "end": 40.61
+      },
+      {
+       "w": "doesn't",
+       "start": 40.61,
+       "end": 41.235
+      },
+      {
+       "w": "come",
+       "start": 41.235,
+       "end": 41.693
+      },
+      {
+       "w": "back",
+       "start": 41.693,
+       "end": 42.151
+      },
+      {
+       "w": "for",
+       "start": 42.151,
+       "end": 42.526
+      },
+      {
+       "w": "three",
+       "start": 42.526,
+       "end": 43.068
+      },
+      {
+       "w": "years.",
+       "start": 43.068,
+       "end": 43.609
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "roanoke/vo/line6.mp3",
+   "start": 43.859,
+   "dur": 5.303,
+   "sentences": [
+    {
+     "text": "War breaks out with Spain.",
+     "start": 43.859,
+     "end": 45.386,
+     "words": [
+      {
+       "w": "War",
+       "start": 43.859,
+       "end": 44.1
+      },
+      {
+       "w": "breaks",
+       "start": 44.1,
+       "end": 44.502
+      },
+      {
+       "w": "out",
+       "start": 44.502,
+       "end": 44.743
+      },
+      {
+       "w": "with",
+       "start": 44.743,
+       "end": 45.038
+      },
+      {
+       "w": "Spain.",
+       "start": 45.038,
+       "end": 45.386
+      }
+     ]
+    },
+    {
+     "text": "Every English ship is held back to fight the Spanish Armada.",
+     "start": 45.882,
+     "end": 49.162,
+     "words": [
+      {
+       "w": "Every",
+       "start": 45.882,
+       "end": 46.208
+      },
+      {
+       "w": "English",
+       "start": 46.208,
+       "end": 46.633
+      },
+      {
+       "w": "ship",
+       "start": 46.633,
+       "end": 46.909
+      },
+      {
+       "w": "is",
+       "start": 46.909,
+       "end": 47.084
+      },
+      {
+       "w": "held",
+       "start": 47.084,
+       "end": 47.36
+      },
+      {
+       "w": "back",
+       "start": 47.36,
+       "end": 47.635
+      },
+      {
+       "w": "to",
+       "start": 47.635,
+       "end": 47.81
+      },
+      {
+       "w": "fight",
+       "start": 47.81,
+       "end": 48.136
+      },
+      {
+       "w": "the",
+       "start": 48.136,
+       "end": 48.361
+      },
+      {
+       "w": "Spanish",
+       "start": 48.361,
+       "end": 48.787
+      },
+      {
+       "w": "Armada.",
+       "start": 48.787,
+       "end": 49.162
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "roanoke/vo/line7.mp3",
+   "start": 49.412,
+   "dur": 6.844,
+   "sentences": [
+    {
+     "text": "August 18th, 1590.",
+     "start": 49.412,
+     "end": 51.476,
+     "words": [
+      {
+       "w": "August",
+       "start": 49.412,
+       "end": 49.975
+      },
+      {
+       "w": "18th,",
+       "start": 49.975,
+       "end": 50.388
+      },
+      {
+       "w": "1590.",
+       "start": 50.388,
+       "end": 51.476
+      }
+     ]
+    },
+    {
+     "text": "White finally lands on Roanoke.",
+     "start": 51.949,
+     "end": 53.974,
+     "words": [
+      {
+       "w": "White",
+       "start": 51.949,
+       "end": 52.342
+      },
+      {
+       "w": "finally",
+       "start": 52.342,
+       "end": 52.856
+      },
+      {
+       "w": "lands",
+       "start": 52.856,
+       "end": 53.249
+      },
+      {
+       "w": "on",
+       "start": 53.249,
+       "end": 53.46
+      },
+      {
+       "w": "Roanoke.",
+       "start": 53.46,
+       "end": 53.974
+      }
+     ]
+    },
+    {
+     "text": "It's his granddaughter's third birthday.",
+     "start": 54.377,
+     "end": 56.256,
+     "words": [
+      {
+       "w": "It's",
+       "start": 54.377,
+       "end": 54.586
+      },
+      {
+       "w": "his",
+       "start": 54.586,
+       "end": 54.795
+      },
+      {
+       "w": "granddaughter's",
+       "start": 54.795,
+       "end": 55.514
+      },
+      {
+       "w": "third",
+       "start": 55.514,
+       "end": 55.816
+      },
+      {
+       "w": "birthday.",
+       "start": 55.816,
+       "end": 56.256
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "roanoke/vo/line8.mp3",
+   "start": 56.506,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "The houses are gone, taken apart.",
+     "start": 56.506,
+     "end": 58.658,
+     "words": [
+      {
+       "w": "The",
+       "start": 56.506,
+       "end": 56.734
+      },
+      {
+       "w": "houses",
+       "start": 56.734,
+       "end": 57.112
+      },
+      {
+       "w": "are",
+       "start": 57.112,
+       "end": 57.339
+      },
+      {
+       "w": "gone,",
+       "start": 57.339,
+       "end": 57.617
+      },
+      {
+       "w": "taken",
+       "start": 57.95,
+       "end": 58.304
+      },
+      {
+       "w": "apart.",
+       "start": 58.304,
+       "end": 58.658
+      }
+     ]
+    },
+    {
+     "text": "The fort is empty.",
+     "start": 59.183,
+     "end": 60.273,
+     "words": [
+      {
+       "w": "The",
+       "start": 59.183,
+       "end": 59.429
+      },
+      {
+       "w": "fort",
+       "start": 59.429,
+       "end": 59.728
+      },
+      {
+       "w": "is",
+       "start": 59.728,
+       "end": 59.919
+      },
+      {
+       "w": "empty.",
+       "start": 59.919,
+       "end": 60.273
+      }
+     ]
+    },
+    {
+     "text": "No bodies.",
+     "start": 60.705,
+     "end": 62.486,
+     "words": [
+      {
+       "w": "No",
+       "start": 60.705,
+       "end": 61.272
+      },
+      {
+       "w": "bodies.",
+       "start": 61.272,
+       "end": 62.486
+      }
+     ]
+    },
+    {
+     "text": "No graves.",
+     "start": 62.729,
+     "end": 63.795,
+     "words": [
+      {
+       "w": "No",
+       "start": 62.729,
+       "end": 63.068
+      },
+      {
+       "w": "graves.",
+       "start": 63.068,
+       "end": 63.795
+      }
+     ]
+    },
+    {
+     "text": "No sign of a fight.",
+     "start": 63.951,
+     "end": 64.003,
+     "words": [
+      {
+       "w": "No",
+       "start": 63.951,
+       "end": 63.96
+      },
+      {
+       "w": "sign",
+       "start": 63.96,
+       "end": 63.973
+      },
+      {
+       "w": "of",
+       "start": 63.973,
+       "end": 63.982
+      },
+      {
+       "w": "a",
+       "start": 63.982,
+       "end": 63.988
+      },
+      {
+       "w": "fight.",
+       "start": 63.988,
+       "end": 64.003
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "roanoke/vo/line9.mp3",
+   "start": 64.253,
+   "dur": 7.68,
+   "sentences": [
+    {
+     "text": "Before he left, they made a deal.",
+     "start": 64.253,
+     "end": 66.063,
+     "words": [
+      {
+       "w": "Before",
+       "start": 64.253,
+       "end": 64.653
+      },
+      {
+       "w": "he",
+       "start": 64.653,
+       "end": 64.84
+      },
+      {
+       "w": "left,",
+       "start": 64.84,
+       "end": 65.133
+      },
+      {
+       "w": "they",
+       "start": 65.347,
+       "end": 65.554
+      },
+      {
+       "w": "made",
+       "start": 65.554,
+       "end": 65.761
+      },
+      {
+       "w": "a",
+       "start": 65.761,
+       "end": 65.856
+      },
+      {
+       "w": "deal.",
+       "start": 65.856,
+       "end": 66.063
+      }
+     ]
+    },
+    {
+     "text": "If they moved, carve the name of the place.",
+     "start": 66.573,
+     "end": 69.085,
+     "words": [
+      {
+       "w": "If",
+       "start": 66.573,
+       "end": 66.748
+      },
+      {
+       "w": "they",
+       "start": 66.748,
+       "end": 67.022
+      },
+      {
+       "w": "moved,",
+       "start": 67.022,
+       "end": 67.346
+      },
+      {
+       "w": "carve",
+       "start": 67.662,
+       "end": 67.96
+      },
+      {
+       "w": "the",
+       "start": 67.96,
+       "end": 68.167
+      },
+      {
+       "w": "name",
+       "start": 68.167,
+       "end": 68.42
+      },
+      {
+       "w": "of",
+       "start": 68.42,
+       "end": 68.58
+      },
+      {
+       "w": "the",
+       "start": 68.58,
+       "end": 68.787
+      },
+      {
+       "w": "place.",
+       "start": 68.787,
+       "end": 69.085
+      }
+     ]
+    },
+    {
+     "text": "If they were in danger, carve a cross.",
+     "start": 69.582,
+     "end": 71.933,
+     "words": [
+      {
+       "w": "If",
+       "start": 69.582,
+       "end": 69.728
+      },
+      {
+       "w": "they",
+       "start": 69.728,
+       "end": 69.959
+      },
+      {
+       "w": "were",
+       "start": 69.959,
+       "end": 70.189
+      },
+      {
+       "w": "in",
+       "start": 70.189,
+       "end": 70.335
+      },
+      {
+       "w": "danger,",
+       "start": 70.335,
+       "end": 70.649
+      },
+      {
+       "w": "carve",
+       "start": 71.01,
+       "end": 71.397
+      },
+      {
+       "w": "a",
+       "start": 71.397,
+       "end": 71.546
+      },
+      {
+       "w": "cross.",
+       "start": 71.546,
+       "end": 71.933
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "roanoke/vo/line10.mp3",
+   "start": 72.183,
+   "dur": 10.083,
+   "sentences": [
+    {
+     "text": "On a tree, three letters.",
+     "start": 72.183,
+     "end": 74.007,
+     "words": [
+      {
+       "w": "On",
+       "start": 72.183,
+       "end": 72.389
+      },
+      {
+       "w": "a",
+       "start": 72.389,
+       "end": 72.536
+      },
+      {
+       "w": "tree,",
+       "start": 72.536,
+       "end": 72.86
+      },
+      {
+       "w": "three",
+       "start": 73.197,
+       "end": 73.548
+      },
+      {
+       "w": "letters.",
+       "start": 73.548,
+       "end": 74.007
+      }
+     ]
+    },
+    {
+     "text": "C, R, O. On a post of the fort, one word.",
+     "start": 74.43,
+     "end": 78.969,
+     "words": [
+      {
+       "w": "C,",
+       "start": 74.43,
+       "end": 74.919
+      },
+      {
+       "w": "R,",
+       "start": 75.286,
+       "end": 75.664
+      },
+      {
+       "w": "O.",
+       "start": 76.016,
+       "end": 76.048
+      },
+      {
+       "w": "On",
+       "start": 76.048,
+       "end": 76.092
+      },
+      {
+       "w": "a",
+       "start": 76.092,
+       "end": 76.123
+      },
+      {
+       "w": "post",
+       "start": 76.123,
+       "end": 76.192
+      },
+      {
+       "w": "of",
+       "start": 76.192,
+       "end": 76.236
+      },
+      {
+       "w": "the",
+       "start": 76.236,
+       "end": 76.293
+      },
+      {
+       "w": "fort,",
+       "start": 76.293,
+       "end": 76.362
+      },
+      {
+       "w": "one",
+       "start": 76.85,
+       "end": 77.803
+      },
+      {
+       "w": "word.",
+       "start": 77.803,
+       "end": 78.969
+      }
+     ]
+    },
+    {
+     "text": "Croatoan.",
+     "start": 79.41,
+     "end": 80.161,
+     "words": [
+      {
+       "w": "Croatoan.",
+       "start": 79.41,
+       "end": 80.161
+      }
+     ]
+    },
+    {
+     "text": "And no cross.",
+     "start": 80.764,
+     "end": 82.267,
+     "words": [
+      {
+       "w": "And",
+       "start": 80.764,
+       "end": 81.231
+      },
+      {
+       "w": "no",
+       "start": 81.231,
+       "end": 81.593
+      },
+      {
+       "w": "cross.",
+       "start": 81.593,
+       "end": 82.267
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "roanoke/vo/line11.mp3",
+   "start": 82.517,
+   "dur": 10.031,
+   "sentences": [
+    {
+     "text": "Croatoan was an island about fifty miles south, home to a friendly tribe.",
+     "start": 82.517,
+     "end": 86.884,
+     "words": [
+      {
+       "w": "Croatoan",
+       "start": 82.517,
+       "end": 83.05
+      },
+      {
+       "w": "was",
+       "start": 83.05,
+       "end": 83.303
+      },
+      {
+       "w": "an",
+       "start": 83.303,
+       "end": 83.5
+      },
+      {
+       "w": "island",
+       "start": 83.5,
+       "end": 83.921
+      },
+      {
+       "w": "about",
+       "start": 83.921,
+       "end": 84.286
+      },
+      {
+       "w": "fifty",
+       "start": 84.286,
+       "end": 84.651
+      },
+      {
+       "w": "miles",
+       "start": 84.651,
+       "end": 85.016
+      },
+      {
+       "w": "south,",
+       "start": 85.016,
+       "end": 85.381
+      },
+      {
+       "w": "home",
+       "start": 85.649,
+       "end": 85.896
+      },
+      {
+       "w": "to",
+       "start": 85.896,
+       "end": 86.053
+      },
+      {
+       "w": "a",
+       "start": 86.053,
+       "end": 86.165
+      },
+      {
+       "w": "friendly",
+       "start": 86.165,
+       "end": 86.592
+      },
+      {
+       "w": "tribe.",
+       "start": 86.592,
+       "end": 86.884
+      }
+     ]
+    },
+    {
+     "text": "White sets sail to find them.",
+     "start": 87.453,
+     "end": 88.983,
+     "words": [
+      {
+       "w": "White",
+       "start": 87.453,
+       "end": 87.764
+      },
+      {
+       "w": "sets",
+       "start": 87.764,
+       "end": 88.027
+      },
+      {
+       "w": "sail",
+       "start": 88.027,
+       "end": 88.29
+      },
+      {
+       "w": "to",
+       "start": 88.29,
+       "end": 88.457
+      },
+      {
+       "w": "find",
+       "start": 88.457,
+       "end": 88.72
+      },
+      {
+       "w": "them.",
+       "start": 88.72,
+       "end": 88.983
+      }
+     ]
+    },
+    {
+     "text": "But a storm hits, and his ship is driven back to England.",
+     "start": 89.381,
+     "end": 92.548,
+     "words": [
+      {
+       "w": "But",
+       "start": 89.381,
+       "end": 89.611
+      },
+      {
+       "w": "a",
+       "start": 89.611,
+       "end": 89.738
+      },
+      {
+       "w": "storm",
+       "start": 89.738,
+       "end": 90.07
+      },
+      {
+       "w": "hits,",
+       "start": 90.07,
+       "end": 90.351
+      },
+      {
+       "w": "and",
+       "start": 90.351,
+       "end": 90.581
+      },
+      {
+       "w": "his",
+       "start": 90.581,
+       "end": 90.811
+      },
+      {
+       "w": "ship",
+       "start": 90.811,
+       "end": 91.092
+      },
+      {
+       "w": "is",
+       "start": 91.092,
+       "end": 91.271
+      },
+      {
+       "w": "driven",
+       "start": 91.271,
+       "end": 91.654
+      },
+      {
+       "w": "back",
+       "start": 91.654,
+       "end": 91.935
+      },
+      {
+       "w": "to",
+       "start": 91.935,
+       "end": 92.114
+      },
+      {
+       "w": "England.",
+       "start": 92.114,
+       "end": 92.548
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "roanoke/vo/line12.mp3",
+   "start": 92.798,
+   "dur": 1.855,
+   "sentences": [
+    {
+     "text": "He never sees Roanoke again.",
+     "start": 92.798,
+     "end": 94.652,
+     "words": [
+      {
+       "w": "He",
+       "start": 92.798,
+       "end": 93.011
+      },
+      {
+       "w": "never",
+       "start": 93.011,
+       "end": 93.406
+      },
+      {
+       "w": "sees",
+       "start": 93.406,
+       "end": 93.74
+      },
+      {
+       "w": "Roanoke",
+       "start": 93.74,
+       "end": 94.257
+      },
+      {
+       "w": "again.",
+       "start": 94.257,
+       "end": 94.652
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "roanoke/vo/line13.mp3",
+   "start": 94.902,
+   "dur": 13.322,
+   "sentences": [
+    {
+     "text": "For four hundred years, nobody knew.",
+     "start": 94.902,
+     "end": 97.318,
+     "words": [
+      {
+       "w": "For",
+       "start": 94.902,
+       "end": 95.143
+      },
+      {
+       "w": "four",
+       "start": 95.143,
+       "end": 95.437
+      },
+      {
+       "w": "hundred",
+       "start": 95.437,
+       "end": 95.891
+      },
+      {
+       "w": "years,",
+       "start": 95.891,
+       "end": 96.239
+      },
+      {
+       "w": "nobody",
+       "start": 96.494,
+       "end": 96.969
+      },
+      {
+       "w": "knew.",
+       "start": 96.969,
+       "end": 97.318
+      }
+     ]
+    },
+    {
+     "text": "Then archaeologists started digging on Hatteras Island, the old Croatoan.",
+     "start": 97.823,
+     "end": 102.299,
+     "words": [
+      {
+       "w": "Then",
+       "start": 97.823,
+       "end": 98.125
+      },
+      {
+       "w": "archaeologists",
+       "start": 98.125,
+       "end": 98.978
+      },
+      {
+       "w": "started",
+       "start": 98.978,
+       "end": 99.445
+      },
+      {
+       "w": "digging",
+       "start": 99.445,
+       "end": 99.913
+      },
+      {
+       "w": "on",
+       "start": 99.913,
+       "end": 100.105
+      },
+      {
+       "w": "Hatteras",
+       "start": 100.105,
+       "end": 100.627
+      },
+      {
+       "w": "Island,",
+       "start": 100.627,
+       "end": 101.04
+      },
+      {
+       "w": "the",
+       "start": 101.249,
+       "end": 101.504
+      },
+      {
+       "w": "old",
+       "start": 101.504,
+       "end": 101.759
+      },
+      {
+       "w": "Croatoan.",
+       "start": 101.759,
+       "end": 102.299
+      }
+     ]
+    },
+    {
+     "text": "They found English metal, weapon parts, and signs of English blacksmithing, from the right time.",
+     "start": 102.766,
+     "end": 108.225,
+     "words": [
+      {
+       "w": "They",
+       "start": 102.766,
+       "end": 103.008
+      },
+      {
+       "w": "found",
+       "start": 103.008,
+       "end": 103.295
+      },
+      {
+       "w": "English",
+       "start": 103.295,
+       "end": 103.67
+      },
+      {
+       "w": "metal,",
+       "start": 103.67,
+       "end": 103.957
+      },
+      {
+       "w": "weapon",
+       "start": 104.178,
+       "end": 104.615
+      },
+      {
+       "w": "parts,",
+       "start": 104.615,
+       "end": 104.993
+      },
+      {
+       "w": "and",
+       "start": 104.993,
+       "end": 105.22
+      },
+      {
+       "w": "signs",
+       "start": 105.22,
+       "end": 105.547
+      },
+      {
+       "w": "of",
+       "start": 105.547,
+       "end": 105.723
+      },
+      {
+       "w": "English",
+       "start": 105.723,
+       "end": 106.152
+      },
+      {
+       "w": "blacksmithing,",
+       "start": 106.152,
+       "end": 106.882
+      },
+      {
+       "w": "from",
+       "start": 107.198,
+       "end": 107.454
+      },
+      {
+       "w": "the",
+       "start": 107.454,
+       "end": 107.665
+      },
+      {
+       "w": "right",
+       "start": 107.665,
+       "end": 107.968
+      },
+      {
+       "w": "time.",
+       "start": 107.968,
+       "end": 108.225
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "roanoke/vo/line14.mp3",
+   "start": 108.475,
+   "dur": 6.113,
+   "sentences": [
+    {
+     "text": "Some say the colonists moved there, and became part of the tribe.",
+     "start": 108.475,
+     "end": 111.802,
+     "words": [
+      {
+       "w": "Some",
+       "start": 108.475,
+       "end": 108.736
+      },
+      {
+       "w": "say",
+       "start": 108.736,
+       "end": 108.95
+      },
+      {
+       "w": "the",
+       "start": 108.95,
+       "end": 109.164
+      },
+      {
+       "w": "colonists",
+       "start": 109.164,
+       "end": 109.663
+      },
+      {
+       "w": "moved",
+       "start": 109.663,
+       "end": 109.972
+      },
+      {
+       "w": "there,",
+       "start": 109.972,
+       "end": 110.281
+      },
+      {
+       "w": "and",
+       "start": 110.281,
+       "end": 110.495
+      },
+      {
+       "w": "became",
+       "start": 110.495,
+       "end": 110.852
+      },
+      {
+       "w": "part",
+       "start": 110.852,
+       "end": 111.113
+      },
+      {
+       "w": "of",
+       "start": 111.113,
+       "end": 111.28
+      },
+      {
+       "w": "the",
+       "start": 111.28,
+       "end": 111.493
+      },
+      {
+       "w": "tribe.",
+       "start": 111.493,
+       "end": 111.802
+      }
+     ]
+    },
+    {
+     "text": "Others say the proof still isn't there.",
+     "start": 112.309,
+     "end": 114.588,
+     "words": [
+      {
+       "w": "Others",
+       "start": 112.309,
+       "end": 112.721
+      },
+      {
+       "w": "say",
+       "start": 112.721,
+       "end": 112.968
+      },
+      {
+       "w": "the",
+       "start": 112.968,
+       "end": 113.215
+      },
+      {
+       "w": "proof",
+       "start": 113.215,
+       "end": 113.572
+      },
+      {
+       "w": "still",
+       "start": 113.572,
+       "end": 113.929
+      },
+      {
+       "w": "isn't",
+       "start": 113.929,
+       "end": 114.231
+      },
+      {
+       "w": "there.",
+       "start": 114.231,
+       "end": 114.588
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "roanoke/vo/line15.mp3",
+   "start": 114.838,
+   "dur": 7.236,
+   "sentences": [
+    {
+     "text": "So did one hundred fifteen people vanish?",
+     "start": 114.838,
+     "end": 117.615,
+     "words": [
+      {
+       "w": "So",
+       "start": 114.838,
+       "end": 115.056
+      },
+      {
+       "w": "did",
+       "start": 115.056,
+       "end": 115.337
+      },
+      {
+       "w": "one",
+       "start": 115.337,
+       "end": 115.618
+      },
+      {
+       "w": "hundred",
+       "start": 115.618,
+       "end": 116.148
+      },
+      {
+       "w": "fifteen",
+       "start": 116.148,
+       "end": 116.678
+      },
+      {
+       "w": "people",
+       "start": 116.678,
+       "end": 117.147
+      },
+      {
+       "w": "vanish?",
+       "start": 117.147,
+       "end": 117.615
+      }
+     ]
+    },
+    {
+     "text": "Or did they walk into a new life, and leave one word behind?",
+     "start": 118.089,
+     "end": 122.073,
+     "words": [
+      {
+       "w": "Or",
+       "start": 118.089,
+       "end": 118.28
+      },
+      {
+       "w": "did",
+       "start": 118.28,
+       "end": 118.526
+      },
+      {
+       "w": "they",
+       "start": 118.526,
+       "end": 118.827
+      },
+      {
+       "w": "walk",
+       "start": 118.827,
+       "end": 119.127
+      },
+      {
+       "w": "into",
+       "start": 119.127,
+       "end": 119.428
+      },
+      {
+       "w": "a",
+       "start": 119.428,
+       "end": 119.565
+      },
+      {
+       "w": "new",
+       "start": 119.565,
+       "end": 119.811
+      },
+      {
+       "w": "life,",
+       "start": 119.811,
+       "end": 120.111
+      },
+      {
+       "w": "and",
+       "start": 120.334,
+       "end": 120.609
+      },
+      {
+       "w": "leave",
+       "start": 120.609,
+       "end": 121.005
+      },
+      {
+       "w": "one",
+       "start": 121.005,
+       "end": 121.28
+      },
+      {
+       "w": "word",
+       "start": 121.28,
+       "end": 121.616
+      },
+      {
+       "w": "behind?",
+       "start": 121.616,
+       "end": 122.073
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "roanoke/vo/line16.mp3",
+   "start": 122.323,
+   "dur": 10.162,
+   "sentences": [
+    {
+     "text": "What do you think Croatoan meant?",
+     "start": 122.323,
+     "end": 124.008,
+     "words": [
+      {
+       "w": "What",
+       "start": 122.323,
+       "end": 122.581
+      },
+      {
+       "w": "do",
+       "start": 122.581,
+       "end": 122.745
+      },
+      {
+       "w": "you",
+       "start": 122.745,
+       "end": 122.955
+      },
+      {
+       "w": "think",
+       "start": 122.955,
+       "end": 123.259
+      },
+      {
+       "w": "Croatoan",
+       "start": 123.259,
+       "end": 123.704
+      },
+      {
+       "w": "meant?",
+       "start": 123.704,
+       "end": 124.008
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 124.444,
+     "end": 125.426,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 124.444,
+       "end": 124.648
+      },
+      {
+       "w": "me",
+       "start": 124.648,
+       "end": 124.778
+      },
+      {
+       "w": "in",
+       "start": 124.778,
+       "end": 124.907
+      },
+      {
+       "w": "the",
+       "start": 124.907,
+       "end": 125.074
+      },
+      {
+       "w": "comments.",
+       "start": 125.074,
+       "end": 125.426
+      }
+     ]
+    },
+    {
+     "text": "Then watch the Springfield Three, three women gone in one night.",
+     "start": 125.709,
+     "end": 129.821,
+     "words": [
+      {
+       "w": "Then",
+       "start": 125.709,
+       "end": 126.014
+      },
+      {
+       "w": "watch",
+       "start": 126.014,
+       "end": 126.375
+      },
+      {
+       "w": "the",
+       "start": 126.375,
+       "end": 126.625
+      },
+      {
+       "w": "Springfield",
+       "start": 126.625,
+       "end": 127.318
+      },
+      {
+       "w": "Three,",
+       "start": 127.318,
+       "end": 127.679
+      },
+      {
+       "w": "three",
+       "start": 127.981,
+       "end": 128.343
+      },
+      {
+       "w": "women",
+       "start": 128.343,
+       "end": 128.706
+      },
+      {
+       "w": "gone",
+       "start": 128.706,
+       "end": 129.013
+      },
+      {
+       "w": "in",
+       "start": 129.013,
+       "end": 129.208
+      },
+      {
+       "w": "one",
+       "start": 129.208,
+       "end": 129.459
+      },
+      {
+       "w": "night.",
+       "start": 129.459,
+       "end": 129.821
+      }
+     ]
+    },
+    {
+     "text": "And follow for a new mystery every day.",
+     "start": 130.185,
+     "end": 132.485,
+     "words": [
+      {
+       "w": "And",
+       "start": 130.185,
+       "end": 130.426
+      },
+      {
+       "w": "follow",
+       "start": 130.426,
+       "end": 130.827
+      },
+      {
+       "w": "for",
+       "start": 130.827,
+       "end": 131.068
+      },
+      {
+       "w": "a",
+       "start": 131.068,
+       "end": 131.202
+      },
+      {
+       "w": "new",
+       "start": 131.202,
+       "end": 131.442
+      },
+      {
+       "w": "mystery",
+       "start": 131.442,
+       "end": 131.897
+      },
+      {
+       "w": "every",
+       "start": 131.897,
+       "end": 132.244
+      },
+      {
+       "w": "day.",
+       "start": 132.244,
+       "end": 132.485
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

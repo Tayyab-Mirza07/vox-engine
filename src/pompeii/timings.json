@@ -1,0 +1,2606 @@
+{
+ "total": 174.816,
+ "lines": [
+  {
+   "index": 0,
+   "file": "pompeii/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 7.288,
+   "sentences": [
+    {
+     "text": "A whole city, buried alive in less than a day.",
+     "start": 0.25,
+     "end": 3.718,
+     "words": [
+      {
+       "w": "A",
+       "start": 0.25,
+       "end": 0.423
+      },
+      {
+       "w": "whole",
+       "start": 0.423,
+       "end": 0.874
+      },
+      {
+       "w": "city,",
+       "start": 0.874,
+       "end": 1.255
+      },
+      {
+       "w": "buried",
+       "start": 1.746,
+       "end": 2.163
+      },
+      {
+       "w": "alive",
+       "start": 2.163,
+       "end": 2.524
+      },
+      {
+       "w": "in",
+       "start": 2.524,
+       "end": 2.718
+      },
+      {
+       "w": "less",
+       "start": 2.718,
+       "end": 3.024
+      },
+      {
+       "w": "than",
+       "start": 3.024,
+       "end": 3.329
+      },
+      {
+       "w": "a",
+       "start": 3.329,
+       "end": 3.468
+      },
+      {
+       "w": "day.",
+       "start": 3.468,
+       "end": 3.718
+      }
+     ]
+    },
+    {
+     "text": "And its people never even knew they lived next to a volcano.",
+     "start": 4.31,
+     "end": 7.538,
+     "words": [
+      {
+       "w": "And",
+       "start": 4.31,
+       "end": 4.53
+      },
+      {
+       "w": "its",
+       "start": 4.53,
+       "end": 4.75
+      },
+      {
+       "w": "people",
+       "start": 4.75,
+       "end": 5.117
+      },
+      {
+       "w": "never",
+       "start": 5.117,
+       "end": 5.435
+      },
+      {
+       "w": "even",
+       "start": 5.435,
+       "end": 5.704
+      },
+      {
+       "w": "knew",
+       "start": 5.704,
+       "end": 5.973
+      },
+      {
+       "w": "they",
+       "start": 5.973,
+       "end": 6.242
+      },
+      {
+       "w": "lived",
+       "start": 6.242,
+       "end": 6.56
+      },
+      {
+       "w": "next",
+       "start": 6.56,
+       "end": 6.829
+      },
+      {
+       "w": "to",
+       "start": 6.829,
+       "end": 7
+      },
+      {
+       "w": "a",
+       "start": 7,
+       "end": 7.122
+      },
+      {
+       "w": "volcano.",
+       "start": 7.122,
+       "end": 7.538
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "pompeii/vo/line1.mp3",
+   "start": 7.888,
+   "dur": 2.456,
+   "sentences": [
+    {
+     "text": "These are the final hours of Pompeii.",
+     "start": 7.888,
+     "end": 10.344,
+     "words": [
+      {
+       "w": "These",
+       "start": 7.888,
+       "end": 8.282
+      },
+      {
+       "w": "are",
+       "start": 8.282,
+       "end": 8.555
+      },
+      {
+       "w": "the",
+       "start": 8.555,
+       "end": 8.828
+      },
+      {
+       "w": "final",
+       "start": 8.828,
+       "end": 9.222
+      },
+      {
+       "w": "hours",
+       "start": 9.222,
+       "end": 9.616
+      },
+      {
+       "w": "of",
+       "start": 9.616,
+       "end": 9.828
+      },
+      {
+       "w": "Pompeii.",
+       "start": 9.828,
+       "end": 10.344
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "pompeii/vo/line2.mp3",
+   "start": 10.694,
+   "dur": 6.87,
+   "sentences": [
+    {
+     "text": "AD 79.",
+     "start": 10.694,
+     "end": 11.853,
+     "words": [
+      {
+       "w": "AD",
+       "start": 10.694,
+       "end": 11.274
+      },
+      {
+       "w": "79.",
+       "start": 11.274,
+       "end": 11.853
+      }
+     ]
+    },
+    {
+     "text": "Pompeii is a busy Roman town of around eleven thousand people, on the Bay of Naples.",
+     "start": 12.428,
+     "end": 17.564,
+     "words": [
+      {
+       "w": "Pompeii",
+       "start": 12.428,
+       "end": 12.907
+      },
+      {
+       "w": "is",
+       "start": 12.907,
+       "end": 13.105
+      },
+      {
+       "w": "a",
+       "start": 13.105,
+       "end": 13.246
+      },
+      {
+       "w": "busy",
+       "start": 13.246,
+       "end": 13.557
+      },
+      {
+       "w": "Roman",
+       "start": 13.557,
+       "end": 13.923
+      },
+      {
+       "w": "town",
+       "start": 13.923,
+       "end": 14.234
+      },
+      {
+       "w": "of",
+       "start": 14.234,
+       "end": 14.431
+      },
+      {
+       "w": "around",
+       "start": 14.431,
+       "end": 14.855
+      },
+      {
+       "w": "eleven",
+       "start": 14.855,
+       "end": 15.278
+      },
+      {
+       "w": "thousand",
+       "start": 15.278,
+       "end": 15.814
+      },
+      {
+       "w": "people,",
+       "start": 15.814,
+       "end": 16.238
+      },
+      {
+       "w": "on",
+       "start": 16.238,
+       "end": 16.435
+      },
+      {
+       "w": "the",
+       "start": 16.435,
+       "end": 16.689
+      },
+      {
+       "w": "Bay",
+       "start": 16.689,
+       "end": 16.943
+      },
+      {
+       "w": "of",
+       "start": 16.943,
+       "end": 17.141
+      },
+      {
+       "w": "Naples.",
+       "start": 17.141,
+       "end": 17.564
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "pompeii/vo/line3.mp3",
+   "start": 17.914,
+   "dur": 8.49,
+   "sentences": [
+    {
+     "text": "Above it rises a green mountain, covered in vineyards.",
+     "start": 17.914,
+     "end": 21.206,
+     "words": [
+      {
+       "w": "Above",
+       "start": 17.914,
+       "end": 18.282
+      },
+      {
+       "w": "it",
+       "start": 18.282,
+       "end": 18.481
+      },
+      {
+       "w": "rises",
+       "start": 18.481,
+       "end": 18.849
+      },
+      {
+       "w": "a",
+       "start": 18.849,
+       "end": 18.991
+      },
+      {
+       "w": "green",
+       "start": 18.991,
+       "end": 19.36
+      },
+      {
+       "w": "mountain,",
+       "start": 19.36,
+       "end": 19.898
+      },
+      {
+       "w": "covered",
+       "start": 20.097,
+       "end": 20.516
+      },
+      {
+       "w": "in",
+       "start": 20.516,
+       "end": 20.689
+      },
+      {
+       "w": "vineyards.",
+       "start": 20.689,
+       "end": 21.206
+      }
+     ]
+    },
+    {
+     "text": "Its name is Vesuvius.",
+     "start": 21.65,
+     "end": 23.312,
+     "words": [
+      {
+       "w": "Its",
+       "start": 21.65,
+       "end": 21.975
+      },
+      {
+       "w": "name",
+       "start": 21.975,
+       "end": 22.373
+      },
+      {
+       "w": "is",
+       "start": 22.373,
+       "end": 22.626
+      },
+      {
+       "w": "Vesuvius.",
+       "start": 22.626,
+       "end": 23.312
+      }
+     ]
+    },
+    {
+     "text": "Nobody alive remembers it ever erupting.",
+     "start": 23.739,
+     "end": 26.404,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 23.739,
+       "end": 24.204
+      },
+      {
+       "w": "alive",
+       "start": 24.204,
+       "end": 24.606
+      },
+      {
+       "w": "remembers",
+       "start": 24.606,
+       "end": 25.257
+      },
+      {
+       "w": "it",
+       "start": 25.257,
+       "end": 25.474
+      },
+      {
+       "w": "ever",
+       "start": 25.474,
+       "end": 25.815
+      },
+      {
+       "w": "erupting.",
+       "start": 25.815,
+       "end": 26.404
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "pompeii/vo/line4.mp3",
+   "start": 26.754,
+   "dur": 4.336,
+   "sentences": [
+    {
+     "text": "Then, around one in the afternoon, the mountain exploded.",
+     "start": 26.754,
+     "end": 31.09,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 26.754,
+       "end": 27.198
+      },
+      {
+       "w": "around",
+       "start": 27.455,
+       "end": 27.832
+      },
+      {
+       "w": "one",
+       "start": 27.832,
+       "end": 28.058
+      },
+      {
+       "w": "in",
+       "start": 28.058,
+       "end": 28.233
+      },
+      {
+       "w": "the",
+       "start": 28.233,
+       "end": 28.46
+      },
+      {
+       "w": "afternoon,",
+       "start": 28.46,
+       "end": 28.987
+      },
+      {
+       "w": "the",
+       "start": 29.36,
+       "end": 29.691
+      },
+      {
+       "w": "mountain",
+       "start": 29.691,
+       "end": 30.391
+      },
+      {
+       "w": "exploded.",
+       "start": 30.391,
+       "end": 31.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "pompeii/vo/line5.mp3",
+   "start": 31.44,
+   "dur": 10.057,
+   "sentences": [
+    {
+     "text": "Across the bay, a 17-year-old named Pliny watched a giant cloud rise, shaped like an umbrella pine.",
+     "start": 31.44,
+     "end": 37.97,
+     "words": [
+      {
+       "w": "Across",
+       "start": 31.44,
+       "end": 31.847
+      },
+      {
+       "w": "the",
+       "start": 31.847,
+       "end": 32.091
+      },
+      {
+       "w": "bay,",
+       "start": 32.091,
+       "end": 32.335
+      },
+      {
+       "w": "a",
+       "start": 32.567,
+       "end": 32.72
+      },
+      {
+       "w": "17-year-old",
+       "start": 32.72,
+       "end": 33.789
+      },
+      {
+       "w": "named",
+       "start": 33.789,
+       "end": 34.186
+      },
+      {
+       "w": "Pliny",
+       "start": 34.186,
+       "end": 34.583
+      },
+      {
+       "w": "watched",
+       "start": 34.583,
+       "end": 35.102
+      },
+      {
+       "w": "a",
+       "start": 35.102,
+       "end": 35.255
+      },
+      {
+       "w": "giant",
+       "start": 35.255,
+       "end": 35.652
+      },
+      {
+       "w": "cloud",
+       "start": 35.652,
+       "end": 36.049
+      },
+      {
+       "w": "rise,",
+       "start": 36.049,
+       "end": 36.385
+      },
+      {
+       "w": "shaped",
+       "start": 36.545,
+       "end": 36.884
+      },
+      {
+       "w": "like",
+       "start": 36.884,
+       "end": 37.133
+      },
+      {
+       "w": "an",
+       "start": 37.133,
+       "end": 37.292
+      },
+      {
+       "w": "umbrella",
+       "start": 37.292,
+       "end": 37.721
+      },
+      {
+       "w": "pine.",
+       "start": 37.721,
+       "end": 37.97
+      }
+     ]
+    },
+    {
+     "text": "His letters are the only eyewitness account we have.",
+     "start": 38.555,
+     "end": 41.497,
+     "words": [
+      {
+       "w": "His",
+       "start": 38.555,
+       "end": 38.79
+      },
+      {
+       "w": "letters",
+       "start": 38.79,
+       "end": 39.232
+      },
+      {
+       "w": "are",
+       "start": 39.232,
+       "end": 39.466
+      },
+      {
+       "w": "the",
+       "start": 39.466,
+       "end": 39.701
+      },
+      {
+       "w": "only",
+       "start": 39.701,
+       "end": 39.987
+      },
+      {
+       "w": "eyewitness",
+       "start": 39.987,
+       "end": 40.586
+      },
+      {
+       "w": "account",
+       "start": 40.586,
+       "end": 41.029
+      },
+      {
+       "w": "we",
+       "start": 41.029,
+       "end": 41.211
+      },
+      {
+       "w": "have.",
+       "start": 41.211,
+       "end": 41.497
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "pompeii/vo/line6.mp3",
+   "start": 41.847,
+   "dur": 6.191,
+   "sentences": [
+    {
+     "text": "The column climbed nearly twenty miles into the sky.",
+     "start": 41.847,
+     "end": 45.092,
+     "words": [
+      {
+       "w": "The",
+       "start": 41.847,
+       "end": 42.106
+      },
+      {
+       "w": "column",
+       "start": 42.106,
+       "end": 42.536
+      },
+      {
+       "w": "climbed",
+       "start": 42.536,
+       "end": 43.024
+      },
+      {
+       "w": "nearly",
+       "start": 43.024,
+       "end": 43.455
+      },
+      {
+       "w": "twenty",
+       "start": 43.455,
+       "end": 43.886
+      },
+      {
+       "w": "miles",
+       "start": 43.886,
+       "end": 44.259
+      },
+      {
+       "w": "into",
+       "start": 44.259,
+       "end": 44.575
+      },
+      {
+       "w": "the",
+       "start": 44.575,
+       "end": 44.833
+      },
+      {
+       "w": "sky.",
+       "start": 44.833,
+       "end": 45.092
+      }
+     ]
+    },
+    {
+     "text": "Then, it began to rain stone.",
+     "start": 45.629,
+     "end": 48.038,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 45.629,
+       "end": 46.061
+      },
+      {
+       "w": "it",
+       "start": 46.327,
+       "end": 46.562
+      },
+      {
+       "w": "began",
+       "start": 46.562,
+       "end": 46.998
+      },
+      {
+       "w": "to",
+       "start": 46.998,
+       "end": 47.233
+      },
+      {
+       "w": "rain",
+       "start": 47.233,
+       "end": 47.602
+      },
+      {
+       "w": "stone.",
+       "start": 47.602,
+       "end": 48.038
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "pompeii/vo/line7.mp3",
+   "start": 48.388,
+   "dur": 8.255,
+   "sentences": [
+    {
+     "text": "Pumice fell on Pompeii, hour after hour.",
+     "start": 48.388,
+     "end": 51.528,
+     "words": [
+      {
+       "w": "Pumice",
+       "start": 48.388,
+       "end": 48.842
+      },
+      {
+       "w": "fell",
+       "start": 48.842,
+       "end": 49.174
+      },
+      {
+       "w": "on",
+       "start": 49.174,
+       "end": 49.386
+      },
+      {
+       "w": "Pompeii,",
+       "start": 49.386,
+       "end": 49.9
+      },
+      {
+       "w": "hour",
+       "start": 50.218,
+       "end": 50.63
+      },
+      {
+       "w": "after",
+       "start": 50.63,
+       "end": 51.116
+      },
+      {
+       "w": "hour.",
+       "start": 51.116,
+       "end": 51.528
+      }
+     ]
+    },
+    {
+     "text": "The sun disappeared.",
+     "start": 52.1,
+     "end": 53.332,
+     "words": [
+      {
+       "w": "The",
+       "start": 52.1,
+       "end": 52.357
+      },
+      {
+       "w": "sun",
+       "start": 52.357,
+       "end": 52.615
+      },
+      {
+       "w": "disappeared.",
+       "start": 52.615,
+       "end": 53.332
+      }
+     ]
+    },
+    {
+     "text": "By evening, roofs were collapsing under the weight.",
+     "start": 53.81,
+     "end": 56.643,
+     "words": [
+      {
+       "w": "By",
+       "start": 53.81,
+       "end": 53.996
+      },
+      {
+       "w": "evening,",
+       "start": 53.996,
+       "end": 54.45
+      },
+      {
+       "w": "roofs",
+       "start": 54.671,
+       "end": 54.976
+      },
+      {
+       "w": "were",
+       "start": 54.976,
+       "end": 55.234
+      },
+      {
+       "w": "collapsing",
+       "start": 55.234,
+       "end": 55.774
+      },
+      {
+       "w": "under",
+       "start": 55.774,
+       "end": 56.079
+      },
+      {
+       "w": "the",
+       "start": 56.079,
+       "end": 56.291
+      },
+      {
+       "w": "weight.",
+       "start": 56.291,
+       "end": 56.643
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "pompeii/vo/line8.mp3",
+   "start": 56.993,
+   "dur": 6.975,
+   "sentences": [
+    {
+     "text": "Thousands ran.",
+     "start": 56.993,
+     "end": 58.178,
+     "words": [
+      {
+       "w": "Thousands",
+       "start": 56.993,
+       "end": 57.822
+      },
+      {
+       "w": "ran.",
+       "start": 57.822,
+       "end": 58.178
+      }
+     ]
+    },
+    {
+     "text": "They grabbed coins, jewelry, even pillows tied over their heads, and fled down the roads.",
+     "start": 58.506,
+     "end": 63.968,
+     "words": [
+      {
+       "w": "They",
+       "start": 58.506,
+       "end": 58.827
+      },
+      {
+       "w": "grabbed",
+       "start": 58.827,
+       "end": 59.324
+      },
+      {
+       "w": "coins,",
+       "start": 59.324,
+       "end": 59.703
+      },
+      {
+       "w": "jewelry,",
+       "start": 59.703,
+       "end": 60.351
+      },
+      {
+       "w": "even",
+       "start": 60.502,
+       "end": 60.78
+      },
+      {
+       "w": "pillows",
+       "start": 60.78,
+       "end": 61.209
+      },
+      {
+       "w": "tied",
+       "start": 61.209,
+       "end": 61.486
+      },
+      {
+       "w": "over",
+       "start": 61.486,
+       "end": 61.764
+      },
+      {
+       "w": "their",
+       "start": 61.764,
+       "end": 62.092
+      },
+      {
+       "w": "heads,",
+       "start": 62.092,
+       "end": 62.42
+      },
+      {
+       "w": "and",
+       "start": 62.42,
+       "end": 62.682
+      },
+      {
+       "w": "fled",
+       "start": 62.682,
+       "end": 63.004
+      },
+      {
+       "w": "down",
+       "start": 63.004,
+       "end": 63.325
+      },
+      {
+       "w": "the",
+       "start": 63.325,
+       "end": 63.588
+      },
+      {
+       "w": "roads.",
+       "start": 63.588,
+       "end": 63.968
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "pompeii/vo/line9.mp3",
+   "start": 64.318,
+   "dur": 7.68,
+   "sentences": [
+    {
+     "text": "But many stayed, hiding indoors, waiting for it to stop.",
+     "start": 64.318,
+     "end": 68.257,
+     "words": [
+      {
+       "w": "But",
+       "start": 64.318,
+       "end": 64.588
+      },
+      {
+       "w": "many",
+       "start": 64.588,
+       "end": 64.918
+      },
+      {
+       "w": "stayed,",
+       "start": 64.918,
+       "end": 65.369
+      },
+      {
+       "w": "hiding",
+       "start": 65.727,
+       "end": 66.226
+      },
+      {
+       "w": "indoors,",
+       "start": 66.226,
+       "end": 66.791
+      },
+      {
+       "w": "waiting",
+       "start": 67.007,
+       "end": 67.424
+      },
+      {
+       "w": "for",
+       "start": 67.424,
+       "end": 67.644
+      },
+      {
+       "w": "it",
+       "start": 67.644,
+       "end": 67.816
+      },
+      {
+       "w": "to",
+       "start": 67.816,
+       "end": 67.988
+      },
+      {
+       "w": "stop.",
+       "start": 67.988,
+       "end": 68.257
+      }
+     ]
+    },
+    {
+     "text": "That choice would decide who lived, and who died.",
+     "start": 68.837,
+     "end": 71.998,
+     "words": [
+      {
+       "w": "That",
+       "start": 68.837,
+       "end": 69.122
+      },
+      {
+       "w": "choice",
+       "start": 69.122,
+       "end": 69.511
+      },
+      {
+       "w": "would",
+       "start": 69.511,
+       "end": 69.848
+      },
+      {
+       "w": "decide",
+       "start": 69.848,
+       "end": 70.237
+      },
+      {
+       "w": "who",
+       "start": 70.237,
+       "end": 70.47
+      },
+      {
+       "w": "lived,",
+       "start": 70.47,
+       "end": 70.807
+      },
+      {
+       "w": "and",
+       "start": 71.179,
+       "end": 71.433
+      },
+      {
+       "w": "who",
+       "start": 71.433,
+       "end": 71.687
+      },
+      {
+       "w": "died.",
+       "start": 71.687,
+       "end": 71.998
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "pompeii/vo/line10.mp3",
+   "start": 72.348,
+   "dur": 9.247,
+   "sentences": [
+    {
+     "text": "Meanwhile, Pliny's uncle, the admiral Pliny the Elder, sailed warships straight toward the volcano to rescue people.",
+     "start": 72.348,
+     "end": 79.629,
+     "words": [
+      {
+       "w": "Meanwhile,",
+       "start": 72.348,
+       "end": 72.921
+      },
+      {
+       "w": "Pliny's",
+       "start": 73.181,
+       "end": 73.685
+      },
+      {
+       "w": "uncle,",
+       "start": 73.685,
+       "end": 74.122
+      },
+      {
+       "w": "the",
+       "start": 74.357,
+       "end": 74.591
+      },
+      {
+       "w": "admiral",
+       "start": 74.591,
+       "end": 75.033
+      },
+      {
+       "w": "Pliny",
+       "start": 75.033,
+       "end": 75.371
+      },
+      {
+       "w": "the",
+       "start": 75.371,
+       "end": 75.605
+      },
+      {
+       "w": "Elder,",
+       "start": 75.605,
+       "end": 75.944
+      },
+      {
+       "w": "sailed",
+       "start": 76.248,
+       "end": 76.635
+      },
+      {
+       "w": "warships",
+       "start": 76.635,
+       "end": 77.126
+      },
+      {
+       "w": "straight",
+       "start": 77.126,
+       "end": 77.616
+      },
+      {
+       "w": "toward",
+       "start": 77.616,
+       "end": 78.003
+      },
+      {
+       "w": "the",
+       "start": 78.003,
+       "end": 78.235
+      },
+      {
+       "w": "volcano",
+       "start": 78.235,
+       "end": 78.674
+      },
+      {
+       "w": "to",
+       "start": 78.674,
+       "end": 78.855
+      },
+      {
+       "w": "rescue",
+       "start": 78.855,
+       "end": 79.242
+      },
+      {
+       "w": "people.",
+       "start": 79.242,
+       "end": 79.629
+      }
+     ]
+    },
+    {
+     "text": "He would never come home.",
+     "start": 80.322,
+     "end": 81.595,
+     "words": [
+      {
+       "w": "He",
+       "start": 80.322,
+       "end": 80.484
+      },
+      {
+       "w": "would",
+       "start": 80.484,
+       "end": 80.785
+      },
+      {
+       "w": "never",
+       "start": 80.785,
+       "end": 81.086
+      },
+      {
+       "w": "come",
+       "start": 81.086,
+       "end": 81.34
+      },
+      {
+       "w": "home.",
+       "start": 81.34,
+       "end": 81.595
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "pompeii/vo/line11.mp3",
+   "start": 81.945,
+   "dur": 9.404,
+   "sentences": [
+    {
+     "text": "After midnight, the giant column collapsed.",
+     "start": 81.945,
+     "end": 84.83,
+     "words": [
+      {
+       "w": "After",
+       "start": 81.945,
+       "end": 82.278
+      },
+      {
+       "w": "midnight,",
+       "start": 82.278,
+       "end": 82.764
+      },
+      {
+       "w": "the",
+       "start": 83.028,
+       "end": 83.307
+      },
+      {
+       "w": "giant",
+       "start": 83.307,
+       "end": 83.711
+      },
+      {
+       "w": "column",
+       "start": 83.711,
+       "end": 84.177
+      },
+      {
+       "w": "collapsed.",
+       "start": 84.177,
+       "end": 84.83
+      }
+     ]
+    },
+    {
+     "text": "A burning avalanche of gas and ash raced down the mountain, faster than a car on a highway.",
+     "start": 85.307,
+     "end": 91.134,
+     "words": [
+      {
+       "w": "A",
+       "start": 85.307,
+       "end": 85.454
+      },
+      {
+       "w": "burning",
+       "start": 85.454,
+       "end": 85.954
+      },
+      {
+       "w": "avalanche",
+       "start": 85.954,
+       "end": 86.572
+      },
+      {
+       "w": "of",
+       "start": 86.572,
+       "end": 86.778
+      },
+      {
+       "w": "gas",
+       "start": 86.778,
+       "end": 87.043
+      },
+      {
+       "w": "and",
+       "start": 87.043,
+       "end": 87.308
+      },
+      {
+       "w": "ash",
+       "start": 87.308,
+       "end": 87.573
+      },
+      {
+       "w": "raced",
+       "start": 87.573,
+       "end": 87.956
+      },
+      {
+       "w": "down",
+       "start": 87.956,
+       "end": 88.279
+      },
+      {
+       "w": "the",
+       "start": 88.279,
+       "end": 88.544
+      },
+      {
+       "w": "mountain,",
+       "start": 88.544,
+       "end": 89.104
+      },
+      {
+       "w": "faster",
+       "start": 89.292,
+       "end": 89.693
+      },
+      {
+       "w": "than",
+       "start": 89.693,
+       "end": 89.986
+      },
+      {
+       "w": "a",
+       "start": 89.986,
+       "end": 90.12
+      },
+      {
+       "w": "car",
+       "start": 90.12,
+       "end": 90.36
+      },
+      {
+       "w": "on",
+       "start": 90.36,
+       "end": 90.547
+      },
+      {
+       "w": "a",
+       "start": 90.547,
+       "end": 90.68
+      },
+      {
+       "w": "highway.",
+       "start": 90.68,
+       "end": 91.134
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "pompeii/vo/line12.mp3",
+   "start": 91.699,
+   "dur": 7.628,
+   "sentences": [
+    {
+     "text": "It hit Herculaneum first.",
+     "start": 91.699,
+     "end": 93.405,
+     "words": [
+      {
+       "w": "It",
+       "start": 91.699,
+       "end": 91.92
+      },
+      {
+       "w": "hit",
+       "start": 91.92,
+       "end": 92.205
+      },
+      {
+       "w": "Herculaneum",
+       "start": 92.205,
+       "end": 92.995
+      },
+      {
+       "w": "first.",
+       "start": 92.995,
+       "end": 93.405
+      }
+     ]
+    },
+    {
+     "text": "In the boathouses by the shore, hundreds of people were waiting for a rescue that never came.",
+     "start": 93.957,
+     "end": 99.327,
+     "words": [
+      {
+       "w": "In",
+       "start": 93.957,
+       "end": 94.121
+      },
+      {
+       "w": "the",
+       "start": 94.121,
+       "end": 94.331
+      },
+      {
+       "w": "boathouses",
+       "start": 94.331,
+       "end": 94.867
+      },
+      {
+       "w": "by",
+       "start": 94.867,
+       "end": 95.03
+      },
+      {
+       "w": "the",
+       "start": 95.03,
+       "end": 95.24
+      },
+      {
+       "w": "shore,",
+       "start": 95.24,
+       "end": 95.543
+      },
+      {
+       "w": "hundreds",
+       "start": 95.845,
+       "end": 96.343
+      },
+      {
+       "w": "of",
+       "start": 96.343,
+       "end": 96.526
+      },
+      {
+       "w": "people",
+       "start": 96.526,
+       "end": 96.919
+      },
+      {
+       "w": "were",
+       "start": 96.919,
+       "end": 97.206
+      },
+      {
+       "w": "waiting",
+       "start": 97.206,
+       "end": 97.651
+      },
+      {
+       "w": "for",
+       "start": 97.651,
+       "end": 97.887
+      },
+      {
+       "w": "a",
+       "start": 97.887,
+       "end": 98.018
+      },
+      {
+       "w": "rescue",
+       "start": 98.018,
+       "end": 98.411
+      },
+      {
+       "w": "that",
+       "start": 98.411,
+       "end": 98.699
+      },
+      {
+       "w": "never",
+       "start": 98.699,
+       "end": 99.039
+      },
+      {
+       "w": "came.",
+       "start": 99.039,
+       "end": 99.327
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "pompeii/vo/line13.mp3",
+   "start": 99.677,
+   "dur": 6.635,
+   "sentences": [
+    {
+     "text": "Pompeii was still standing.",
+     "start": 99.677,
+     "end": 101.547,
+     "words": [
+      {
+       "w": "Pompeii",
+       "start": 99.677,
+       "end": 100.225
+      },
+      {
+       "w": "was",
+       "start": 100.225,
+       "end": 100.515
+      },
+      {
+       "w": "still",
+       "start": 100.515,
+       "end": 100.934
+      },
+      {
+       "w": "standing.",
+       "start": 100.934,
+       "end": 101.547
+      }
+     ]
+    },
+    {
+     "text": "Then, at around seven in the morning, the surge reached the city walls.",
+     "start": 102.098,
+     "end": 106.312,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 102.098,
+       "end": 102.498
+      },
+      {
+       "w": "at",
+       "start": 102.687,
+       "end": 102.827
+      },
+      {
+       "w": "around",
+       "start": 102.827,
+       "end": 103.129
+      },
+      {
+       "w": "seven",
+       "start": 103.129,
+       "end": 103.391
+      },
+      {
+       "w": "in",
+       "start": 103.391,
+       "end": 103.532
+      },
+      {
+       "w": "the",
+       "start": 103.532,
+       "end": 103.713
+      },
+      {
+       "w": "morning,",
+       "start": 103.713,
+       "end": 104.055
+      },
+      {
+       "w": "the",
+       "start": 104.364,
+       "end": 104.608
+      },
+      {
+       "w": "surge",
+       "start": 104.608,
+       "end": 104.959
+      },
+      {
+       "w": "reached",
+       "start": 104.959,
+       "end": 105.419
+      },
+      {
+       "w": "the",
+       "start": 105.419,
+       "end": 105.663
+      },
+      {
+       "w": "city",
+       "start": 105.663,
+       "end": 105.96
+      },
+      {
+       "w": "walls.",
+       "start": 105.96,
+       "end": 106.312
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "pompeii/vo/line14.mp3",
+   "start": 106.662,
+   "dur": 5.224,
+   "sentences": [
+    {
+     "text": "It was over in minutes.",
+     "start": 106.662,
+     "end": 108.081,
+     "words": [
+      {
+       "w": "It",
+       "start": 106.662,
+       "end": 106.857
+      },
+      {
+       "w": "was",
+       "start": 106.857,
+       "end": 107.107
+      },
+      {
+       "w": "over",
+       "start": 107.107,
+       "end": 107.413
+      },
+      {
+       "w": "in",
+       "start": 107.413,
+       "end": 107.608
+      },
+      {
+       "w": "minutes.",
+       "start": 107.608,
+       "end": 108.081
+      }
+     ]
+    },
+    {
+     "text": "Anyone still inside Pompeii died almost instantly.",
+     "start": 108.603,
+     "end": 111.886,
+     "words": [
+      {
+       "w": "Anyone",
+       "start": 108.603,
+       "end": 109.063
+      },
+      {
+       "w": "still",
+       "start": 109.063,
+       "end": 109.462
+      },
+      {
+       "w": "inside",
+       "start": 109.462,
+       "end": 109.922
+      },
+      {
+       "w": "Pompeii",
+       "start": 109.922,
+       "end": 110.444
+      },
+      {
+       "w": "died",
+       "start": 110.444,
+       "end": 110.782
+      },
+      {
+       "w": "almost",
+       "start": 110.782,
+       "end": 111.242
+      },
+      {
+       "w": "instantly.",
+       "start": 111.242,
+       "end": 111.886
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "pompeii/vo/line15.mp3",
+   "start": 112.236,
+   "dur": 9.091,
+   "sentences": [
+    {
+     "text": "Across the bay, the darkness swallowed the sky.",
+     "start": 112.236,
+     "end": 115.122,
+     "words": [
+      {
+       "w": "Across",
+       "start": 112.236,
+       "end": 112.659
+      },
+      {
+       "w": "the",
+       "start": 112.659,
+       "end": 112.913
+      },
+      {
+       "w": "bay,",
+       "start": 112.913,
+       "end": 113.167
+      },
+      {
+       "w": "the",
+       "start": 113.351,
+       "end": 113.589
+      },
+      {
+       "w": "darkness",
+       "start": 113.589,
+       "end": 114.091
+      },
+      {
+       "w": "swallowed",
+       "start": 114.091,
+       "end": 114.646
+      },
+      {
+       "w": "the",
+       "start": 114.646,
+       "end": 114.884
+      },
+      {
+       "w": "sky.",
+       "start": 114.884,
+       "end": 115.122
+      }
+     ]
+    },
+    {
+     "text": "Young Pliny and his mother ran for their lives.",
+     "start": 115.702,
+     "end": 118.267,
+     "words": [
+      {
+       "w": "Young",
+       "start": 115.702,
+       "end": 116.026
+      },
+      {
+       "w": "Pliny",
+       "start": 116.026,
+       "end": 116.35
+      },
+      {
+       "w": "and",
+       "start": 116.35,
+       "end": 116.574
+      },
+      {
+       "w": "his",
+       "start": 116.574,
+       "end": 116.798
+      },
+      {
+       "w": "mother",
+       "start": 116.798,
+       "end": 117.171
+      },
+      {
+       "w": "ran",
+       "start": 117.171,
+       "end": 117.396
+      },
+      {
+       "w": "for",
+       "start": 117.396,
+       "end": 117.62
+      },
+      {
+       "w": "their",
+       "start": 117.62,
+       "end": 117.944
+      },
+      {
+       "w": "lives.",
+       "start": 117.944,
+       "end": 118.267
+      }
+     ]
+    },
+    {
+     "text": "They survived.",
+     "start": 118.824,
+     "end": 119.539,
+     "words": [
+      {
+       "w": "They",
+       "start": 118.824,
+       "end": 119.086
+      },
+      {
+       "w": "survived.",
+       "start": 119.086,
+       "end": 119.539
+      }
+     ]
+    },
+    {
+     "text": "His uncle did not.",
+     "start": 120.143,
+     "end": 121.327,
+     "words": [
+      {
+       "w": "His",
+       "start": 120.143,
+       "end": 120.41
+      },
+      {
+       "w": "uncle",
+       "start": 120.41,
+       "end": 120.794
+      },
+      {
+       "w": "did",
+       "start": 120.794,
+       "end": 121.061
+      },
+      {
+       "w": "not.",
+       "start": 121.061,
+       "end": 121.327
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "pompeii/vo/line16.mp3",
+   "start": 121.677,
+   "dur": 8.281,
+   "sentences": [
+    {
+     "text": "Pompeii vanished under up to twenty feet of ash and stone.",
+     "start": 121.677,
+     "end": 125.44,
+     "words": [
+      {
+       "w": "Pompeii",
+       "start": 121.677,
+       "end": 122.181
+      },
+      {
+       "w": "vanished",
+       "start": 122.181,
+       "end": 122.744
+      },
+      {
+       "w": "under",
+       "start": 122.744,
+       "end": 123.129
+      },
+      {
+       "w": "up",
+       "start": 123.129,
+       "end": 123.336
+      },
+      {
+       "w": "to",
+       "start": 123.336,
+       "end": 123.544
+      },
+      {
+       "w": "twenty",
+       "start": 123.544,
+       "end": 123.988
+      },
+      {
+       "w": "feet",
+       "start": 123.988,
+       "end": 124.314
+      },
+      {
+       "w": "of",
+       "start": 124.314,
+       "end": 124.522
+      },
+      {
+       "w": "ash",
+       "start": 124.522,
+       "end": 124.788
+      },
+      {
+       "w": "and",
+       "start": 124.788,
+       "end": 125.055
+      },
+      {
+       "w": "stone.",
+       "start": 125.055,
+       "end": 125.44
+      }
+     ]
+    },
+    {
+     "text": "For more than sixteen hundred years, the world forgot where it was.",
+     "start": 126.024,
+     "end": 129.958,
+     "words": [
+      {
+       "w": "For",
+       "start": 126.024,
+       "end": 126.258
+      },
+      {
+       "w": "more",
+       "start": 126.258,
+       "end": 126.545
+      },
+      {
+       "w": "than",
+       "start": 126.545,
+       "end": 126.832
+      },
+      {
+       "w": "sixteen",
+       "start": 126.832,
+       "end": 127.275
+      },
+      {
+       "w": "hundred",
+       "start": 127.275,
+       "end": 127.717
+      },
+      {
+       "w": "years,",
+       "start": 127.717,
+       "end": 128.056
+      },
+      {
+       "w": "the",
+       "start": 128.314,
+       "end": 128.538
+      },
+      {
+       "w": "world",
+       "start": 128.538,
+       "end": 128.862
+      },
+      {
+       "w": "forgot",
+       "start": 128.862,
+       "end": 129.235
+      },
+      {
+       "w": "where",
+       "start": 129.235,
+       "end": 129.559
+      },
+      {
+       "w": "it",
+       "start": 129.559,
+       "end": 129.734
+      },
+      {
+       "w": "was.",
+       "start": 129.734,
+       "end": 129.958
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "pompeii/vo/line17.mp3",
+   "start": 130.308,
+   "dur": 10.214,
+   "sentences": [
+    {
+     "text": "Then, in 1863, an archaeologist named Giuseppe Fiorelli found empty hollows in the ash.",
+     "start": 130.308,
+     "end": 136.942,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 130.308,
+       "end": 130.652
+      },
+      {
+       "w": "in",
+       "start": 130.652,
+       "end": 130.898
+      },
+      {
+       "w": "1863,",
+       "start": 130.898,
+       "end": 132.268
+      },
+      {
+       "w": "an",
+       "start": 132.5,
+       "end": 132.701
+      },
+      {
+       "w": "archaeologist",
+       "start": 132.701,
+       "end": 133.532
+      },
+      {
+       "w": "named",
+       "start": 133.532,
+       "end": 133.904
+      },
+      {
+       "w": "Giuseppe",
+       "start": 133.904,
+       "end": 134.449
+      },
+      {
+       "w": "Fiorelli",
+       "start": 134.449,
+       "end": 134.993
+      },
+      {
+       "w": "found",
+       "start": 134.993,
+       "end": 135.366
+      },
+      {
+       "w": "empty",
+       "start": 135.366,
+       "end": 135.739
+      },
+      {
+       "w": "hollows",
+       "start": 135.739,
+       "end": 136.226
+      },
+      {
+       "w": "in",
+       "start": 136.226,
+       "end": 136.426
+      },
+      {
+       "w": "the",
+       "start": 136.426,
+       "end": 136.684
+      },
+      {
+       "w": "ash.",
+       "start": 136.684,
+       "end": 136.942
+      }
+     ]
+    },
+    {
+     "text": "The shapes of people.",
+     "start": 137.453,
+     "end": 138.663,
+     "words": [
+      {
+       "w": "The",
+       "start": 137.453,
+       "end": 137.69
+      },
+      {
+       "w": "shapes",
+       "start": 137.69,
+       "end": 138.084
+      },
+      {
+       "w": "of",
+       "start": 138.084,
+       "end": 138.268
+      },
+      {
+       "w": "people.",
+       "start": 138.268,
+       "end": 138.663
+      }
+     ]
+    },
+    {
+     "text": "He filled them with plaster.",
+     "start": 139.191,
+     "end": 140.522,
+     "words": [
+      {
+       "w": "He",
+       "start": 139.191,
+       "end": 139.344
+      },
+      {
+       "w": "filled",
+       "start": 139.344,
+       "end": 139.671
+      },
+      {
+       "w": "them",
+       "start": 139.671,
+       "end": 139.911
+      },
+      {
+       "w": "with",
+       "start": 139.911,
+       "end": 140.151
+      },
+      {
+       "w": "plaster.",
+       "start": 140.151,
+       "end": 140.522
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "pompeii/vo/line18.mp3",
+   "start": 140.872,
+   "dur": 4.284,
+   "sentences": [
+    {
+     "text": "And the people of Pompeii came back, frozen in their final moment.",
+     "start": 140.872,
+     "end": 145.156,
+     "words": [
+      {
+       "w": "And",
+       "start": 140.872,
+       "end": 141.143
+      },
+      {
+       "w": "the",
+       "start": 141.143,
+       "end": 141.415
+      },
+      {
+       "w": "people",
+       "start": 141.415,
+       "end": 141.867
+      },
+      {
+       "w": "of",
+       "start": 141.867,
+       "end": 142.078
+      },
+      {
+       "w": "Pompeii",
+       "start": 142.078,
+       "end": 142.591
+      },
+      {
+       "w": "came",
+       "start": 142.591,
+       "end": 142.923
+      },
+      {
+       "w": "back,",
+       "start": 142.923,
+       "end": 143.255
+      },
+      {
+       "w": "frozen",
+       "start": 143.255,
+       "end": 143.708
+      },
+      {
+       "w": "in",
+       "start": 143.708,
+       "end": 143.919
+      },
+      {
+       "w": "their",
+       "start": 143.919,
+       "end": 144.311
+      },
+      {
+       "w": "final",
+       "start": 144.311,
+       "end": 144.703
+      },
+      {
+       "w": "moment.",
+       "start": 144.703,
+       "end": 145.156
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "pompeii/vo/line19.mp3",
+   "start": 145.506,
+   "dur": 9.927,
+   "sentences": [
+    {
+     "text": "One more twist.",
+     "start": 145.506,
+     "end": 146.506,
+     "words": [
+      {
+       "w": "One",
+       "start": 145.506,
+       "end": 145.778
+      },
+      {
+       "w": "more",
+       "start": 145.778,
+       "end": 146.112
+      },
+      {
+       "w": "twist.",
+       "start": 146.112,
+       "end": 146.506
+      }
+     ]
+    },
+    {
+     "text": "For centuries, we said this happened on August 24th.",
+     "start": 146.997,
+     "end": 150.262,
+     "words": [
+      {
+       "w": "For",
+       "start": 146.997,
+       "end": 147.261
+      },
+      {
+       "w": "centuries,",
+       "start": 147.261,
+       "end": 147.879
+      },
+      {
+       "w": "we",
+       "start": 147.879,
+       "end": 148.085
+      },
+      {
+       "w": "said",
+       "start": 148.085,
+       "end": 148.408
+      },
+      {
+       "w": "this",
+       "start": 148.408,
+       "end": 148.732
+      },
+      {
+       "w": "happened",
+       "start": 148.732,
+       "end": 149.291
+      },
+      {
+       "w": "on",
+       "start": 149.291,
+       "end": 149.497
+      },
+      {
+       "w": "August",
+       "start": 149.497,
+       "end": 149.938
+      },
+      {
+       "w": "24th.",
+       "start": 149.938,
+       "end": 150.262
+      }
+     ]
+    },
+    {
+     "text": "But a charcoal note found in 2018 suggests it was actually October.",
+     "start": 150.759,
+     "end": 155.138,
+     "words": [
+      {
+       "w": "But",
+       "start": 150.759,
+       "end": 150.997
+      },
+      {
+       "w": "a",
+       "start": 150.997,
+       "end": 151.128
+      },
+      {
+       "w": "charcoal",
+       "start": 151.128,
+       "end": 151.63
+      },
+      {
+       "w": "note",
+       "start": 151.63,
+       "end": 151.92
+      },
+      {
+       "w": "found",
+       "start": 151.92,
+       "end": 152.263
+      },
+      {
+       "w": "in",
+       "start": 152.263,
+       "end": 152.447
+      },
+      {
+       "w": "2018",
+       "start": 152.447,
+       "end": 153.265
+      },
+      {
+       "w": "suggests",
+       "start": 153.265,
+       "end": 153.766
+      },
+      {
+       "w": "it",
+       "start": 153.766,
+       "end": 153.951
+      },
+      {
+       "w": "was",
+       "start": 153.951,
+       "end": 154.188
+      },
+      {
+       "w": "actually",
+       "start": 154.188,
+       "end": 154.689
+      },
+      {
+       "w": "October.",
+       "start": 154.689,
+       "end": 155.138
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "pompeii/vo/line20.mp3",
+   "start": 155.782,
+   "dur": 8.986,
+   "sentences": [
+    {
+     "text": "And Vesuvius is still active.",
+     "start": 155.782,
+     "end": 157.816,
+     "words": [
+      {
+       "w": "And",
+       "start": 155.782,
+       "end": 156.073
+      },
+      {
+       "w": "Vesuvius",
+       "start": 156.073,
+       "end": 156.686
+      },
+      {
+       "w": "is",
+       "start": 156.686,
+       "end": 156.912
+      },
+      {
+       "w": "still",
+       "start": 156.912,
+       "end": 157.332
+      },
+      {
+       "w": "active.",
+       "start": 157.332,
+       "end": 157.816
+      }
+     ]
+    },
+    {
+     "text": "It last erupted in 1944.",
+     "start": 158.201,
+     "end": 160.409,
+     "words": [
+      {
+       "w": "It",
+       "start": 158.201,
+       "end": 158.396
+      },
+      {
+       "w": "last",
+       "start": 158.396,
+       "end": 158.704
+      },
+      {
+       "w": "erupted",
+       "start": 158.704,
+       "end": 159.179
+      },
+      {
+       "w": "in",
+       "start": 159.179,
+       "end": 159.375
+      },
+      {
+       "w": "1944.",
+       "start": 159.375,
+       "end": 160.409
+      }
+     ]
+    },
+    {
+     "text": "Today, more than half a million people live in its danger zone.",
+     "start": 160.926,
+     "end": 164.558,
+     "words": [
+      {
+       "w": "Today,",
+       "start": 160.926,
+       "end": 161.384
+      },
+      {
+       "w": "more",
+       "start": 161.538,
+       "end": 161.808
+      },
+      {
+       "w": "than",
+       "start": 161.808,
+       "end": 162.078
+      },
+      {
+       "w": "half",
+       "start": 162.078,
+       "end": 162.348
+      },
+      {
+       "w": "a",
+       "start": 162.348,
+       "end": 162.471
+      },
+      {
+       "w": "million",
+       "start": 162.471,
+       "end": 162.888
+      },
+      {
+       "w": "people",
+       "start": 162.888,
+       "end": 163.257
+      },
+      {
+       "w": "live",
+       "start": 163.257,
+       "end": 163.527
+      },
+      {
+       "w": "in",
+       "start": 163.527,
+       "end": 163.698
+      },
+      {
+       "w": "its",
+       "start": 163.698,
+       "end": 163.919
+      },
+      {
+       "w": "danger",
+       "start": 163.919,
+       "end": 164.288
+      },
+      {
+       "w": "zone.",
+       "start": 164.288,
+       "end": 164.558
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "pompeii/vo/line21.mp3",
+   "start": 165.118,
+   "dur": 8.098,
+   "sentences": [
+    {
+     "text": "Would you have run, or stayed?",
+     "start": 165.118,
+     "end": 166.866,
+     "words": [
+      {
+       "w": "Would",
+       "start": 165.118,
+       "end": 165.386
+      },
+      {
+       "w": "you",
+       "start": 165.386,
+       "end": 165.571
+      },
+      {
+       "w": "have",
+       "start": 165.571,
+       "end": 165.797
+      },
+      {
+       "w": "run,",
+       "start": 165.797,
+       "end": 165.982
+      },
+      {
+       "w": "or",
+       "start": 166.24,
+       "end": 166.439
+      },
+      {
+       "w": "stayed?",
+       "start": 166.439,
+       "end": 166.866
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 167.362,
+     "end": 168.309,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 167.362,
+       "end": 167.558
+      },
+      {
+       "w": "me",
+       "start": 167.558,
+       "end": 167.684
+      },
+      {
+       "w": "in",
+       "start": 167.684,
+       "end": 167.809
+      },
+      {
+       "w": "the",
+       "start": 167.809,
+       "end": 167.969
+      },
+      {
+       "w": "comments.",
+       "start": 167.969,
+       "end": 168.309
+      }
+     ]
+    },
+    {
+     "text": "Then watch FINAL HOURS number three, Chernobyl.",
+     "start": 168.703,
+     "end": 171.834,
+     "words": [
+      {
+       "w": "Then",
+       "start": 168.703,
+       "end": 169.014
+      },
+      {
+       "w": "watch",
+       "start": 169.014,
+       "end": 169.382
+      },
+      {
+       "w": "FINAL",
+       "start": 169.382,
+       "end": 169.75
+      },
+      {
+       "w": "HOURS",
+       "start": 169.75,
+       "end": 170.118
+      },
+      {
+       "w": "number",
+       "start": 170.118,
+       "end": 170.543
+      },
+      {
+       "w": "three,",
+       "start": 170.543,
+       "end": 170.911
+      },
+      {
+       "w": "Chernobyl.",
+       "start": 171.253,
+       "end": 171.834
+      }
+     ]
+    },
+    {
+     "text": "And follow for more.",
+     "start": 172.175,
+     "end": 173.216,
+     "words": [
+      {
+       "w": "And",
+       "start": 172.175,
+       "end": 172.388
+      },
+      {
+       "w": "follow",
+       "start": 172.388,
+       "end": 172.743
+      },
+      {
+       "w": "for",
+       "start": 172.743,
+       "end": 172.956
+      },
+      {
+       "w": "more.",
+       "start": 172.956,
+       "end": 173.216
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
