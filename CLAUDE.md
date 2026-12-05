@@ -166,6 +166,12 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Halftone rule (owner feedback 4 Dec 2026, "jaha need nahi hai waha bhi"): no halftone dot backgrounds on normal scenes —
   plain paper by default; dots only on `BigNum` numerals, light glows (headlights) and a light edge vignette on 3–4 night scenes;
   `Exhibit` photo dot overlay kept at opacity 0.07.
+  Design rules (owner feedback 5 Dec 2026: "visual hierarchy, text placement bekaar, font sahi nahi — graphic design principles"):
+  one type family per role — Anton for headlines/numerals/stamps, Inter 800 for captions and quotes, JetBrains Mono only for small
+  letter-spaced labels (no Alfa Slab / Bagel / Archivo). Hierarchy per scene = kicker (mono, red rule) → ONE headline → ONE visual;
+  use the kit's `Title`/`Kicker` on the grid (`GRID`: 80 px margins, title block from y 270, visuals 620–1330, caption pill at 1390,
+  nothing important below 1520 or in the right 110 px lower half). Cards straight (rot 0), small offset shadows, stamps never on top
+  of busy art or in the caption zone. Check a contact sheet at ~80 % of every scene for overlaps before rendering.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

@@ -4,8 +4,9 @@
 // voice/fx/music stem pipeline. Reusable for any "case file" episode.
 import React, {useMemo} from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import '@fontsource/alfa-slab-one/400.css';
-import '@fontsource/bagel-fat-one/400.css';
+import '@fontsource/anton/400.css';
+import '@fontsource/inter/700.css';
+import '@fontsource/inter/800.css';
 import '@fontsource/jetbrains-mono/800.css';
 import '@fontsource/archivo-black/400.css';
 import {FPS, Line, lerp, p, rnd} from '../lib';
@@ -19,12 +20,18 @@ export const RED = '#d4352b'; // stamps and alarms
 export const SNOW = '#dfe9f2'; // lighter dot layer on night pages
 
 export const F = {
-  head: '"Alfa Slab One", serif',
-  num: '"Bagel Fat One", sans-serif',
+  // One display family (Anton) for headlines, numerals and stamps; Inter for captions/body; mono only for small labels.
+  head: '"Anton", sans-serif',
+  num: '"Anton", sans-serif',
   mono: '"JetBrains Mono", monospace',
-  sans: '"Archivo Black", sans-serif',
+  sans: '"Anton", sans-serif',
+  body: '"Inter", sans-serif',
 };
-export const FONT_LOADS = ['400 80px "Alfa Slab One"', '400 80px "Bagel Fat One"', '800 40px "JetBrains Mono"', '400 40px "Archivo Black"'];
+export const FONT_LOADS = ['400 80px "Anton"', '800 40px "Inter"', '700 40px "Inter"', '800 40px "JetBrains Mono"'];
+
+/** Layout grid (1080×1920 Shorts): 80 px side margins; HUD above 200; title block 270–600; visual zone 620–1330;
+ *  caption 1390–1500; nothing important below 1520 (YouTube/IG overlay) or in the right 110 px from 900 down (buttons). */
+export const GRID = {m: 80, kicker: 270, head: 318, capTop: 1390};
 
 const back = Easing.out(Easing.back(1.7));
 /** Overshoot entrance (0.3–0.45 s): returns scale and y offset. Nothing fades in. */
@@ -101,16 +108,16 @@ export const Head: React.FC<{text: string; at?: number; x?: number; y?: number; 
   const words = text.split(' ');
   let n = 0;
   return (
-    <div style={{position: 'absolute', left: x, top: y, width, textAlign: align, fontFamily: F.head, fontSize: size, lineHeight: 1.02, color, textTransform: 'uppercase'}}>
+    <div style={{position: 'absolute', left: x, top: y, width, textAlign: align, fontFamily: F.head, fontSize: size, lineHeight: 1.0, letterSpacing: 1, color, textTransform: 'uppercase'}}>
       {words.map((wd, wi) => (
-        <span key={wi} style={{display: 'inline-block', whiteSpace: 'nowrap', marginRight: size * 0.26}}>
+        <span key={wi} style={{display: 'inline-block', whiteSpace: 'nowrap', marginRight: size * 0.2}}>
           {wd.split('').map((ch, ci) => {
             const t0 = at + n++ * stagger;
             if (frame < t0) return <span key={ci} style={{display: 'inline-block', opacity: 0}}>{ch}</span>;
             const t = p(frame, t0, 7, back);
             const sq = 1 + 0.22 * Math.exp(-(frame - t0 - 6) / 3) * Math.cos((frame - t0 - 6) / 1.6) * (frame > t0 + 5 ? 1 : 0);
             return (
-              <span key={ci} style={{display: 'inline-block', transform: `translateY(${(1 - t) * -70}px) scale(${1 / sq}, ${sq})`, transformOrigin: '50% 100%', textShadow: `8px 8px 0 ${shadow}`}}>
+              <span key={ci} style={{display: 'inline-block', transform: `translateY(${(1 - t) * -70}px) scale(${1 / sq}, ${sq})`, transformOrigin: '50% 100%', textShadow: shadow === 'none' ? 'none' : `5px 5px 0 ${shadow}`}}>
                 {ch}
               </span>
             );
@@ -133,6 +140,27 @@ export const Chip: React.FC<{children: React.ReactNode; x: number; y: number; bg
   );
 };
 
+/** Kicker: small mono label with a short rule — the second level of the hierarchy, always above the headline. */
+export const Kicker: React.FC<{text: string; at?: number; x?: number; y?: number; color?: string; align?: 'left' | 'center'}> = ({text, at = 0, x = GRID.m, y = GRID.kicker, color = RED, align = 'left'}) => {
+  const frame = useCurrentFrame();
+  if (frame < at) return null;
+  const t = p(frame, at, 8);
+  return (
+    <div style={{position: 'absolute', left: align === 'center' ? 0 : x, right: align === 'center' ? 0 : undefined, top: y, display: 'flex', justifyContent: align === 'center' ? 'center' : 'flex-start', alignItems: 'center', gap: 16, opacity: t, transform: `translateX(${(1 - t) * -24}px)`}}>
+      <div style={{width: 46 * t, height: 6, background: color}} />
+      <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 30, letterSpacing: 4, color, whiteSpace: 'nowrap'}}>{text}</div>
+    </div>
+  );
+};
+
+/** Title block = kicker + one headline, always at the same place on the grid (top-left, or centred for statement cards). */
+export const Title: React.FC<{text: string; kicker?: string; at?: number; size?: number; color?: string; kc?: string; shadow?: string; align?: 'left' | 'center'; y?: number; width?: number}> = ({text, kicker, at = 2, size = 150, color = INK, kc = RED, shadow = OVER, align = 'left', y = GRID.kicker, width = 920}) => (
+  <>
+    {kicker ? <Kicker text={kicker} at={at} y={y} color={kc} align={align} /> : null}
+    <Head text={text} at={at + (kicker ? 4 : 0)} x={align === 'center' ? 0 : GRID.m} width={align === 'center' ? 1080 : width} y={y + (kicker ? 52 : 0)} size={size} color={color} shadow={shadow} align={align} stagger={1.1} />
+  </>
+);
+
 /** Giant halftone-filled numeral: flat fill overprinted with darker dots clipped to the glyph. */
 export const BigNum: React.FC<{text: string; x?: number; y?: number; size?: number; fill?: string; dots?: string; at?: number; id: string; anchor?: 'start' | 'middle'}> = ({text, x = 540, y = 900, size = 420, fill = HI, dots = '#c4862a', at = 0, id, anchor = 'middle'}) => {
   const frame = useCurrentFrame();
@@ -152,7 +180,7 @@ export const BigNum: React.FC<{text: string; x?: number; y?: number; size?: numb
           <text x={x} y={y} textAnchor={anchor} fontFamily={F.num} fontSize={size}>{text}</text>
         </clipPath>
       </defs>
-      <text x={x + 12} y={y + 12} textAnchor={anchor} fontFamily={F.num} fontSize={size} fill={OVER} style={{mixBlendMode: 'multiply'}}>{text}</text>
+      <text x={x + 8} y={y + 8} textAnchor={anchor} fontFamily={F.num} fontSize={size} fill={OVER} style={{mixBlendMode: 'multiply'}}>{text}</text>
       <text x={x} y={y} textAnchor={anchor} fontFamily={F.num} fontSize={size} fill={fill}>{text}</text>
       <g clipPath={`url(#num-${id})`} fill={dots} style={{mixBlendMode: 'multiply'}}>{circles}</g>
       <text x={x} y={y} textAnchor={anchor} fontFamily={F.num} fontSize={size} fill="none" stroke={INK} strokeWidth={6}>{text}</text>
@@ -178,7 +206,7 @@ export const Stamp: React.FC<{text: string; at: number; x?: number; y?: number; 
           <feDisplacementMap in="ink" in2="w" scale={5} />
         </filter>
       </svg>
-      <div style={{filter: `url(#${id})`, border: `10px solid ${color}`, outline: `4px solid ${color}`, outlineOffset: 8, borderRadius: 18, padding: '6px 30px 10px', color, fontFamily: F.sans, fontSize: size, lineHeight: 1, textAlign: 'center', whiteSpace: 'nowrap', textTransform: 'uppercase', letterSpacing: 3}}>
+      <div style={{filter: `url(#${id})`, border: `10px solid ${color}`, outline: `4px solid ${color}`, outlineOffset: 8, borderRadius: 18, padding: '6px 30px 10px', color, fontFamily: F.sans, fontSize: size, lineHeight: 1.05, textAlign: 'center', whiteSpace: 'nowrap', textTransform: 'uppercase', letterSpacing: 5}}>
         {text}
         {sub ? <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: size * 0.26, letterSpacing: 2, marginTop: 6}}>{sub}</div> : null}
       </div>
@@ -364,7 +392,7 @@ export const Hud: React.FC<{caseNo: string; chapter: string; date: string; night
 };
 
 /** Cards are the subtitles: a navy pill with a cobalt offset shadow; the spoken word lights up in yellow. */
-export const CaptionBar: React.FC<{lines: Line[]; top?: number}> = ({lines, top = 1500}) => {
+export const CaptionBar: React.FC<{lines: Line[]; top?: number}> = ({lines, top = GRID.capTop}) => {
   const frame = useCurrentFrame();
   const CH = useMemo(() => chunkLines(lines), [lines]);
   const t = frame / FPS;
@@ -375,7 +403,7 @@ export const CaptionBar: React.FC<{lines: Line[]; top?: number}> = ({lines, top 
   const s = interpolate(frame, [Math.round((c.start - 0.04) * FPS), Math.round((c.start - 0.04) * FPS) + 5], [0.8, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: back});
   return (
     <div style={{position: 'absolute', top, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
-      <div style={{transform: `scale(${s})`, background: INK, borderRadius: 999, padding: '18px 44px 24px', boxShadow: `12px 12px 0 ${OVER}`, maxWidth: 980, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 22px', fontFamily: F.sans, fontSize: 74, lineHeight: 1.12, textTransform: 'uppercase'}}>
+      <div style={{transform: `scale(${s})`, background: INK, borderRadius: 22, padding: '14px 36px 16px', boxShadow: `6px 6px 0 ${OVER}`, maxWidth: 900, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 16px', fontFamily: F.body, fontWeight: 800, fontSize: 58, lineHeight: 1.18, textTransform: 'uppercase', letterSpacing: 0.5}}>
         {c.words.map((w, i) => {
           const active = t >= w.start - 0.04 && t < w.end;
           const spoken = t >= w.end;

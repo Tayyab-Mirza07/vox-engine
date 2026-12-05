@@ -170,7 +170,7 @@ export const Yuba: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem 
       </Camera>
       <Wipes />
       <HudLayer />
-      <CaptionBar lines={T.lines} top={1500} />
+      <CaptionBar lines={T.lines} />
       <ProgressBar total={T.totalFrames} color={RED} />
       {play('fx')
         ? VSTART.map((s, i) => (i === 0 ? null : (
