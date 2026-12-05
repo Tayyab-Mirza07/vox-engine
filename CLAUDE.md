@@ -174,6 +174,12 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   use the kit's `Title`/`Kicker` on the grid (`GRID`: 80 px margins, title block from y 270, visuals 620–1330, caption pill at 1390,
   nothing important below 1520 or in the right 110 px lower half). Cards straight (rot 0), small offset shadows, stamps never on top
   of busy art or in the caption zone. Check a contact sheet at ~80 % of every scene for overlaps before rendering.
+- `Springfield` — N VANISHED: the Springfield Three (6–7 Jun 1992, Springfield MO: three women vanish overnight from one house, purses/cars
+  left, porch-light globe broken, scene walked through, answering-machine message erased; 2007 garage radar; FBI appeal Nov 2026);
+  `src/springfield/`, `public/springfield/{vo,photos,cta,music.mp3}`. First 2-minute Short (2:00) on the redesigned dossier kit (Title/Kicker
+  grid, Anton/Inter); women never named or pictured (faceless figures), kidnapper claim unnamed; drawn `House`/`Purse`/porch light/garage
+  props; 3 CC/PD photos (Springfield skyline, message tape, Navy GPR labelled example); Sodder music re-used (trimmed); CTA to Yuba;
+  thumbnail `SpringfieldThumb`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
