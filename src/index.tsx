@@ -57,6 +57,8 @@ import {Springfield, T as springfield} from './springfield/Video';
 import {SpringfieldThumb} from './springfield/scenes';
 import {Roanoke, T as roanoke} from './roanoke/Video';
 import {RoanokeThumb} from './roanoke/scenes';
+import {Cyclops, T as cyclops} from './cyclops/Video';
+import {CyclopsThumb} from './cyclops/scenes';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
 import {Chapo, T as chapo} from './chapo/Video';
 import {ChapoThumb} from './chapo/scenes';
@@ -135,6 +137,8 @@ const Root: React.FC = () => (
     <Composition id="SpringfieldThumb" component={SpringfieldThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Roanoke" component={Roanoke} durationInFrames={roanoke.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="RoanokeThumb" component={RoanokeThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Cyclops" component={Cyclops} durationInFrames={cyclops.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="CyclopsThumb" component={CyclopsThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Chapo" component={Chapo} durationInFrames={chapo.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="ChapoThumb" component={ChapoThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Aquiry" component={Aquiry} durationInFrames={aquiry.totalFrames} fps={FPS} width={1920} height={1080} />

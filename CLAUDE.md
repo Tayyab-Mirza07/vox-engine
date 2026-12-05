@@ -186,6 +186,12 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `Crowd` of 115 figures, Atlantic map); 7 PD/CC images (de Bry 1590, White's Secotan watercolour + La Virginea Pars map, Sheppard Virginia Dare
   + CROATOAN engravings, Loutherbourg Armada, Fort Raleigh CC BY 4.0); VO sped up with atempo 1.04 to fit 2:14; Annabelle music re-used;
   CTA to Springfield Three; thumbnail `RoanokeThumb`.
+- `Cyclops` — N VANISHED: USS Cyclops (Feb–Mar 1918: Rio → unplanned Barbados stop → left 4 Mar for Baltimore, due 13 Mar, 306 aboard,
+  no SOS/wreckage; ~10,800 t manganese ore, overloaded, cracked starboard engine, German-born captain → German records cleared sabotage →
+  sister ships Proteus/Nereus lost 1941 → structural-failure theory → Bermuda Triangle legend); `src/cyclops/`, `public/cyclops/{vo,photos,cta,music.mp3}`.
+  Dossier kit + drawn `Collier` (A-frame derricks; `sink`/`split`/`ghost`), sea, cracked-engine, route and triangle maps; captain and crew never
+  named (faceless figure with officer's cap); 4 PD Navy/Wilson photos + CC BY-SA ore photo; Fitzgerald music re-used (trimmed); VO atempo 1.04; 2:16;
+  CTA to Roanoke; thumbnail `CyclopsThumb`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

@@ -1,0 +1,2125 @@
+{
+ "total": 136.403,
+ "lines": [
+  {
+   "index": 0,
+   "file": "cyclops/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 10.24,
+   "sentences": [
+    {
+     "text": "Three hundred six people.",
+     "start": 0.25,
+     "end": 1.854,
+     "words": [
+      {
+       "w": "Three",
+       "start": 0.25,
+       "end": 0.636
+      },
+      {
+       "w": "hundred",
+       "start": 0.636,
+       "end": 1.141
+      },
+      {
+       "w": "six",
+       "start": 1.141,
+       "end": 1.408
+      },
+      {
+       "w": "people.",
+       "start": 1.408,
+       "end": 1.854
+      }
+     ]
+    },
+    {
+     "text": "A Navy ship almost two football fields long.",
+     "start": 2.074,
+     "end": 4.785,
+     "words": [
+      {
+       "w": "A",
+       "start": 2.074,
+       "end": 2.216
+      },
+      {
+       "w": "Navy",
+       "start": 2.216,
+       "end": 2.526
+      },
+      {
+       "w": "ship",
+       "start": 2.526,
+       "end": 2.837
+      },
+      {
+       "w": "almost",
+       "start": 2.837,
+       "end": 3.26
+      },
+      {
+       "w": "two",
+       "start": 3.26,
+       "end": 3.514
+      },
+      {
+       "w": "football",
+       "start": 3.514,
+       "end": 4.051
+      },
+      {
+       "w": "fields",
+       "start": 4.051,
+       "end": 4.474
+      },
+      {
+       "w": "long.",
+       "start": 4.474,
+       "end": 4.785
+      }
+     ]
+    },
+    {
+     "text": "No distress call.",
+     "start": 5.133,
+     "end": 6.097,
+     "words": [
+      {
+       "w": "No",
+       "start": 5.133,
+       "end": 5.316
+      },
+      {
+       "w": "distress",
+       "start": 5.316,
+       "end": 5.81
+      },
+      {
+       "w": "call.",
+       "start": 5.81,
+       "end": 6.097
+      }
+     ]
+    },
+    {
+     "text": "No wreckage.",
+     "start": 6.324,
+     "end": 7.084,
+     "words": [
+      {
+       "w": "No",
+       "start": 6.324,
+       "end": 6.528
+      },
+      {
+       "w": "wreckage.",
+       "start": 6.528,
+       "end": 7.084
+      }
+     ]
+    },
+    {
+     "text": "Not one body.",
+     "start": 7.37,
+     "end": 8.424,
+     "words": [
+      {
+       "w": "Not",
+       "start": 7.37,
+       "end": 7.697
+      },
+      {
+       "w": "one",
+       "start": 7.697,
+       "end": 8.024
+      },
+      {
+       "w": "body.",
+       "start": 8.024,
+       "end": 8.424
+      }
+     ]
+    },
+    {
+     "text": "It simply vanished.",
+     "start": 9.196,
+     "end": 10.49,
+     "words": [
+      {
+       "w": "It",
+       "start": 9.196,
+       "end": 9.417
+      },
+      {
+       "w": "simply",
+       "start": 9.417,
+       "end": 9.89
+      },
+      {
+       "w": "vanished.",
+       "start": 9.89,
+       "end": 10.49
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "cyclops/vo/line1.mp3",
+   "start": 10.69,
+   "dur": 6.635,
+   "sentences": [
+    {
+     "text": "This is the USS Cyclops, the biggest loss of life in US Navy history outside of combat.",
+     "start": 10.69,
+     "end": 17.325,
+     "words": [
+      {
+       "w": "This",
+       "start": 10.69,
+       "end": 11.142
+      },
+      {
+       "w": "is",
+       "start": 11.142,
+       "end": 11.43
+      },
+      {
+       "w": "the",
+       "start": 11.43,
+       "end": 11.801
+      },
+      {
+       "w": "USS",
+       "start": 11.801,
+       "end": 12.171
+      },
+      {
+       "w": "Cyclops,",
+       "start": 12.171,
+       "end": 12.87
+      },
+      {
+       "w": "the",
+       "start": 13.311,
+       "end": 13.577
+      },
+      {
+       "w": "biggest",
+       "start": 13.577,
+       "end": 14.079
+      },
+      {
+       "w": "loss",
+       "start": 14.079,
+       "end": 14.403
+      },
+      {
+       "w": "of",
+       "start": 14.403,
+       "end": 14.61
+      },
+      {
+       "w": "life",
+       "start": 14.61,
+       "end": 14.934
+      },
+      {
+       "w": "in",
+       "start": 14.934,
+       "end": 15.141
+      },
+      {
+       "w": "US",
+       "start": 15.141,
+       "end": 15.348
+      },
+      {
+       "w": "Navy",
+       "start": 15.348,
+       "end": 15.672
+      },
+      {
+       "w": "history",
+       "start": 15.672,
+       "end": 16.174
+      },
+      {
+       "w": "outside",
+       "start": 16.174,
+       "end": 16.676
+      },
+      {
+       "w": "of",
+       "start": 16.676,
+       "end": 16.882
+      },
+      {
+       "w": "combat.",
+       "start": 16.882,
+       "end": 17.325
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "cyclops/vo/line2.mp3",
+   "start": 17.525,
+   "dur": 10.501,
+   "sentences": [
+    {
+     "text": "February 1918.",
+     "start": 17.525,
+     "end": 19.323,
+     "words": [
+      {
+       "w": "February",
+       "start": 17.525,
+       "end": 18.158
+      },
+      {
+       "w": "1918.",
+       "start": 18.158,
+       "end": 19.323
+      }
+     ]
+    },
+    {
+     "text": "World War One.",
+     "start": 19.758,
+     "end": 20.698,
+     "words": [
+      {
+       "w": "World",
+       "start": 19.758,
+       "end": 20.153
+      },
+      {
+       "w": "War",
+       "start": 20.153,
+       "end": 20.426
+      },
+      {
+       "w": "One.",
+       "start": 20.426,
+       "end": 20.698
+      }
+     ]
+    },
+    {
+     "text": "The Cyclops leaves Brazil with almost eleven thousand tons of manganese ore, a heavy metal used to make steel.",
+     "start": 21.282,
+     "end": 28.026,
+     "words": [
+      {
+       "w": "The",
+       "start": 21.282,
+       "end": 21.535
+      },
+      {
+       "w": "Cyclops",
+       "start": 21.535,
+       "end": 22.012
+      },
+      {
+       "w": "leaves",
+       "start": 22.012,
+       "end": 22.433
+      },
+      {
+       "w": "Brazil",
+       "start": 22.433,
+       "end": 22.853
+      },
+      {
+       "w": "with",
+       "start": 22.853,
+       "end": 23.162
+      },
+      {
+       "w": "almost",
+       "start": 23.162,
+       "end": 23.583
+      },
+      {
+       "w": "eleven",
+       "start": 23.583,
+       "end": 24.004
+      },
+      {
+       "w": "thousand",
+       "start": 24.004,
+       "end": 24.537
+      },
+      {
+       "w": "tons",
+       "start": 24.537,
+       "end": 24.846
+      },
+      {
+       "w": "of",
+       "start": 24.846,
+       "end": 25.042
+      },
+      {
+       "w": "manganese",
+       "start": 25.042,
+       "end": 25.632
+      },
+      {
+       "w": "ore,",
+       "start": 25.632,
+       "end": 25.884
+      },
+      {
+       "w": "a",
+       "start": 26.246,
+       "end": 26.368
+      },
+      {
+       "w": "heavy",
+       "start": 26.368,
+       "end": 26.685
+      },
+      {
+       "w": "metal",
+       "start": 26.685,
+       "end": 27.002
+      },
+      {
+       "w": "used",
+       "start": 27.002,
+       "end": 27.27
+      },
+      {
+       "w": "to",
+       "start": 27.27,
+       "end": 27.441
+      },
+      {
+       "w": "make",
+       "start": 27.441,
+       "end": 27.709
+      },
+      {
+       "w": "steel.",
+       "start": 27.709,
+       "end": 28.026
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "cyclops/vo/line3.mp3",
+   "start": 28.226,
+   "dur": 3.448,
+   "sentences": [
+    {
+     "text": "And she's carrying more than she was built to carry safely.",
+     "start": 28.411,
+     "end": 31.674,
+     "words": [
+      {
+       "w": "And",
+       "start": 28.411,
+       "end": 28.642
+      },
+      {
+       "w": "she's",
+       "start": 28.642,
+       "end": 28.925
+      },
+      {
+       "w": "carrying",
+       "start": 28.925,
+       "end": 29.413
+      },
+      {
+       "w": "more",
+       "start": 29.413,
+       "end": 29.696
+      },
+      {
+       "w": "than",
+       "start": 29.696,
+       "end": 29.978
+      },
+      {
+       "w": "she",
+       "start": 29.978,
+       "end": 30.21
+      },
+      {
+       "w": "was",
+       "start": 30.21,
+       "end": 30.441
+      },
+      {
+       "w": "built",
+       "start": 30.441,
+       "end": 30.775
+      },
+      {
+       "w": "to",
+       "start": 30.775,
+       "end": 30.955
+      },
+      {
+       "w": "carry",
+       "start": 30.955,
+       "end": 31.289
+      },
+      {
+       "w": "safely.",
+       "start": 31.289,
+       "end": 31.674
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "cyclops/vo/line4.mp3",
+   "start": 31.874,
+   "dur": 5.538,
+   "sentences": [
+    {
+     "text": "Worse, one of her two engines is cracked.",
+     "start": 31.874,
+     "end": 34.817,
+     "words": [
+      {
+       "w": "Worse,",
+       "start": 31.874,
+       "end": 32.471
+      },
+      {
+       "w": "one",
+       "start": 32.935,
+       "end": 33.161
+      },
+      {
+       "w": "of",
+       "start": 33.161,
+       "end": 33.337
+      },
+      {
+       "w": "her",
+       "start": 33.337,
+       "end": 33.562
+      },
+      {
+       "w": "two",
+       "start": 33.562,
+       "end": 33.788
+      },
+      {
+       "w": "engines",
+       "start": 33.788,
+       "end": 34.215
+      },
+      {
+       "w": "is",
+       "start": 34.215,
+       "end": 34.39
+      },
+      {
+       "w": "cracked.",
+       "start": 34.39,
+       "end": 34.817
+      }
+     ]
+    },
+    {
+     "text": "She's crossing the ocean on just one.",
+     "start": 35.239,
+     "end": 37.412,
+     "words": [
+      {
+       "w": "She's",
+       "start": 35.239,
+       "end": 35.542
+      },
+      {
+       "w": "crossing",
+       "start": 35.542,
+       "end": 36.065
+      },
+      {
+       "w": "the",
+       "start": 36.065,
+       "end": 36.312
+      },
+      {
+       "w": "ocean",
+       "start": 36.312,
+       "end": 36.67
+      },
+      {
+       "w": "on",
+       "start": 36.67,
+       "end": 36.862
+      },
+      {
+       "w": "just",
+       "start": 36.862,
+       "end": 37.165
+      },
+      {
+       "w": "one.",
+       "start": 37.165,
+       "end": 37.412
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "cyclops/vo/line5.mp3",
+   "start": 37.612,
+   "dur": 7.288,
+   "sentences": [
+    {
+     "text": "Her captain is German-born, while America is at war with Germany.",
+     "start": 37.612,
+     "end": 41.433,
+     "words": [
+      {
+       "w": "Her",
+       "start": 37.612,
+       "end": 37.859
+      },
+      {
+       "w": "captain",
+       "start": 37.859,
+       "end": 38.326
+      },
+      {
+       "w": "is",
+       "start": 38.326,
+       "end": 38.518
+      },
+      {
+       "w": "German-born,",
+       "start": 38.518,
+       "end": 39.149
+      },
+      {
+       "w": "while",
+       "start": 39.419,
+       "end": 39.742
+      },
+      {
+       "w": "America",
+       "start": 39.742,
+       "end": 40.165
+      },
+      {
+       "w": "is",
+       "start": 40.165,
+       "end": 40.339
+      },
+      {
+       "w": "at",
+       "start": 40.339,
+       "end": 40.513
+      },
+      {
+       "w": "war",
+       "start": 40.513,
+       "end": 40.737
+      },
+      {
+       "w": "with",
+       "start": 40.737,
+       "end": 41.01
+      },
+      {
+       "w": "Germany.",
+       "start": 41.01,
+       "end": 41.433
+      }
+     ]
+    },
+    {
+     "text": "His crew calls him harsh and unpredictable.",
+     "start": 41.951,
+     "end": 44.901,
+     "words": [
+      {
+       "w": "His",
+       "start": 41.951,
+       "end": 42.236
+      },
+      {
+       "w": "crew",
+       "start": 42.236,
+       "end": 42.585
+      },
+      {
+       "w": "calls",
+       "start": 42.585,
+       "end": 42.998
+      },
+      {
+       "w": "him",
+       "start": 42.998,
+       "end": 43.283
+      },
+      {
+       "w": "harsh",
+       "start": 43.283,
+       "end": 43.695
+      },
+      {
+       "w": "and",
+       "start": 43.695,
+       "end": 43.981
+      },
+      {
+       "w": "unpredictable.",
+       "start": 43.981,
+       "end": 44.901
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "cyclops/vo/line6.mp3",
+   "start": 45.101,
+   "dur": 7.314,
+   "sentences": [
+    {
+     "text": "Then, an unplanned stop in Barbados.",
+     "start": 45.101,
+     "end": 47.678,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 45.101,
+       "end": 45.537
+      },
+      {
+       "w": "an",
+       "start": 45.718,
+       "end": 45.929
+      },
+      {
+       "w": "unplanned",
+       "start": 45.929,
+       "end": 46.562
+      },
+      {
+       "w": "stop",
+       "start": 46.562,
+       "end": 46.894
+      },
+      {
+       "w": "in",
+       "start": 46.894,
+       "end": 47.105
+      },
+      {
+       "w": "Barbados.",
+       "start": 47.105,
+       "end": 47.678
+      }
+     ]
+    },
+    {
+     "text": "On March 4th, the Cyclops sails for Baltimore.",
+     "start": 48.167,
+     "end": 50.907,
+     "words": [
+      {
+       "w": "On",
+       "start": 48.167,
+       "end": 48.357
+      },
+      {
+       "w": "March",
+       "start": 48.357,
+       "end": 48.711
+      },
+      {
+       "w": "4th,",
+       "start": 48.711,
+       "end": 48.955
+      },
+      {
+       "w": "the",
+       "start": 49.191,
+       "end": 49.415
+      },
+      {
+       "w": "Cyclops",
+       "start": 49.415,
+       "end": 49.838
+      },
+      {
+       "w": "sails",
+       "start": 49.838,
+       "end": 50.161
+      },
+      {
+       "w": "for",
+       "start": 50.161,
+       "end": 50.385
+      },
+      {
+       "w": "Baltimore.",
+       "start": 50.385,
+       "end": 50.907
+      }
+     ]
+    },
+    {
+     "text": "Nine days away.",
+     "start": 51.385,
+     "end": 52.415,
+     "words": [
+      {
+       "w": "Nine",
+       "start": 51.385,
+       "end": 51.728
+      },
+      {
+       "w": "days",
+       "start": 51.728,
+       "end": 52.072
+      },
+      {
+       "w": "away.",
+       "start": 52.072,
+       "end": 52.415
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "cyclops/vo/line7.mp3",
+   "start": 52.615,
+   "dur": 3.84,
+   "sentences": [
+    {
+     "text": "March 13th.",
+     "start": 52.615,
+     "end": 54.147,
+     "words": [
+      {
+       "w": "March",
+       "start": 52.615,
+       "end": 53.445
+      },
+      {
+       "w": "13th.",
+       "start": 53.445,
+       "end": 54.147
+      }
+     ]
+    },
+    {
+     "text": "She never arrives.",
+     "start": 54.977,
+     "end": 56.455,
+     "words": [
+      {
+       "w": "She",
+       "start": 54.977,
+       "end": 55.318
+      },
+      {
+       "w": "never",
+       "start": 55.318,
+       "end": 55.811
+      },
+      {
+       "w": "arrives.",
+       "start": 55.811,
+       "end": 56.455
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "cyclops/vo/line8.mp3",
+   "start": 56.655,
+   "dur": 7.941,
+   "sentences": [
+    {
+     "text": "No SOS.",
+     "start": 56.655,
+     "end": 57.841,
+     "words": [
+      {
+       "w": "No",
+       "start": 56.655,
+       "end": 57.174
+      },
+      {
+       "w": "SOS.",
+       "start": 57.174,
+       "end": 57.841
+      }
+     ]
+    },
+    {
+     "text": "No lifeboats.",
+     "start": 58.358,
+     "end": 59.286,
+     "words": [
+      {
+       "w": "No",
+       "start": 58.358,
+       "end": 58.59
+      },
+      {
+       "w": "lifeboats.",
+       "start": 58.59,
+       "end": 59.286
+      }
+     ]
+    },
+    {
+     "text": "No wreckage.",
+     "start": 59.681,
+     "end": 60.406,
+     "words": [
+      {
+       "w": "No",
+       "start": 59.681,
+       "end": 59.876
+      },
+      {
+       "w": "wreckage.",
+       "start": 59.876,
+       "end": 60.406
+      }
+     ]
+    },
+    {
+     "text": "No bodies.",
+     "start": 60.935,
+     "end": 61.675,
+     "words": [
+      {
+       "w": "No",
+       "start": 60.935,
+       "end": 61.17
+      },
+      {
+       "w": "bodies.",
+       "start": 61.17,
+       "end": 61.675
+      }
+     ]
+    },
+    {
+     "text": "Three hundred six people, gone.",
+     "start": 62.188,
+     "end": 64.596,
+     "words": [
+      {
+       "w": "Three",
+       "start": 62.188,
+       "end": 62.539
+      },
+      {
+       "w": "hundred",
+       "start": 62.539,
+       "end": 62.998
+      },
+      {
+       "w": "six",
+       "start": 62.998,
+       "end": 63.242
+      },
+      {
+       "w": "people,",
+       "start": 63.242,
+       "end": 63.647
+      },
+      {
+       "w": "gone.",
+       "start": 64.183,
+       "end": 64.596
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "cyclops/vo/line9.mp3",
+   "start": 64.796,
+   "dur": 9.012,
+   "sentences": [
+    {
+     "text": "The Navy searches the coast for weeks.",
+     "start": 64.796,
+     "end": 67.027,
+     "words": [
+      {
+       "w": "The",
+       "start": 64.796,
+       "end": 65.038
+      },
+      {
+       "w": "Navy",
+       "start": 65.038,
+       "end": 65.334
+      },
+      {
+       "w": "searches",
+       "start": 65.334,
+       "end": 65.844
+      },
+      {
+       "w": "the",
+       "start": 65.844,
+       "end": 66.086
+      },
+      {
+       "w": "coast",
+       "start": 66.086,
+       "end": 66.435
+      },
+      {
+       "w": "for",
+       "start": 66.435,
+       "end": 66.677
+      },
+      {
+       "w": "weeks.",
+       "start": 66.677,
+       "end": 67.027
+      }
+     ]
+    },
+    {
+     "text": "Nothing.",
+     "start": 67.473,
+     "end": 68.045,
+     "words": [
+      {
+       "w": "Nothing.",
+       "start": 67.473,
+       "end": 68.045
+      }
+     ]
+    },
+    {
+     "text": "President Woodrow Wilson said only God and the sea know what happened to that great ship.",
+     "start": 68.693,
+     "end": 73.808,
+     "words": [
+      {
+       "w": "President",
+       "start": 68.693,
+       "end": 69.247
+      },
+      {
+       "w": "Woodrow",
+       "start": 69.247,
+       "end": 69.695
+      },
+      {
+       "w": "Wilson",
+       "start": 69.695,
+       "end": 70.09
+      },
+      {
+       "w": "said",
+       "start": 70.09,
+       "end": 70.381
+      },
+      {
+       "w": "only",
+       "start": 70.381,
+       "end": 70.671
+      },
+      {
+       "w": "God",
+       "start": 70.671,
+       "end": 70.908
+      },
+      {
+       "w": "and",
+       "start": 70.908,
+       "end": 71.145
+      },
+      {
+       "w": "the",
+       "start": 71.145,
+       "end": 71.383
+      },
+      {
+       "w": "sea",
+       "start": 71.383,
+       "end": 71.62
+      },
+      {
+       "w": "know",
+       "start": 71.62,
+       "end": 71.91
+      },
+      {
+       "w": "what",
+       "start": 71.91,
+       "end": 72.2
+      },
+      {
+       "w": "happened",
+       "start": 72.2,
+       "end": 72.701
+      },
+      {
+       "w": "to",
+       "start": 72.701,
+       "end": 72.885
+      },
+      {
+       "w": "that",
+       "start": 72.885,
+       "end": 73.176
+      },
+      {
+       "w": "great",
+       "start": 73.176,
+       "end": 73.518
+      },
+      {
+       "w": "ship.",
+       "start": 73.518,
+       "end": 73.808
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "cyclops/vo/line10.mp3",
+   "start": 74.008,
+   "dur": 4.023,
+   "sentences": [
+    {
+     "text": "So what did happen?",
+     "start": 74.008,
+     "end": 75.522,
+     "words": [
+      {
+       "w": "So",
+       "start": 74.008,
+       "end": 74.261
+      },
+      {
+       "w": "what",
+       "start": 74.261,
+       "end": 74.657
+      },
+      {
+       "w": "did",
+       "start": 74.657,
+       "end": 74.982
+      },
+      {
+       "w": "happen?",
+       "start": 74.982,
+       "end": 75.522
+      }
+     ]
+    },
+    {
+     "text": "The first theories pointed at the captain.",
+     "start": 76.052,
+     "end": 78.031,
+     "words": [
+      {
+       "w": "The",
+       "start": 76.052,
+       "end": 76.247
+      },
+      {
+       "w": "first",
+       "start": 76.247,
+       "end": 76.53
+      },
+      {
+       "w": "theories",
+       "start": 76.53,
+       "end": 76.944
+      },
+      {
+       "w": "pointed",
+       "start": 76.944,
+       "end": 77.313
+      },
+      {
+       "w": "at",
+       "start": 77.313,
+       "end": 77.466
+      },
+      {
+       "w": "the",
+       "start": 77.466,
+       "end": 77.661
+      },
+      {
+       "w": "captain.",
+       "start": 77.661,
+       "end": 78.031
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "cyclops/vo/line11.mp3",
+   "start": 78.231,
+   "dur": 8.986,
+   "sentences": [
+    {
+     "text": "Did he hand the ship to the enemy?",
+     "start": 78.231,
+     "end": 79.948,
+     "words": [
+      {
+       "w": "Did",
+       "start": 78.231,
+       "end": 78.434
+      },
+      {
+       "w": "he",
+       "start": 78.434,
+       "end": 78.593
+      },
+      {
+       "w": "hand",
+       "start": 78.593,
+       "end": 78.841
+      },
+      {
+       "w": "the",
+       "start": 78.841,
+       "end": 79.044
+      },
+      {
+       "w": "ship",
+       "start": 79.044,
+       "end": 79.293
+      },
+      {
+       "w": "to",
+       "start": 79.293,
+       "end": 79.451
+      },
+      {
+       "w": "the",
+       "start": 79.451,
+       "end": 79.654
+      },
+      {
+       "w": "enemy?",
+       "start": 79.654,
+       "end": 79.948
+      }
+     ]
+    },
+    {
+     "text": "After the war, investigators checked the German records.",
+     "start": 80.634,
+     "end": 83.768,
+     "words": [
+      {
+       "w": "After",
+       "start": 80.634,
+       "end": 80.972
+      },
+      {
+       "w": "the",
+       "start": 80.972,
+       "end": 81.206
+      },
+      {
+       "w": "war,",
+       "start": 81.206,
+       "end": 81.44
+      },
+      {
+       "w": "investigators",
+       "start": 81.661,
+       "end": 82.363
+      },
+      {
+       "w": "checked",
+       "start": 82.363,
+       "end": 82.775
+      },
+      {
+       "w": "the",
+       "start": 82.775,
+       "end": 82.993
+      },
+      {
+       "w": "German",
+       "start": 82.993,
+       "end": 83.357
+      },
+      {
+       "w": "records.",
+       "start": 83.357,
+       "end": 83.768
+      }
+     ]
+    },
+    {
+     "text": "No submarine claimed her.",
+     "start": 84.223,
+     "end": 85.531,
+     "words": [
+      {
+       "w": "No",
+       "start": 84.223,
+       "end": 84.392
+      },
+      {
+       "w": "submarine",
+       "start": 84.392,
+       "end": 84.901
+      },
+      {
+       "w": "claimed",
+       "start": 84.901,
+       "end": 85.313
+      },
+      {
+       "w": "her.",
+       "start": 85.313,
+       "end": 85.531
+      }
+     ]
+    },
+    {
+     "text": "No sign of a capture.",
+     "start": 85.923,
+     "end": 87.217,
+     "words": [
+      {
+       "w": "No",
+       "start": 85.923,
+       "end": 86.116
+      },
+      {
+       "w": "sign",
+       "start": 86.116,
+       "end": 86.419
+      },
+      {
+       "w": "of",
+       "start": 86.419,
+       "end": 86.611
+      },
+      {
+       "w": "a",
+       "start": 86.611,
+       "end": 86.749
+      },
+      {
+       "w": "capture.",
+       "start": 86.749,
+       "end": 87.217
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "cyclops/vo/line12.mp3",
+   "start": 87.417,
+   "dur": 9.9,
+   "sentences": [
+    {
+     "text": "Then, in 1941, two of her sister ships vanished in the same waters, weeks apart.",
+     "start": 87.417,
+     "end": 93.469,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 87.417,
+       "end": 87.762
+      },
+      {
+       "w": "in",
+       "start": 87.762,
+       "end": 88.042
+      },
+      {
+       "w": "1941,",
+       "start": 88.042,
+       "end": 89.439
+      },
+      {
+       "w": "two",
+       "start": 89.736,
+       "end": 89.966
+      },
+      {
+       "w": "of",
+       "start": 89.966,
+       "end": 90.145
+      },
+      {
+       "w": "her",
+       "start": 90.145,
+       "end": 90.376
+      },
+      {
+       "w": "sister",
+       "start": 90.376,
+       "end": 90.76
+      },
+      {
+       "w": "ships",
+       "start": 90.76,
+       "end": 91.092
+      },
+      {
+       "w": "vanished",
+       "start": 91.092,
+       "end": 91.579
+      },
+      {
+       "w": "in",
+       "start": 91.579,
+       "end": 91.758
+      },
+      {
+       "w": "the",
+       "start": 91.758,
+       "end": 91.988
+      },
+      {
+       "w": "same",
+       "start": 91.988,
+       "end": 92.27
+      },
+      {
+       "w": "waters,",
+       "start": 92.27,
+       "end": 92.654
+      },
+      {
+       "w": "weeks",
+       "start": 92.654,
+       "end": 93.061
+      },
+      {
+       "w": "apart.",
+       "start": 93.061,
+       "end": 93.469
+      }
+     ]
+    },
+    {
+     "text": "Both full of heavy ore.",
+     "start": 93.867,
+     "end": 95.334,
+     "words": [
+      {
+       "w": "Both",
+       "start": 93.867,
+       "end": 94.183
+      },
+      {
+       "w": "full",
+       "start": 94.183,
+       "end": 94.499
+      },
+      {
+       "w": "of",
+       "start": 94.499,
+       "end": 94.701
+      },
+      {
+       "w": "heavy",
+       "start": 94.701,
+       "end": 95.075
+      },
+      {
+       "w": "ore.",
+       "start": 95.075,
+       "end": 95.334
+      }
+     ]
+    },
+    {
+     "text": "Neither one called for help.",
+     "start": 95.712,
+     "end": 97.318,
+     "words": [
+      {
+       "w": "Neither",
+       "start": 95.712,
+       "end": 96.16
+      },
+      {
+       "w": "one",
+       "start": 96.16,
+       "end": 96.397
+      },
+      {
+       "w": "called",
+       "start": 96.397,
+       "end": 96.791
+      },
+      {
+       "w": "for",
+       "start": 96.791,
+       "end": 97.028
+      },
+      {
+       "w": "help.",
+       "start": 97.028,
+       "end": 97.318
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "cyclops/vo/line13.mp3",
+   "start": 97.518,
+   "dur": 5.878,
+   "sentences": [
+    {
+     "text": "Three ships, the same design, the same kind of cargo, all gone without a word.",
+     "start": 97.518,
+     "end": 103.395,
+     "words": [
+      {
+       "w": "Three",
+       "start": 97.518,
+       "end": 97.955
+      },
+      {
+       "w": "ships,",
+       "start": 97.955,
+       "end": 98.392
+      },
+      {
+       "w": "the",
+       "start": 98.782,
+       "end": 99.031
+      },
+      {
+       "w": "same",
+       "start": 99.031,
+       "end": 99.336
+      },
+      {
+       "w": "design,",
+       "start": 99.336,
+       "end": 99.752
+      },
+      {
+       "w": "the",
+       "start": 100.099,
+       "end": 100.332
+      },
+      {
+       "w": "same",
+       "start": 100.332,
+       "end": 100.617
+      },
+      {
+       "w": "kind",
+       "start": 100.617,
+       "end": 100.903
+      },
+      {
+       "w": "of",
+       "start": 100.903,
+       "end": 101.084
+      },
+      {
+       "w": "cargo,",
+       "start": 101.084,
+       "end": 101.422
+      },
+      {
+       "w": "all",
+       "start": 101.826,
+       "end": 102.093
+      },
+      {
+       "w": "gone",
+       "start": 102.093,
+       "end": 102.418
+      },
+      {
+       "w": "without",
+       "start": 102.418,
+       "end": 102.922
+      },
+      {
+       "w": "a",
+       "start": 102.922,
+       "end": 103.07
+      },
+      {
+       "w": "word.",
+       "start": 103.07,
+       "end": 103.395
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "cyclops/vo/line14.mp3",
+   "start": 103.595,
+   "dur": 10.893,
+   "sentences": [
+    {
+     "text": "Many experts now think the ship itself was the answer.",
+     "start": 103.595,
+     "end": 106.572,
+     "words": [
+      {
+       "w": "Many",
+       "start": 103.595,
+       "end": 103.873
+      },
+      {
+       "w": "experts",
+       "start": 103.873,
+       "end": 104.302
+      },
+      {
+       "w": "now",
+       "start": 104.302,
+       "end": 104.529
+      },
+      {
+       "w": "think",
+       "start": 104.529,
+       "end": 104.857
+      },
+      {
+       "w": "the",
+       "start": 104.857,
+       "end": 105.084
+      },
+      {
+       "w": "ship",
+       "start": 105.084,
+       "end": 105.361
+      },
+      {
+       "w": "itself",
+       "start": 105.361,
+       "end": 105.74
+      },
+      {
+       "w": "was",
+       "start": 105.74,
+       "end": 105.967
+      },
+      {
+       "w": "the",
+       "start": 105.967,
+       "end": 106.194
+      },
+      {
+       "w": "answer.",
+       "start": 106.194,
+       "end": 106.572
+      }
+     ]
+    },
+    {
+     "text": "Too much weight, one engine, maybe a storm.",
+     "start": 107.038,
+     "end": 109.814,
+     "words": [
+      {
+       "w": "Too",
+       "start": 107.038,
+       "end": 107.239
+      },
+      {
+       "w": "much",
+       "start": 107.239,
+       "end": 107.484
+      },
+      {
+       "w": "weight,",
+       "start": 107.484,
+       "end": 107.819
+      },
+      {
+       "w": "one",
+       "start": 108.01,
+       "end": 108.291
+      },
+      {
+       "w": "engine,",
+       "start": 108.291,
+       "end": 108.758
+      },
+      {
+       "w": "maybe",
+       "start": 108.988,
+       "end": 109.334
+      },
+      {
+       "w": "a",
+       "start": 109.334,
+       "end": 109.467
+      },
+      {
+       "w": "storm.",
+       "start": 109.467,
+       "end": 109.814
+      }
+     ]
+    },
+    {
+     "text": "She could have broken apart and sunk in minutes, too fast to send a call.",
+     "start": 110.28,
+     "end": 114.488,
+     "words": [
+      {
+       "w": "She",
+       "start": 110.28,
+       "end": 110.484
+      },
+      {
+       "w": "could",
+       "start": 110.484,
+       "end": 110.78
+      },
+      {
+       "w": "have",
+       "start": 110.78,
+       "end": 111.03
+      },
+      {
+       "w": "broken",
+       "start": 111.03,
+       "end": 111.372
+      },
+      {
+       "w": "apart",
+       "start": 111.372,
+       "end": 111.667
+      },
+      {
+       "w": "and",
+       "start": 111.667,
+       "end": 111.872
+      },
+      {
+       "w": "sunk",
+       "start": 111.872,
+       "end": 112.122
+      },
+      {
+       "w": "in",
+       "start": 112.122,
+       "end": 112.282
+      },
+      {
+       "w": "minutes,",
+       "start": 112.282,
+       "end": 112.668
+      },
+      {
+       "w": "too",
+       "start": 113.074,
+       "end": 113.31
+      },
+      {
+       "w": "fast",
+       "start": 113.31,
+       "end": 113.598
+      },
+      {
+       "w": "to",
+       "start": 113.598,
+       "end": 113.781
+      },
+      {
+       "w": "send",
+       "start": 113.781,
+       "end": 114.069
+      },
+      {
+       "w": "a",
+       "start": 114.069,
+       "end": 114.2
+      },
+      {
+       "w": "call.",
+       "start": 114.2,
+       "end": 114.488
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "cyclops/vo/line15.mp3",
+   "start": 114.688,
+   "dur": 7.758,
+   "sentences": [
+    {
+     "text": "That's how the Cyclops became part of the Bermuda Triangle legend.",
+     "start": 114.688,
+     "end": 117.992,
+     "words": [
+      {
+       "w": "That's",
+       "start": 114.688,
+       "end": 114.993
+      },
+      {
+       "w": "how",
+       "start": 114.993,
+       "end": 115.204
+      },
+      {
+       "w": "the",
+       "start": 115.204,
+       "end": 115.415
+      },
+      {
+       "w": "Cyclops",
+       "start": 115.415,
+       "end": 115.813
+      },
+      {
+       "w": "became",
+       "start": 115.813,
+       "end": 116.165
+      },
+      {
+       "w": "part",
+       "start": 116.165,
+       "end": 116.422
+      },
+      {
+       "w": "of",
+       "start": 116.422,
+       "end": 116.586
+      },
+      {
+       "w": "the",
+       "start": 116.586,
+       "end": 116.797
+      },
+      {
+       "w": "Bermuda",
+       "start": 116.797,
+       "end": 117.196
+      },
+      {
+       "w": "Triangle",
+       "start": 117.196,
+       "end": 117.641
+      },
+      {
+       "w": "legend.",
+       "start": 117.641,
+       "end": 117.992
+      }
+     ]
+    },
+    {
+     "text": "More than a hundred years later, her wreck has never been found.",
+     "start": 118.589,
+     "end": 122.447,
+     "words": [
+      {
+       "w": "More",
+       "start": 118.589,
+       "end": 118.841
+      },
+      {
+       "w": "than",
+       "start": 118.841,
+       "end": 119.093
+      },
+      {
+       "w": "a",
+       "start": 119.093,
+       "end": 119.208
+      },
+      {
+       "w": "hundred",
+       "start": 119.208,
+       "end": 119.597
+      },
+      {
+       "w": "years",
+       "start": 119.597,
+       "end": 119.895
+      },
+      {
+       "w": "later,",
+       "start": 119.895,
+       "end": 120.193
+      },
+      {
+       "w": "her",
+       "start": 120.644,
+       "end": 120.882
+      },
+      {
+       "w": "wreck",
+       "start": 120.882,
+       "end": 121.227
+      },
+      {
+       "w": "has",
+       "start": 121.227,
+       "end": 121.466
+      },
+      {
+       "w": "never",
+       "start": 121.466,
+       "end": 121.81
+      },
+      {
+       "w": "been",
+       "start": 121.81,
+       "end": 122.102
+      },
+      {
+       "w": "found.",
+       "start": 122.102,
+       "end": 122.447
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "cyclops/vo/line16.mp3",
+   "start": 122.647,
+   "dur": 12.356,
+   "sentences": [
+    {
+     "text": "Storm, sabotage, or something else?",
+     "start": 122.647,
+     "end": 125.411,
+     "words": [
+      {
+       "w": "Storm,",
+       "start": 122.647,
+       "end": 123.119
+      },
+      {
+       "w": "sabotage,",
+       "start": 123.378,
+       "end": 123.892
+      },
+      {
+       "w": "or",
+       "start": 123.892,
+       "end": 124.165
+      },
+      {
+       "w": "something",
+       "start": 124.165,
+       "end": 124.982
+      },
+      {
+       "w": "else?",
+       "start": 124.982,
+       "end": 125.411
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 125.781,
+     "end": 126.739,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 125.781,
+       "end": 125.98
+      },
+      {
+       "w": "me",
+       "start": 125.98,
+       "end": 126.107
+      },
+      {
+       "w": "in",
+       "start": 126.107,
+       "end": 126.233
+      },
+      {
+       "w": "the",
+       "start": 126.233,
+       "end": 126.396
+      },
+      {
+       "w": "comments.",
+       "start": 126.396,
+       "end": 126.739
+      }
+     ]
+    },
+    {
+     "text": "Then watch the Lost Colony of Roanoke, one hundred fifteen people and one word.",
+     "start": 127.082,
+     "end": 132.243,
+     "words": [
+      {
+       "w": "Then",
+       "start": 127.082,
+       "end": 127.411
+      },
+      {
+       "w": "watch",
+       "start": 127.411,
+       "end": 127.799
+      },
+      {
+       "w": "the",
+       "start": 127.799,
+       "end": 128.068
+      },
+      {
+       "w": "Lost",
+       "start": 128.068,
+       "end": 128.397
+      },
+      {
+       "w": "Colony",
+       "start": 128.397,
+       "end": 128.845
+      },
+      {
+       "w": "of",
+       "start": 128.845,
+       "end": 129.055
+      },
+      {
+       "w": "Roanoke,",
+       "start": 129.055,
+       "end": 129.563
+      },
+      {
+       "w": "one",
+       "start": 129.877,
+       "end": 130.122
+      },
+      {
+       "w": "hundred",
+       "start": 130.122,
+       "end": 130.584
+      },
+      {
+       "w": "fifteen",
+       "start": 130.584,
+       "end": 131.046
+      },
+      {
+       "w": "people",
+       "start": 131.046,
+       "end": 131.454
+      },
+      {
+       "w": "and",
+       "start": 131.454,
+       "end": 131.699
+      },
+      {
+       "w": "one",
+       "start": 131.699,
+       "end": 131.944
+      },
+      {
+       "w": "word.",
+       "start": 131.944,
+       "end": 132.243
+      }
+     ]
+    },
+    {
+     "text": "And follow for a new mystery every day.",
+     "start": 132.639,
+     "end": 134.818,
+     "words": [
+      {
+       "w": "And",
+       "start": 132.639,
+       "end": 132.867
+      },
+      {
+       "w": "follow",
+       "start": 132.867,
+       "end": 133.247
+      },
+      {
+       "w": "for",
+       "start": 133.247,
+       "end": 133.475
+      },
+      {
+       "w": "a",
+       "start": 133.475,
+       "end": 133.602
+      },
+      {
+       "w": "new",
+       "start": 133.602,
+       "end": 133.83
+      },
+      {
+       "w": "mystery",
+       "start": 133.83,
+       "end": 134.26
+      },
+      {
+       "w": "every",
+       "start": 134.26,
+       "end": 134.59
+      },
+      {
+       "w": "day.",
+       "start": 134.59,
+       "end": 134.818
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
