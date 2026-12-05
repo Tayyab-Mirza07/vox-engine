@@ -41,6 +41,8 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   Pick topics from vidIQ data (US/UK audience; "N people vanished / never found" performs best). Budget ≈3.3K ElevenLabs
   credits per Short (voice ~2.6K + 4 stills ~0.8K) → ~100K/month.
 - The owner writes in Roman Urdu/Hinglish; reply in the same.
+- Length/strategy (owner, 5 Dec 2026): no viral cuts of old Shorts — growth must come from picking a topic that is viral on its own;
+  new Shorts ≈2:00 (1:50–2:15). Channel 5 Dec: 75 subs, 20.4K views, 29 videos; views/day fell from ~1.3K (late Nov) to ~150.
 - **Production skills (from 4 Dec 2026, owner request — use them for every new video):** clone read-only at session start
   (`GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/Tayyab-Mirza07/<repo> /home/user/tayyab-mirza07/<repo>`):
   - `lemo-opuscar` — 99 code-made film styles (`styles/README.md` index, each `styles/<slug>/STYLE.md`; follow `AGENTS.md`/`DIRECTOR.md`).
