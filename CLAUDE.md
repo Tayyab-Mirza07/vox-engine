@@ -43,6 +43,8 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
 - The owner writes in Roman Urdu/Hinglish; reply in the same.
 - Length/strategy (owner, 5 Dec 2026): no viral cuts of old Shorts — growth must come from picking a topic that is viral on its own;
   new Shorts ≈2:00 (1:50–2:15). Channel 5 Dec: 75 subs, 20.4K views, 29 videos; views/day fell from ~1.3K (late Nov) to ~150.
+  Pompeii FINAL HOURS (2:55, published 5 Dec) got 1.1K views / 74.3% APV / 30 likes on day 1 (#1 of last 10): famous, recognizable
+  topics in FINAL HOURS format hold viewers even near 3:00 — keep ~2:00 for obscure topics, allow up to ~2:50 for big famous ones.
 - **Production skills (from 4 Dec 2026, owner request — use them for every new video):** clone read-only at session start
   (`GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/Tayyab-Mirza07/<repo> /home/user/tayyab-mirza07/<repo>`):
   - `lemo-opuscar` — 99 code-made film styles (`styles/README.md` index, each `styles/<slug>/STYLE.md`; follow `AGENTS.md`/`DIRECTOR.md`).
