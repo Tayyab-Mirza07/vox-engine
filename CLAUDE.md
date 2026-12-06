@@ -45,6 +45,10 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   new Shorts ≈2:00 (1:50–2:15). Channel 5 Dec: 75 subs, 20.4K views, 29 videos; views/day fell from ~1.3K (late Nov) to ~150.
   Pompeii FINAL HOURS (2:55, published 5 Dec) got 1.1K views / 74.3% APV / 30 likes on day 1 (#1 of last 10): famous, recognizable
   topics in FINAL HOURS format hold viewers even near 3:00 — keep ~2:00 for obscure topics, allow up to ~2:50 for big famous ones.
+  Audience (owner, 6 Dec 2026): mostly age 35–65+, 24% US, the rest Western (no Asian/Middle-East share). Write for them: 20th-century
+  events they remember (1950s–2000s), WWII/Cold War, famous disasters and cases; calm documentary tone, no slang/memes, big readable
+  captions, no hyper-fast cuts; don't speed the narrator up (no atempo >1.0) on big topics — let them run to ~2:50 instead.
+  Facebook matters for this age group: post every Short there too.
 - **Production skills (from 4 Dec 2026, owner request — use them for every new video):** clone read-only at session start
   (`GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/Tayyab-Mirza07/<repo> /home/user/tayyab-mirza07/<repo>`):
   - `lemo-opuscar` — 99 code-made film styles (`styles/README.md` index, each `styles/<slug>/STYLE.md`; follow `AGENTS.md`/`DIRECTOR.md`).
