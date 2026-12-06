@@ -199,6 +199,12 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Dossier kit + drawn `Collier` (A-frame derricks; `sink`/`split`/`ghost`), sea, cracked-engine, route and triangle maps; captain and crew never
   named (faceless figure with officer's cap); 4 PD Navy/Wilson photos + CC BY-SA ore photo; Fitzgerald music re-used (trimmed); VO atempo 1.04; 2:16;
   CTA to Roanoke; thumbnail `CyclopsThumb`.
+- `Earhart` — FINAL HOURS #7: Amelia Earhart's last flight (2 Jul 1937: 10 AM Lae take-off → Howland 2,500+ mi → Itasca one-way radio →
+  6:14 "200 miles out" → 7:42 "we must be on you" → 7:58 circling → 8:43 line 157/337 → static → 16-day search → fuel / Nikumaroro (1940 bones,
+  2018 study) / Japan (2017 photo found in a 1935 book) → 2024 sonar "plane" was a rock); `src/earhart/`, `public/earhart/{vo,photos,cta,music.mp3}`.
+  Dossier kit + drawn `Electra`, typed `RadioCard`, `FuelGauge`, one-way radio diagram, `PacificMap`, line-of-position card, static, sonar;
+  navigator never named or shown; 5 PD photos (Underwood, Smithsonian, USCG Itasca, USFWS Howland, NASA Nikumaroro); 2017 photo and sonar image
+  only as labelled drawings; "ship's time" clock HUD; Flannan music re-used (trimmed, no atempo); 2:43; CTA to USS Cyclops; thumbnail `EarhartThumb`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

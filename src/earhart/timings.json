@@ -1,0 +1,2534 @@
+{
+ "total": 162.731,
+ "lines": [
+  {
+   "index": 0,
+   "file": "earhart/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 12.173,
+   "sentences": [
+    {
+     "text": "Seven forty-two in the morning.",
+     "start": 0.25,
+     "end": 1.827,
+     "words": [
+      {
+       "w": "Seven",
+       "start": 0.25,
+       "end": 0.565
+      },
+      {
+       "w": "forty-two",
+       "start": 0.565,
+       "end": 1.026
+      },
+      {
+       "w": "in",
+       "start": 1.026,
+       "end": 1.196
+      },
+      {
+       "w": "the",
+       "start": 1.196,
+       "end": 1.414
+      },
+      {
+       "w": "morning.",
+       "start": 1.414,
+       "end": 1.827
+      }
+     ]
+    },
+    {
+     "text": "A woman's voice crackles over the radio.",
+     "start": 2.377,
+     "end": 4.537,
+     "words": [
+      {
+       "w": "A",
+       "start": 2.377,
+       "end": 2.504
+      },
+      {
+       "w": "woman's",
+       "start": 2.504,
+       "end": 2.885
+      },
+      {
+       "w": "voice",
+       "start": 2.885,
+       "end": 3.216
+      },
+      {
+       "w": "crackles",
+       "start": 3.216,
+       "end": 3.699
+      },
+      {
+       "w": "over",
+       "start": 3.699,
+       "end": 3.978
+      },
+      {
+       "w": "the",
+       "start": 3.978,
+       "end": 4.207
+      },
+      {
+       "w": "radio.",
+       "start": 4.207,
+       "end": 4.537
+      }
+     ]
+    },
+    {
+     "text": "We must be on you, but cannot see you.",
+     "start": 4.962,
+     "end": 7.141,
+     "words": [
+      {
+       "w": "We",
+       "start": 4.962,
+       "end": 5.146
+      },
+      {
+       "w": "must",
+       "start": 5.146,
+       "end": 5.435
+      },
+      {
+       "w": "be",
+       "start": 5.435,
+       "end": 5.619
+      },
+      {
+       "w": "on",
+       "start": 5.619,
+       "end": 5.802
+      },
+      {
+       "w": "you,",
+       "start": 5.802,
+       "end": 6.039
+      },
+      {
+       "w": "but",
+       "start": 6.039,
+       "end": 6.275
+      },
+      {
+       "w": "cannot",
+       "start": 6.275,
+       "end": 6.669
+      },
+      {
+       "w": "see",
+       "start": 6.669,
+       "end": 6.905
+      },
+      {
+       "w": "you.",
+       "start": 6.905,
+       "end": 7.141
+      }
+     ]
+    },
+    {
+     "text": "Gas is running low.",
+     "start": 7.462,
+     "end": 8.678,
+     "words": [
+      {
+       "w": "Gas",
+       "start": 7.462,
+       "end": 7.723
+      },
+      {
+       "w": "is",
+       "start": 7.723,
+       "end": 7.925
+      },
+      {
+       "w": "running",
+       "start": 7.925,
+       "end": 8.417
+      },
+      {
+       "w": "low.",
+       "start": 8.417,
+       "end": 8.678
+      }
+     ]
+    },
+    {
+     "text": "One hour later, Amelia Earhart was gone.",
+     "start": 9.429,
+     "end": 12.423,
+     "words": [
+      {
+       "w": "One",
+       "start": 9.429,
+       "end": 9.66
+      },
+      {
+       "w": "hour",
+       "start": 9.66,
+       "end": 9.942
+      },
+      {
+       "w": "later,",
+       "start": 9.942,
+       "end": 10.276
+      },
+      {
+       "w": "Amelia",
+       "start": 10.643,
+       "end": 11.157
+      },
+      {
+       "w": "Earhart",
+       "start": 11.157,
+       "end": 11.738
+      },
+      {
+       "w": "was",
+       "start": 11.738,
+       "end": 12.047
+      },
+      {
+       "w": "gone.",
+       "start": 12.047,
+       "end": 12.423
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "earhart/vo/line1.mp3",
+   "start": 12.723,
+   "dur": 2.847,
+   "sentences": [
+    {
+     "text": "These are Amelia Earhart's final hours.",
+     "start": 12.723,
+     "end": 15.57,
+     "words": [
+      {
+       "w": "These",
+       "start": 12.723,
+       "end": 13.174
+      },
+      {
+       "w": "are",
+       "start": 13.174,
+       "end": 13.487
+      },
+      {
+       "w": "Amelia",
+       "start": 13.487,
+       "end": 14.008
+      },
+      {
+       "w": "Earhart's",
+       "start": 14.008,
+       "end": 14.668
+      },
+      {
+       "w": "final",
+       "start": 14.668,
+       "end": 15.119
+      },
+      {
+       "w": "hours.",
+       "start": 15.119,
+       "end": 15.57
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "earhart/vo/line2.mp3",
+   "start": 15.87,
+   "dur": 11.833,
+   "sentences": [
+    {
+     "text": "July 2nd, 1937.",
+     "start": 15.87,
+     "end": 18.1,
+     "words": [
+      {
+       "w": "July",
+       "start": 15.87,
+       "end": 16.357
+      },
+      {
+       "w": "2nd,",
+       "start": 16.357,
+       "end": 16.754
+      },
+      {
+       "w": "1937.",
+       "start": 16.941,
+       "end": 18.1
+      }
+     ]
+    },
+    {
+     "text": "Lae, New Guinea.",
+     "start": 18.616,
+     "end": 19.682,
+     "words": [
+      {
+       "w": "Lae,",
+       "start": 18.616,
+       "end": 19.017
+      },
+      {
+       "w": "New",
+       "start": 19.168,
+       "end": 19.361
+      },
+      {
+       "w": "Guinea.",
+       "start": 19.361,
+       "end": 19.682
+      }
+     ]
+    },
+    {
+     "text": "The most famous woman pilot in the world is twenty-two thousand miles into a flight around the planet.",
+     "start": 20.241,
+     "end": 26.019,
+     "words": [
+      {
+       "w": "The",
+       "start": 20.241,
+       "end": 20.478
+      },
+      {
+       "w": "most",
+       "start": 20.478,
+       "end": 20.767
+      },
+      {
+       "w": "famous",
+       "start": 20.767,
+       "end": 21.161
+      },
+      {
+       "w": "woman",
+       "start": 21.161,
+       "end": 21.502
+      },
+      {
+       "w": "pilot",
+       "start": 21.502,
+       "end": 21.843
+      },
+      {
+       "w": "in",
+       "start": 21.843,
+       "end": 22.027
+      },
+      {
+       "w": "the",
+       "start": 22.027,
+       "end": 22.264
+      },
+      {
+       "w": "world",
+       "start": 22.264,
+       "end": 22.605
+      },
+      {
+       "w": "is",
+       "start": 22.605,
+       "end": 22.789
+      },
+      {
+       "w": "twenty-two",
+       "start": 22.789,
+       "end": 23.34
+      },
+      {
+       "w": "thousand",
+       "start": 23.34,
+       "end": 23.839
+      },
+      {
+       "w": "miles",
+       "start": 23.839,
+       "end": 24.181
+      },
+      {
+       "w": "into",
+       "start": 24.181,
+       "end": 24.47
+      },
+      {
+       "w": "a",
+       "start": 24.47,
+       "end": 24.601
+      },
+      {
+       "w": "flight",
+       "start": 24.601,
+       "end": 24.995
+      },
+      {
+       "w": "around",
+       "start": 24.995,
+       "end": 25.389
+      },
+      {
+       "w": "the",
+       "start": 25.389,
+       "end": 25.625
+      },
+      {
+       "w": "planet.",
+       "start": 25.625,
+       "end": 26.019
+      }
+     ]
+    },
+    {
+     "text": "Seven thousand to go.",
+     "start": 26.45,
+     "end": 27.704,
+     "words": [
+      {
+       "w": "Seven",
+       "start": 26.45,
+       "end": 26.805
+      },
+      {
+       "w": "thousand",
+       "start": 26.805,
+       "end": 27.322
+      },
+      {
+       "w": "to",
+       "start": 27.322,
+       "end": 27.513
+      },
+      {
+       "w": "go.",
+       "start": 27.513,
+       "end": 27.704
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "earhart/vo/line3.mp3",
+   "start": 28.004,
+   "dur": 6.949,
+   "sentences": [
+    {
+     "text": "At 10 AM, she and her navigator take off in a silver Lockheed Electra, loaded with all the fuel it can carry.",
+     "start": 28.004,
+     "end": 34.952,
+     "words": [
+      {
+       "w": "At",
+       "start": 28.004,
+       "end": 28.226
+      },
+      {
+       "w": "10",
+       "start": 28.226,
+       "end": 28.512
+      },
+      {
+       "w": "AM,",
+       "start": 28.512,
+       "end": 28.861
+      },
+      {
+       "w": "she",
+       "start": 29.037,
+       "end": 29.272
+      },
+      {
+       "w": "and",
+       "start": 29.272,
+       "end": 29.507
+      },
+      {
+       "w": "her",
+       "start": 29.507,
+       "end": 29.742
+      },
+      {
+       "w": "navigator",
+       "start": 29.742,
+       "end": 30.29
+      },
+      {
+       "w": "take",
+       "start": 30.29,
+       "end": 30.577
+      },
+      {
+       "w": "off",
+       "start": 30.577,
+       "end": 30.812
+      },
+      {
+       "w": "in",
+       "start": 30.812,
+       "end": 30.995
+      },
+      {
+       "w": "a",
+       "start": 30.995,
+       "end": 31.125
+      },
+      {
+       "w": "silver",
+       "start": 31.125,
+       "end": 31.517
+      },
+      {
+       "w": "Lockheed",
+       "start": 31.517,
+       "end": 32.013
+      },
+      {
+       "w": "Electra,",
+       "start": 32.013,
+       "end": 32.456
+      },
+      {
+       "w": "loaded",
+       "start": 32.748,
+       "end": 33.142
+      },
+      {
+       "w": "with",
+       "start": 33.142,
+       "end": 33.431
+      },
+      {
+       "w": "all",
+       "start": 33.431,
+       "end": 33.667
+      },
+      {
+       "w": "the",
+       "start": 33.667,
+       "end": 33.903
+      },
+      {
+       "w": "fuel",
+       "start": 33.903,
+       "end": 34.192
+      },
+      {
+       "w": "it",
+       "start": 34.192,
+       "end": 34.375
+      },
+      {
+       "w": "can",
+       "start": 34.375,
+       "end": 34.611
+      },
+      {
+       "w": "carry.",
+       "start": 34.611,
+       "end": 34.952
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "earhart/vo/line4.mp3",
+   "start": 35.252,
+   "dur": 10.188,
+   "sentences": [
+    {
+     "text": "Their target is Howland Island, a flat strip of sand in the middle of the Pacific.",
+     "start": 35.252,
+     "end": 39.981,
+     "words": [
+      {
+       "w": "Their",
+       "start": 35.252,
+       "end": 35.603
+      },
+      {
+       "w": "target",
+       "start": 35.603,
+       "end": 36.007
+      },
+      {
+       "w": "is",
+       "start": 36.007,
+       "end": 36.195
+      },
+      {
+       "w": "Howland",
+       "start": 36.195,
+       "end": 36.653
+      },
+      {
+       "w": "Island,",
+       "start": 36.653,
+       "end": 37.057
+      },
+      {
+       "w": "a",
+       "start": 37.413,
+       "end": 37.529
+      },
+      {
+       "w": "flat",
+       "start": 37.529,
+       "end": 37.783
+      },
+      {
+       "w": "strip",
+       "start": 37.783,
+       "end": 38.084
+      },
+      {
+       "w": "of",
+       "start": 38.084,
+       "end": 38.246
+      },
+      {
+       "w": "sand",
+       "start": 38.246,
+       "end": 38.501
+      },
+      {
+       "w": "in",
+       "start": 38.501,
+       "end": 38.662
+      },
+      {
+       "w": "the",
+       "start": 38.662,
+       "end": 38.871
+      },
+      {
+       "w": "middle",
+       "start": 38.871,
+       "end": 39.218
+      },
+      {
+       "w": "of",
+       "start": 39.218,
+       "end": 39.38
+      },
+      {
+       "w": "the",
+       "start": 39.38,
+       "end": 39.588
+      },
+      {
+       "w": "Pacific.",
+       "start": 39.588,
+       "end": 39.981
+      }
+     ]
+    },
+    {
+     "text": "A mile and a half long.",
+     "start": 40.389,
+     "end": 41.892,
+     "words": [
+      {
+       "w": "A",
+       "start": 40.389,
+       "end": 40.533
+      },
+      {
+       "w": "mile",
+       "start": 40.533,
+       "end": 40.851
+      },
+      {
+       "w": "and",
+       "start": 40.851,
+       "end": 41.112
+      },
+      {
+       "w": "a",
+       "start": 41.112,
+       "end": 41.256
+      },
+      {
+       "w": "half",
+       "start": 41.256,
+       "end": 41.574
+      },
+      {
+       "w": "long.",
+       "start": 41.574,
+       "end": 41.892
+      }
+     ]
+    },
+    {
+     "text": "More than two thousand five hundred miles away.",
+     "start": 42.336,
+     "end": 45.44,
+     "words": [
+      {
+       "w": "More",
+       "start": 42.336,
+       "end": 42.67
+      },
+      {
+       "w": "than",
+       "start": 42.67,
+       "end": 43.005
+      },
+      {
+       "w": "two",
+       "start": 43.005,
+       "end": 43.279
+      },
+      {
+       "w": "thousand",
+       "start": 43.279,
+       "end": 43.857
+      },
+      {
+       "w": "five",
+       "start": 43.857,
+       "end": 44.192
+      },
+      {
+       "w": "hundred",
+       "start": 44.192,
+       "end": 44.71
+      },
+      {
+       "w": "miles",
+       "start": 44.71,
+       "end": 45.105
+      },
+      {
+       "w": "away.",
+       "start": 45.105,
+       "end": 45.44
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "earhart/vo/line5.mp3",
+   "start": 45.74,
+   "dur": 4.963,
+   "sentences": [
+    {
+     "text": "Waiting there is a Coast Guard ship, the Itasca, ready to guide her in by radio.",
+     "start": 45.74,
+     "end": 50.703,
+     "words": [
+      {
+       "w": "Waiting",
+       "start": 45.74,
+       "end": 46.128
+      },
+      {
+       "w": "there",
+       "start": 46.128,
+       "end": 46.425
+      },
+      {
+       "w": "is",
+       "start": 46.425,
+       "end": 46.585
+      },
+      {
+       "w": "a",
+       "start": 46.585,
+       "end": 46.699
+      },
+      {
+       "w": "Coast",
+       "start": 46.699,
+       "end": 46.996
+      },
+      {
+       "w": "Guard",
+       "start": 46.996,
+       "end": 47.293
+      },
+      {
+       "w": "ship,",
+       "start": 47.293,
+       "end": 47.544
+      },
+      {
+       "w": "the",
+       "start": 47.843,
+       "end": 48.11
+      },
+      {
+       "w": "Itasca,",
+       "start": 48.11,
+       "end": 48.555
+      },
+      {
+       "w": "ready",
+       "start": 48.88,
+       "end": 49.223
+      },
+      {
+       "w": "to",
+       "start": 49.223,
+       "end": 49.408
+      },
+      {
+       "w": "guide",
+       "start": 49.408,
+       "end": 49.752
+      },
+      {
+       "w": "her",
+       "start": 49.752,
+       "end": 49.99
+      },
+      {
+       "w": "in",
+       "start": 49.99,
+       "end": 50.175
+      },
+      {
+       "w": "by",
+       "start": 50.175,
+       "end": 50.36
+      },
+      {
+       "w": "radio.",
+       "start": 50.36,
+       "end": 50.703
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "earhart/vo/line6.mp3",
+   "start": 51.003,
+   "dur": 7.915,
+   "sentences": [
+    {
+     "text": "All night, her voice comes in faint.",
+     "start": 51.003,
+     "end": 53.351,
+     "words": [
+      {
+       "w": "All",
+       "start": 51.003,
+       "end": 51.266
+      },
+      {
+       "w": "night,",
+       "start": 51.266,
+       "end": 51.646
+      },
+      {
+       "w": "her",
+       "start": 51.949,
+       "end": 52.179
+      },
+      {
+       "w": "voice",
+       "start": 52.179,
+       "end": 52.51
+      },
+      {
+       "w": "comes",
+       "start": 52.51,
+       "end": 52.842
+      },
+      {
+       "w": "in",
+       "start": 52.842,
+       "end": 53.02
+      },
+      {
+       "w": "faint.",
+       "start": 53.02,
+       "end": 53.351
+      }
+     ]
+    },
+    {
+     "text": "Cloudy weather.",
+     "start": 53.808,
+     "end": 54.659,
+     "words": [
+      {
+       "w": "Cloudy",
+       "start": 53.808,
+       "end": 54.207
+      },
+      {
+       "w": "weather.",
+       "start": 54.207,
+       "end": 54.659
+      }
+     ]
+    },
+    {
+     "text": "Then, just after 6 AM, about two hundred miles out.",
+     "start": 55.11,
+     "end": 58.919,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 55.11,
+       "end": 55.501
+      },
+      {
+       "w": "just",
+       "start": 55.669,
+       "end": 56.006
+      },
+      {
+       "w": "after",
+       "start": 56.006,
+       "end": 56.404
+      },
+      {
+       "w": "6",
+       "start": 56.404,
+       "end": 56.679
+      },
+      {
+       "w": "AM,",
+       "start": 56.679,
+       "end": 57.016
+      },
+      {
+       "w": "about",
+       "start": 57.384,
+       "end": 57.711
+      },
+      {
+       "w": "two",
+       "start": 57.711,
+       "end": 57.938
+      },
+      {
+       "w": "hundred",
+       "start": 57.938,
+       "end": 58.365
+      },
+      {
+       "w": "miles",
+       "start": 58.365,
+       "end": 58.692
+      },
+      {
+       "w": "out.",
+       "start": 58.692,
+       "end": 58.919
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "earhart/vo/line7.mp3",
+   "start": 59.219,
+   "dur": 5.799,
+   "sentences": [
+    {
+     "text": "But there's a problem.",
+     "start": 59.219,
+     "end": 60.627,
+     "words": [
+      {
+       "w": "But",
+       "start": 59.219,
+       "end": 59.494
+      },
+      {
+       "w": "there's",
+       "start": 59.494,
+       "end": 59.953
+      },
+      {
+       "w": "a",
+       "start": 59.953,
+       "end": 60.107
+      },
+      {
+       "w": "problem.",
+       "start": 60.107,
+       "end": 60.627
+      }
+     ]
+    },
+    {
+     "text": "The ship can hear her.",
+     "start": 61.051,
+     "end": 62.41,
+     "words": [
+      {
+       "w": "The",
+       "start": 61.051,
+       "end": 61.301
+      },
+      {
+       "w": "ship",
+       "start": 61.301,
+       "end": 61.606
+      },
+      {
+       "w": "can",
+       "start": 61.606,
+       "end": 61.855
+      },
+      {
+       "w": "hear",
+       "start": 61.855,
+       "end": 62.161
+      },
+      {
+       "w": "her.",
+       "start": 62.161,
+       "end": 62.41
+      }
+     ]
+    },
+    {
+     "text": "She can't hear the ship.",
+     "start": 63.404,
+     "end": 65.018,
+     "words": [
+      {
+       "w": "She",
+       "start": 63.404,
+       "end": 63.689
+      },
+      {
+       "w": "can't",
+       "start": 63.689,
+       "end": 64.037
+      },
+      {
+       "w": "hear",
+       "start": 64.037,
+       "end": 64.385
+      },
+      {
+       "w": "the",
+       "start": 64.385,
+       "end": 64.67
+      },
+      {
+       "w": "ship.",
+       "start": 64.67,
+       "end": 65.018
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "earhart/vo/line8.mp3",
+   "start": 65.318,
+   "dur": 7.628,
+   "sentences": [
+    {
+     "text": "7:42 AM.",
+     "start": 65.318,
+     "end": 66.706,
+     "words": [
+      {
+       "w": "7:42",
+       "start": 65.318,
+       "end": 66.324
+      },
+      {
+       "w": "AM.",
+       "start": 66.324,
+       "end": 66.706
+      }
+     ]
+    },
+    {
+     "text": "We must be on you, but cannot see you.",
+     "start": 67.254,
+     "end": 69.623,
+     "words": [
+      {
+       "w": "We",
+       "start": 67.254,
+       "end": 67.454
+      },
+      {
+       "w": "must",
+       "start": 67.454,
+       "end": 67.768
+      },
+      {
+       "w": "be",
+       "start": 67.768,
+       "end": 67.968
+      },
+      {
+       "w": "on",
+       "start": 67.968,
+       "end": 68.168
+      },
+      {
+       "w": "you,",
+       "start": 68.168,
+       "end": 68.424
+      },
+      {
+       "w": "but",
+       "start": 68.424,
+       "end": 68.681
+      },
+      {
+       "w": "cannot",
+       "start": 68.681,
+       "end": 69.11
+      },
+      {
+       "w": "see",
+       "start": 69.11,
+       "end": 69.367
+      },
+      {
+       "w": "you.",
+       "start": 69.367,
+       "end": 69.623
+      }
+     ]
+    },
+    {
+     "text": "Gas is running low.",
+     "start": 70.205,
+     "end": 71.156,
+     "words": [
+      {
+       "w": "Gas",
+       "start": 70.205,
+       "end": 70.409
+      },
+      {
+       "w": "is",
+       "start": 70.409,
+       "end": 70.567
+      },
+      {
+       "w": "running",
+       "start": 70.567,
+       "end": 70.952
+      },
+      {
+       "w": "low.",
+       "start": 70.952,
+       "end": 71.156
+      }
+     ]
+    },
+    {
+     "text": "Only one half hour left.",
+     "start": 71.493,
+     "end": 72.946,
+     "words": [
+      {
+       "w": "Only",
+       "start": 71.493,
+       "end": 71.794
+      },
+      {
+       "w": "one",
+       "start": 71.794,
+       "end": 72.041
+      },
+      {
+       "w": "half",
+       "start": 72.041,
+       "end": 72.343
+      },
+      {
+       "w": "hour",
+       "start": 72.343,
+       "end": 72.644
+      },
+      {
+       "w": "left.",
+       "start": 72.644,
+       "end": 72.946
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "earhart/vo/line9.mp3",
+   "start": 73.246,
+   "dur": 3.918,
+   "sentences": [
+    {
+     "text": "7:58.",
+     "start": 73.246,
+     "end": 74.361,
+     "words": [
+      {
+       "w": "7:58.",
+       "start": 73.246,
+       "end": 74.361
+      }
+     ]
+    },
+    {
+     "text": "We are circling, but cannot hear you.",
+     "start": 74.795,
+     "end": 77.164,
+     "words": [
+      {
+       "w": "We",
+       "start": 74.795,
+       "end": 75.004
+      },
+      {
+       "w": "are",
+       "start": 75.004,
+       "end": 75.274
+      },
+      {
+       "w": "circling,",
+       "start": 75.274,
+       "end": 75.844
+      },
+      {
+       "w": "but",
+       "start": 75.844,
+       "end": 76.114
+      },
+      {
+       "w": "cannot",
+       "start": 76.114,
+       "end": 76.564
+      },
+      {
+       "w": "hear",
+       "start": 76.564,
+       "end": 76.894
+      },
+      {
+       "w": "you.",
+       "start": 76.894,
+       "end": 77.164
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "earhart/vo/line10.mp3",
+   "start": 77.464,
+   "dur": 8.15,
+   "sentences": [
+    {
+     "text": "8:43.",
+     "start": 77.464,
+     "end": 78.376,
+     "words": [
+      {
+       "w": "8:43.",
+       "start": 77.464,
+       "end": 78.376
+      }
+     ]
+    },
+    {
+     "text": "Her last message.",
+     "start": 78.913,
+     "end": 79.949,
+     "words": [
+      {
+       "w": "Her",
+       "start": 78.913,
+       "end": 79.165
+      },
+      {
+       "w": "last",
+       "start": 79.165,
+       "end": 79.473
+      },
+      {
+       "w": "message.",
+       "start": 79.473,
+       "end": 79.949
+      }
+     ]
+    },
+    {
+     "text": "We are on the line one five seven, three three seven.",
+     "start": 80.33,
+     "end": 83.108,
+     "words": [
+      {
+       "w": "We",
+       "start": 80.33,
+       "end": 80.499
+      },
+      {
+       "w": "are",
+       "start": 80.499,
+       "end": 80.717
+      },
+      {
+       "w": "on",
+       "start": 80.717,
+       "end": 80.886
+      },
+      {
+       "w": "the",
+       "start": 80.886,
+       "end": 81.103
+      },
+      {
+       "w": "line",
+       "start": 81.103,
+       "end": 81.369
+      },
+      {
+       "w": "one",
+       "start": 81.369,
+       "end": 81.586
+      },
+      {
+       "w": "five",
+       "start": 81.586,
+       "end": 81.852
+      },
+      {
+       "w": "seven,",
+       "start": 81.852,
+       "end": 82.166
+      },
+      {
+       "w": "three",
+       "start": 82.166,
+       "end": 82.48
+      },
+      {
+       "w": "three",
+       "start": 82.48,
+       "end": 82.794
+      },
+      {
+       "w": "seven.",
+       "start": 82.794,
+       "end": 83.108
+      }
+     ]
+    },
+    {
+     "text": "We are running on line north and south.",
+     "start": 83.37,
+     "end": 85.614,
+     "words": [
+      {
+       "w": "We",
+       "start": 83.37,
+       "end": 83.552
+      },
+      {
+       "w": "are",
+       "start": 83.552,
+       "end": 83.787
+      },
+      {
+       "w": "running",
+       "start": 83.787,
+       "end": 84.231
+      },
+      {
+       "w": "on",
+       "start": 84.231,
+       "end": 84.414
+      },
+      {
+       "w": "line",
+       "start": 84.414,
+       "end": 84.701
+      },
+      {
+       "w": "north",
+       "start": 84.701,
+       "end": 85.04
+      },
+      {
+       "w": "and",
+       "start": 85.04,
+       "end": 85.275
+      },
+      {
+       "w": "south.",
+       "start": 85.275,
+       "end": 85.614
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "earhart/vo/line11.mp3",
+   "start": 85.914,
+   "dur": 2.743,
+   "sentences": [
+    {
+     "text": "Then, nothing.",
+     "start": 85.914,
+     "end": 87.271,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 85.914,
+       "end": 86.42
+      },
+      {
+       "w": "nothing.",
+       "start": 86.705,
+       "end": 87.271
+      }
+     ]
+    },
+    {
+     "text": "Only static.",
+     "start": 87.773,
+     "end": 88.657,
+     "words": [
+      {
+       "w": "Only",
+       "start": 87.773,
+       "end": 88.147
+      },
+      {
+       "w": "static.",
+       "start": 88.147,
+       "end": 88.657
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "earhart/vo/line12.mp3",
+   "start": 88.957,
+   "dur": 11.363,
+   "sentences": [
+    {
+     "text": "The Navy launches the biggest sea search the world had ever seen.",
+     "start": 88.957,
+     "end": 92.882,
+     "words": [
+      {
+       "w": "The",
+       "start": 88.957,
+       "end": 89.206
+      },
+      {
+       "w": "Navy",
+       "start": 89.206,
+       "end": 89.51
+      },
+      {
+       "w": "launches",
+       "start": 89.51,
+       "end": 90.035
+      },
+      {
+       "w": "the",
+       "start": 90.035,
+       "end": 90.284
+      },
+      {
+       "w": "biggest",
+       "start": 90.284,
+       "end": 90.754
+      },
+      {
+       "w": "sea",
+       "start": 90.754,
+       "end": 91.003
+      },
+      {
+       "w": "search",
+       "start": 91.003,
+       "end": 91.417
+      },
+      {
+       "w": "the",
+       "start": 91.417,
+       "end": 91.666
+      },
+      {
+       "w": "world",
+       "start": 91.666,
+       "end": 92.025
+      },
+      {
+       "w": "had",
+       "start": 92.025,
+       "end": 92.274
+      },
+      {
+       "w": "ever",
+       "start": 92.274,
+       "end": 92.578
+      },
+      {
+       "w": "seen.",
+       "start": 92.578,
+       "end": 92.882
+      }
+     ]
+    },
+    {
+     "text": "Sixteen days.",
+     "start": 93.422,
+     "end": 94.706,
+     "words": [
+      {
+       "w": "Sixteen",
+       "start": 93.422,
+       "end": 94.202
+      },
+      {
+       "w": "days.",
+       "start": 94.202,
+       "end": 94.706
+      }
+     ]
+    },
+    {
+     "text": "Two hundred fifty thousand square miles of ocean.",
+     "start": 95.186,
+     "end": 98.361,
+     "words": [
+      {
+       "w": "Two",
+       "start": 95.186,
+       "end": 95.456
+      },
+      {
+       "w": "hundred",
+       "start": 95.456,
+       "end": 95.965
+      },
+      {
+       "w": "fifty",
+       "start": 95.965,
+       "end": 96.354
+      },
+      {
+       "w": "thousand",
+       "start": 96.354,
+       "end": 96.923
+      },
+      {
+       "w": "square",
+       "start": 96.923,
+       "end": 97.373
+      },
+      {
+       "w": "miles",
+       "start": 97.373,
+       "end": 97.762
+      },
+      {
+       "w": "of",
+       "start": 97.762,
+       "end": 97.972
+      },
+      {
+       "w": "ocean.",
+       "start": 97.972,
+       "end": 98.361
+      }
+     ]
+    },
+    {
+     "text": "Not a trace.",
+     "start": 99.391,
+     "end": 100.32,
+     "words": [
+      {
+       "w": "Not",
+       "start": 99.391,
+       "end": 99.701
+      },
+      {
+       "w": "a",
+       "start": 99.701,
+       "end": 99.873
+      },
+      {
+       "w": "trace.",
+       "start": 99.873,
+       "end": 100.32
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "earhart/vo/line13.mp3",
+   "start": 100.62,
+   "dur": 3.579,
+   "sentences": [
+    {
+     "text": "So where did she go?",
+     "start": 100.62,
+     "end": 101.943,
+     "words": [
+      {
+       "w": "So",
+       "start": 100.62,
+       "end": 100.826
+      },
+      {
+       "w": "where",
+       "start": 100.826,
+       "end": 101.208
+      },
+      {
+       "w": "did",
+       "start": 101.208,
+       "end": 101.473
+      },
+      {
+       "w": "she",
+       "start": 101.473,
+       "end": 101.737
+      },
+      {
+       "w": "go?",
+       "start": 101.737,
+       "end": 101.943
+      }
+     ]
+    },
+    {
+     "text": "There are three big theories.",
+     "start": 102.423,
+     "end": 104.199,
+     "words": [
+      {
+       "w": "There",
+       "start": 102.423,
+       "end": 102.79
+      },
+      {
+       "w": "are",
+       "start": 102.79,
+       "end": 103.043
+      },
+      {
+       "w": "three",
+       "start": 103.043,
+       "end": 103.41
+      },
+      {
+       "w": "big",
+       "start": 103.41,
+       "end": 103.663
+      },
+      {
+       "w": "theories.",
+       "start": 103.663,
+       "end": 104.199
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "earhart/vo/line14.mp3",
+   "start": 104.499,
+   "dur": 5.46,
+   "sentences": [
+    {
+     "text": "One.",
+     "start": 104.499,
+     "end": 104.892,
+     "words": [
+      {
+       "w": "One.",
+       "start": 104.499,
+       "end": 104.892
+      }
+     ]
+    },
+    {
+     "text": "She ran out of fuel and sank near Howland.",
+     "start": 105.422,
+     "end": 107.901,
+     "words": [
+      {
+       "w": "She",
+       "start": 105.422,
+       "end": 105.662
+      },
+      {
+       "w": "ran",
+       "start": 105.662,
+       "end": 105.902
+      },
+      {
+       "w": "out",
+       "start": 105.902,
+       "end": 106.142
+      },
+      {
+       "w": "of",
+       "start": 106.142,
+       "end": 106.328
+      },
+      {
+       "w": "fuel",
+       "start": 106.328,
+       "end": 106.622
+      },
+      {
+       "w": "and",
+       "start": 106.622,
+       "end": 106.862
+      },
+      {
+       "w": "sank",
+       "start": 106.862,
+       "end": 107.155
+      },
+      {
+       "w": "near",
+       "start": 107.155,
+       "end": 107.448
+      },
+      {
+       "w": "Howland.",
+       "start": 107.448,
+       "end": 107.901
+      }
+     ]
+    },
+    {
+     "text": "That's what the Navy concluded.",
+     "start": 108.437,
+     "end": 109.959,
+     "words": [
+      {
+       "w": "That's",
+       "start": 108.437,
+       "end": 108.741
+      },
+      {
+       "w": "what",
+       "start": 108.741,
+       "end": 108.999
+      },
+      {
+       "w": "the",
+       "start": 108.999,
+       "end": 109.209
+      },
+      {
+       "w": "Navy",
+       "start": 109.209,
+       "end": 109.467
+      },
+      {
+       "w": "concluded.",
+       "start": 109.467,
+       "end": 109.959
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "earhart/vo/line15.mp3",
+   "start": 110.259,
+   "dur": 14.42,
+   "sentences": [
+    {
+     "text": "Two.",
+     "start": 110.259,
+     "end": 110.625,
+     "words": [
+      {
+       "w": "Two.",
+       "start": 110.259,
+       "end": 110.625
+      }
+     ]
+    },
+    {
+     "text": "She landed on the reef of Nikumaroro, an island about four hundred miles southeast.",
+     "start": 111.148,
+     "end": 116.083,
+     "words": [
+      {
+       "w": "She",
+       "start": 111.148,
+       "end": 111.389
+      },
+      {
+       "w": "landed",
+       "start": 111.389,
+       "end": 111.792
+      },
+      {
+       "w": "on",
+       "start": 111.792,
+       "end": 111.979
+      },
+      {
+       "w": "the",
+       "start": 111.979,
+       "end": 112.221
+      },
+      {
+       "w": "reef",
+       "start": 112.221,
+       "end": 112.516
+      },
+      {
+       "w": "of",
+       "start": 112.516,
+       "end": 112.704
+      },
+      {
+       "w": "Nikumaroro,",
+       "start": 112.704,
+       "end": 113.321
+      },
+      {
+       "w": "an",
+       "start": 113.638,
+       "end": 113.815
+      },
+      {
+       "w": "island",
+       "start": 113.815,
+       "end": 114.193
+      },
+      {
+       "w": "about",
+       "start": 114.193,
+       "end": 114.52
+      },
+      {
+       "w": "four",
+       "start": 114.52,
+       "end": 114.797
+      },
+      {
+       "w": "hundred",
+       "start": 114.797,
+       "end": 115.226
+      },
+      {
+       "w": "miles",
+       "start": 115.226,
+       "end": 115.553
+      },
+      {
+       "w": "southeast.",
+       "start": 115.553,
+       "end": 116.083
+      }
+     ]
+    },
+    {
+     "text": "In 1940, human bones were found there.",
+     "start": 116.579,
+     "end": 119.356,
+     "words": [
+      {
+       "w": "In",
+       "start": 116.579,
+       "end": 116.776
+      },
+      {
+       "w": "1940,",
+       "start": 116.776,
+       "end": 117.589
+      },
+      {
+       "w": "human",
+       "start": 117.589,
+       "end": 117.953
+      },
+      {
+       "w": "bones",
+       "start": 117.953,
+       "end": 118.318
+      },
+      {
+       "w": "were",
+       "start": 118.318,
+       "end": 118.626
+      },
+      {
+       "w": "found",
+       "start": 118.626,
+       "end": 118.991
+      },
+      {
+       "w": "there.",
+       "start": 118.991,
+       "end": 119.356
+      }
+     ]
+    },
+    {
+     "text": "The bones were lost, but a 2018 study of the old measurements said they matched her.",
+     "start": 119.761,
+     "end": 124.678,
+     "words": [
+      {
+       "w": "The",
+       "start": 119.761,
+       "end": 119.994
+      },
+      {
+       "w": "bones",
+       "start": 119.994,
+       "end": 120.331
+      },
+      {
+       "w": "were",
+       "start": 120.331,
+       "end": 120.617
+      },
+      {
+       "w": "lost,",
+       "start": 120.617,
+       "end": 120.902
+      },
+      {
+       "w": "but",
+       "start": 121.094,
+       "end": 121.298
+      },
+      {
+       "w": "a",
+       "start": 121.298,
+       "end": 121.412
+      },
+      {
+       "w": "2018",
+       "start": 121.412,
+       "end": 122.115
+      },
+      {
+       "w": "study",
+       "start": 122.115,
+       "end": 122.41
+      },
+      {
+       "w": "of",
+       "start": 122.41,
+       "end": 122.568
+      },
+      {
+       "w": "the",
+       "start": 122.568,
+       "end": 122.773
+      },
+      {
+       "w": "old",
+       "start": 122.773,
+       "end": 122.977
+      },
+      {
+       "w": "measurements",
+       "start": 122.977,
+       "end": 123.589
+      },
+      {
+       "w": "said",
+       "start": 123.589,
+       "end": 123.839
+      },
+      {
+       "w": "they",
+       "start": 123.839,
+       "end": 124.088
+      },
+      {
+       "w": "matched",
+       "start": 124.088,
+       "end": 124.474
+      },
+      {
+       "w": "her.",
+       "start": 124.474,
+       "end": 124.678
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "earhart/vo/line16.mp3",
+   "start": 124.978,
+   "dur": 11.677,
+   "sentences": [
+    {
+     "text": "Three.",
+     "start": 124.978,
+     "end": 125.399,
+     "words": [
+      {
+       "w": "Three.",
+       "start": 124.978,
+       "end": 125.399
+      }
+     ]
+    },
+    {
+     "text": "She was captured by Japan.",
+     "start": 125.844,
+     "end": 127.49,
+     "words": [
+      {
+       "w": "She",
+       "start": 125.844,
+       "end": 126.104
+      },
+      {
+       "w": "was",
+       "start": 126.104,
+       "end": 126.364
+      },
+      {
+       "w": "captured",
+       "start": 126.364,
+       "end": 126.913
+      },
+      {
+       "w": "by",
+       "start": 126.913,
+       "end": 127.115
+      },
+      {
+       "w": "Japan.",
+       "start": 127.115,
+       "end": 127.49
+      }
+     ]
+    },
+    {
+     "text": "In 2017, a photo seemed to prove it, until it turned up in a book printed in 1935, two years before she vanished.",
+     "start": 128.006,
+     "end": 136.655,
+     "words": [
+      {
+       "w": "In",
+       "start": 128.006,
+       "end": 128.212
+      },
+      {
+       "w": "2017,",
+       "start": 128.212,
+       "end": 129.186
+      },
+      {
+       "w": "a",
+       "start": 129.186,
+       "end": 129.325
+      },
+      {
+       "w": "photo",
+       "start": 129.325,
+       "end": 129.684
+      },
+      {
+       "w": "seemed",
+       "start": 129.684,
+       "end": 130.098
+      },
+      {
+       "w": "to",
+       "start": 130.098,
+       "end": 130.291
+      },
+      {
+       "w": "prove",
+       "start": 130.291,
+       "end": 130.65
+      },
+      {
+       "w": "it,",
+       "start": 130.65,
+       "end": 130.844
+      },
+      {
+       "w": "until",
+       "start": 131.38,
+       "end": 131.711
+      },
+      {
+       "w": "it",
+       "start": 131.711,
+       "end": 131.89
+      },
+      {
+       "w": "turned",
+       "start": 131.89,
+       "end": 132.272
+      },
+      {
+       "w": "up",
+       "start": 132.272,
+       "end": 132.451
+      },
+      {
+       "w": "in",
+       "start": 132.451,
+       "end": 132.629
+      },
+      {
+       "w": "a",
+       "start": 132.629,
+       "end": 132.757
+      },
+      {
+       "w": "book",
+       "start": 132.757,
+       "end": 133.037
+      },
+      {
+       "w": "printed",
+       "start": 133.037,
+       "end": 133.471
+      },
+      {
+       "w": "in",
+       "start": 133.471,
+       "end": 133.649
+      },
+      {
+       "w": "1935,",
+       "start": 133.649,
+       "end": 134.643
+      },
+      {
+       "w": "two",
+       "start": 134.912,
+       "end": 135.153
+      },
+      {
+       "w": "years",
+       "start": 135.153,
+       "end": 135.502
+      },
+      {
+       "w": "before",
+       "start": 135.502,
+       "end": 135.904
+      },
+      {
+       "w": "she",
+       "start": 135.904,
+       "end": 136.145
+      },
+      {
+       "w": "vanished.",
+       "start": 136.145,
+       "end": 136.655
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "earhart/vo/line17.mp3",
+   "start": 136.955,
+   "dur": 11.651,
+   "sentences": [
+    {
+     "text": "And in 2024, a sonar image of a plane-shaped object near Howland made headlines around the world.",
+     "start": 136.955,
+     "end": 143.696,
+     "words": [
+      {
+       "w": "And",
+       "start": 136.955,
+       "end": 137.185
+      },
+      {
+       "w": "in",
+       "start": 137.185,
+       "end": 137.364
+      },
+      {
+       "w": "2024,",
+       "start": 137.364,
+       "end": 138.26
+      },
+      {
+       "w": "a",
+       "start": 138.516,
+       "end": 138.66
+      },
+      {
+       "w": "sonar",
+       "start": 138.66,
+       "end": 139.034
+      },
+      {
+       "w": "image",
+       "start": 139.034,
+       "end": 139.408
+      },
+      {
+       "w": "of",
+       "start": 139.408,
+       "end": 139.61
+      },
+      {
+       "w": "a",
+       "start": 139.61,
+       "end": 139.754
+      },
+      {
+       "w": "plane-shaped",
+       "start": 139.754,
+       "end": 140.473
+      },
+      {
+       "w": "object",
+       "start": 140.473,
+       "end": 140.905
+      },
+      {
+       "w": "near",
+       "start": 140.905,
+       "end": 141.221
+      },
+      {
+       "w": "Howland",
+       "start": 141.221,
+       "end": 141.711
+      },
+      {
+       "w": "made",
+       "start": 141.711,
+       "end": 142.027
+      },
+      {
+       "w": "headlines",
+       "start": 142.027,
+       "end": 142.632
+      },
+      {
+       "w": "around",
+       "start": 142.632,
+       "end": 143.063
+      },
+      {
+       "w": "the",
+       "start": 143.063,
+       "end": 143.322
+      },
+      {
+       "w": "world.",
+       "start": 143.322,
+       "end": 143.696
+      }
+     ]
+    },
+    {
+     "text": "Then explorers went back to look.",
+     "start": 144.282,
+     "end": 146.559,
+     "words": [
+      {
+       "w": "Then",
+       "start": 144.282,
+       "end": 144.63
+      },
+      {
+       "w": "explorers",
+       "start": 144.63,
+       "end": 145.294
+      },
+      {
+       "w": "went",
+       "start": 145.294,
+       "end": 145.642
+      },
+      {
+       "w": "back",
+       "start": 145.642,
+       "end": 145.99
+      },
+      {
+       "w": "to",
+       "start": 145.99,
+       "end": 146.211
+      },
+      {
+       "w": "look.",
+       "start": 146.211,
+       "end": 146.559
+      }
+     ]
+    },
+    {
+     "text": "It was a rock.",
+     "start": 147.728,
+     "end": 148.606,
+     "words": [
+      {
+       "w": "It",
+       "start": 147.728,
+       "end": 147.92
+      },
+      {
+       "w": "was",
+       "start": 147.92,
+       "end": 148.167
+      },
+      {
+       "w": "a",
+       "start": 148.167,
+       "end": 148.304
+      },
+      {
+       "w": "rock.",
+       "start": 148.304,
+       "end": 148.606
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "earhart/vo/line18.mp3",
+   "start": 148.906,
+   "dur": 12.225,
+   "sentences": [
+    {
+     "text": "Fuel, a castaway island, or capture?",
+     "start": 148.906,
+     "end": 151.698,
+     "words": [
+      {
+       "w": "Fuel,",
+       "start": 148.906,
+       "end": 149.369
+      },
+      {
+       "w": "a",
+       "start": 149.69,
+       "end": 149.83
+      },
+      {
+       "w": "castaway",
+       "start": 149.83,
+       "end": 150.362
+      },
+      {
+       "w": "island,",
+       "start": 150.362,
+       "end": 150.782
+      },
+      {
+       "w": "or",
+       "start": 151.067,
+       "end": 151.251
+      },
+      {
+       "w": "capture?",
+       "start": 151.251,
+       "end": 151.698
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 152.133,
+     "end": 153.1,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 152.133,
+       "end": 152.334
+      },
+      {
+       "w": "me",
+       "start": 152.334,
+       "end": 152.461
+      },
+      {
+       "w": "in",
+       "start": 152.461,
+       "end": 152.589
+      },
+      {
+       "w": "the",
+       "start": 152.589,
+       "end": 152.753
+      },
+      {
+       "w": "comments.",
+       "start": 152.753,
+       "end": 153.1
+      }
+     ]
+    },
+    {
+     "text": "Then watch USS Cyclops, three hundred six people who vanished at sea.",
+     "start": 153.378,
+     "end": 158.386,
+     "words": [
+      {
+       "w": "Then",
+       "start": 153.378,
+       "end": 153.856
+      },
+      {
+       "w": "watch",
+       "start": 153.856,
+       "end": 154.42
+      },
+      {
+       "w": "USS",
+       "start": 154.42,
+       "end": 154.81
+      },
+      {
+       "w": "Cyclops,",
+       "start": 154.81,
+       "end": 155.547
+      },
+      {
+       "w": "three",
+       "start": 155.824,
+       "end": 156.164
+      },
+      {
+       "w": "hundred",
+       "start": 156.164,
+       "end": 156.608
+      },
+      {
+       "w": "six",
+       "start": 156.608,
+       "end": 156.843
+      },
+      {
+       "w": "people",
+       "start": 156.843,
+       "end": 157.235
+      },
+      {
+       "w": "who",
+       "start": 157.235,
+       "end": 157.471
+      },
+      {
+       "w": "vanished",
+       "start": 157.471,
+       "end": 157.967
+      },
+      {
+       "w": "at",
+       "start": 157.967,
+       "end": 158.15
+      },
+      {
+       "w": "sea.",
+       "start": 158.15,
+       "end": 158.386
+      }
+     ]
+    },
+    {
+     "text": "And follow for a new mystery every day.",
+     "start": 158.73,
+     "end": 161.131,
+     "words": [
+      {
+       "w": "And",
+       "start": 158.73,
+       "end": 158.981
+      },
+      {
+       "w": "follow",
+       "start": 158.981,
+       "end": 159.4
+      },
+      {
+       "w": "for",
+       "start": 159.4,
+       "end": 159.651
+      },
+      {
+       "w": "a",
+       "start": 159.651,
+       "end": 159.791
+      },
+      {
+       "w": "new",
+       "start": 159.791,
+       "end": 160.042
+      },
+      {
+       "w": "mystery",
+       "start": 160.042,
+       "end": 160.517
+      },
+      {
+       "w": "every",
+       "start": 160.517,
+       "end": 160.88
+      },
+      {
+       "w": "day.",
+       "start": 160.88,
+       "end": 161.131
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
