@@ -205,6 +205,13 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Dossier kit + drawn `Electra`, typed `RadioCard`, `FuelGauge`, one-way radio diagram, `PacificMap`, line-of-position card, static, sonar;
   navigator never named or shown; 5 PD photos (Underwood, Smithsonian, USCG Itasca, USFWS Howland, NASA Nikumaroro); 2017 photo and sonar image
   only as labelled drawings; "ship's time" clock HUD; Flannan music re-used (trimmed, no atempo); 2:43; CTA to USS Cyclops; thumbnail `EarhartThumb`.
+- `Hindenburg` — FINAL HOURS #8: the Hindenburg (3 May 1937 Frankfurt → headwinds, due 6 AM 6 May → afternoon over Manhattan → storms over
+  Lakehurst → 7:21 ropes down → 7:25 flame near the tail → down in ~30 s → "Oh, the humanity" → 62 of 97 survive, 36 die (13 pax, 22 crew,
+  1 ground) → sabotage (no proof) / 1997 paint theory (disputed) / accepted: leak after sharp turn + static spark from the storm → last survivor
+  d. 2019); `src/hindenburg/`, `public/hindenburg/{vo,photos,cta,music.mp3}`. Dossier kit + drawn unmarked `Airship` (`fire` skin-to-skeleton,
+  `flame`, `cells`, `leak`), storm/lightning, mast field, length bars, H₂/He cards, 97-dot toll grid; 5 PD photos with the swastika tail fins
+  cropped out (never show them); no victims named or shown; Dyatlov music re-used (trimmed, no atempo); 2:50; CTA to Earhart (same year);
+  cover via the shared `Cover<Ep>` template (`src/thumbs/Covers.tsx` — one theme for all Shorts covers from 7 Dec 2026).
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
