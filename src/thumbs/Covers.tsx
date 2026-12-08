@@ -13,6 +13,7 @@ export const COVERS: Record<string, Cover> = {
   Isdal: {series: 'UNSOLVED', l1: '9 FAKE NAMES.', l2: 'NO REAL ONE.', src: 'isdal/photos/postcard.jpg', label: 'ISDALEN · BERGEN', credit: 'Historic postcard · public domain', stamp: 'unidentified', tag: 'THE ISDAL WOMAN · 1970'},
   Dunbar: {series: 'TRUE STORY', l1: 'THE WRONG BOY.', l2: 'DNA PROVED IT.', src: 'dunbar/photos/twoboys.jpg', label: 'THE DAY BOOK · 1914', credit: 'The Day Book, 1914 · public domain', stamp: 'not bobby', tag: 'BOBBY DUNBAR · 1912'},
   Hindenburg: {series: 'FINAL HOURS', l1: 'IT BURNED IN', l2: '30 SECONDS.', src: 'hindenburg/photos/disaster.jpg', label: 'LAKEHURST · MAY 6, 1937', credit: 'Sam Shere · public domain', stamp: 'oh, the humanity', tag: 'THE HINDENBURG · 1937'},
+  TitanicDead: {series: 'AFTERMATH', l1: '1,100 BODIES', l2: 'NEVER FOUND.', src: 'titanicdead/photos/bow.jpg', label: 'TITANIC WRECK · 12,500 FT', credit: 'NOAA / IFE / URI · public domain', stamp: 'only shoes', tag: "THE TITANIC'S DEAD · 1912"},
 };
 
 export const SeriesCover: React.FC<{id: string}> = ({id}) => {

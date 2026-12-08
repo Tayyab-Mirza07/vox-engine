@@ -1,0 +1,2448 @@
+{
+ "total": 168.49,
+ "lines": [
+  {
+   "index": 0,
+   "file": "titanicdead/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 10.109,
+   "sentences": [
+    {
+     "text": "More than fifteen hundred people died when the Titanic sank.",
+     "start": 0.25,
+     "end": 3.609,
+     "words": [
+      {
+       "w": "More",
+       "start": 0.25,
+       "end": 0.534
+      },
+      {
+       "w": "than",
+       "start": 0.534,
+       "end": 0.818
+      },
+      {
+       "w": "fifteen",
+       "start": 0.818,
+       "end": 1.258
+      },
+      {
+       "w": "hundred",
+       "start": 1.258,
+       "end": 1.697
+      },
+      {
+       "w": "people",
+       "start": 1.697,
+       "end": 2.084
+      },
+      {
+       "w": "died",
+       "start": 2.084,
+       "end": 2.368
+      },
+      {
+       "w": "when",
+       "start": 2.368,
+       "end": 2.653
+      },
+      {
+       "w": "the",
+       "start": 2.653,
+       "end": 2.885
+      },
+      {
+       "w": "Titanic",
+       "start": 2.885,
+       "end": 3.324
+      },
+      {
+       "w": "sank.",
+       "start": 3.324,
+       "end": 3.609
+      }
+     ]
+    },
+    {
+     "text": "Most of their bodies were never found.",
+     "start": 4.129,
+     "end": 5.976,
+     "words": [
+      {
+       "w": "Most",
+       "start": 4.129,
+       "end": 4.374
+      },
+      {
+       "w": "of",
+       "start": 4.374,
+       "end": 4.53
+      },
+      {
+       "w": "their",
+       "start": 4.53,
+       "end": 4.819
+      },
+      {
+       "w": "bodies",
+       "start": 4.819,
+       "end": 5.153
+      },
+      {
+       "w": "were",
+       "start": 5.153,
+       "end": 5.398
+      },
+      {
+       "w": "never",
+       "start": 5.398,
+       "end": 5.687
+      },
+      {
+       "w": "found.",
+       "start": 5.687,
+       "end": 5.976
+      }
+     ]
+    },
+    {
+     "text": "And at the wreck today, there are no skeletons.",
+     "start": 6.558,
+     "end": 9.113,
+     "words": [
+      {
+       "w": "And",
+       "start": 6.558,
+       "end": 6.745
+      },
+      {
+       "w": "at",
+       "start": 6.745,
+       "end": 6.89
+      },
+      {
+       "w": "the",
+       "start": 6.89,
+       "end": 7.077
+      },
+      {
+       "w": "wreck",
+       "start": 7.077,
+       "end": 7.346
+      },
+      {
+       "w": "today,",
+       "start": 7.346,
+       "end": 7.616
+      },
+      {
+       "w": "there",
+       "start": 7.882,
+       "end": 8.202
+      },
+      {
+       "w": "are",
+       "start": 8.202,
+       "end": 8.424
+      },
+      {
+       "w": "no",
+       "start": 8.424,
+       "end": 8.596
+      },
+      {
+       "w": "skeletons.",
+       "start": 8.596,
+       "end": 9.113
+      }
+     ]
+    },
+    {
+     "text": "Only shoes.",
+     "start": 9.518,
+     "end": 10.359,
+     "words": [
+      {
+       "w": "Only",
+       "start": 9.518,
+       "end": 9.904
+      },
+      {
+       "w": "shoes.",
+       "start": 9.904,
+       "end": 10.359
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "titanicdead/vo/line1.mp3",
+   "start": 10.609,
+   "dur": 2.978,
+   "sentences": [
+    {
+     "text": "So what really happened to the Titanic's dead?",
+     "start": 10.609,
+     "end": 13.587,
+     "words": [
+      {
+       "w": "So",
+       "start": 10.609,
+       "end": 10.822
+      },
+      {
+       "w": "what",
+       "start": 10.822,
+       "end": 11.156
+      },
+      {
+       "w": "really",
+       "start": 11.156,
+       "end": 11.612
+      },
+      {
+       "w": "happened",
+       "start": 11.612,
+       "end": 12.19
+      },
+      {
+       "w": "to",
+       "start": 12.19,
+       "end": 12.402
+      },
+      {
+       "w": "the",
+       "start": 12.402,
+       "end": 12.676
+      },
+      {
+       "w": "Titanic's",
+       "start": 12.676,
+       "end": 13.253
+      },
+      {
+       "w": "dead?",
+       "start": 13.253,
+       "end": 13.587
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "titanicdead/vo/line2.mp3",
+   "start": 13.837,
+   "dur": 9.744,
+   "sentences": [
+    {
+     "text": "April 1912.",
+     "start": 13.837,
+     "end": 15.332,
+     "words": [
+      {
+       "w": "April",
+       "start": 13.837,
+       "end": 14.279
+      },
+      {
+       "w": "1912.",
+       "start": 14.279,
+       "end": 15.332
+      }
+     ]
+    },
+    {
+     "text": "The Carpathia rescues the survivors in the lifeboats.",
+     "start": 15.906,
+     "end": 18.988,
+     "words": [
+      {
+       "w": "The",
+       "start": 15.906,
+       "end": 16.149
+      },
+      {
+       "w": "Carpathia",
+       "start": 16.149,
+       "end": 16.717
+      },
+      {
+       "w": "rescues",
+       "start": 16.717,
+       "end": 17.176
+      },
+      {
+       "w": "the",
+       "start": 17.176,
+       "end": 17.42
+      },
+      {
+       "w": "survivors",
+       "start": 17.42,
+       "end": 17.988
+      },
+      {
+       "w": "in",
+       "start": 17.988,
+       "end": 18.177
+      },
+      {
+       "w": "the",
+       "start": 18.177,
+       "end": 18.42
+      },
+      {
+       "w": "lifeboats.",
+       "start": 18.42,
+       "end": 18.988
+      }
+     ]
+    },
+    {
+     "text": "But hundreds of victims are left in the sea, in their life jackets.",
+     "start": 19.553,
+     "end": 23.581,
+     "words": [
+      {
+       "w": "But",
+       "start": 19.553,
+       "end": 19.778
+      },
+      {
+       "w": "hundreds",
+       "start": 19.778,
+       "end": 20.254
+      },
+      {
+       "w": "of",
+       "start": 20.254,
+       "end": 20.43
+      },
+      {
+       "w": "victims",
+       "start": 20.43,
+       "end": 20.855
+      },
+      {
+       "w": "are",
+       "start": 20.855,
+       "end": 21.081
+      },
+      {
+       "w": "left",
+       "start": 21.081,
+       "end": 21.356
+      },
+      {
+       "w": "in",
+       "start": 21.356,
+       "end": 21.532
+      },
+      {
+       "w": "the",
+       "start": 21.532,
+       "end": 21.757
+      },
+      {
+       "w": "sea,",
+       "start": 21.757,
+       "end": 21.982
+      },
+      {
+       "w": "in",
+       "start": 22.457,
+       "end": 22.621
+      },
+      {
+       "w": "their",
+       "start": 22.621,
+       "end": 22.925
+      },
+      {
+       "w": "life",
+       "start": 22.925,
+       "end": 23.183
+      },
+      {
+       "w": "jackets.",
+       "start": 23.183,
+       "end": 23.581
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "titanicdead/vo/line3.mp3",
+   "start": 23.831,
+   "dur": 13.009,
+   "sentences": [
+    {
+     "text": "In Halifax, on Canada's Atlantic coast, the White Star Line hires a cable ship, the Mackay-Bennett.",
+     "start": 23.831,
+     "end": 29.981,
+     "words": [
+      {
+       "w": "In",
+       "start": 23.831,
+       "end": 24.042
+      },
+      {
+       "w": "Halifax,",
+       "start": 24.042,
+       "end": 24.555
+      },
+      {
+       "w": "on",
+       "start": 24.555,
+       "end": 24.789
+      },
+      {
+       "w": "Canada's",
+       "start": 24.789,
+       "end": 25.357
+      },
+      {
+       "w": "Atlantic",
+       "start": 25.357,
+       "end": 25.992
+      },
+      {
+       "w": "coast,",
+       "start": 25.992,
+       "end": 26.426
+      },
+      {
+       "w": "the",
+       "start": 26.772,
+       "end": 26.984
+      },
+      {
+       "w": "White",
+       "start": 26.984,
+       "end": 27.289
+      },
+      {
+       "w": "Star",
+       "start": 27.289,
+       "end": 27.548
+      },
+      {
+       "w": "Line",
+       "start": 27.548,
+       "end": 27.807
+      },
+      {
+       "w": "hires",
+       "start": 27.807,
+       "end": 28.112
+      },
+      {
+       "w": "a",
+       "start": 28.112,
+       "end": 28.23
+      },
+      {
+       "w": "cable",
+       "start": 28.23,
+       "end": 28.536
+      },
+      {
+       "w": "ship,",
+       "start": 28.536,
+       "end": 28.794
+      },
+      {
+       "w": "the",
+       "start": 29.106,
+       "end": 29.313
+      },
+      {
+       "w": "Mackay-Bennett.",
+       "start": 29.313,
+       "end": 29.981
+      }
+     ]
+    },
+    {
+     "text": "Its cargo: about a hundred coffins, a hundred tons of ice, embalming fluid, and undertakers.",
+     "start": 30.486,
+     "end": 36.84,
+     "words": [
+      {
+       "w": "Its",
+       "start": 30.486,
+       "end": 30.738
+      },
+      {
+       "w": "cargo:",
+       "start": 30.738,
+       "end": 31.103
+      },
+      {
+       "w": "about",
+       "start": 31.469,
+       "end": 31.808
+      },
+      {
+       "w": "a",
+       "start": 31.808,
+       "end": 31.938
+      },
+      {
+       "w": "hundred",
+       "start": 31.938,
+       "end": 32.381
+      },
+      {
+       "w": "coffins,",
+       "start": 32.381,
+       "end": 32.823
+      },
+      {
+       "w": "a",
+       "start": 32.997,
+       "end": 33.137
+      },
+      {
+       "w": "hundred",
+       "start": 33.137,
+       "end": 33.615
+      },
+      {
+       "w": "tons",
+       "start": 33.615,
+       "end": 33.924
+      },
+      {
+       "w": "of",
+       "start": 33.924,
+       "end": 34.121
+      },
+      {
+       "w": "ice,",
+       "start": 34.121,
+       "end": 34.374
+      },
+      {
+       "w": "embalming",
+       "start": 34.61,
+       "end": 35.172
+      },
+      {
+       "w": "fluid,",
+       "start": 35.172,
+       "end": 35.521
+      },
+      {
+       "w": "and",
+       "start": 35.804,
+       "end": 36.078
+      },
+      {
+       "w": "undertakers.",
+       "start": 36.078,
+       "end": 36.84
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "titanicdead/vo/line4.mp3",
+   "start": 37.09,
+   "dur": 9.665,
+   "sentences": [
+    {
+     "text": "Even in death, class mattered.",
+     "start": 37.09,
+     "end": 39.23,
+     "words": [
+      {
+       "w": "Even",
+       "start": 37.09,
+       "end": 37.471
+      },
+      {
+       "w": "in",
+       "start": 37.471,
+       "end": 37.713
+      },
+      {
+       "w": "death,",
+       "start": 37.713,
+       "end": 38.163
+      },
+      {
+       "w": "class",
+       "start": 38.379,
+       "end": 38.725
+      },
+      {
+       "w": "mattered.",
+       "start": 38.725,
+       "end": 39.23
+      }
+     ]
+    },
+    {
+     "text": "First-class passengers were embalmed and placed in coffins.",
+     "start": 39.83,
+     "end": 43.226,
+     "words": [
+      {
+       "w": "First-class",
+       "start": 39.83,
+       "end": 40.46
+      },
+      {
+       "w": "passengers",
+       "start": 40.46,
+       "end": 41.09
+      },
+      {
+       "w": "were",
+       "start": 41.09,
+       "end": 41.391
+      },
+      {
+       "w": "embalmed",
+       "start": 41.391,
+       "end": 41.912
+      },
+      {
+       "w": "and",
+       "start": 41.912,
+       "end": 42.158
+      },
+      {
+       "w": "placed",
+       "start": 42.158,
+       "end": 42.569
+      },
+      {
+       "w": "in",
+       "start": 42.569,
+       "end": 42.761
+      },
+      {
+       "w": "coffins.",
+       "start": 42.761,
+       "end": 43.226
+      }
+     ]
+    },
+    {
+     "text": "Many others were sewn into canvas.",
+     "start": 44.532,
+     "end": 46.755,
+     "words": [
+      {
+       "w": "Many",
+       "start": 44.532,
+       "end": 44.862
+      },
+      {
+       "w": "others",
+       "start": 44.862,
+       "end": 45.313
+      },
+      {
+       "w": "were",
+       "start": 45.313,
+       "end": 45.643
+      },
+      {
+       "w": "sewn",
+       "start": 45.643,
+       "end": 45.974
+      },
+      {
+       "w": "into",
+       "start": 45.974,
+       "end": 46.305
+      },
+      {
+       "w": "canvas.",
+       "start": 46.305,
+       "end": 46.755
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "titanicdead/vo/line5.mp3",
+   "start": 47.005,
+   "dur": 7.602,
+   "sentences": [
+    {
+     "text": "Only embalmed bodies could go ashore.",
+     "start": 47.005,
+     "end": 49.271,
+     "words": [
+      {
+       "w": "Only",
+       "start": 47.005,
+       "end": 47.317
+      },
+      {
+       "w": "embalmed",
+       "start": 47.317,
+       "end": 47.855
+      },
+      {
+       "w": "bodies",
+       "start": 47.855,
+       "end": 48.28
+      },
+      {
+       "w": "could",
+       "start": 48.28,
+       "end": 48.648
+      },
+      {
+       "w": "go",
+       "start": 48.648,
+       "end": 48.846
+      },
+      {
+       "w": "ashore.",
+       "start": 48.846,
+       "end": 49.271
+      }
+     ]
+    },
+    {
+     "text": "When supplies ran low, 116 people were buried at sea.",
+     "start": 49.869,
+     "end": 54.607,
+     "words": [
+      {
+       "w": "When",
+       "start": 49.869,
+       "end": 50.173
+      },
+      {
+       "w": "supplies",
+       "start": 50.173,
+       "end": 50.699
+      },
+      {
+       "w": "ran",
+       "start": 50.699,
+       "end": 50.948
+      },
+      {
+       "w": "low,",
+       "start": 50.948,
+       "end": 51.197
+      },
+      {
+       "w": "116",
+       "start": 51.429,
+       "end": 52.795
+      },
+      {
+       "w": "people",
+       "start": 52.795,
+       "end": 53.272
+      },
+      {
+       "w": "were",
+       "start": 53.272,
+       "end": 53.622
+      },
+      {
+       "w": "buried",
+       "start": 53.622,
+       "end": 54.098
+      },
+      {
+       "w": "at",
+       "start": 54.098,
+       "end": 54.321
+      },
+      {
+       "w": "sea.",
+       "start": 54.321,
+       "end": 54.607
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "titanicdead/vo/line6.mp3",
+   "start": 54.857,
+   "dur": 8.464,
+   "sentences": [
+    {
+     "text": "Body number 124 had initials in his collar: J.",
+     "start": 54.857,
+     "end": 57.892,
+     "words": [
+      {
+       "w": "Body",
+       "start": 54.857,
+       "end": 55.138
+      },
+      {
+       "w": "number",
+       "start": 55.138,
+       "end": 55.52
+      },
+      {
+       "w": "124",
+       "start": 55.52,
+       "end": 56.26
+      },
+      {
+       "w": "had",
+       "start": 56.26,
+       "end": 56.489
+      },
+      {
+       "w": "initials",
+       "start": 56.489,
+       "end": 56.974
+      },
+      {
+       "w": "in",
+       "start": 56.974,
+       "end": 57.153
+      },
+      {
+       "w": "his",
+       "start": 57.153,
+       "end": 57.382
+      },
+      {
+       "w": "collar:",
+       "start": 57.382,
+       "end": 57.765
+      },
+      {
+       "w": "J.",
+       "start": 57.765,
+       "end": 57.892
+      }
+     ]
+    },
+    {
+     "text": "J.",
+     "start": 58.367,
+     "end": 59.638,
+     "words": [
+      {
+       "w": "J.",
+       "start": 58.367,
+       "end": 59.638
+      }
+     ]
+    },
+    {
+     "text": "A. John Jacob Astor, the richest man aboard.",
+     "start": 60.163,
+     "end": 63.321,
+     "words": [
+      {
+       "w": "A.",
+       "start": 60.163,
+       "end": 60.33
+      },
+      {
+       "w": "John",
+       "start": 60.33,
+       "end": 60.697
+      },
+      {
+       "w": "Jacob",
+       "start": 60.697,
+       "end": 61.13
+      },
+      {
+       "w": "Astor,",
+       "start": 61.13,
+       "end": 61.564
+      },
+      {
+       "w": "the",
+       "start": 61.894,
+       "end": 62.151
+      },
+      {
+       "w": "richest",
+       "start": 62.151,
+       "end": 62.636
+      },
+      {
+       "w": "man",
+       "start": 62.636,
+       "end": 62.893
+      },
+      {
+       "w": "aboard.",
+       "start": 62.893,
+       "end": 63.321
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "titanicdead/vo/line7.mp3",
+   "start": 63.571,
+   "dur": 7.105,
+   "sentences": [
+    {
+     "text": "In all, ships found about 330 bodies.",
+     "start": 63.571,
+     "end": 67.291,
+     "words": [
+      {
+       "w": "In",
+       "start": 63.571,
+       "end": 63.794
+      },
+      {
+       "w": "all,",
+       "start": 63.794,
+       "end": 64.08
+      },
+      {
+       "w": "ships",
+       "start": 64.431,
+       "end": 64.807
+      },
+      {
+       "w": "found",
+       "start": 64.807,
+       "end": 65.182
+      },
+      {
+       "w": "about",
+       "start": 65.182,
+       "end": 65.558
+      },
+      {
+       "w": "330",
+       "start": 65.558,
+       "end": 66.858
+      },
+      {
+       "w": "bodies.",
+       "start": 66.858,
+       "end": 67.291
+      }
+     ]
+    },
+    {
+     "text": "More than eleven hundred people were never found.",
+     "start": 67.907,
+     "end": 70.676,
+     "words": [
+      {
+       "w": "More",
+       "start": 67.907,
+       "end": 68.194
+      },
+      {
+       "w": "than",
+       "start": 68.194,
+       "end": 68.482
+      },
+      {
+       "w": "eleven",
+       "start": 68.482,
+       "end": 68.874
+      },
+      {
+       "w": "hundred",
+       "start": 68.874,
+       "end": 69.318
+      },
+      {
+       "w": "people",
+       "start": 69.318,
+       "end": 69.709
+      },
+      {
+       "w": "were",
+       "start": 69.709,
+       "end": 69.997
+      },
+      {
+       "w": "never",
+       "start": 69.997,
+       "end": 70.336
+      },
+      {
+       "w": "found.",
+       "start": 70.336,
+       "end": 70.676
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "titanicdead/vo/line8.mp3",
+   "start": 70.926,
+   "dur": 7.079,
+   "sentences": [
+    {
+     "text": "In Halifax, 150 victims were buried.",
+     "start": 70.926,
+     "end": 74.165,
+     "words": [
+      {
+       "w": "In",
+       "start": 70.926,
+       "end": 71.194
+      },
+      {
+       "w": "Halifax,",
+       "start": 71.194,
+       "end": 71.847
+      },
+      {
+       "w": "150",
+       "start": 72.014,
+       "end": 73.037
+      },
+      {
+       "w": "victims",
+       "start": 73.037,
+       "end": 73.483
+      },
+      {
+       "w": "were",
+       "start": 73.483,
+       "end": 73.772
+      },
+      {
+       "w": "buried.",
+       "start": 73.772,
+       "end": 74.165
+      }
+     ]
+    },
+    {
+     "text": "121 of them at Fairview Lawn Cemetery.",
+     "start": 74.784,
+     "end": 78.005,
+     "words": [
+      {
+       "w": "121",
+       "start": 74.784,
+       "end": 76.035
+      },
+      {
+       "w": "of",
+       "start": 76.035,
+       "end": 76.222
+      },
+      {
+       "w": "them",
+       "start": 76.222,
+       "end": 76.514
+      },
+      {
+       "w": "at",
+       "start": 76.514,
+       "end": 76.701
+      },
+      {
+       "w": "Fairview",
+       "start": 76.701,
+       "end": 77.207
+      },
+      {
+       "w": "Lawn",
+       "start": 77.207,
+       "end": 77.499
+      },
+      {
+       "w": "Cemetery.",
+       "start": 77.499,
+       "end": 78.005
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "titanicdead/vo/line9.mp3",
+   "start": 78.255,
+   "dur": 6.713,
+   "sentences": [
+    {
+     "text": "Many headstones carry no name.",
+     "start": 78.255,
+     "end": 80.182,
+     "words": [
+      {
+       "w": "Many",
+       "start": 78.255,
+       "end": 78.581
+      },
+      {
+       "w": "headstones",
+       "start": 78.581,
+       "end": 79.263
+      },
+      {
+       "w": "carry",
+       "start": 79.263,
+       "end": 79.648
+      },
+      {
+       "w": "no",
+       "start": 79.648,
+       "end": 79.856
+      },
+      {
+       "w": "name.",
+       "start": 79.856,
+       "end": 80.182
+      }
+     ]
+    },
+    {
+     "text": "Just a number, and a date: April 15th, 1912.",
+     "start": 80.718,
+     "end": 84.969,
+     "words": [
+      {
+       "w": "Just",
+       "start": 80.718,
+       "end": 80.983
+      },
+      {
+       "w": "a",
+       "start": 80.983,
+       "end": 81.103
+      },
+      {
+       "w": "number,",
+       "start": 81.103,
+       "end": 81.464
+      },
+      {
+       "w": "and",
+       "start": 81.641,
+       "end": 81.853
+      },
+      {
+       "w": "a",
+       "start": 81.853,
+       "end": 81.971
+      },
+      {
+       "w": "date:",
+       "start": 81.971,
+       "end": 82.231
+      },
+      {
+       "w": "April",
+       "start": 82.853,
+       "end": 83.223
+      },
+      {
+       "w": "15th,",
+       "start": 83.223,
+       "end": 83.821
+      },
+      {
+       "w": "1912.",
+       "start": 84.077,
+       "end": 84.969
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "titanicdead/vo/line10.mp3",
+   "start": 85.219,
+   "dur": 7.288,
+   "sentences": [
+    {
+     "text": "One grave was paid for by the ship's own sailors.",
+     "start": 85.219,
+     "end": 88.248,
+     "words": [
+      {
+       "w": "One",
+       "start": 85.219,
+       "end": 85.476
+      },
+      {
+       "w": "grave",
+       "start": 85.476,
+       "end": 85.847
+      },
+      {
+       "w": "was",
+       "start": 85.847,
+       "end": 86.105
+      },
+      {
+       "w": "paid",
+       "start": 86.105,
+       "end": 86.419
+      },
+      {
+       "w": "for",
+       "start": 86.419,
+       "end": 86.676
+      },
+      {
+       "w": "by",
+       "start": 86.676,
+       "end": 86.876
+      },
+      {
+       "w": "the",
+       "start": 86.876,
+       "end": 87.134
+      },
+      {
+       "w": "ship's",
+       "start": 87.134,
+       "end": 87.505
+      },
+      {
+       "w": "own",
+       "start": 87.505,
+       "end": 87.762
+      },
+      {
+       "w": "sailors.",
+       "start": 87.762,
+       "end": 88.248
+      }
+     ]
+    },
+    {
+     "text": "A little boy, about two years old.",
+     "start": 88.904,
+     "end": 90.89,
+     "words": [
+      {
+       "w": "A",
+       "start": 88.904,
+       "end": 89.025
+      },
+      {
+       "w": "little",
+       "start": 89.025,
+       "end": 89.385
+      },
+      {
+       "w": "boy,",
+       "start": 89.385,
+       "end": 89.601
+      },
+      {
+       "w": "about",
+       "start": 89.852,
+       "end": 90.159
+      },
+      {
+       "w": "two",
+       "start": 90.159,
+       "end": 90.371
+      },
+      {
+       "w": "years",
+       "start": 90.371,
+       "end": 90.678
+      },
+      {
+       "w": "old.",
+       "start": 90.678,
+       "end": 90.89
+      }
+     ]
+    },
+    {
+     "text": "Nobody knew his name.",
+     "start": 91.446,
+     "end": 92.507,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 91.446,
+       "end": 91.792
+      },
+      {
+       "w": "knew",
+       "start": 91.792,
+       "end": 92.046
+      },
+      {
+       "w": "his",
+       "start": 92.046,
+       "end": 92.253
+      },
+      {
+       "w": "name.",
+       "start": 92.253,
+       "end": 92.507
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "titanicdead/vo/line11.mp3",
+   "start": 92.757,
+   "dur": 7.758,
+   "sentences": [
+    {
+     "text": "For ninety years, he was the Unknown Child.",
+     "start": 92.757,
+     "end": 95.69,
+     "words": [
+      {
+       "w": "For",
+       "start": 92.757,
+       "end": 93.034
+      },
+      {
+       "w": "ninety",
+       "start": 93.034,
+       "end": 93.497
+      },
+      {
+       "w": "years,",
+       "start": 93.497,
+       "end": 93.898
+      },
+      {
+       "w": "he",
+       "start": 94.097,
+       "end": 94.3
+      },
+      {
+       "w": "was",
+       "start": 94.3,
+       "end": 94.56
+      },
+      {
+       "w": "the",
+       "start": 94.56,
+       "end": 94.821
+      },
+      {
+       "w": "Unknown",
+       "start": 94.821,
+       "end": 95.314
+      },
+      {
+       "w": "Child.",
+       "start": 95.314,
+       "end": 95.69
+      }
+     ]
+    },
+    {
+     "text": "In 2002, a DNA test pointed to a baby from Finland.",
+     "start": 96.293,
+     "end": 100.515,
+     "words": [
+      {
+       "w": "In",
+       "start": 96.293,
+       "end": 96.497
+      },
+      {
+       "w": "2002,",
+       "start": 96.497,
+       "end": 97.402
+      },
+      {
+       "w": "a",
+       "start": 97.636,
+       "end": 97.791
+      },
+      {
+       "w": "DNA",
+       "start": 97.791,
+       "end": 98.069
+      },
+      {
+       "w": "test",
+       "start": 98.069,
+       "end": 98.41
+      },
+      {
+       "w": "pointed",
+       "start": 98.41,
+       "end": 98.936
+      },
+      {
+       "w": "to",
+       "start": 98.936,
+       "end": 99.153
+      },
+      {
+       "w": "a",
+       "start": 99.153,
+       "end": 99.308
+      },
+      {
+       "w": "baby",
+       "start": 99.308,
+       "end": 99.648
+      },
+      {
+       "w": "from",
+       "start": 99.648,
+       "end": 99.989
+      },
+      {
+       "w": "Finland.",
+       "start": 99.989,
+       "end": 100.515
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "titanicdead/vo/line12.mp3",
+   "start": 100.765,
+   "dur": 5.407,
+   "sentences": [
+    {
+     "text": "But a Halifax policeman had kept the boy's tiny shoes.",
+     "start": 100.765,
+     "end": 104.149,
+     "words": [
+      {
+       "w": "But",
+       "start": 100.765,
+       "end": 101.028
+      },
+      {
+       "w": "a",
+       "start": 101.028,
+       "end": 101.174
+      },
+      {
+       "w": "Halifax",
+       "start": 101.174,
+       "end": 101.669
+      },
+      {
+       "w": "policeman",
+       "start": 101.669,
+       "end": 102.282
+      },
+      {
+       "w": "had",
+       "start": 102.282,
+       "end": 102.545
+      },
+      {
+       "w": "kept",
+       "start": 102.545,
+       "end": 102.865
+      },
+      {
+       "w": "the",
+       "start": 102.865,
+       "end": 103.128
+      },
+      {
+       "w": "boy's",
+       "start": 103.128,
+       "end": 103.449
+      },
+      {
+       "w": "tiny",
+       "start": 103.449,
+       "end": 103.77
+      },
+      {
+       "w": "shoes.",
+       "start": 103.77,
+       "end": 104.149
+      }
+     ]
+    },
+    {
+     "text": "They were too big for that baby.",
+     "start": 104.588,
+     "end": 106.172,
+     "words": [
+      {
+       "w": "They",
+       "start": 104.588,
+       "end": 104.834
+      },
+      {
+       "w": "were",
+       "start": 104.834,
+       "end": 105.079
+      },
+      {
+       "w": "too",
+       "start": 105.079,
+       "end": 105.28
+      },
+      {
+       "w": "big",
+       "start": 105.28,
+       "end": 105.481
+      },
+      {
+       "w": "for",
+       "start": 105.481,
+       "end": 105.682
+      },
+      {
+       "w": "that",
+       "start": 105.682,
+       "end": 105.927
+      },
+      {
+       "w": "baby.",
+       "start": 105.927,
+       "end": 106.172
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "titanicdead/vo/line13.mp3",
+   "start": 106.422,
+   "dur": 9.979,
+   "sentences": [
+    {
+     "text": "In 2007, new tests found the truth: an English boy, nineteen months old.",
+     "start": 106.422,
+     "end": 112.848,
+     "words": [
+      {
+       "w": "In",
+       "start": 106.422,
+       "end": 106.631
+      },
+      {
+       "w": "2007,",
+       "start": 106.631,
+       "end": 107.671
+      },
+      {
+       "w": "new",
+       "start": 108.067,
+       "end": 108.337
+      },
+      {
+       "w": "tests",
+       "start": 108.337,
+       "end": 108.726
+      },
+      {
+       "w": "found",
+       "start": 108.726,
+       "end": 109.116
+      },
+      {
+       "w": "the",
+       "start": 109.116,
+       "end": 109.385
+      },
+      {
+       "w": "truth:",
+       "start": 109.385,
+       "end": 109.775
+      },
+      {
+       "w": "an",
+       "start": 110.336,
+       "end": 110.521
+      },
+      {
+       "w": "English",
+       "start": 110.521,
+       "end": 110.971
+      },
+      {
+       "w": "boy,",
+       "start": 110.971,
+       "end": 111.209
+      },
+      {
+       "w": "nineteen",
+       "start": 111.614,
+       "end": 112.159
+      },
+      {
+       "w": "months",
+       "start": 112.159,
+       "end": 112.59
+      },
+      {
+       "w": "old.",
+       "start": 112.59,
+       "end": 112.848
+      }
+     ]
+    },
+    {
+     "text": "After ninety-five years, he had his name back.",
+     "start": 113.362,
+     "end": 116.401,
+     "words": [
+      {
+       "w": "After",
+       "start": 113.362,
+       "end": 113.773
+      },
+      {
+       "w": "ninety-five",
+       "start": 113.773,
+       "end": 114.502
+      },
+      {
+       "w": "years,",
+       "start": 114.502,
+       "end": 114.913
+      },
+      {
+       "w": "he",
+       "start": 115.327,
+       "end": 115.487
+      },
+      {
+       "w": "had",
+       "start": 115.487,
+       "end": 115.693
+      },
+      {
+       "w": "his",
+       "start": 115.693,
+       "end": 115.898
+      },
+      {
+       "w": "name",
+       "start": 115.898,
+       "end": 116.15
+      },
+      {
+       "w": "back.",
+       "start": 116.15,
+       "end": 116.401
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "titanicdead/vo/line14.mp3",
+   "start": 116.651,
+   "dur": 10.057,
+   "sentences": [
+    {
+     "text": "Another grave reads J. Dawson.",
+     "start": 116.651,
+     "end": 118.953,
+     "words": [
+      {
+       "w": "Another",
+       "start": 116.651,
+       "end": 117.272
+      },
+      {
+       "w": "grave",
+       "start": 117.272,
+       "end": 117.747
+      },
+      {
+       "w": "reads",
+       "start": 117.747,
+       "end": 118.222
+      },
+      {
+       "w": "J.",
+       "start": 118.222,
+       "end": 118.405
+      },
+      {
+       "w": "Dawson.",
+       "start": 118.405,
+       "end": 118.953
+      }
+     ]
+    },
+    {
+     "text": "Since the 1997 movie, fans leave flowers for Jack.",
+     "start": 119.495,
+     "end": 123.116,
+     "words": [
+      {
+       "w": "Since",
+       "start": 119.495,
+       "end": 119.798
+      },
+      {
+       "w": "the",
+       "start": 119.798,
+       "end": 120.007
+      },
+      {
+       "w": "1997",
+       "start": 120.007,
+       "end": 120.96
+      },
+      {
+       "w": "movie,",
+       "start": 120.96,
+       "end": 121.263
+      },
+      {
+       "w": "fans",
+       "start": 121.468,
+       "end": 121.766
+      },
+      {
+       "w": "leave",
+       "start": 121.766,
+       "end": 122.117
+      },
+      {
+       "w": "flowers",
+       "start": 122.117,
+       "end": 122.576
+      },
+      {
+       "w": "for",
+       "start": 122.576,
+       "end": 122.819
+      },
+      {
+       "w": "Jack.",
+       "start": 122.819,
+       "end": 123.116
+      }
+     ]
+    },
+    {
+     "text": "But this Dawson was a real crewman, who shoveled coal.",
+     "start": 123.606,
+     "end": 126.708,
+     "words": [
+      {
+       "w": "But",
+       "start": 123.606,
+       "end": 123.831
+      },
+      {
+       "w": "this",
+       "start": 123.831,
+       "end": 124.106
+      },
+      {
+       "w": "Dawson",
+       "start": 124.106,
+       "end": 124.48
+      },
+      {
+       "w": "was",
+       "start": 124.48,
+       "end": 124.705
+      },
+      {
+       "w": "a",
+       "start": 124.705,
+       "end": 124.83
+      },
+      {
+       "w": "real",
+       "start": 124.83,
+       "end": 125.104
+      },
+      {
+       "w": "crewman,",
+       "start": 125.104,
+       "end": 125.529
+      },
+      {
+       "w": "who",
+       "start": 125.782,
+       "end": 125.996
+      },
+      {
+       "w": "shoveled",
+       "start": 125.996,
+       "end": 126.447
+      },
+      {
+       "w": "coal.",
+       "start": 126.447,
+       "end": 126.708
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "titanicdead/vo/line15.mp3",
+   "start": 126.958,
+   "dur": 10.893,
+   "sentences": [
+    {
+     "text": "And the eleven hundred never found?",
+     "start": 126.958,
+     "end": 128.766,
+     "words": [
+      {
+       "w": "And",
+       "start": 126.958,
+       "end": 127.172
+      },
+      {
+       "w": "the",
+       "start": 127.172,
+       "end": 127.387
+      },
+      {
+       "w": "eleven",
+       "start": 127.387,
+       "end": 127.743
+      },
+      {
+       "w": "hundred",
+       "start": 127.743,
+       "end": 128.148
+      },
+      {
+       "w": "never",
+       "start": 128.148,
+       "end": 128.457
+      },
+      {
+       "w": "found?",
+       "start": 128.457,
+       "end": 128.766
+      }
+     ]
+    },
+    {
+     "text": "The wreck was discovered in 1985, two and a half miles down.",
+     "start": 129.325,
+     "end": 134.35,
+     "words": [
+      {
+       "w": "The",
+       "start": 129.325,
+       "end": 129.556
+      },
+      {
+       "w": "wreck",
+       "start": 129.556,
+       "end": 129.889
+      },
+      {
+       "w": "was",
+       "start": 129.889,
+       "end": 130.12
+      },
+      {
+       "w": "discovered",
+       "start": 130.12,
+       "end": 130.71
+      },
+      {
+       "w": "in",
+       "start": 130.71,
+       "end": 130.89
+      },
+      {
+       "w": "1985,",
+       "start": 130.89,
+       "end": 131.891
+      },
+      {
+       "w": "two",
+       "start": 132.222,
+       "end": 132.552
+      },
+      {
+       "w": "and",
+       "start": 132.552,
+       "end": 132.882
+      },
+      {
+       "w": "a",
+       "start": 132.882,
+       "end": 133.066
+      },
+      {
+       "w": "half",
+       "start": 133.066,
+       "end": 133.469
+      },
+      {
+       "w": "miles",
+       "start": 133.469,
+       "end": 133.946
+      },
+      {
+       "w": "down.",
+       "start": 133.946,
+       "end": 134.35
+      }
+     ]
+    },
+    {
+     "text": "Explorers have never seen a single skeleton.",
+     "start": 134.898,
+     "end": 137.851,
+     "words": [
+      {
+       "w": "Explorers",
+       "start": 134.898,
+       "end": 135.551
+      },
+      {
+       "w": "have",
+       "start": 135.551,
+       "end": 135.893
+      },
+      {
+       "w": "never",
+       "start": 135.893,
+       "end": 136.297
+      },
+      {
+       "w": "seen",
+       "start": 136.297,
+       "end": 136.639
+      },
+      {
+       "w": "a",
+       "start": 136.639,
+       "end": 136.795
+      },
+      {
+       "w": "single",
+       "start": 136.795,
+       "end": 137.261
+      },
+      {
+       "w": "skeleton.",
+       "start": 137.261,
+       "end": 137.851
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "titanicdead/vo/line16.mp3",
+   "start": 138.101,
+   "dur": 4.885,
+   "sentences": [
+    {
+     "text": "Sea creatures took the remains.",
+     "start": 138.101,
+     "end": 139.838,
+     "words": [
+      {
+       "w": "Sea",
+       "start": 138.101,
+       "end": 138.335
+      },
+      {
+       "w": "creatures",
+       "start": 138.335,
+       "end": 138.879
+      },
+      {
+       "w": "took",
+       "start": 138.879,
+       "end": 139.164
+      },
+      {
+       "w": "the",
+       "start": 139.164,
+       "end": 139.397
+      },
+      {
+       "w": "remains.",
+       "start": 139.397,
+       "end": 139.838
+      }
+     ]
+    },
+    {
+     "text": "And at that depth, the water dissolves bone.",
+     "start": 140.287,
+     "end": 142.986,
+     "words": [
+      {
+       "w": "And",
+       "start": 140.287,
+       "end": 140.495
+      },
+      {
+       "w": "at",
+       "start": 140.495,
+       "end": 140.656
+      },
+      {
+       "w": "that",
+       "start": 140.656,
+       "end": 140.91
+      },
+      {
+       "w": "depth,",
+       "start": 140.91,
+       "end": 141.209
+      },
+      {
+       "w": "the",
+       "start": 141.376,
+       "end": 141.644
+      },
+      {
+       "w": "water",
+       "start": 141.644,
+       "end": 142.032
+      },
+      {
+       "w": "dissolves",
+       "start": 142.032,
+       "end": 142.658
+      },
+      {
+       "w": "bone.",
+       "start": 142.658,
+       "end": 142.986
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "titanicdead/vo/line17.mp3",
+   "start": 143.236,
+   "dur": 6.844,
+   "sentences": [
+    {
+     "text": "Leather lasts.",
+     "start": 143.236,
+     "end": 144.245,
+     "words": [
+      {
+       "w": "Leather",
+       "start": 143.236,
+       "end": 143.808
+      },
+      {
+       "w": "lasts.",
+       "start": 143.808,
+       "end": 144.245
+      }
+     ]
+    },
+    {
+     "text": "So pairs of shoes still lie side by side on the sea floor, where people came to rest.",
+     "start": 144.802,
+     "end": 150.08,
+     "words": [
+      {
+       "w": "So",
+       "start": 144.802,
+       "end": 144.998
+      },
+      {
+       "w": "pairs",
+       "start": 144.998,
+       "end": 145.362
+      },
+      {
+       "w": "of",
+       "start": 145.362,
+       "end": 145.558
+      },
+      {
+       "w": "shoes",
+       "start": 145.558,
+       "end": 145.922
+      },
+      {
+       "w": "still",
+       "start": 145.922,
+       "end": 146.286
+      },
+      {
+       "w": "lie",
+       "start": 146.286,
+       "end": 146.539
+      },
+      {
+       "w": "side",
+       "start": 146.539,
+       "end": 146.847
+      },
+      {
+       "w": "by",
+       "start": 146.847,
+       "end": 147.043
+      },
+      {
+       "w": "side",
+       "start": 147.043,
+       "end": 147.351
+      },
+      {
+       "w": "on",
+       "start": 147.351,
+       "end": 147.547
+      },
+      {
+       "w": "the",
+       "start": 147.547,
+       "end": 147.799
+      },
+      {
+       "w": "sea",
+       "start": 147.799,
+       "end": 148.051
+      },
+      {
+       "w": "floor,",
+       "start": 148.051,
+       "end": 148.416
+      },
+      {
+       "w": "where",
+       "start": 148.775,
+       "end": 149.073
+      },
+      {
+       "w": "people",
+       "start": 149.073,
+       "end": 149.416
+      },
+      {
+       "w": "came",
+       "start": 149.416,
+       "end": 149.668
+      },
+      {
+       "w": "to",
+       "start": 149.668,
+       "end": 149.828
+      },
+      {
+       "w": "rest.",
+       "start": 149.828,
+       "end": 150.08
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "titanicdead/vo/line18.mp3",
+   "start": 150.33,
+   "dur": 7.784,
+   "sentences": [
+    {
+     "text": "In 2012, a hundred years on, the wreck came under UNESCO protection.",
+     "start": 150.33,
+     "end": 155.09,
+     "words": [
+      {
+       "w": "In",
+       "start": 150.33,
+       "end": 150.534
+      },
+      {
+       "w": "2012,",
+       "start": 150.534,
+       "end": 151.317
+      },
+      {
+       "w": "a",
+       "start": 151.515,
+       "end": 151.649
+      },
+      {
+       "w": "hundred",
+       "start": 151.649,
+       "end": 152.106
+      },
+      {
+       "w": "years",
+       "start": 152.106,
+       "end": 152.456
+      },
+      {
+       "w": "on,",
+       "start": 152.456,
+       "end": 152.644
+      },
+      {
+       "w": "the",
+       "start": 152.947,
+       "end": 153.177
+      },
+      {
+       "w": "wreck",
+       "start": 153.177,
+       "end": 153.508
+      },
+      {
+       "w": "came",
+       "start": 153.508,
+       "end": 153.789
+      },
+      {
+       "w": "under",
+       "start": 153.789,
+       "end": 154.121
+      },
+      {
+       "w": "UNESCO",
+       "start": 154.121,
+       "end": 154.503
+      },
+      {
+       "w": "protection.",
+       "start": 154.503,
+       "end": 155.09
+      }
+     ]
+    },
+    {
+     "text": "Not a treasure site.",
+     "start": 155.584,
+     "end": 156.814,
+     "words": [
+      {
+       "w": "Not",
+       "start": 155.584,
+       "end": 155.836
+      },
+      {
+       "w": "a",
+       "start": 155.836,
+       "end": 155.976
+      },
+      {
+       "w": "treasure",
+       "start": 155.976,
+       "end": 156.507
+      },
+      {
+       "w": "site.",
+       "start": 156.507,
+       "end": 156.814
+      }
+     ]
+    },
+    {
+     "text": "A grave.",
+     "start": 157.239,
+     "end": 158.115,
+     "words": [
+      {
+       "w": "A",
+       "start": 157.239,
+       "end": 157.482
+      },
+      {
+       "w": "grave.",
+       "start": 157.482,
+       "end": 158.115
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "titanicdead/vo/line19.mp3",
+   "start": 158.365,
+   "dur": 8.725,
+   "sentences": [
+    {
+     "text": "Want to see the night it all happened, minute by minute?",
+     "start": 158.365,
+     "end": 161.189,
+     "words": [
+      {
+       "w": "Want",
+       "start": 158.365,
+       "end": 158.594
+      },
+      {
+       "w": "to",
+       "start": 158.594,
+       "end": 158.74
+      },
+      {
+       "w": "see",
+       "start": 158.74,
+       "end": 158.927
+      },
+      {
+       "w": "the",
+       "start": 158.927,
+       "end": 159.114
+      },
+      {
+       "w": "night",
+       "start": 159.114,
+       "end": 159.385
+      },
+      {
+       "w": "it",
+       "start": 159.385,
+       "end": 159.53
+      },
+      {
+       "w": "all",
+       "start": 159.53,
+       "end": 159.718
+      },
+      {
+       "w": "happened,",
+       "start": 159.718,
+       "end": 160.113
+      },
+      {
+       "w": "minute",
+       "start": 160.329,
+       "end": 160.677
+      },
+      {
+       "w": "by",
+       "start": 160.677,
+       "end": 160.84
+      },
+      {
+       "w": "minute?",
+       "start": 160.84,
+       "end": 161.189
+      }
+     ]
+    },
+    {
+     "text": "Watch the Titanic's final hours next.",
+     "start": 161.736,
+     "end": 164.241,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 161.736,
+       "end": 162.153
+      },
+      {
+       "w": "the",
+       "start": 162.153,
+       "end": 162.442
+      },
+      {
+       "w": "Titanic's",
+       "start": 162.442,
+       "end": 163.052
+      },
+      {
+       "w": "final",
+       "start": 163.052,
+       "end": 163.47
+      },
+      {
+       "w": "hours",
+       "start": 163.47,
+       "end": 163.887
+      },
+      {
+       "w": "next.",
+       "start": 163.887,
+       "end": 164.241
+      }
+     ]
+    },
+    {
+     "text": "And follow for a new mystery every day.",
+     "start": 164.672,
+     "end": 167.09,
+     "words": [
+      {
+       "w": "And",
+       "start": 164.672,
+       "end": 164.925
+      },
+      {
+       "w": "follow",
+       "start": 164.925,
+       "end": 165.347
+      },
+      {
+       "w": "for",
+       "start": 165.347,
+       "end": 165.6
+      },
+      {
+       "w": "a",
+       "start": 165.6,
+       "end": 165.741
+      },
+      {
+       "w": "new",
+       "start": 165.741,
+       "end": 165.994
+      },
+      {
+       "w": "mystery",
+       "start": 165.994,
+       "end": 166.471
+      },
+      {
+       "w": "every",
+       "start": 166.471,
+       "end": 166.837
+      },
+      {
+       "w": "day.",
+       "start": 166.837,
+       "end": 167.09
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

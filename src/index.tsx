@@ -63,6 +63,7 @@ import {Earhart, T as earhart} from './earhart/Video';
 import {EarhartThumb} from './earhart/scenes';
 import {COVERS, SeriesCover} from './thumbs/Covers';
 import {Hindenburg, T as hindenburg} from './hindenburg/Video';
+import {TitanicDead, T as titanicdead} from './titanicdead/Video';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
 import {Chapo, T as chapo} from './chapo/Video';
 import {ChapoThumb} from './chapo/scenes';
@@ -146,6 +147,7 @@ const Root: React.FC = () => (
       <Composition id="Earhart" component={Earhart} durationInFrames={earhart.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="EarhartThumb" component={EarhartThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
       <Composition id="Hindenburg" component={Hindenburg} durationInFrames={hindenburg.totalFrames} fps={FPS} width={W} height={H} />
+      <Composition id="TitanicDead" component={TitanicDead} durationInFrames={titanicdead.totalFrames} fps={FPS} width={W} height={H} />
       {Object.keys(COVERS).map((id) => (
         <Composition key={id} id={`Cover${id}`} component={SeriesCover} defaultProps={{id}} durationInFrames={1} fps={FPS} width={W} height={H} />
       ))}
