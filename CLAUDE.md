@@ -59,6 +59,10 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
     LEGEND vs TRUTH. Their rules on real disasters apply (no slow-mo catastrophe, casualties as counts). Don't reuse a style's demo topic.
   - `documentaire-motion-design` — Remotion documentary kit (French): one idea per scene, elements appear on the spoken word
     (`instantDuMot`), contact-sheet check at ~80 % of every scene before rendering, YouTube chapters from real durations.
+  - `earshot` (owner request 8 Dec 2026) — sound effects from words. Read-only clone at `/home/user/tayyab-mirza07/earshot`,
+    installed with `pip install /home/user/tayyab-mirza07/earshot` (base install only: the `listen` extra needs Hugging Face, which the
+    proxy blocks). `earshot make "<sound>" -o public/sfx/<ep>-<name>.wav` renders a fresh take (e.g. `waves/sand`, `typewriter/key`);
+    use it for episode-specific effects (sea, radio static, typewriter, crowd) on top of the shared `public/sfx/` set.
   - `VoiceStudio` — local TTS/transcription server (`http://localhost:3900`); needs the owner's PC (Remote Control) or a running backend.
     ElevenLabs stays the narrator voice; use VoiceStudio for word-level transcription/caption timing when it is reachable.
 
