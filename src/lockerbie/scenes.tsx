@@ -13,7 +13,6 @@ const CR = {
   recon: 'The rebuilt fuselage · AAIB · OGL v2.0',
   town: 'Lockerbie from above · StaraBlazkova · public domain',
   megrahi: 'FBI photo · public domain',
-  glasgow: 'Glasgow Airport, 20 Aug 2009 · Bruce89 · CC BY-SA 3.0',
   cairn: 'Lockerbie cairn, Arlington · Arlington National Cemetery · public domain',
 };
 void OGL;
@@ -539,7 +538,7 @@ export const Trial: React.FC<SceneProps> = ({cue}) => {
       ) : (
         <Exhibit src={`${PH}megrahi.jpg`} label="ABDELBASET AL-MEGRAHI" credit={CR.megrahi} at={cue.w('2001')} x={300} y={600} w={480} h={480} rot={0} pos="50% 25%" />
       )}
-      {frame >= g ? <Stamp text="guilty" at={g} x={540} y={1200} rot={-5} size={86} sub="MURDER OF 270 PEOPLE" /> : null}
+      {frame >= g ? <Stamp text="guilty" at={g} x={540} y={1225} rot={-5} size={86} sub="MURDER OF 270 PEOPLE" /> : null}
       {frame >= other ? <Chip x={GM} y={1305} at={other} size={30} bg={INK}>THE SECOND MAN: NOT GUILTY</Chip> : null}
       <Specks />
     </AbsoluteFill>
@@ -562,7 +561,13 @@ export const Release: React.FC<SceneProps> = ({cue}) => {
           {frame >= cue.w('three') ? <div style={{fontFamily: F.head, fontSize: 84, color: RED, lineHeight: 1.05, marginTop: 10}}>“3 MONTHS TO LIVE”</div> : null}
         </Card>
       ) : (
-        <Exhibit src={`${PH}glasgow.jpg`} label="FLYING HOME · 20 AUG 2009" credit={CR.glasgow} at={fl} x={GM} y={600} w={920} h={560} rot={0} />
+        <>
+          <Jet x={540} y={760} s={0.8} at={fl} climb={8} />
+          <Card x={GM} y={960} w={920} h={230} at={fl + 6} bg="#fffaf0" pad={30}>
+            <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 28, letterSpacing: 3, color: RED}}>20 AUGUST 2009 · HOME TO LIBYA</div>
+            <div style={{fontFamily: F.head, fontSize: 100, color: INK, lineHeight: 1.05, marginTop: 8}}>A HERO'S WELCOME</div>
+          </Card>
+        </>
       )}
       {frame >= ly ? <Chip x={GM} y={1260} at={ly} size={34} bg={RED}>HE LIVED ALMOST 3 MORE YEARS · DIED 2012</Chip> : null}
       <Specks />
