@@ -22,6 +22,11 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
   Shorts must stay under 3:00 — set `gap`/`tail` in `script.json` to tighten pacing if needed.
+- **Story loop (owner, 8 Dec 2026, from a "story loop" reference reel):** care → curious → surprise → curious again.
+  (1) Stakes in the first lines: who to care about, what is at risk, why it matters. (2) A spoken **big question** in line 1–2
+  ("How do you find one bomber in 800 square miles of wreckage?"). (3) Twists that break what the viewer expects.
+  (4) **Every answer opens a new question**: leave an open question roughly every 30–40 s, so no stretch of the script only lists facts.
+  Record it in `structure` as `bigQuestion` and `loops` (the answer → next-question pairs).
 - Normalize the audio for YouTube and Facebook before delivering: run `npm run master` after `npm run render`
   (targets -14 LUFS integrated, -1.5 dBTP) and deliver the mastered file.
 - Show real, properly licensed photos/video of the person the video is about (e.g. Wikimedia Commons CC BY),
