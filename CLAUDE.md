@@ -212,6 +212,12 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `flame`, `cells`, `leak`), storm/lightning, mast field, length bars, H₂/He cards, 97-dot toll grid; 5 PD photos with the swastika tail fins
   cropped out (never show them); no victims named or shown; Dyatlov music re-used (trimmed, no atempo); 2:50; CTA to Earhart (same year);
   cover via the shared `Cover<Ep>` template (`src/thumbs/Covers.tsx` — one theme for all Shorts covers from 7 Dec 2026).
+- `TitanicDead` — AFTERMATH #1 (new series: "what happened after" a famous disaster; angle-first titles per the owner's
+  "topic vs idea" reference video): what happened to the Titanic's dead (Mackay-Bennett recovery, coffins vs canvas, 116 buried at sea,
+  body No. 124 Astor, ~330 found / 1,100+ never found, Halifax 150 graves / 121 Fairview, the Unknown Child DNA 2002 → 2007, J. Dawson
+  grave, wreck with no skeletons → only shoes, UNESCO 2012); `src/titanicdead/`, `public/titanicdead/{vo,photos,cta,music.mp3}`. Dossier kit +
+  drawn coffins/canvas, recovery tag, headstones, DNA helix, seabed shoes; 8 PD/CC photos (no body photos); the child is never named;
+  Mary Celeste music re-used (trimmed); 2:48 (two lines cut to stay under 3:00); CTA to Titanic FINAL HOURS #2; cover `CoverTitanicDead`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
