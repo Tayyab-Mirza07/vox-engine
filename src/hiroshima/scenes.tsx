@@ -8,7 +8,7 @@ const PH = 'hiroshima/photos/';
 const CR = {
   cloud: 'Hiroshima, 6 Aug 1945 · US Army Air Forces / NARA · public domain',
   ruins: 'Hiroshima after the bombing · US Navy · public domain',
-  dome: 'Atomic Bomb Dome, Hiroshima · Wikimedia Commons · CC BY-SA',
+  dome: 'Atomic Bomb Dome · photo: Oilstreet / Wikimedia Commons · CC BY 2.5',
   enola: 'Enola Gay · US Air Force · public domain',
   littleboy: 'Little Boy (replica) · US Department of Energy · public domain',
 };
