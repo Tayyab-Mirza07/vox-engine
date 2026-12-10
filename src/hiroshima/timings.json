@@ -1,0 +1,2544 @@
+{
+ "total": 176.245,
+ "lines": [
+  {
+   "index": 0,
+   "file": "hiroshima/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 12.983,
+   "sentences": [
+    {
+     "text": "August 6th, 1945.",
+     "start": 0.25,
+     "end": 2.47,
+     "words": [
+      {
+       "w": "August",
+       "start": 0.25,
+       "end": 0.762
+      },
+      {
+       "w": "6th,",
+       "start": 0.762,
+       "end": 1.207
+      },
+      {
+       "w": "1945.",
+       "start": 1.207,
+       "end": 2.47
+      }
+     ]
+    },
+    {
+     "text": "8:15 in the morning.",
+     "start": 2.851,
+     "end": 4.096,
+     "words": [
+      {
+       "w": "8:15",
+       "start": 2.851,
+       "end": 3.411
+      },
+      {
+       "w": "in",
+       "start": 3.411,
+       "end": 3.556
+      },
+      {
+       "w": "the",
+       "start": 3.556,
+       "end": 3.743
+      },
+      {
+       "w": "morning.",
+       "start": 3.743,
+       "end": 4.096
+      }
+     ]
+    },
+    {
+     "text": "One plane.",
+     "start": 4.611,
+     "end": 5.324,
+     "words": [
+      {
+       "w": "One",
+       "start": 4.611,
+       "end": 4.903
+      },
+      {
+       "w": "plane.",
+       "start": 4.903,
+       "end": 5.324
+      }
+     ]
+    },
+    {
+     "text": "One bomb.",
+     "start": 5.764,
+     "end": 6.597,
+     "words": [
+      {
+       "w": "One",
+       "start": 5.764,
+       "end": 6.139
+      },
+      {
+       "w": "bomb.",
+       "start": 6.139,
+       "end": 6.597
+      }
+     ]
+    },
+    {
+     "text": "And in less than a second, the heart of a city of 350,000 people is gone.",
+     "start": 7.299,
+     "end": 13.233,
+     "words": [
+      {
+       "w": "And",
+       "start": 7.299,
+       "end": 7.498
+      },
+      {
+       "w": "in",
+       "start": 7.498,
+       "end": 7.654
+      },
+      {
+       "w": "less",
+       "start": 7.654,
+       "end": 7.898
+      },
+      {
+       "w": "than",
+       "start": 7.898,
+       "end": 8.141
+      },
+      {
+       "w": "a",
+       "start": 8.141,
+       "end": 8.252
+      },
+      {
+       "w": "second,",
+       "start": 8.252,
+       "end": 8.585
+      },
+      {
+       "w": "the",
+       "start": 8.841,
+       "end": 9.115
+      },
+      {
+       "w": "heart",
+       "start": 9.115,
+       "end": 9.512
+      },
+      {
+       "w": "of",
+       "start": 9.512,
+       "end": 9.725
+      },
+      {
+       "w": "a",
+       "start": 9.725,
+       "end": 9.878
+      },
+      {
+       "w": "city",
+       "start": 9.878,
+       "end": 10.213
+      },
+      {
+       "w": "of",
+       "start": 10.213,
+       "end": 10.427
+      },
+      {
+       "w": "350,000",
+       "start": 10.427,
+       "end": 12.226
+      },
+      {
+       "w": "people",
+       "start": 12.226,
+       "end": 12.684
+      },
+      {
+       "w": "is",
+       "start": 12.684,
+       "end": 12.897
+      },
+      {
+       "w": "gone.",
+       "start": 12.897,
+       "end": 13.233
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "hiroshima/vo/line1.mp3",
+   "start": 13.383,
+   "dur": 6.766,
+   "sentences": [
+    {
+     "text": "These are the final hours of Hiroshima.",
+     "start": 13.383,
+     "end": 15.768,
+     "words": [
+      {
+       "w": "These",
+       "start": 13.383,
+       "end": 13.748
+      },
+      {
+       "w": "are",
+       "start": 13.748,
+       "end": 14
+      },
+      {
+       "w": "the",
+       "start": 14,
+       "end": 14.253
+      },
+      {
+       "w": "final",
+       "start": 14.253,
+       "end": 14.618
+      },
+      {
+       "w": "hours",
+       "start": 14.618,
+       "end": 14.982
+      },
+      {
+       "w": "of",
+       "start": 14.982,
+       "end": 15.179
+      },
+      {
+       "w": "Hiroshima.",
+       "start": 15.179,
+       "end": 15.768
+      }
+     ]
+    },
+    {
+     "text": "And the question is: why this city, and why that morning?",
+     "start": 16.375,
+     "end": 20.149,
+     "words": [
+      {
+       "w": "And",
+       "start": 16.375,
+       "end": 16.584
+      },
+      {
+       "w": "the",
+       "start": 16.584,
+       "end": 16.793
+      },
+      {
+       "w": "question",
+       "start": 16.793,
+       "end": 17.235
+      },
+      {
+       "w": "is:",
+       "start": 17.235,
+       "end": 17.397
+      },
+      {
+       "w": "why",
+       "start": 17.661,
+       "end": 17.964
+      },
+      {
+       "w": "this",
+       "start": 17.964,
+       "end": 18.335
+      },
+      {
+       "w": "city,",
+       "start": 18.335,
+       "end": 18.706
+      },
+      {
+       "w": "and",
+       "start": 18.947,
+       "end": 19.182
+      },
+      {
+       "w": "why",
+       "start": 19.182,
+       "end": 19.417
+      },
+      {
+       "w": "that",
+       "start": 19.417,
+       "end": 19.704
+      },
+      {
+       "w": "morning?",
+       "start": 19.704,
+       "end": 20.149
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "hiroshima/vo/line2.mp3",
+   "start": 20.299,
+   "dur": 10.736,
+   "sentences": [
+    {
+     "text": "Hiroshima, in southern Japan, had barely been bombed.",
+     "start": 20.299,
+     "end": 23.664,
+     "words": [
+      {
+       "w": "Hiroshima,",
+       "start": 20.299,
+       "end": 20.956
+      },
+      {
+       "w": "in",
+       "start": 21.155,
+       "end": 21.347
+      },
+      {
+       "w": "southern",
+       "start": 21.347,
+       "end": 21.869
+      },
+      {
+       "w": "Japan,",
+       "start": 21.869,
+       "end": 22.227
+      },
+      {
+       "w": "had",
+       "start": 22.408,
+       "end": 22.634
+      },
+      {
+       "w": "barely",
+       "start": 22.634,
+       "end": 23.011
+      },
+      {
+       "w": "been",
+       "start": 23.011,
+       "end": 23.288
+      },
+      {
+       "w": "bombed.",
+       "start": 23.288,
+       "end": 23.664
+      }
+     ]
+    },
+    {
+     "text": "That was no accident.",
+     "start": 24.387,
+     "end": 25.694,
+     "words": [
+      {
+       "w": "That",
+       "start": 24.387,
+       "end": 24.699
+      },
+      {
+       "w": "was",
+       "start": 24.699,
+       "end": 24.955
+      },
+      {
+       "w": "no",
+       "start": 24.955,
+       "end": 25.154
+      },
+      {
+       "w": "accident.",
+       "start": 25.154,
+       "end": 25.694
+      }
+     ]
+    },
+    {
+     "text": "American planners had kept it untouched, to measure what one new weapon would do.",
+     "start": 26.218,
+     "end": 31.035,
+     "words": [
+      {
+       "w": "American",
+       "start": 26.218,
+       "end": 26.716
+      },
+      {
+       "w": "planners",
+       "start": 26.716,
+       "end": 27.215
+      },
+      {
+       "w": "had",
+       "start": 27.215,
+       "end": 27.451
+      },
+      {
+       "w": "kept",
+       "start": 27.451,
+       "end": 27.74
+      },
+      {
+       "w": "it",
+       "start": 27.74,
+       "end": 27.924
+      },
+      {
+       "w": "untouched,",
+       "start": 27.924,
+       "end": 28.475
+      },
+      {
+       "w": "to",
+       "start": 28.708,
+       "end": 28.893
+      },
+      {
+       "w": "measure",
+       "start": 28.893,
+       "end": 29.343
+      },
+      {
+       "w": "what",
+       "start": 29.343,
+       "end": 29.633
+      },
+      {
+       "w": "one",
+       "start": 29.633,
+       "end": 29.871
+      },
+      {
+       "w": "new",
+       "start": 29.871,
+       "end": 30.109
+      },
+      {
+       "w": "weapon",
+       "start": 30.109,
+       "end": 30.506
+      },
+      {
+       "w": "would",
+       "start": 30.506,
+       "end": 30.85
+      },
+      {
+       "w": "do.",
+       "start": 30.85,
+       "end": 31.035
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "hiroshima/vo/line3.mp3",
+   "start": 31.185,
+   "dur": 11.442,
+   "sentences": [
+    {
+     "text": "2:45 AM, on the Pacific island of Tinian.",
+     "start": 31.185,
+     "end": 34.77,
+     "words": [
+      {
+       "w": "2:45",
+       "start": 31.185,
+       "end": 32.19
+      },
+      {
+       "w": "AM,",
+       "start": 32.19,
+       "end": 32.599
+      },
+      {
+       "w": "on",
+       "start": 33.024,
+       "end": 33.199
+      },
+      {
+       "w": "the",
+       "start": 33.199,
+       "end": 33.423
+      },
+      {
+       "w": "Pacific",
+       "start": 33.423,
+       "end": 33.847
+      },
+      {
+       "w": "island",
+       "start": 33.847,
+       "end": 34.222
+      },
+      {
+       "w": "of",
+       "start": 34.222,
+       "end": 34.396
+      },
+      {
+       "w": "Tinian.",
+       "start": 34.396,
+       "end": 34.77
+      }
+     ]
+    },
+    {
+     "text": "A B-29 bomber takes off with one bomb on board.",
+     "start": 35.342,
+     "end": 38.666,
+     "words": [
+      {
+       "w": "A",
+       "start": 35.342,
+       "end": 35.483
+      },
+      {
+       "w": "B-29",
+       "start": 35.483,
+       "end": 36.187
+      },
+      {
+       "w": "bomber",
+       "start": 36.187,
+       "end": 36.61
+      },
+      {
+       "w": "takes",
+       "start": 36.61,
+       "end": 36.976
+      },
+      {
+       "w": "off",
+       "start": 36.976,
+       "end": 37.229
+      },
+      {
+       "w": "with",
+       "start": 37.229,
+       "end": 37.539
+      },
+      {
+       "w": "one",
+       "start": 37.539,
+       "end": 37.793
+      },
+      {
+       "w": "bomb",
+       "start": 37.793,
+       "end": 38.102
+      },
+      {
+       "w": "on",
+       "start": 38.102,
+       "end": 38.3
+      },
+      {
+       "w": "board.",
+       "start": 38.3,
+       "end": 38.666
+      }
+     ]
+    },
+    {
+     "text": "The pilot named the plane after his mother: Enola Gay.",
+     "start": 39.124,
+     "end": 42.627,
+     "words": [
+      {
+       "w": "The",
+       "start": 39.124,
+       "end": 39.33
+      },
+      {
+       "w": "pilot",
+       "start": 39.33,
+       "end": 39.627
+      },
+      {
+       "w": "named",
+       "start": 39.627,
+       "end": 39.923
+      },
+      {
+       "w": "the",
+       "start": 39.923,
+       "end": 40.129
+      },
+      {
+       "w": "plane",
+       "start": 40.129,
+       "end": 40.426
+      },
+      {
+       "w": "after",
+       "start": 40.426,
+       "end": 40.722
+      },
+      {
+       "w": "his",
+       "start": 40.722,
+       "end": 40.928
+      },
+      {
+       "w": "mother:",
+       "start": 40.928,
+       "end": 41.27
+      },
+      {
+       "w": "Enola",
+       "start": 41.712,
+       "end": 42.252
+      },
+      {
+       "w": "Gay.",
+       "start": 42.252,
+       "end": 42.627
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "hiroshima/vo/line4.mp3",
+   "start": 42.777,
+   "dur": 8.464,
+   "sentences": [
+    {
+     "text": "But Hiroshima was not the only target.",
+     "start": 42.777,
+     "end": 45.178,
+     "words": [
+      {
+       "w": "But",
+       "start": 42.777,
+       "end": 43.037
+      },
+      {
+       "w": "Hiroshima",
+       "start": 43.037,
+       "end": 43.645
+      },
+      {
+       "w": "was",
+       "start": 43.645,
+       "end": 43.905
+      },
+      {
+       "w": "not",
+       "start": 43.905,
+       "end": 44.166
+      },
+      {
+       "w": "the",
+       "start": 44.166,
+       "end": 44.426
+      },
+      {
+       "w": "only",
+       "start": 44.426,
+       "end": 44.744
+      },
+      {
+       "w": "target.",
+       "start": 44.744,
+       "end": 45.178
+      }
+     ]
+    },
+    {
+     "text": "Two other cities were on the list.",
+     "start": 45.775,
+     "end": 47.525,
+     "words": [
+      {
+       "w": "Two",
+       "start": 45.775,
+       "end": 45.985
+      },
+      {
+       "w": "other",
+       "start": 45.985,
+       "end": 46.288
+      },
+      {
+       "w": "cities",
+       "start": 46.288,
+       "end": 46.638
+      },
+      {
+       "w": "were",
+       "start": 46.638,
+       "end": 46.895
+      },
+      {
+       "w": "on",
+       "start": 46.895,
+       "end": 47.058
+      },
+      {
+       "w": "the",
+       "start": 47.058,
+       "end": 47.268
+      },
+      {
+       "w": "list.",
+       "start": 47.268,
+       "end": 47.525
+      }
+     ]
+    },
+    {
+     "text": "The choice came down to one thing: the weather.",
+     "start": 48.009,
+     "end": 51.24,
+     "words": [
+      {
+       "w": "The",
+       "start": 48.009,
+       "end": 48.248
+      },
+      {
+       "w": "choice",
+       "start": 48.248,
+       "end": 48.648
+      },
+      {
+       "w": "came",
+       "start": 48.648,
+       "end": 48.941
+      },
+      {
+       "w": "down",
+       "start": 48.941,
+       "end": 49.234
+      },
+      {
+       "w": "to",
+       "start": 49.234,
+       "end": 49.42
+      },
+      {
+       "w": "one",
+       "start": 49.42,
+       "end": 49.66
+      },
+      {
+       "w": "thing:",
+       "start": 49.66,
+       "end": 50.006
+      },
+      {
+       "w": "the",
+       "start": 50.57,
+       "end": 50.802
+      },
+      {
+       "w": "weather.",
+       "start": 50.802,
+       "end": 51.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "hiroshima/vo/line5.mp3",
+   "start": 51.39,
+   "dur": 10.162,
+   "sentences": [
+    {
+     "text": "At 7:09, a lone American plane circles over Hiroshima, then flies away.",
+     "start": 51.39,
+     "end": 57.257,
+     "words": [
+      {
+       "w": "At",
+       "start": 51.39,
+       "end": 51.626
+      },
+      {
+       "w": "7:09,",
+       "start": 51.626,
+       "end": 52.47
+      },
+      {
+       "w": "a",
+       "start": 52.867,
+       "end": 53.017
+      },
+      {
+       "w": "lone",
+       "start": 53.017,
+       "end": 53.346
+      },
+      {
+       "w": "American",
+       "start": 53.346,
+       "end": 53.914
+      },
+      {
+       "w": "plane",
+       "start": 53.914,
+       "end": 54.303
+      },
+      {
+       "w": "circles",
+       "start": 54.303,
+       "end": 54.811
+      },
+      {
+       "w": "over",
+       "start": 54.811,
+       "end": 55.14
+      },
+      {
+       "w": "Hiroshima,",
+       "start": 55.14,
+       "end": 55.769
+      },
+      {
+       "w": "then",
+       "start": 56.186,
+       "end": 56.522
+      },
+      {
+       "w": "flies",
+       "start": 56.522,
+       "end": 56.92
+      },
+      {
+       "w": "away.",
+       "start": 56.92,
+       "end": 57.257
+      }
+     ]
+    },
+    {
+     "text": "A weather scout.",
+     "start": 57.895,
+     "end": 58.704,
+     "words": [
+      {
+       "w": "A",
+       "start": 57.895,
+       "end": 58.01
+      },
+      {
+       "w": "weather",
+       "start": 58.01,
+       "end": 58.403
+      },
+      {
+       "w": "scout.",
+       "start": 58.403,
+       "end": 58.704
+      }
+     ]
+    },
+    {
+     "text": "Its message: clear skies.",
+     "start": 59.418,
+     "end": 61.552,
+     "words": [
+      {
+       "w": "Its",
+       "start": 59.418,
+       "end": 59.651
+      },
+      {
+       "w": "message:",
+       "start": 59.651,
+       "end": 60.091
+      },
+      {
+       "w": "clear",
+       "start": 60.557,
+       "end": 61.054
+      },
+      {
+       "w": "skies.",
+       "start": 61.054,
+       "end": 61.552
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "hiroshima/vo/line6.mp3",
+   "start": 61.702,
+   "dur": 7.941,
+   "sentences": [
+    {
+     "text": "At 7:31, the all-clear sounds.",
+     "start": 61.702,
+     "end": 64.406,
+     "words": [
+      {
+       "w": "At",
+       "start": 61.702,
+       "end": 61.92
+      },
+      {
+       "w": "7:31,",
+       "start": 61.92,
+       "end": 62.888
+      },
+      {
+       "w": "the",
+       "start": 63.131,
+       "end": 63.398
+      },
+      {
+       "w": "all-clear",
+       "start": 63.398,
+       "end": 63.961
+      },
+      {
+       "w": "sounds.",
+       "start": 63.961,
+       "end": 64.406
+      }
+     ]
+    },
+    {
+     "text": "People leave the shelters.",
+     "start": 64.912,
+     "end": 66.158,
+     "words": [
+      {
+       "w": "People",
+       "start": 64.912,
+       "end": 65.246
+      },
+      {
+       "w": "leave",
+       "start": 65.246,
+       "end": 65.535
+      },
+      {
+       "w": "the",
+       "start": 65.535,
+       "end": 65.735
+      },
+      {
+       "w": "shelters.",
+       "start": 65.735,
+       "end": 66.158
+      }
+     ]
+    },
+    {
+     "text": "Children head to school.",
+     "start": 66.638,
+     "end": 67.777,
+     "words": [
+      {
+       "w": "Children",
+       "start": 66.638,
+       "end": 67.054
+      },
+      {
+       "w": "head",
+       "start": 67.054,
+       "end": 67.295
+      },
+      {
+       "w": "to",
+       "start": 67.295,
+       "end": 67.448
+      },
+      {
+       "w": "school.",
+       "start": 67.448,
+       "end": 67.777
+      }
+     ]
+    },
+    {
+     "text": "A normal Monday morning.",
+     "start": 68.324,
+     "end": 69.643,
+     "words": [
+      {
+       "w": "A",
+       "start": 68.324,
+       "end": 68.45
+      },
+      {
+       "w": "normal",
+       "start": 68.45,
+       "end": 68.831
+      },
+      {
+       "w": "Monday",
+       "start": 68.831,
+       "end": 69.212
+      },
+      {
+       "w": "morning.",
+       "start": 69.212,
+       "end": 69.643
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "hiroshima/vo/line7.mp3",
+   "start": 69.793,
+   "dur": 10.971,
+   "sentences": [
+    {
+     "text": "At 8:15, the bomb doors open, 31,000 feet above the city.",
+     "start": 69.793,
+     "end": 74.581,
+     "words": [
+      {
+       "w": "At",
+       "start": 69.793,
+       "end": 70.004
+      },
+      {
+       "w": "8:15,",
+       "start": 70.004,
+       "end": 70.817
+      },
+      {
+       "w": "the",
+       "start": 70.817,
+       "end": 71.106
+      },
+      {
+       "w": "bomb",
+       "start": 71.106,
+       "end": 71.458
+      },
+      {
+       "w": "doors",
+       "start": 71.458,
+       "end": 71.875
+      },
+      {
+       "w": "open,",
+       "start": 71.875,
+       "end": 72.228
+      },
+      {
+       "w": "31,000",
+       "start": 72.406,
+       "end": 73.4
+      },
+      {
+       "w": "feet",
+       "start": 73.4,
+       "end": 73.695
+      },
+      {
+       "w": "above",
+       "start": 73.695,
+       "end": 74.044
+      },
+      {
+       "w": "the",
+       "start": 74.044,
+       "end": 74.286
+      },
+      {
+       "w": "city.",
+       "start": 74.286,
+       "end": 74.581
+      }
+     ]
+    },
+    {
+     "text": "The target: a T-shaped bridge in the center.",
+     "start": 75.158,
+     "end": 77.713,
+     "words": [
+      {
+       "w": "The",
+       "start": 75.158,
+       "end": 75.35
+      },
+      {
+       "w": "target:",
+       "start": 75.35,
+       "end": 75.669
+      },
+      {
+       "w": "a",
+       "start": 76.078,
+       "end": 76.198
+      },
+      {
+       "w": "T-shaped",
+       "start": 76.198,
+       "end": 76.607
+      },
+      {
+       "w": "bridge",
+       "start": 76.607,
+       "end": 76.968
+      },
+      {
+       "w": "in",
+       "start": 76.968,
+       "end": 77.136
+      },
+      {
+       "w": "the",
+       "start": 77.136,
+       "end": 77.352
+      },
+      {
+       "w": "center.",
+       "start": 77.352,
+       "end": 77.713
+      }
+     ]
+    },
+    {
+     "text": "Little Boy falls for 43 seconds.",
+     "start": 78.288,
+     "end": 80.764,
+     "words": [
+      {
+       "w": "Little",
+       "start": 78.288,
+       "end": 78.72
+      },
+      {
+       "w": "Boy",
+       "start": 78.72,
+       "end": 78.979
+      },
+      {
+       "w": "falls",
+       "start": 78.979,
+       "end": 79.353
+      },
+      {
+       "w": "for",
+       "start": 79.353,
+       "end": 79.613
+      },
+      {
+       "w": "43",
+       "start": 79.613,
+       "end": 80.275
+      },
+      {
+       "w": "seconds.",
+       "start": 80.275,
+       "end": 80.764
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "hiroshima/vo/line8.mp3",
+   "start": 80.914,
+   "dur": 5.747,
+   "sentences": [
+    {
+     "text": "It explodes about 1,900 feet above the ground, in a flash brighter than the sun.",
+     "start": 80.914,
+     "end": 86.661,
+     "words": [
+      {
+       "w": "It",
+       "start": 80.914,
+       "end": 81.106
+      },
+      {
+       "w": "explodes",
+       "start": 81.106,
+       "end": 81.626
+      },
+      {
+       "w": "about",
+       "start": 81.626,
+       "end": 81.982
+      },
+      {
+       "w": "1,900",
+       "start": 81.982,
+       "end": 82.885
+      },
+      {
+       "w": "feet",
+       "start": 82.885,
+       "end": 83.186
+      },
+      {
+       "w": "above",
+       "start": 83.186,
+       "end": 83.541
+      },
+      {
+       "w": "the",
+       "start": 83.541,
+       "end": 83.788
+      },
+      {
+       "w": "ground,",
+       "start": 83.788,
+       "end": 84.198
+      },
+      {
+       "w": "in",
+       "start": 84.444,
+       "end": 84.656
+      },
+      {
+       "w": "a",
+       "start": 84.656,
+       "end": 84.808
+      },
+      {
+       "w": "flash",
+       "start": 84.808,
+       "end": 85.203
+      },
+      {
+       "w": "brighter",
+       "start": 85.203,
+       "end": 85.78
+      },
+      {
+       "w": "than",
+       "start": 85.78,
+       "end": 86.115
+      },
+      {
+       "w": "the",
+       "start": 86.115,
+       "end": 86.388
+      },
+      {
+       "w": "sun.",
+       "start": 86.388,
+       "end": 86.661
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "hiroshima/vo/line9.mp3",
+   "start": 86.811,
+   "dur": 9.9,
+   "sentences": [
+    {
+     "text": "Almost everything within a mile is flattened.",
+     "start": 86.811,
+     "end": 89.508,
+     "words": [
+      {
+       "w": "Almost",
+       "start": 86.811,
+       "end": 87.228
+      },
+      {
+       "w": "everything",
+       "start": 87.228,
+       "end": 87.868
+      },
+      {
+       "w": "within",
+       "start": 87.868,
+       "end": 88.285
+      },
+      {
+       "w": "a",
+       "start": 88.285,
+       "end": 88.424
+      },
+      {
+       "w": "mile",
+       "start": 88.424,
+       "end": 88.729
+      },
+      {
+       "w": "is",
+       "start": 88.729,
+       "end": 88.924
+      },
+      {
+       "w": "flattened.",
+       "start": 88.924,
+       "end": 89.508
+      }
+     ]
+    },
+    {
+     "text": "Fires merge into a firestorm.",
+     "start": 90.011,
+     "end": 92.388,
+     "words": [
+      {
+       "w": "Fires",
+       "start": 90.011,
+       "end": 90.502
+      },
+      {
+       "w": "merge",
+       "start": 90.502,
+       "end": 90.992
+      },
+      {
+       "w": "into",
+       "start": 90.992,
+       "end": 91.407
+      },
+      {
+       "w": "a",
+       "start": 91.407,
+       "end": 91.596
+      },
+      {
+       "w": "firestorm.",
+       "start": 91.596,
+       "end": 92.388
+      }
+     ]
+    },
+    {
+     "text": "Then, a black, radioactive rain begins to fall.",
+     "start": 92.903,
+     "end": 96.712,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 92.903,
+       "end": 93.393
+      },
+      {
+       "w": "a",
+       "start": 93.604,
+       "end": 93.723
+      },
+      {
+       "w": "black,",
+       "start": 93.723,
+       "end": 94.03
+      },
+      {
+       "w": "radioactive",
+       "start": 94.03,
+       "end": 95.002
+      },
+      {
+       "w": "rain",
+       "start": 95.002,
+       "end": 95.429
+      },
+      {
+       "w": "begins",
+       "start": 95.429,
+       "end": 96.012
+      },
+      {
+       "w": "to",
+       "start": 96.012,
+       "end": 96.284
+      },
+      {
+       "w": "fall.",
+       "start": 96.284,
+       "end": 96.712
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "hiroshima/vo/line10.mp3",
+   "start": 96.862,
+   "dur": 6.478,
+   "sentences": [
+    {
+     "text": "Around 70,000 people die that day.",
+     "start": 96.862,
+     "end": 99.428,
+     "words": [
+      {
+       "w": "Around",
+       "start": 96.862,
+       "end": 97.28
+      },
+      {
+       "w": "70,000",
+       "start": 97.28,
+       "end": 98.201
+      },
+      {
+       "w": "people",
+       "start": 98.201,
+       "end": 98.619
+      },
+      {
+       "w": "die",
+       "start": 98.619,
+       "end": 98.87
+      },
+      {
+       "w": "that",
+       "start": 98.87,
+       "end": 99.177
+      },
+      {
+       "w": "day.",
+       "start": 99.177,
+       "end": 99.428
+      }
+     ]
+    },
+    {
+     "text": "By the end of the year, about 140,000.",
+     "start": 100.117,
+     "end": 103.34,
+     "words": [
+      {
+       "w": "By",
+       "start": 100.117,
+       "end": 100.243
+      },
+      {
+       "w": "the",
+       "start": 100.243,
+       "end": 100.406
+      },
+      {
+       "w": "end",
+       "start": 100.406,
+       "end": 100.569
+      },
+      {
+       "w": "of",
+       "start": 100.569,
+       "end": 100.695
+      },
+      {
+       "w": "the",
+       "start": 100.695,
+       "end": 100.858
+      },
+      {
+       "w": "year,",
+       "start": 100.858,
+       "end": 101.057
+      },
+      {
+       "w": "about",
+       "start": 101.412,
+       "end": 101.781
+      },
+      {
+       "w": "140,000.",
+       "start": 101.781,
+       "end": 103.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "hiroshima/vo/line11.mp3",
+   "start": 103.49,
+   "dur": 9.221,
+   "sentences": [
+    {
+     "text": "In Tokyo, officials only know that Hiroshima has gone silent.",
+     "start": 103.49,
+     "end": 107.693,
+     "words": [
+      {
+       "w": "In",
+       "start": 103.49,
+       "end": 103.77
+      },
+      {
+       "w": "Tokyo,",
+       "start": 103.77,
+       "end": 104.289
+      },
+      {
+       "w": "officials",
+       "start": 104.63,
+       "end": 105.215
+      },
+      {
+       "w": "only",
+       "start": 105.215,
+       "end": 105.521
+      },
+      {
+       "w": "know",
+       "start": 105.521,
+       "end": 105.827
+      },
+      {
+       "w": "that",
+       "start": 105.827,
+       "end": 106.134
+      },
+      {
+       "w": "Hiroshima",
+       "start": 106.134,
+       "end": 106.719
+      },
+      {
+       "w": "has",
+       "start": 106.719,
+       "end": 106.969
+      },
+      {
+       "w": "gone",
+       "start": 106.969,
+       "end": 107.275
+      },
+      {
+       "w": "silent.",
+       "start": 107.275,
+       "end": 107.693
+      }
+     ]
+    },
+    {
+     "text": "Sixteen hours later, they hear the truth, from an American president.",
+     "start": 108.396,
+     "end": 112.711,
+     "words": [
+      {
+       "w": "Sixteen",
+       "start": 108.396,
+       "end": 108.877
+      },
+      {
+       "w": "hours",
+       "start": 108.877,
+       "end": 109.245
+      },
+      {
+       "w": "later,",
+       "start": 109.245,
+       "end": 109.613
+      },
+      {
+       "w": "they",
+       "start": 109.891,
+       "end": 110.116
+      },
+      {
+       "w": "hear",
+       "start": 110.116,
+       "end": 110.341
+      },
+      {
+       "w": "the",
+       "start": 110.341,
+       "end": 110.526
+      },
+      {
+       "w": "truth,",
+       "start": 110.526,
+       "end": 110.792
+      },
+      {
+       "w": "from",
+       "start": 111.301,
+       "end": 111.569
+      },
+      {
+       "w": "an",
+       "start": 111.569,
+       "end": 111.739
+      },
+      {
+       "w": "American",
+       "start": 111.739,
+       "end": 112.201
+      },
+      {
+       "w": "president.",
+       "start": 112.201,
+       "end": 112.711
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "hiroshima/vo/line12.mp3",
+   "start": 112.861,
+   "dur": 5.564,
+   "sentences": [
+    {
+     "text": "President Truman announces an atomic bomb.",
+     "start": 112.861,
+     "end": 115.645,
+     "words": [
+      {
+       "w": "President",
+       "start": 112.861,
+       "end": 113.511
+      },
+      {
+       "w": "Truman",
+       "start": 113.511,
+       "end": 113.975
+      },
+      {
+       "w": "announces",
+       "start": 113.975,
+       "end": 114.624
+      },
+      {
+       "w": "an",
+       "start": 114.624,
+       "end": 114.841
+      },
+      {
+       "w": "atomic",
+       "start": 114.841,
+       "end": 115.305
+      },
+      {
+       "w": "bomb.",
+       "start": 115.305,
+       "end": 115.645
+      }
+     ]
+    },
+    {
+     "text": "But Japan does not surrender.",
+     "start": 116.374,
+     "end": 118.426,
+     "words": [
+      {
+       "w": "But",
+       "start": 116.374,
+       "end": 116.667
+      },
+      {
+       "w": "Japan",
+       "start": 116.667,
+       "end": 117.09
+      },
+      {
+       "w": "does",
+       "start": 117.09,
+       "end": 117.448
+      },
+      {
+       "w": "not",
+       "start": 117.448,
+       "end": 117.742
+      },
+      {
+       "w": "surrender.",
+       "start": 117.742,
+       "end": 118.426
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "hiroshima/vo/line13.mp3",
+   "start": 118.576,
+   "dur": 8.725,
+   "sentences": [
+    {
+     "text": "Three days later, a second bomb is meant for the city of Kokura.",
+     "start": 118.576,
+     "end": 122.19,
+     "words": [
+      {
+       "w": "Three",
+       "start": 118.576,
+       "end": 118.916
+      },
+      {
+       "w": "days",
+       "start": 118.916,
+       "end": 119.204
+      },
+      {
+       "w": "later,",
+       "start": 119.204,
+       "end": 119.545
+      },
+      {
+       "w": "a",
+       "start": 119.826,
+       "end": 119.942
+      },
+      {
+       "w": "second",
+       "start": 119.942,
+       "end": 120.29
+      },
+      {
+       "w": "bomb",
+       "start": 120.29,
+       "end": 120.545
+      },
+      {
+       "w": "is",
+       "start": 120.545,
+       "end": 120.707
+      },
+      {
+       "w": "meant",
+       "start": 120.707,
+       "end": 121.008
+      },
+      {
+       "w": "for",
+       "start": 121.008,
+       "end": 121.217
+      },
+      {
+       "w": "the",
+       "start": 121.217,
+       "end": 121.426
+      },
+      {
+       "w": "city",
+       "start": 121.426,
+       "end": 121.68
+      },
+      {
+       "w": "of",
+       "start": 121.68,
+       "end": 121.843
+      },
+      {
+       "w": "Kokura.",
+       "start": 121.843,
+       "end": 122.19
+      }
+     ]
+    },
+    {
+     "text": "Clouds and smoke hide it.",
+     "start": 122.831,
+     "end": 124.469,
+     "words": [
+      {
+       "w": "Clouds",
+       "start": 122.831,
+       "end": 123.278
+      },
+      {
+       "w": "and",
+       "start": 123.278,
+       "end": 123.546
+      },
+      {
+       "w": "smoke",
+       "start": 123.546,
+       "end": 123.933
+      },
+      {
+       "w": "hide",
+       "start": 123.933,
+       "end": 124.26
+      },
+      {
+       "w": "it.",
+       "start": 124.26,
+       "end": 124.469
+      }
+     ]
+    },
+    {
+     "text": "The plane turns to Nagasaki instead.",
+     "start": 125.028,
+     "end": 127.3,
+     "words": [
+      {
+       "w": "The",
+       "start": 125.028,
+       "end": 125.29
+      },
+      {
+       "w": "plane",
+       "start": 125.29,
+       "end": 125.669
+      },
+      {
+       "w": "turns",
+       "start": 125.669,
+       "end": 126.048
+      },
+      {
+       "w": "to",
+       "start": 126.048,
+       "end": 126.252
+      },
+      {
+       "w": "Nagasaki",
+       "start": 126.252,
+       "end": 126.805
+      },
+      {
+       "w": "instead.",
+       "start": 126.805,
+       "end": 127.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "hiroshima/vo/line14.mp3",
+   "start": 127.45,
+   "dur": 13.322,
+   "sentences": [
+    {
+     "text": "And one man was in both cities.",
+     "start": 127.45,
+     "end": 129.563,
+     "words": [
+      {
+       "w": "And",
+       "start": 127.45,
+       "end": 127.726
+      },
+      {
+       "w": "one",
+       "start": 127.726,
+       "end": 128.001
+      },
+      {
+       "w": "man",
+       "start": 128.001,
+       "end": 128.277
+      },
+      {
+       "w": "was",
+       "start": 128.277,
+       "end": 128.552
+      },
+      {
+       "w": "in",
+       "start": 128.552,
+       "end": 128.767
+      },
+      {
+       "w": "both",
+       "start": 128.767,
+       "end": 129.103
+      },
+      {
+       "w": "cities.",
+       "start": 129.103,
+       "end": 129.563
+      }
+     ]
+    },
+    {
+     "text": "Tsutomu Yamaguchi was in Hiroshima on business.",
+     "start": 130.046,
+     "end": 132.74,
+     "words": [
+      {
+       "w": "Tsutomu",
+       "start": 130.046,
+       "end": 130.5
+      },
+      {
+       "w": "Yamaguchi",
+       "start": 130.5,
+       "end": 131.06
+      },
+      {
+       "w": "was",
+       "start": 131.06,
+       "end": 131.3
+      },
+      {
+       "w": "in",
+       "start": 131.3,
+       "end": 131.487
+      },
+      {
+       "w": "Hiroshima",
+       "start": 131.487,
+       "end": 132.047
+      },
+      {
+       "w": "on",
+       "start": 132.047,
+       "end": 132.233
+      },
+      {
+       "w": "business.",
+       "start": 132.233,
+       "end": 132.74
+      }
+     ]
+    },
+    {
+     "text": "Burned, he went home to Nagasaki, just in time for the second bomb.",
+     "start": 133.149,
+     "end": 137.275,
+     "words": [
+      {
+       "w": "Burned,",
+       "start": 133.149,
+       "end": 133.642
+      },
+      {
+       "w": "he",
+       "start": 133.872,
+       "end": 134.049
+      },
+      {
+       "w": "went",
+       "start": 134.049,
+       "end": 134.327
+      },
+      {
+       "w": "home",
+       "start": 134.327,
+       "end": 134.605
+      },
+      {
+       "w": "to",
+       "start": 134.605,
+       "end": 134.781
+      },
+      {
+       "w": "Nagasaki,",
+       "start": 134.781,
+       "end": 135.261
+      },
+      {
+       "w": "just",
+       "start": 135.515,
+       "end": 135.78
+      },
+      {
+       "w": "in",
+       "start": 135.78,
+       "end": 135.949
+      },
+      {
+       "w": "time",
+       "start": 135.949,
+       "end": 136.214
+      },
+      {
+       "w": "for",
+       "start": 136.214,
+       "end": 136.431
+      },
+      {
+       "w": "the",
+       "start": 136.431,
+       "end": 136.648
+      },
+      {
+       "w": "second",
+       "start": 136.648,
+       "end": 137.01
+      },
+      {
+       "w": "bomb.",
+       "start": 137.01,
+       "end": 137.275
+      }
+     ]
+    },
+    {
+     "text": "He survived both, and lived to 93.",
+     "start": 137.728,
+     "end": 140.773,
+     "words": [
+      {
+       "w": "He",
+       "start": 137.728,
+       "end": 137.941
+      },
+      {
+       "w": "survived",
+       "start": 137.941,
+       "end": 138.52
+      },
+      {
+       "w": "both,",
+       "start": 138.52,
+       "end": 138.855
+      },
+      {
+       "w": "and",
+       "start": 139.078,
+       "end": 139.361
+      },
+      {
+       "w": "lived",
+       "start": 139.361,
+       "end": 139.769
+      },
+      {
+       "w": "to",
+       "start": 139.769,
+       "end": 139.988
+      },
+      {
+       "w": "93.",
+       "start": 139.988,
+       "end": 140.773
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "hiroshima/vo/line15.mp3",
+   "start": 140.923,
+   "dur": 6.06,
+   "sentences": [
+    {
+     "text": "On August 15th, Japan's emperor speaks on the radio.",
+     "start": 140.923,
+     "end": 144.776,
+     "words": [
+      {
+       "w": "On",
+       "start": 140.923,
+       "end": 141.121
+      },
+      {
+       "w": "August",
+       "start": 141.121,
+       "end": 141.546
+      },
+      {
+       "w": "15th,",
+       "start": 141.546,
+       "end": 142.141
+      },
+      {
+       "w": "Japan's",
+       "start": 142.529,
+       "end": 142.972
+      },
+      {
+       "w": "emperor",
+       "start": 142.972,
+       "end": 143.475
+      },
+      {
+       "w": "speaks",
+       "start": 143.475,
+       "end": 143.919
+      },
+      {
+       "w": "on",
+       "start": 143.919,
+       "end": 144.126
+      },
+      {
+       "w": "the",
+       "start": 144.126,
+       "end": 144.392
+      },
+      {
+       "w": "radio.",
+       "start": 144.392,
+       "end": 144.776
+      }
+     ]
+    },
+    {
+     "text": "The war is over.",
+     "start": 145.502,
+     "end": 146.983,
+     "words": [
+      {
+       "w": "The",
+       "start": 145.502,
+       "end": 145.872
+      },
+      {
+       "w": "war",
+       "start": 145.872,
+       "end": 146.243
+      },
+      {
+       "w": "is",
+       "start": 146.243,
+       "end": 146.531
+      },
+      {
+       "w": "over.",
+       "start": 146.531,
+       "end": 146.983
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "hiroshima/vo/line16.mp3",
+   "start": 147.133,
+   "dur": 9.482,
+   "sentences": [
+    {
+     "text": "Today, one ruined building still stands near where the bomb exploded: the Atomic Bomb Dome, kept as it was so the world never forgets.",
+     "start": 147.133,
+     "end": 156.616,
+     "words": [
+      {
+       "w": "Today,",
+       "start": 147.133,
+       "end": 147.659
+      },
+      {
+       "w": "one",
+       "start": 147.962,
+       "end": 148.196
+      },
+      {
+       "w": "ruined",
+       "start": 148.196,
+       "end": 148.586
+      },
+      {
+       "w": "building",
+       "start": 148.586,
+       "end": 149.08
+      },
+      {
+       "w": "still",
+       "start": 149.08,
+       "end": 149.418
+      },
+      {
+       "w": "stands",
+       "start": 149.418,
+       "end": 149.808
+      },
+      {
+       "w": "near",
+       "start": 149.808,
+       "end": 150.094
+      },
+      {
+       "w": "where",
+       "start": 150.094,
+       "end": 150.431
+      },
+      {
+       "w": "the",
+       "start": 150.431,
+       "end": 150.665
+      },
+      {
+       "w": "bomb",
+       "start": 150.665,
+       "end": 150.951
+      },
+      {
+       "w": "exploded:",
+       "start": 150.951,
+       "end": 151.445
+      },
+      {
+       "w": "the",
+       "start": 151.978,
+       "end": 152.228
+      },
+      {
+       "w": "Atomic",
+       "start": 152.228,
+       "end": 152.645
+      },
+      {
+       "w": "Bomb",
+       "start": 152.645,
+       "end": 152.95
+      },
+      {
+       "w": "Dome,",
+       "start": 152.95,
+       "end": 153.255
+      },
+      {
+       "w": "kept",
+       "start": 153.771,
+       "end": 154.107
+      },
+      {
+       "w": "as",
+       "start": 154.107,
+       "end": 154.322
+      },
+      {
+       "w": "it",
+       "start": 154.322,
+       "end": 154.536
+      },
+      {
+       "w": "was",
+       "start": 154.536,
+       "end": 154.811
+      },
+      {
+       "w": "so",
+       "start": 154.811,
+       "end": 155.025
+      },
+      {
+       "w": "the",
+       "start": 155.025,
+       "end": 155.3
+      },
+      {
+       "w": "world",
+       "start": 155.3,
+       "end": 155.698
+      },
+      {
+       "w": "never",
+       "start": 155.698,
+       "end": 156.096
+      },
+      {
+       "w": "forgets.",
+       "start": 156.096,
+       "end": 156.616
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "hiroshima/vo/line17.mp3",
+   "start": 156.766,
+   "dur": 8.098,
+   "sentences": [
+    {
+     "text": "And in 2024, the survivors' own group won the Nobel Peace Prize, for telling their stories so it never happens again.",
+     "start": 156.766,
+     "end": 164.864,
+     "words": [
+      {
+       "w": "And",
+       "start": 156.766,
+       "end": 157.004
+      },
+      {
+       "w": "in",
+       "start": 157.004,
+       "end": 157.19
+      },
+      {
+       "w": "2024,",
+       "start": 157.19,
+       "end": 158.118
+      },
+      {
+       "w": "the",
+       "start": 158.402,
+       "end": 158.654
+      },
+      {
+       "w": "survivors'",
+       "start": 158.654,
+       "end": 159.243
+      },
+      {
+       "w": "own",
+       "start": 159.243,
+       "end": 159.496
+      },
+      {
+       "w": "group",
+       "start": 159.496,
+       "end": 159.86
+      },
+      {
+       "w": "won",
+       "start": 159.86,
+       "end": 160.113
+      },
+      {
+       "w": "the",
+       "start": 160.113,
+       "end": 160.365
+      },
+      {
+       "w": "Nobel",
+       "start": 160.365,
+       "end": 160.73
+      },
+      {
+       "w": "Peace",
+       "start": 160.73,
+       "end": 161.095
+      },
+      {
+       "w": "Prize,",
+       "start": 161.095,
+       "end": 161.459
+      },
+      {
+       "w": "for",
+       "start": 161.837,
+       "end": 162.078
+      },
+      {
+       "w": "telling",
+       "start": 162.078,
+       "end": 162.534
+      },
+      {
+       "w": "their",
+       "start": 162.534,
+       "end": 162.882
+      },
+      {
+       "w": "stories",
+       "start": 162.882,
+       "end": 163.337
+      },
+      {
+       "w": "so",
+       "start": 163.337,
+       "end": 163.525
+      },
+      {
+       "w": "it",
+       "start": 163.525,
+       "end": 163.712
+      },
+      {
+       "w": "never",
+       "start": 163.712,
+       "end": 164.06
+      },
+      {
+       "w": "happens",
+       "start": 164.06,
+       "end": 164.515
+      },
+      {
+       "w": "again.",
+       "start": 164.515,
+       "end": 164.864
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "hiroshima/vo/line18.mp3",
+   "start": 165.014,
+   "dur": 10.031,
+   "sentences": [
+    {
+     "text": "Was there another way to end the war?",
+     "start": 165.014,
+     "end": 166.789,
+     "words": [
+      {
+       "w": "Was",
+       "start": 165.014,
+       "end": 165.209
+      },
+      {
+       "w": "there",
+       "start": 165.209,
+       "end": 165.49
+      },
+      {
+       "w": "another",
+       "start": 165.49,
+       "end": 165.858
+      },
+      {
+       "w": "way",
+       "start": 165.858,
+       "end": 166.053
+      },
+      {
+       "w": "to",
+       "start": 166.053,
+       "end": 166.205
+      },
+      {
+       "w": "end",
+       "start": 166.205,
+       "end": 166.4
+      },
+      {
+       "w": "the",
+       "start": 166.4,
+       "end": 166.595
+      },
+      {
+       "w": "war?",
+       "start": 166.595,
+       "end": 166.789
+      }
+     ]
+    },
+    {
+     "text": "Tell me below.",
+     "start": 167.262,
+     "end": 167.939,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 167.262,
+       "end": 167.502
+      },
+      {
+       "w": "me",
+       "start": 167.502,
+       "end": 167.655
+      },
+      {
+       "w": "below.",
+       "start": 167.655,
+       "end": 167.939
+      }
+     ]
+    },
+    {
+     "text": "Then watch Pompeii's final hours, another city lost in one day.",
+     "start": 168.457,
+     "end": 173.381,
+     "words": [
+      {
+       "w": "Then",
+       "start": 168.457,
+       "end": 168.854
+      },
+      {
+       "w": "watch",
+       "start": 168.854,
+       "end": 169.324
+      },
+      {
+       "w": "Pompeii's",
+       "start": 169.324,
+       "end": 170.01
+      },
+      {
+       "w": "final",
+       "start": 170.01,
+       "end": 170.479
+      },
+      {
+       "w": "hours,",
+       "start": 170.479,
+       "end": 170.948
+      },
+      {
+       "w": "another",
+       "start": 171.278,
+       "end": 171.837
+      },
+      {
+       "w": "city",
+       "start": 171.837,
+       "end": 172.198
+      },
+      {
+       "w": "lost",
+       "start": 172.198,
+       "end": 172.56
+      },
+      {
+       "w": "in",
+       "start": 172.56,
+       "end": 172.79
+      },
+      {
+       "w": "one",
+       "start": 172.79,
+       "end": 173.085
+      },
+      {
+       "w": "day.",
+       "start": 173.085,
+       "end": 173.381
+      }
+     ]
+    },
+    {
+     "text": "And follow for more.",
+     "start": 173.803,
+     "end": 175.045,
+     "words": [
+      {
+       "w": "And",
+       "start": 173.803,
+       "end": 174.057
+      },
+      {
+       "w": "follow",
+       "start": 174.057,
+       "end": 174.481
+      },
+      {
+       "w": "for",
+       "start": 174.481,
+       "end": 174.734
+      },
+      {
+       "w": "more.",
+       "start": 174.734,
+       "end": 175.045
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -229,6 +229,13 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Mary Celeste music re-used (trimmed); 2:48 (two lines cut to stay under 3:00); CTA to Titanic FINAL HOURS #2; cover `CoverTitanicDead`.
 - `Lockerbie` — FINAL HOURS #9: Pan Am Flight 103 (21 Dec 1988: Heathrow 6:25 PM → 7:02:50 bomb in a radio-cassette player in the forward hold → nose breaks away → wing hits Sherwood Crescent, crater, seismic record → 259 + 11 = 270 → 845 sq mi search → shirt scrap with MST-13 timer fragment → Swiss maker → Malta shop → 1991 charges → 1999 handover → 2001 Megrahi guilty (Netherlands, Scottish law) → 2009 release → 2021 appeal rejected → 2003 Libya pays → 2022 third suspect in US); `src/lockerbie/`,
   `public/lockerbie/{vo,photos,cta,music.mp3}`. Dossier kit + drawn 747 `Jet` (`split`/`hold`/`flash`), suitcase/radio cutaway, ATC card, street plan, seismograph, 270-dot toll, timer fragment, Malta map; first episode with **earshot** effects (`public/sfx/lk-*.wav`: wind, drone, distant blast, radio static, zipper, steps, gavel, fire, rain); AAIB OGL photos + FBI Megrahi photo + Arlington cairn; victims and shopkeeper never named; disputed "delay saved the evidence" claim not used; Kemper music re-used (trimmed); CTA to Hindenburg; cover `CoverLockerbie`.
+- `Hiroshima` — FINAL HOURS #10: Hiroshima (6 Aug 1945: target kept unbombed → 2:45 AM Tinian take-off, Enola Gay → three cities on
+  the list, weather decides → 7:09 weather scout → 7:31 all-clear → 8:15 drop from 31,000 ft, T-shaped bridge, 43 s fall → ~1,900 ft burst →
+  firestorm, black rain → ~70,000 die that day / ~140,000 by year end → Tokyo hears it from Truman → Kokura clouded → Nagasaki → Yamaguchi
+  survived both → 15 Aug emperor's broadcast → Atomic Bomb Dome → 2024 Nobel for Nihon Hidankyo); `src/hiroshima/`,
+  `public/hiroshima/{vo,photos,cta,music.mp3}`. Dossier kit + drawn B-29 (bomb doors), bomb, Japan map, T-bridge, clock, cloud, old radio,
+  quick flash (no slow-mo); 4 photos (NARA cloud, US Navy ruins with no people, Enola Gay, Atomic Bomb Dome); no victims shown or named;
+  voice silences trimmed instead of atempo; Isdal music re-used (atempo <1); 2:56; CTA to Pompeii FINAL HOURS #4; cover `CoverHiroshima`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
