@@ -27,6 +27,14 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   ("How do you find one bomber in 800 square miles of wreckage?"). (3) Twists that break what the viewer expects.
   (4) **Every answer opens a new question**: leave an open question roughly every 30–40 s, so no stretch of the script only lists facts.
   Record it in `structure` as `bigQuestion` and `loops` (the answer → next-question pairs).
+- **Open loops (owner, 11 Dec 2026):** every script opens loops and closes them later, so the viewer stays to the end.
+  (1) **Master loop** in line 1–2: tease the most surprising payoff without giving it away ("…and one man here would survive it twice.
+  Stay for him."), paid off only in the last third. (2) **Nested loops**: open the next question *before* closing the current one,
+  so there is always at least one loop open; never close everything in the middle. (3) **Mini loops** every ~20–30 s in the wording
+  itself ("The choice came down to one thing…", "But that's not the strangest part.", "What they found next…"). (4) **Payback**:
+  every loop opened is closed on screen (callback words, e.g. "Remember the man who survived twice?"); no fake teasers.
+  (5) The CTA opens one last loop that points to the next Short ("…and Pompeii lost a city in one day too").
+  Record it in `structure` as `openLoops`: `[{opens: line, tease, closes: line}]`, and check that every loop opened in the script is closed.
 - Normalize the audio for YouTube and Facebook before delivering: run `npm run master` after `npm run render`
   (targets -14 LUFS integrated, -1.5 dBTP) and deliver the mastered file.
 - Show real, properly licensed photos/video of the person the video is about (e.g. Wikimedia Commons CC BY),
