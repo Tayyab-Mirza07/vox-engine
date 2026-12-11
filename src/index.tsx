@@ -66,6 +66,7 @@ import {Hindenburg, T as hindenburg} from './hindenburg/Video';
 import {TitanicDead, T as titanicdead} from './titanicdead/Video';
 import {Lockerbie, T as lockerbie} from './lockerbie/Video';
 import {Hiroshima, T as hiroshima} from './hiroshima/Video';
+import {PearlHarbor, T as pearlharbor} from './pearlharbor/Video';
 import {HorrorTest, HORROR_FRAMES} from './horrortest/Video';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
 import {Chapo, T as chapo} from './chapo/Video';
@@ -153,6 +154,7 @@ const Root: React.FC = () => (
       <Composition id="TitanicDead" component={TitanicDead} durationInFrames={titanicdead.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="Lockerbie" component={Lockerbie} durationInFrames={lockerbie.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="Hiroshima" component={Hiroshima} durationInFrames={hiroshima.totalFrames} fps={FPS} width={W} height={H} />
+      <Composition id="PearlHarbor" component={PearlHarbor} durationInFrames={pearlharbor.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="HorrorTest" component={HorrorTest} durationInFrames={HORROR_FRAMES} fps={30} width={1920} height={1080} />
       {Object.keys(COVERS).map((id) => (
         <Composition key={id} id={`Cover${id}`} component={SeriesCover} defaultProps={{id}} durationInFrames={1} fps={FPS} width={W} height={H} />

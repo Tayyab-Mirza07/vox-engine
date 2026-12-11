@@ -14,6 +14,7 @@ export const COVERS: Record<string, Cover> = {
   Dunbar: {series: 'TRUE STORY', l1: 'THE WRONG BOY.', l2: 'DNA PROVED IT.', src: 'dunbar/photos/twoboys.jpg', label: 'THE DAY BOOK · 1914', credit: 'The Day Book, 1914 · public domain', stamp: 'not bobby', tag: 'BOBBY DUNBAR · 1912'},
   Hindenburg: {series: 'FINAL HOURS', l1: 'IT BURNED IN', l2: '30 SECONDS.', src: 'hindenburg/photos/disaster.jpg', label: 'LAKEHURST · MAY 6, 1937', credit: 'Sam Shere · public domain', stamp: 'oh, the humanity', tag: 'THE HINDENBURG · 1937'},
   TitanicDead: {series: 'AFTERMATH', l1: '1,100 BODIES', l2: 'NEVER FOUND.', src: 'titanicdead/photos/bow.jpg', label: 'TITANIC WRECK · 12,500 FT', credit: 'NOAA / IFE / URI · public domain', stamp: 'only shoes', tag: "THE TITANIC'S DEAD · 1912"},
+  PearlHarbor: {series: 'FINAL HOURS', l1: 'TWO WARNINGS.', l2: 'BOTH MISSED.', src: 'pearlharbor/photos/arizona.jpg', label: 'PEARL HARBOR · 7 DEC 1941', credit: 'US Navy / NARA · public domain', stamp: '7:55 am', tag: 'PEARL HARBOR · 1941', pos: '50% 40%'},
   Hiroshima: {series: 'FINAL HOURS', l1: 'ONE BOMB.', l2: 'ONE SECOND.', src: 'hiroshima/photos/cloud.jpg', label: 'HIROSHIMA · 6 AUG 1945', credit: 'US Army Air Forces · public domain', stamp: '8:15 am', tag: 'HIROSHIMA · 1945', pos: '50% 30%'},
   Lockerbie: {series: 'FINAL HOURS', l1: 'ONE RADIO', l2: 'BROUGHT IT DOWN.', src: 'lockerbie/photos/crash.jpg', label: 'LOCKERBIE · 21 DEC 1988', credit: 'AAIB · Open Government Licence', stamp: '270 lives', tag: 'PAN AM FLIGHT 103 · 1988'},
 };

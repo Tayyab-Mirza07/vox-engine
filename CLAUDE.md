@@ -244,6 +244,14 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `public/hiroshima/{vo,photos,cta,music.mp3}`. Dossier kit + drawn B-29 (bomb doors), bomb, Japan map, T-bridge, clock, cloud, old radio,
   quick flash (no slow-mo); 4 photos (NARA cloud, US Navy ruins with no people, Enola Gay, Atomic Bomb Dome); no victims shown or named;
   voice silences trimmed instead of atempo; Isdal music re-used (atempo <1); 2:56; CTA to Pompeii FINAL HOURS #4; cover `CoverHiroshima`.
+- `PearlHarbor` — FINAL HOURS #11, first script on the **open-and-close loops** rule: Pearl Harbor (26 Nov 1941 six carriers leave
+  northern Japan, radio silence → 7 Dec 6:45 USS Ward sinks a midget sub → 7:02 Opana radar, "don't worry about it" → 7:55 first wave 183,
+  "Tora Tora Tora" → ~8:10 Arizona, 1,177 → Oklahoma capsizes, 32 cut out → 8:54 second wave 171 → toll 2,403 / 19 ships / 188 planes / Japan 29
+  → Japan's final message ~1 h late, already decoded → "infamy" → master-loop payoff: carriers away, fuel tanks + yards untouched, 6 of 8
+  battleships return → Midway sinks 4 of the 6 carriers → Arizona still leaks oil); `src/pearlharbor/`, `public/pearlharbor/{vo,photos,cta,music.mp3}`.
+  Dossier kit + drawn unmarked planes/swarm, carriers, battleships (`roll`), Pacific map, radar scope, message timeline; 4 PD photos (Arizona
+  burning NARA, Japanese aerial of Battleship Row, FDR signing, Arizona Memorial); no victims named or shown; MH370 music re-used (atempo 0.96);
+  voice pauses trimmed (no speed-up); 2:57; CTA to Hiroshima FINAL HOURS #10 ("the war ended there"); cover `CoverPearlHarbor`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
