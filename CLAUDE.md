@@ -1,0 +1,278 @@
+# vox-engine
+
+Remotion project that turns a script into vertical shorts for the owner's YouTube channel and Facebook page.
+
+## Standing preferences (from the owner, Nov 2026)
+
+- Every video must have sound effects (hits on reveals/stamps, whooshes on map jumps and cuts) AND a music track
+  that follows the story (ElevenLabs `eleven_music_v2_5`, instrumental, prompt describes how the energy evolves;
+  fit it to the video length with `atempo`, loudnorm it, drop it out just before big reveals and swell back after).
+- Voice comes first in the mix: effects and music must never be louder than the narrator. Normalize every voice line
+  (loudnorm I=-17), duck effects/music under speech (`src/mix.ts`), and build the final audio with `scripts/mix.sh`
+  (sidechain compression on voice). Check with `python3 scripts/check-mix.py out/stems/<name>` before delivering.
+- Music: the owner prefers piano-led scores, a bit louder than the first Kemper mix (Mary Celeste settings:
+  `musicGain 0.8, musicUnderVoice 0.65`, `MUSIC_GAIN=0.55 MUSIC_THRESHOLD=0.022 MUSIC_RATIO=7 scripts/mix.sh …` → music ≈23 dB under the voice
+  while speaking, ≈13 dB in gaps). Ratio 4 / threshold 0.03 made the piano louder than the voice — don't use it.
+  Dynamic piano scores (Fitzgerald) also need their peaks tamed first:
+  `MUSIC_PRECOMP=acompressor=threshold=0.08:ratio=6:attack=10:release=250 MUSIC_GAIN=0.85 MUSIC_THRESHOLD=0.02 MUSIC_RATIO=8 MUSIC_RELEASE=600`.
+  Raising the music further made it louder than the narrator in >1% of moments.
+- Hooks: never whispered. The first 3–4 seconds must land the most shocking image/line at normal-to-intense volume
+  (open cold on the shock, explain after). Whisper tags are fine later in the story.
+- Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
+  tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
+  (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
+  Shorts must stay under 3:00 — set `gap`/`tail` in `script.json` to tighten pacing if needed.
+- **Story loop (owner, 8 Dec 2026, from a "story loop" reference reel):** care → curious → surprise → curious again.
+  (1) Stakes in the first lines: who to care about, what is at risk, why it matters. (2) A spoken **big question** in line 1–2
+  ("How do you find one bomber in 800 square miles of wreckage?"). (3) Twists that break what the viewer expects.
+  (4) **Every answer opens a new question**: leave an open question roughly every 30–40 s, so no stretch of the script only lists facts.
+  Record it in `structure` as `bigQuestion` and `loops` (the answer → next-question pairs).
+- **Open and close loops (owner, 11 Dec 2026):** the script is a chain of loops: open a question → close it soon → open the next
+  one in the same breath. The viewer keeps getting answers (satisfaction) and a new question (curiosity), so they never swipe.
+  (1) **Short cycles:** each loop closes within ~10–30 s; the line that closes a loop also opens the next ("Clear skies. So the
+  bomber came. But why that bridge?"). (2) **One master loop** in line 1–2 that teases the biggest payoff and closes only in the last
+  third ("…and one man here would survive it twice."). (3) Apart from the master loop, never leave a stretch with no open question,
+  and never stack many unanswered questions — close one before opening two more. (4) **Close every loop on screen**, with a callback
+  ("Remember the man who survived twice?"); no fake teasers. (5) The CTA opens one last loop that points to the next Short.
+  Record it in `structure` as `loops`: `[{opens: line, question, closes: line}]`; check every loop is closed and no gap > ~30 s.
+- Normalize the audio for YouTube and Facebook before delivering: run `npm run master` after `npm run render`
+  (targets -14 LUFS integrated, -1.5 dBTP) and deliver the mastered file.
+- Show real, properly licensed photos/video of the person the video is about (e.g. Wikimedia Commons CC BY),
+  keep the on-screen credit, and record sources in `public/photos/CREDITS.md`. Not just silhouettes/graphics.
+- Voiceover: generate with the owner's ElevenLabs connector (paid plan). Voice: "Justin Time"
+  (voice_id `uFIXVu9mmnDZ7dTKCBTX`), model Eleven v4, English. Generate one line per scene into `public/vo/lineN.mp3`
+  with `generations_count: 1` to save credits. Audio downloads from `elevenlabsusercontent.com`.
+  Plan: ElevenLabs Creator (~123K credits/month, from 21 Nov 2026). Budget: 1 short/day (~3K voice) + 1 long/week (~9K);
+  reuse the music library instead of generating new music per video; thumbnails ~191 credits per image.
+  Only fall back to vidIQ voiceover (limited credits) if ElevenLabs is not connected, and say so.
+- The owner often cannot download from the chat preview: also copy the mastered file to `videos/` and push it,
+  then give the GitHub link.
+- Daily cadence (from 22 Nov 2026): one high-quality ~3-minute Short every day (keep it under 3:00, aim 2:40–2:55).
+  Default format = the Annabelle/Flannan recipe: fact-checked script (hook / re-hooks / legend-vs-truth twist / CTA),
+  evidence-board graphics + 3–4 AI cinematic stills (labelled "AI illustration") + real CC/PD photos with credits,
+  re-used music, and a portrait 1080×1920 thumbnail composition (`<Ep>Thumb`) delivered with the video for the Shorts cover.
+  Pick topics from vidIQ data (US/UK audience; "N people vanished / never found" performs best). Budget ≈3.3K ElevenLabs
+  credits per Short (voice ~2.6K + 4 stills ~0.8K) → ~100K/month.
+- The owner writes in Roman Urdu/Hinglish; reply in the same.
+- Length/strategy (owner, 5 Dec 2026): no viral cuts of old Shorts — growth must come from picking a topic that is viral on its own;
+  new Shorts ≈2:00 (1:50–2:15). Channel 5 Dec: 75 subs, 20.4K views, 29 videos; views/day fell from ~1.3K (late Nov) to ~150.
+  Pompeii FINAL HOURS (2:55, published 5 Dec) got 1.1K views / 74.3% APV / 30 likes on day 1 (#1 of last 10): famous, recognizable
+  topics in FINAL HOURS format hold viewers even near 3:00 — keep ~2:00 for obscure topics, allow up to ~2:50 for big famous ones.
+  Audience (owner, 6 Dec 2026): mostly age 35–65+. Lifetime geography (16 Nov–5 Dec): US 28.4%, Philippines 6.5%, India 6.4%, UK 5.5%,
+  Canada 3.1%, Pakistan 2.4%, South Africa 2.3%, Australia 2.1%, Malaysia 1.9%, Kenya 1.4% → a global English-speaking audience, US-led. Write for them: 20th-century
+  events they remember (1950s–2000s), WWII/Cold War, famous disasters and cases; calm documentary tone, no slang/memes, big readable
+  captions, no hyper-fast cuts; give places a one-phrase context for non-US viewers ("Baltimore, on the US East Coast"); mix in UK/Commonwealth topics; don't speed the narrator up (no atempo >1.0) on big topics — let them run to ~2:50 instead.
+  Facebook matters for this age group: post every Short there too.
+- **Production skills (from 4 Dec 2026, owner request — use them for every new video):** clone read-only at session start
+  (`GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/Tayyab-Mirza07/<repo> /home/user/tayyab-mirza07/<repo>`):
+  - `lemo-opuscar` — 99 code-made film styles (`styles/README.md` index, each `styles/<slug>/STYLE.md`; follow `AGENTS.md`/`DIRECTOR.md`).
+    Render vertical with `--size 1080x1920`. Pick one style per series: Halftone Dossier (`halftone-dossier`) for "N vanished"/case files,
+    Visual Investigation (`visual-investigation`) for FINAL HOURS (one clock, sources meet), Archive Light Table (`archive-lighttable`)
+    for PD-photo history/ESCAPED, Radar Sweep (`dark-documentary`) for sea/air disappearances, Liminal Found Footage (`backrooms`) for
+    LEGEND vs TRUTH. Their rules on real disasters apply (no slow-mo catastrophe, casualties as counts). Don't reuse a style's demo topic.
+  - `documentaire-motion-design` — Remotion documentary kit (French): one idea per scene, elements appear on the spoken word
+    (`instantDuMot`), contact-sheet check at ~80 % of every scene before rendering, YouTube chapters from real durations.
+  - `earshot` (owner request 8 Dec 2026) — sound effects from words. Read-only clone at `/home/user/tayyab-mirza07/earshot`,
+    installed with `pip install /home/user/tayyab-mirza07/earshot` (base install only: the `listen` extra needs Hugging Face, which the
+    proxy blocks). `earshot make "<sound>" -o public/sfx/<ep>-<name>.wav` renders a fresh take (e.g. `waves/sand`, `typewriter/key`);
+    use it for episode-specific effects (sea, radio static, typewriter, crowd) on top of the shared `public/sfx/` set.
+  - `VoiceStudio` — local TTS/transcription server (`http://localhost:3900`); needs the owner's PC (Remote Control) or a running backend.
+    ElevenLabs stays the narrator voice; use VoiceStudio for word-level transcription/caption timing when it is reachable.
+
+## Episodes
+
+Channel: "Chronos Galaxy" (YouTube + Facebook), US audience, 3-minute-max vertical mystery/history documentaries.
+Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should sound like a storyteller
+(Eleven v4 audio tags such as `[whispers]`, `[softly]`, kept out of the caption text).
+
+- `Short` — first reel (Jensen Huang); files at the top level of `src/` and `public/vo`, `public/photos`.
+- `DBCooper` — episode 1 of the mystery series; `src/dbcooper/`, `public/dbcooper/{vo,photos}`.
+- `Fitz` — episode 4 (Edmund Fitzgerald); `src/fitz/`, `public/fitz/{vo,photos,cta,music.mp3}`.
+- `Celeste` — episode 3 (Mary Celeste ghost ship); `src/celeste/`, `public/celeste/{vo,photos,cta,music.mp3}`.
+- `Kemper` — episode 2 (Edmund Kemper); `src/kemper/`, `public/kemper/{vo,photos,music.mp3}`. Leaves out the most
+  graphic details and victim photos/names on purpose (advertiser-friendly, respectful).
+- `Hoffa` — Jimmy Hoffa (1975); `src/hoffa/`, `public/hoffa/{vo,photos,cta,music.mp3}`. Mobsters and O'Brien shown only as
+  silhouettes; music re-used from MH370.
+- `BakerSt` — Baker Street "walkie-talkie" bank job (1971); `src/bakerst/`, `public/bakerst/{vo,photos,cta,music.mp3}`.
+  Minimal flat-silhouette red/blue duotone style with light sweeps; music re-used from Alcatraz.
+- `Room1046` — Room 1046 / Artemus Ogletree (1935); `src/room1046/`, `public/room1046/{vo,photos,cta,music.mp3}`. 1930s noir
+  motion graphics + Hotel President photos; injuries described, not shown; music re-used from Dyatlov.
+- `Annabelle` — the Annabelle doll (1970 / 2025); `src/annabelle/`, `public/annabelle/{vo,ai,photos,cta,music.mp3}`. New
+  "evidence board" style (cork board, polaroids, red strings, stamps) + 3 AI cinematic stills; max 2:40 by owner request.
+- `Flannan` — Flannan Isles lighthouse keepers (1900); `src/flannan/`, `public/flannan/{vo,ai,photos,cta,music.mp3}`. Evidence-board
+  style + 4 AI stills + real geograph photos; portrait Shorts thumbnail via the `FlannanThumb` composition.
+- `Flight19` — Flight 19 (1945); `src/flight19/`, `public/flight19/{vo,ai,photos,cta,music.mp3}`. Evidence-board style + 4 AI stills
+  + PD Navy photos; music re-used from MH370; portrait thumbnail `Flight19Thumb`.
+- `Sodder` — the Sodder children (1945); `src/sodder/`, `public/sodder/{vo,ai,photos,cta,music.mp3}`. Evidence-board style +
+  4 AI stills; children shown only as silhouettes (no licensed photos); music re-used from Mary Celeste; thumbnail `SodderThumb`.
+- `Zodiac` — the Zodiac Killer (1968–1974); `src/zodiac/`, `public/zodiac/{vo,ai,photos,cta,music.mp3}`. Evidence-board style + 3 AI stills,
+  SFPD wanted poster + suspect DMV photo (PD); victims not named or shown; music re-used from Kemper; first Short with the
+  "follow for a new unsolved mystery every day" line; thumbnail `ZodiacThumb`.
+- `Dunbar` — Bobby Dunbar (1912 / DNA 2004); `src/dunbar/`, `public/dunbar/{vo,ai,photos,music.mp3}`. First "viral short" format
+  (~67 s, one reveal, loop ending, on-screen FOLLOW button); 3 PD photos + 2 AI stills; music re-used from Sodder; thumbnail `DunbarThumb`.
+- `Somerton` — the Somerton Man / Tamám Shud (1948 / named 2022); `src/somerton/`, `public/somerton/{vo,ai,photos,cta,music.mp3}`.
+  2:39 deep-dive, evidence board + 5 PD police photos + 3 AI stills; nurse not named, her son only a silhouette;
+  music re-used from Fitzgerald; CTA to Zodiac; thumbnail `SomertonThumb`.
+- `Dillinger` — John Dillinger's wooden-gun escape (1934); `src/dillinger/`, `public/dillinger/{vo,photos,cta,music.mp3}`. New
+  flat cartoon-silhouette poster style (cream/ink/red/gold, `src/dillinger/parts.tsx`) with every scene cut and camera
+  move locked to the music beat (`scripts/beats.py <music> <beats.json>`); original piano-noir track; 3 PD FBI photos;
+  CTA to Alcatraz; thumbnail `DillingerThumb`.
+- `Magee` — Alan Magee, fell ~22,000 ft without a parachute (1943); `src/magee/`, `public/magee/{vo,photos,music.mp3}`. ~68 s viral
+  format in the Dillinger cartoon style but softer (no cut flash, small beat punch, new framing every 8 beats);
+  2 PD B-17 photos; music re-used from Flight 19; loop ending + on-screen FOLLOW; thumbnail `MageeThumb`.
+- `Isdal` — the Isdal Woman (1970, still unidentified); `src/isdal/`, `public/isdal/{vo,photos,cta,music.mp3}`. First episode in the
+  new **vintage collage** style (owner's favourite: Vox/Fing-like) built from the reusable kit `src/collage/parts.tsx`
+  (paper texture, torn-edge cut-out photos with tape + halftone, typewriter `Typed`, marker `Circle`/`Arrow`, highlighter `Hi`,
+  `Redact`, `Stamp`, `Headline`, 12 fps `jitter`, paper-slide page transitions, fonts Playfair Display + Special Elite);
+  4 real place photos; 2:42; CTA to Somerton; thumbnail `IsdalThumb`. Use this kit for new episodes.
+- `Mcnair` — ESCAPED #2: Richard Lee McNair (1987 / 1992 / 2006 escapes); `src/mcnair/`, `public/mcnair/{vo,photos,cta,music.mp3}`.
+  Dillinger cartoon beat-synced style (parts from `src/dillinger/parts.tsx`, milder camera: max scale 1.16, punch 0.016, softer cut
+  flash) + new props (dash-cam overlay, railroad tracks, patrol car, mailbag pod, fence, Mountie); 2 PD photos (US Marshals mugshot,
+  BOP USP Pollock); Dillinger music re-fitted (atempo 1.0497); victim not named; CTA to Dillinger (ESCAPED #1); thumbnail `McnairThumb`.
+- `Choi` — ESCAPED #3: Choi Gap-bok, the "Korean Houdini" food-slot escape (Daegu 2012); `src/choi/`, `public/choi/{vo,photos,cta,music.mp3}`.
+  Same ESCAPED cartoon beat-synced style; imports helpers exported from `src/mcnair/scenes.tsx` (Title, Tag, Photo, Calendar, DashCam…);
+  new props: steel cell `Door` with food slot, `Squeeze` body pouring out, `Dim` measurement arrows, sleeping-officer desks,
+  helicopter, octopus, newspaper; Choi only a silhouette (no licensed photo); 1 PD Miryang photo; 2:27; CTA to McNair; thumbnail `ChoiThumb`.
+- `Vaujour` — ESCAPED #4: Michel & Nadine Vaujour helicopter escape from La Santé (Paris 1986); `src/vaujour/`,
+  `public/vaujour/{vo,photos,cta,music.mp3}`. ESCAPED style, 2:05 (Choi's 2:27 got 84% APV vs McNair's 2:51 at 51% — keep
+  ESCAPED episodes to one escape + one gimmick, 2:00–2:30); 2 CC BY-SA La Santé photos; couple as silhouettes; CTA to Choi.
+- `Bundy` — ESCAPED #5: Ted Bundy's two 1977 Colorado escapes (courthouse window; ~1 ft ceiling hole after losing ~30 lb);
+  `src/bundy/`, `public/bundy/{vo,photos,cta,music.mp3}`. ESCAPED style, 1:57; PD Florida DOC mugshot; victims never named or shown,
+  Florida killings mentioned in one line over a candle; CTA to Vaujour; thumbnail `BundyThumb`.
+- `Chapo` — ESCAPED #6: El Chapo's 2015 Altiplano shower-tunnel escape → 2016 sewer flight → US supermax; `src/chapo/`,
+  `public/chapo/{vo,photos,cta,music.mp3}`. ESCAPED style, 2:19; 3 PD DEA/DOJ photos; owner supplied a Google Doc source list;
+  biopic/Sean Penn link stated as an official claim; CTA to Bundy; thumbnail `ChapoThumb`.
+- `BundyFinal` — FINAL HOURS #1: Ted Bundy's last ~24 hours (23–24 Jan 1989, Florida State Prison); `src/bundyfinal/`,
+  `public/bundyfinal/{vo,photos,cta,music.mp3}`. New FINAL HOURS series (idea from a 105K-view "final 24 hours" competitor video; own
+  script/visuals). ESCAPED cartoon style with calmer camera (new framing every 8 beats, punch 0.01) + clocks/countdown props;
+  PD Florida DOC mugshot; victims never named or shown and the execution itself not shown; Kemper music re-used; 2:49;
+  CTA to ESCAPED #5 Bundy; thumbnail `BundyFinalThumb`.
+- `Titanic` — FINAL HOURS #2: the Titanic's final 160 minutes (11:40 pm 14 Apr → 2:20 am 15 Apr 1912); `src/titanic/`,
+  `public/titanic/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style + 5 PD 1912 photos (departure, Marconi room, iceberg, lifeboat,
+  Stöwer painting) + a "ship's time" clock HUD anchored to documented times; Fitzgerald music re-used (atempo 0.982); 2:45;
+  CTA to FINAL HOURS #1; thumbnail `TitanicThumb`. Also `DBCooperThumbWide/Tall` (`src/dbcooper/thumbs.tsx`): AI storm-727 background + FBI sketch.
+- `Chernobyl` — FINAL HOURS #3: Chernobyl's final night (25–26 Apr 1986, 1:23:04 test → AZ-5 → explosions → Pripyat evacuation);
+  `src/chernobyl/`, `public/chernobyl/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style (gauge, control rods with graphite tips,
+  AZ-5 button, plant silhouette) + IAEA CC BY-SA reactor photo + 2 CC0 photos + a "control room" HH:MM:SS clock HUD; operators not
+  named; Dyatlov music re-used; 2:40; CTA to FINAL HOURS #2; thumbnail `ChernobylThumb`. (Bundy Final Hours #1 got 90.5% APV at 2:49.)
+  `AquiryTeaser` (`src/aquiry/Teaser.tsx`): 1:11 vertical cut of the long video with big captions + "full documentary" CTA.
+- `Cropsey` — LEGEND vs TRUTH #1 (new series, tested after vidIQ showed "urban legends explained" 112K/mo, low competition): the Cropsey
+  legend → Willowbrook State School → Andre Rand's 1988/2004 kidnapping convictions; `src/cropsey/`, `public/cropsey/{vo,ai,photos,cta,music.mp3}`.
+  FINAL HOURS cartoon style + LEGEND/TRUTH split stamps + NYPL PD Willowbrook photo + 3 labelled AI stills; child victims never named or
+  shown (blank missing posters), Rand only a silhouette; Kemper music re-used; 2:25; CTA to FINAL HOURS #1; thumbnail `CropseyThumb`.
+- `Watcher` — LEGEND vs TRUTH #2: The Watcher letters (Westfield NJ, 2014 → sold 2019 → 2022 TV series; never solved); `src/watcher/`,
+  `public/watcher/{vo,ai,photos,cta,music.mp3}`. LEGEND vs TRUTH cartoon style + typed-letter cards (Special Elite, paraphrased quotes),
+  drawn house/envelopes/DNA props + 3 labelled AI stills (house, letter on porch, figure in rain); family never named, real house not shown;
+  Annabelle music re-used; 2:13; CTA to LEGEND vs TRUTH #1 Cropsey; thumbnail `WatcherThumb`.
+- `Pompeii` — FINAL HOURS #4: Vesuvius AD 79 (~1 pm eruption → pumice fall → column collapse after midnight → ~7 am surge; Pliny's
+  letters; Fiorelli casts 1863; 2018 October-date twist); `src/pompeii/`, `public/pompeii/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style
+  (drawn volcano with growing column/collapse, falling pumice, Roman town, bay map) + 8 real PD/CC photos (forum + Vesuvius, Via dell'Abbondanza,
+  2 plaster casts, Bryullov painting, Pliny statue, Kauffman engraving, labelled 1944 eruption photo) + "DAY 1 · 1:00 PM" eruption clock HUD;
+  MH370 music re-used (atempo 0.972); 2:55; CTA to FINAL HOURS #3 Chernobyl; thumbnail `PompeiiThumb`.
+  Wikimedia note: `thumb.wikimedia.org` is blocked by the proxy (so Special:FilePath?width= fails) — fetch
+  `upload.wikimedia.org/wikipedia/commons/thumb/<h0>/<h01>/<name>/1280px-<name>` instead (1600px returned errors).
+- `Bhopal` — FINAL HOURS #5: the Bhopal gas tragedy (2–3 Dec 1984: ~11 pm water into Tank 610 → MIC leak after midnight → siren
+  switched off → leak stops ~2 am → sunrise; toll, Anderson, 1989 $470M settlement, 2010 verdict, 2025 waste removal); `src/bhopal/`,
+  `public/bhopal/{vo,photos,cta,music.mp3}`. FINAL HOURS cartoon style (drawn plant + vent plume, Tank 610 with pressure gauge, low rolling
+  gas `Fog`, slum rows, siren, hospital) + 6 CC BY-SA photos (1985 plant, abandoned plant, memorial) + "☣ 2 DEC · 11:00 PM" clock HUD;
+  victims never shown, Anderson only a silhouette; Isdal music re-used (atempo 1.041); 2:46; CTA to FINAL HOURS #4 Pompeii; thumbnail `BhopalThumb`.
+- `Kursk` — FINAL HOURS #6: the K-141 Kursk (12 Aug 2000: 11:28 torpedo HTP blast → +2:15 warheads → seabed 108 m → 23 men in
+  compartment 9, the 13:15 note → slow alarm, failed rescue subs, foreign help refused, Putin on vacation → 21 Aug Norwegian divers →
+  "It sank" → official torpedo vs collision theory → 2001 raising); `src/kursk/`, `public/kursk/{vo,photos,cta,music.mp3}`. FINAL HOURS
+  cartoon style (underwater `Under` backdrop, `Sub` cutaway with 9 compartments, typed `Note` card, rescue sub, O₂ gauge, TV) + 5 PD/CC
+  photos (DoD Oscar-class, museum model, NORSAR seismogram, Moscow memorial, 2023 ceremony) + "⚓ 12 AUG 2000 · 11:28 AM" clock HUD;
+  officer not named, no crew photos; Flannan music re-used (atempo 1.028); 2:43; CTA to FINAL HOURS #5 Bhopal; thumbnail `KurskThumb`.
+  Script lines in script.json must not contain Eleven v4 tags (only the TTS prompts do) or they show in captions.
+- `Yuba` — N VANISHED: the Yuba County Five (24 Feb 1978 → car found 28 Feb ~70 mi off route → trailer 4 Jun → fifth man never found);
+  `src/yuba/`, `public/yuba/{vo,photos,cta,music.mp3}`. First episode in the **Halftone Dossier** style (lemo-opuscar grammar rebuilt in
+  Remotion as the reusable kit `src/dossier/kit.tsx`: paper + specks, halftone `Halftone` fields, per-char `Head`, `BigNum`, slamming `Stamp`,
+  `Exhibit` duotone photos, `CaptionBar` pill captions, `DotWipe` transitions, faceless `Person`, `Car`, `Trailer`, `Pin`/`Route` maps, case HUD).
+  The five men are never named or pictured (numbered faceless figures); 4 PD/CC0 photos (USFS Region 5, Chico State); Dyatlov music re-used
+  (atempo 1.024); 2:38; CTA to Flight 19; thumbnail `YubaThumb`. Use this kit for future "N vanished" / case-file episodes.
+  Halftone rule (owner feedback 4 Dec 2026, "jaha need nahi hai waha bhi"): no halftone dot backgrounds on normal scenes —
+  plain paper by default; dots only on `BigNum` numerals, light glows (headlights) and a light edge vignette on 3–4 night scenes;
+  `Exhibit` photo dot overlay kept at opacity 0.07.
+  Design rules (owner feedback 5 Dec 2026: "visual hierarchy, text placement bekaar, font sahi nahi — graphic design principles"):
+  one type family per role — Anton for headlines/numerals/stamps, Inter 800 for captions and quotes, JetBrains Mono only for small
+  letter-spaced labels (no Alfa Slab / Bagel / Archivo). Hierarchy per scene = kicker (mono, red rule) → ONE headline → ONE visual;
+  use the kit's `Title`/`Kicker` on the grid (`GRID`: 80 px margins, title block from y 270, visuals 620–1330, caption pill at 1390,
+  nothing important below 1520 or in the right 110 px lower half). Cards straight (rot 0), small offset shadows, stamps never on top
+  of busy art or in the caption zone. Check a contact sheet at ~80 % of every scene for overlaps before rendering.
+- `Springfield` — N VANISHED: the Springfield Three (6–7 Jun 1992, Springfield MO: three women vanish overnight from one house, purses/cars
+  left, porch-light globe broken, scene walked through, answering-machine message erased; 2007 garage radar; FBI appeal Nov 2026);
+  `src/springfield/`, `public/springfield/{vo,photos,cta,music.mp3}`. First 2-minute Short (2:00) on the redesigned dossier kit (Title/Kicker
+  grid, Anton/Inter); women never named or pictured (faceless figures), kidnapper claim unnamed; drawn `House`/`Purse`/porch light/garage
+  props; 3 CC/PD photos (Springfield skyline, message tape, Navy GPR labelled example); Sodder music re-used (trimmed); CTA to Yuba;
+  thumbnail `SpringfieldThumb`.
+- `Roanoke` — N VANISHED: the Lost Colony of Roanoke (1587 landing of 115 settlers → White sails home → Armada delay → 18 Aug 1590 return,
+  houses dismantled, "CRO" on a tree + "CROATOAN" on a fort post, no cross → storm drives White back → Hatteras digs; finds not peer-reviewed);
+  `src/roanoke/`, `public/roanoke/{vo,photos,cta,music.mp3}`. Dossier kit + drawn props (`Carved` post/tree, `Ship`, `Waves`, `Fort` palisade,
+  `Crowd` of 115 figures, Atlantic map); 7 PD/CC images (de Bry 1590, White's Secotan watercolour + La Virginea Pars map, Sheppard Virginia Dare
+  + CROATOAN engravings, Loutherbourg Armada, Fort Raleigh CC BY 4.0); VO sped up with atempo 1.04 to fit 2:14; Annabelle music re-used;
+  CTA to Springfield Three; thumbnail `RoanokeThumb`.
+- `Cyclops` — N VANISHED: USS Cyclops (Feb–Mar 1918: Rio → unplanned Barbados stop → left 4 Mar for Baltimore, due 13 Mar, 306 aboard,
+  no SOS/wreckage; ~10,800 t manganese ore, overloaded, cracked starboard engine, German-born captain → German records cleared sabotage →
+  sister ships Proteus/Nereus lost 1941 → structural-failure theory → Bermuda Triangle legend); `src/cyclops/`, `public/cyclops/{vo,photos,cta,music.mp3}`.
+  Dossier kit + drawn `Collier` (A-frame derricks; `sink`/`split`/`ghost`), sea, cracked-engine, route and triangle maps; captain and crew never
+  named (faceless figure with officer's cap); 4 PD Navy/Wilson photos + CC BY-SA ore photo; Fitzgerald music re-used (trimmed); VO atempo 1.04; 2:16;
+  CTA to Roanoke; thumbnail `CyclopsThumb`.
+- `Earhart` — FINAL HOURS #7: Amelia Earhart's last flight (2 Jul 1937: 10 AM Lae take-off → Howland 2,500+ mi → Itasca one-way radio →
+  6:14 "200 miles out" → 7:42 "we must be on you" → 7:58 circling → 8:43 line 157/337 → static → 16-day search → fuel / Nikumaroro (1940 bones,
+  2018 study) / Japan (2017 photo found in a 1935 book) → 2024 sonar "plane" was a rock); `src/earhart/`, `public/earhart/{vo,photos,cta,music.mp3}`.
+  Dossier kit + drawn `Electra`, typed `RadioCard`, `FuelGauge`, one-way radio diagram, `PacificMap`, line-of-position card, static, sonar;
+  navigator never named or shown; 5 PD photos (Underwood, Smithsonian, USCG Itasca, USFWS Howland, NASA Nikumaroro); 2017 photo and sonar image
+  only as labelled drawings; "ship's time" clock HUD; Flannan music re-used (trimmed, no atempo); 2:43; CTA to USS Cyclops; thumbnail `EarhartThumb`.
+- `Hindenburg` — FINAL HOURS #8: the Hindenburg (3 May 1937 Frankfurt → headwinds, due 6 AM 6 May → afternoon over Manhattan → storms over
+  Lakehurst → 7:21 ropes down → 7:25 flame near the tail → down in ~30 s → "Oh, the humanity" → 62 of 97 survive, 36 die (13 pax, 22 crew,
+  1 ground) → sabotage (no proof) / 1997 paint theory (disputed) / accepted: leak after sharp turn + static spark from the storm → last survivor
+  d. 2019); `src/hindenburg/`, `public/hindenburg/{vo,photos,cta,music.mp3}`. Dossier kit + drawn unmarked `Airship` (`fire` skin-to-skeleton,
+  `flame`, `cells`, `leak`), storm/lightning, mast field, length bars, H₂/He cards, 97-dot toll grid; 5 PD photos with the swastika tail fins
+  cropped out (never show them); no victims named or shown; Dyatlov music re-used (trimmed, no atempo); 2:50; CTA to Earhart (same year);
+  cover via the shared `Cover<Ep>` template (`src/thumbs/Covers.tsx` — one theme for all Shorts covers from 7 Dec 2026).
+- `TitanicDead` — AFTERMATH #1 (new series: "what happened after" a famous disaster; angle-first titles per the owner's
+  "topic vs idea" reference video): what happened to the Titanic's dead (Mackay-Bennett recovery, coffins vs canvas, 116 buried at sea,
+  body No. 124 Astor, ~330 found / 1,100+ never found, Halifax 150 graves / 121 Fairview, the Unknown Child DNA 2002 → 2007, J. Dawson
+  grave, wreck with no skeletons → only shoes, UNESCO 2012); `src/titanicdead/`, `public/titanicdead/{vo,photos,cta,music.mp3}`. Dossier kit +
+  drawn coffins/canvas, recovery tag, headstones, DNA helix, seabed shoes; 8 PD/CC photos (no body photos); the child is never named;
+  Mary Celeste music re-used (trimmed); 2:48 (two lines cut to stay under 3:00); CTA to Titanic FINAL HOURS #2; cover `CoverTitanicDead`.
+- `Lockerbie` — FINAL HOURS #9: Pan Am Flight 103 (21 Dec 1988: Heathrow 6:25 PM → 7:02:50 bomb in a radio-cassette player in the forward hold → nose breaks away → wing hits Sherwood Crescent, crater, seismic record → 259 + 11 = 270 → 845 sq mi search → shirt scrap with MST-13 timer fragment → Swiss maker → Malta shop → 1991 charges → 1999 handover → 2001 Megrahi guilty (Netherlands, Scottish law) → 2009 release → 2021 appeal rejected → 2003 Libya pays → 2022 third suspect in US); `src/lockerbie/`,
+  `public/lockerbie/{vo,photos,cta,music.mp3}`. Dossier kit + drawn 747 `Jet` (`split`/`hold`/`flash`), suitcase/radio cutaway, ATC card, street plan, seismograph, 270-dot toll, timer fragment, Malta map; first episode with **earshot** effects (`public/sfx/lk-*.wav`: wind, drone, distant blast, radio static, zipper, steps, gavel, fire, rain); AAIB OGL photos + FBI Megrahi photo + Arlington cairn; victims and shopkeeper never named; disputed "delay saved the evidence" claim not used; Kemper music re-used (trimmed); CTA to Hindenburg; cover `CoverLockerbie`.
+- `Hiroshima` — FINAL HOURS #10: Hiroshima (6 Aug 1945: target kept unbombed → 2:45 AM Tinian take-off, Enola Gay → three cities on
+  the list, weather decides → 7:09 weather scout → 7:31 all-clear → 8:15 drop from 31,000 ft, T-shaped bridge, 43 s fall → ~1,900 ft burst →
+  firestorm, black rain → ~70,000 die that day / ~140,000 by year end → Tokyo hears it from Truman → Kokura clouded → Nagasaki → Yamaguchi
+  survived both → 15 Aug emperor's broadcast → Atomic Bomb Dome → 2024 Nobel for Nihon Hidankyo); `src/hiroshima/`,
+  `public/hiroshima/{vo,photos,cta,music.mp3}`. Dossier kit + drawn B-29 (bomb doors), bomb, Japan map, T-bridge, clock, cloud, old radio,
+  quick flash (no slow-mo); 4 photos (NARA cloud, US Navy ruins with no people, Enola Gay, Atomic Bomb Dome); no victims shown or named;
+  voice silences trimmed instead of atempo; Isdal music re-used (atempo <1); 2:56; CTA to Pompeii FINAL HOURS #4; cover `CoverHiroshima`.
+- `PearlHarbor` — FINAL HOURS #11, first script on the **open-and-close loops** rule: Pearl Harbor (26 Nov 1941 six carriers leave
+  northern Japan, radio silence → 7 Dec 6:45 USS Ward sinks a midget sub → 7:02 Opana radar, "don't worry about it" → 7:55 first wave 183,
+  "Tora Tora Tora" → ~8:10 Arizona, 1,177 → Oklahoma capsizes, 32 cut out → 8:54 second wave 171 → toll 2,403 / 19 ships / 188 planes / Japan 29
+  → Japan's final message ~1 h late, already decoded → "infamy" → master-loop payoff: carriers away, fuel tanks + yards untouched, 6 of 8
+  battleships return → Midway sinks 4 of the 6 carriers → Arizona still leaks oil); `src/pearlharbor/`, `public/pearlharbor/{vo,photos,cta,music.mp3}`.
+  Dossier kit + drawn unmarked planes/swarm, carriers, battleships (`roll`), Pacific map, radar scope, message timeline; 4 PD photos (Arizona
+  burning NARA, Japanese aerial of Battleship Row, FDR signing, Arizona Memorial); no victims named or shown; MH370 music re-used (atempo 0.96);
+  voice pauses trimmed (no speed-up); 2:57; CTA to Hiroshima FINAL HOURS #10 ("the war ended there"); cover `CoverPearlHarbor`.
+- `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
+  Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
+  `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
+  earthworks); 16 segments with 12-frame cross-fades; music = Isdal+Flannan+Fitz library tracks cross-faded; thumbnail `AquiryThumb` (16:9).
+- Disk: Remotion leaves ~750 MB `/tmp/remotion-webpack-bundle-*` per render — delete them (`rm -rf /tmp/remotion-webpack-bundle-*`)
+  before each long render or the disk fills ("No space left on device").
+- Viral cuts of finished Shorts: `scripts/cut-short.py <in> <out> a-b c-d …` (covers the progress bar, loudnorms) →
+  `videos/mh370-cut.mp4`, `videos/sodder-cut.mp4`.
+  New episodes follow this layout: `src/<ep>/{script.json,timings.json,scenes.tsx,Video.tsx}`.
+
+## Commands
+
+- `node scripts/build-timings.mjs <ep>` — rebuild an episode's caption timings (no argument = first reel)
+- `scripts/mix.sh <Composition> <name>` — render muted video + voice/fx/music stems, mix with ducking → `out/<name>-final.mp4`
+  (episodes need a `stem` prop; see `src/kemper/Video.tsx`)
+- `npm run render:dbcooper` then `npm run master:dbcooper` — older single-pass render for D.B. Cooper
+- A 3-minute render takes ~12 minutes: run it in the background.
+- Wikimedia rate-limits this environment hard (HTTP 429): fetch files one at a time via
+  `commons.wikimedia.org/wiki/Special:FilePath/<name>` with long pauses.
+
+- `npm run timings` — rebuild caption timings from the voiceover in `public/vo/`
+- `npm run render` — render `out/reform-school-billionaire.mp4`
+- `npm run master` — loudness-normalize to `out/reform-school-billionaire-final.mp4`
+- In cloud sessions pass `--browser-executable=/opt/pw-browsers/chromium` to Remotion.

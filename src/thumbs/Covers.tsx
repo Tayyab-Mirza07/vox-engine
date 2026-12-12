@@ -1,0 +1,46 @@
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {Exhibit, F, Halftone, HI, PAPER, Paper, radial, RED, Specks, Stamp} from '../dossier/kit';
+
+/** One shared Shorts-cover theme for the whole channel: night dossier page, series chip,
+ * two-line Anton headline (cream / yellow), one framed exhibit photo, a red stamp, a name·year label. */
+type Cover = {series: string; l1: string; l2: string; src: string; label: string; credit: string; stamp: string; tag: string; pos?: string; size?: number};
+
+export const COVERS: Record<string, Cover> = {
+  Kursk: {series: 'FINAL HOURS', l1: '23 SURVIVED.', l2: 'RUSSIA SAID NO.', src: 'kursk/photos/oscar.jpg', label: 'OSCAR-CLASS SUBMARINE', credit: 'U.S. Dept. of Defense · public domain', stamp: 'no rescue', tag: 'KURSK · AUGUST 2000'},
+  Cropsey: {series: 'LEGEND vs TRUTH', l1: 'THE LEGEND', l2: 'WAS REAL.', src: 'cropsey/photos/willowbrook.jpg', label: 'WILLOWBROOK STATE SCHOOL', credit: 'NYPL · public domain', stamp: 'true story', tag: 'CROPSEY · STATEN ISLAND'},
+  Watcher: {series: 'LEGEND vs TRUTH', l1: 'THE WATCHER', l2: 'NEVER CAUGHT.', src: 'watcher/ai/letter.png', label: 'AI ILLUSTRATION', credit: 'AI illustration · not the real house', stamp: 'unsolved', tag: 'WESTFIELD, NJ · 2014'},
+  Isdal: {series: 'UNSOLVED', l1: '9 FAKE NAMES.', l2: 'NO REAL ONE.', src: 'isdal/photos/postcard.jpg', label: 'ISDALEN · BERGEN', credit: 'Historic postcard · public domain', stamp: 'unidentified', tag: 'THE ISDAL WOMAN · 1970'},
+  Dunbar: {series: 'TRUE STORY', l1: 'THE WRONG BOY.', l2: 'DNA PROVED IT.', src: 'dunbar/photos/twoboys.jpg', label: 'THE DAY BOOK · 1914', credit: 'The Day Book, 1914 · public domain', stamp: 'not bobby', tag: 'BOBBY DUNBAR · 1912'},
+  Hindenburg: {series: 'FINAL HOURS', l1: 'IT BURNED IN', l2: '30 SECONDS.', src: 'hindenburg/photos/disaster.jpg', label: 'LAKEHURST · MAY 6, 1937', credit: 'Sam Shere · public domain', stamp: 'oh, the humanity', tag: 'THE HINDENBURG · 1937'},
+  TitanicDead: {series: 'AFTERMATH', l1: '1,100 BODIES', l2: 'NEVER FOUND.', src: 'titanicdead/photos/bow.jpg', label: 'TITANIC WRECK · 12,500 FT', credit: 'NOAA / IFE / URI · public domain', stamp: 'only shoes', tag: "THE TITANIC'S DEAD · 1912"},
+  PearlHarbor: {series: 'FINAL HOURS', l1: 'TWO WARNINGS.', l2: 'BOTH MISSED.', src: 'pearlharbor/photos/arizona.jpg', label: 'PEARL HARBOR · 7 DEC 1941', credit: 'US Navy / NARA · public domain', stamp: '7:55 am', tag: 'PEARL HARBOR · 1941', pos: '50% 40%'},
+  Hiroshima: {series: 'FINAL HOURS', l1: 'ONE BOMB.', l2: 'ONE SECOND.', src: 'hiroshima/photos/cloud.jpg', label: 'HIROSHIMA · 6 AUG 1945', credit: 'US Army Air Forces · public domain', stamp: '8:15 am', tag: 'HIROSHIMA · 1945', pos: '50% 30%'},
+  Lockerbie: {series: 'FINAL HOURS', l1: 'ONE RADIO', l2: 'BROUGHT IT DOWN.', src: 'lockerbie/photos/crash.jpg', label: 'LOCKERBIE · 21 DEC 1988', credit: 'AAIB · Open Government Licence', stamp: '270 lives', tag: 'PAN AM FLIGHT 103 · 1988'},
+};
+
+export const SeriesCover: React.FC<{id: string}> = ({id}) => {
+  const c = COVERS[id];
+  return (
+    <AbsoluteFill>
+      <Paper night />
+      <Halftone field={radial(540, 950, 520, 0.5)} color={HI} blend={false} step={20} />
+      <div style={{position: 'absolute', left: 80, top: 110, display: 'flex', alignItems: 'center', gap: 16}}>
+        <div style={{width: 50, height: 8, background: RED}} />
+        <span style={{fontFamily: F.mono, fontWeight: 800, fontSize: 34, letterSpacing: 5, color: PAPER, background: RED, padding: '6px 16px'}}>{c.series}</span>
+      </div>
+      <div style={{position: 'absolute', left: 80, top: 190, fontFamily: F.head, fontSize: c.size ?? 132, lineHeight: 1.04, color: PAPER, whiteSpace: 'nowrap'}}>
+        {c.l1}
+        <br />
+        <span style={{color: HI}}>{c.l2}</span>
+      </div>
+      <Exhibit src={c.src} label={c.label} credit={c.credit} at={-30} x={80} y={540} w={920} h={760} rot={0} pos={c.pos} />
+      <Stamp text={c.stamp} at={-10} x={600} y={1290} rot={-6} size={86} color="#ff5a48" />
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1440, textAlign: 'center'}}>
+        <span style={{fontFamily: F.mono, fontWeight: 800, fontSize: 40, letterSpacing: 4, color: '#1b2340', background: PAPER, padding: '8px 24px'}}>{c.tag}</span>
+      </div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1540, textAlign: 'center', fontFamily: F.mono, fontWeight: 800, fontSize: 26, letterSpacing: 8, color: PAPER, opacity: 0.55}}>CHRONOS GALAXY</div>
+      <Specks night />
+    </AbsoluteFill>
+  );
+};
