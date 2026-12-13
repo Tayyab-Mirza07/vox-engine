@@ -345,13 +345,13 @@ export const Men: React.FC<SceneProps> = ({cue}) => {
     <AbsoluteFill>
       <Paper />
       <Title kicker="FOUR MEN" text={frame < en ? 'Then three, then two' : '“Proof”'} at={frame < en ? 2 : en} size={140} color={frame < en ? INK : RED} />
+      <Jungle y={1340} />
       <Person x={260} y={1050} s={1} at={4} fill={RED} num="ONODA" />
       <Person x={450} y={1050} s={1} at={6} fill={OVER} />
       <Person x={640 + go * 400} y={1050} s={1} at={8} fill={OVER} ghost={frame >= wa} bob={frame >= wa ? 1 : 0} />
       <div style={{position: 'absolute', inset: 0, opacity: frame >= sh ? 0.25 : 1}}><Person x={830} y={1050} s={1} at={10} fill={OVER} /></div>
       {frame >= wa ? <Chip x={560} y={1130} at={wa} size={32} bg={INK}>1949 · ONE WALKS AWAY</Chip> : null}
       {frame >= sh ? <Chip x={560} y={1200} at={sh} size={32} bg={RED}>1954 · ONE SHOT DEAD</Chip> : null}
-      <Jungle y={1340} />
       <Specks />
     </AbsoluteFill>
   );
@@ -494,7 +494,7 @@ export const Suzuki: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Title kicker="TOKYO · 1974 · NOT AN ARMY" text="Norio Suzuki, 24" at={cue.w('dropout') - 6} size={130} />
+      <Title kicker="TOKYO · 1974" text={frame < cue.w('dropout') - 6 ? 'Not an army' : 'Norio Suzuki, 24'} at={frame < cue.w('dropout') - 6 ? 0 : cue.w('dropout') - 6} size={130} color={frame < cue.w('dropout') - 6 ? RED : INK} />
       {frame < se ? (
         <>
           <Person x={540} y={1080} s={1.3} at={cue.w('dropout')} fill={HI} />
