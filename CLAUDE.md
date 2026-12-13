@@ -252,6 +252,15 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Dossier kit + drawn unmarked planes/swarm, carriers, battleships (`roll`), Pacific map, radar scope, message timeline; 4 PD photos (Arizona
   burning NARA, Japanese aerial of Battleship Row, FDR signing, Arizona Memorial); no victims named or shown; MH370 music re-used (atempo 0.96);
   voice pauses trimmed (no speed-up); 2:57; CTA to Hiroshima FINAL HOURS #10 ("the war ended there"); cover `CoverPearlHarbor`.
+- `Onoda` — WWII · THE LAST SOLDIER: Hiroo Onoda (Dec 1944 Lubang → orders never to surrender → Feb 1945 US landing, hills → Oct 1945
+  leaflet "the war is over" called a trick → surrender-order leaflets called fake → 1949 one man leaves, 1954 one shot → family letters,
+  brother on a loudspeaker → declared dead 1959 → legend vs truth: ~30 Lubang people killed (stated as "believed") → 1972 alone →
+  master loop: 24-year-old dropout Norio Suzuki hunting "Onoda, a panda, the yeti" finds him in 4 days (20 Feb 1974) → only his commander
+  can order it → Maj. Taniguchi, now a bookseller, reads the order 9 Mar 1974 → sword to Marcos, pardon → d. 2014; Suzuki found his panda,
+  died 1986 in a Himalayan avalanche looking for the yeti); `src/onoda/`, `public/onoda/{vo,photos,cta,music.mp3}`. Picked after Hiroshima's
+  WWII comments + Philippines audience. Dossier kit + drawn jungle/palms, leaflets, loudspeaker, checklist, Philippines map; 3 PD photos
+  (1944 portrait, 1974 surrender + Marcos, Malacañang); victims never named or shown; Flannan music re-used (trimmed); voice pauses trimmed;
+  2:45; CTA to Pearl Harbor FINAL HOURS #11 ("his war began there"); cover `CoverOnoda`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
