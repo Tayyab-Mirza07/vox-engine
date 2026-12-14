@@ -261,6 +261,14 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   WWII comments + Philippines audience. Dossier kit + drawn jungle/palms, leaflets, loudspeaker, checklist, Philippines map; 3 PD photos
   (1944 portrait, 1974 surrender + Marcos, Malacañang); victims never named or shown; Flannan music re-used (trimmed); voice pauses trimmed;
   2:45; CTA to Pearl Harbor FINAL HOURS #11 ("his war began there"); cover `CoverOnoda`.
+- `Shackleton` — SURVIVED #1 (new series): Shackleton's Endurance (1914 sails → Jan 1915 frozen in a day from land → 10-month drift →
+  Nov 1915 crushed and sunk → floe camps → Apr 1916 three boats, Elephant Island after 497 days → James Caird, 22 ft, 800 mi, Worsley's sextant,
+  sun seen 4 times → South Georgia wrong side → 36 h mountain crossing, screws in boots → Stromness manager doesn't recognise him → 3 rescue ships
+  blocked → Yelcho 30 Aug 1916, "All safe, all well" → legend vs truth: the "men wanted" ad never found → master loop: wreck found 2022, 3,008 m,
+  ~4 mi from Worsley's position); `src/shackleton/`, `public/shackleton/{vo,photos,cta,music.mp3}`. Hook opens on the crushed ship, not a date
+  (owner request). Dossier kit + drawn ship/ice field/boats/South Atlantic map/sextant/suns/mountains/boot/wreck (2022 wreck photos are copyrighted,
+  so drawn and labelled); Hurley PD photos; Mary Celeste music re-used (trimmed); voice pauses trimmed; ~2:45; CTA to Titanic FINAL HOURS #2;
+  cover `CoverShackleton`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
