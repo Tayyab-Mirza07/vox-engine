@@ -8,7 +8,6 @@ const PH = 'shackleton/photos/';
 const CR = {
   night: 'Endurance at night, 1915 · Frank Hurley · State Library of NSW · public domain',
   ice: 'Endurance trapped in the ice, 1915 · Frank Hurley · public domain',
-  sinking: 'Endurance sinking, November 1915 · Frank Hurley · public domain',
   portrait: 'Ernest Shackleton · public domain',
   party: 'The men on Elephant Island, 1916 · Frank Hurley · public domain',
   caird: 'The James Caird leaves Elephant Island, 24 April 1916 · Frank Hurley · SLNSW · public domain',
@@ -131,7 +130,7 @@ const SAmap: React.FC<{at?: number; children?: React.ReactNode}> = ({at = 0, chi
         <ellipse cx={ELE[0]} cy={ELE[1]} rx={14} ry={8} fill="#e6d7b2" stroke={INK} strokeWidth={4} />
         <text x={geo(-46, -72)[0]} y={geo(-46, -72)[1]} fontFamily={F.mono} fontWeight={800} fontSize={26} letterSpacing={3} fill={INK} opacity={0.55}>WEDDELL SEA</text>
         <text x={geo(-60, -77.6)[0]} y={geo(-60, -77.6)[1]} fontFamily={F.mono} fontWeight={800} fontSize={26} letterSpacing={3} fill={INK} opacity={0.55}>ANTARCTICA</text>
-        <text x={MAP.x + 24} y={MAP.y + 44} fontFamily={F.mono} fontWeight={800} fontSize={24} letterSpacing={3} fill={INK} opacity={0.55}>SOUTH ATLANTIC</text>
+        <text x={MAP.x + MAP.w - 290} y={MAP.y + 44} fontFamily={F.mono} fontWeight={800} fontSize={24} letterSpacing={3} fill={INK} opacity={0.55}>SOUTH ATLANTIC</text>
       </svg>
       {children}
     </AbsoluteFill>
@@ -244,7 +243,7 @@ export const Hook: React.FC<SceneProps> = ({cue}) => {
       <Exhibit src={`${PH}night.jpg`} label="ENDURANCE · WEDDELL SEA · 1915" credit={CR.night} at={0} x={GM} y={560} w={920} h={580} rot={0} pos="50% 45%" />
       {frame >= cue.w('28') ? <Chip x={GM + 20} y={1200} at={cue.w('28')} size={40} bg={RED}>28 MEN STRANDED</Chip> : null}
       {frame >= cue.w('frozen') ? <Chip x={GM + 20} y={1280} at={cue.w('frozen')} size={38} bg={INK}>ON A FROZEN SEA</Chip> : null}
-      {frame >= nb ? <Stamp text="no one knows" at={nb} x={560} y={960} rot={-7} size={100} /> : null}
+      {frame >= nb ? <Stamp text="no one knows" at={nb} x={800} y={1265} rot={-6} size={60} /> : null}
       <Snow n={50} speed={0.8} />
       <Specks night />
     </AbsoluteFill>
@@ -259,10 +258,10 @@ export const TitleCard: React.FC<SceneProps> = ({cue}) => {
     <AbsoluteFill>
       <Paper />
       <Title kicker="ANTARCTICA · 1914–1916" text="Survived" at={2} size={170} color={RED} shadow="none" />
-      <Card x={GM} y={640} w={920} h={600} at={4} bg="#fffaf0" pad={40}>
+      <Card x={GM} y={640} w={920} at={4} bg="#fffaf0" pad={40}>
         <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 30, letterSpacing: 3, color: RED}}>THE QUESTIONS</div>
-        <div style={{fontFamily: F.head, fontSize: 96, color: INK, lineHeight: 1.04, marginTop: 14}}>HOW DO YOU SAVE 28 MEN WHEN NO ONE IS COMING?</div>
-        {frame >= why ? <div style={{fontFamily: F.head, fontSize: 96, color: RED, lineHeight: 1.04, marginTop: 18, opacity: p(frame, why, 8)}}>WHY DID THE SHIP RETURN · 100 YEARS LATER?</div> : null}
+        <div style={{fontFamily: F.head, fontSize: 84, color: INK, lineHeight: 1.04, marginTop: 14}}>HOW DO YOU SAVE 28 MEN WHEN NO ONE IS COMING?</div>
+        {frame >= why ? <div style={{fontFamily: F.head, fontSize: 84, color: RED, lineHeight: 1.04, marginTop: 18, opacity: p(frame, why, 8)}}>WHY DID THE SHIP TURN UP 100 YEARS LATER?</div> : null}
       </Card>
       <Specks />
     </AbsoluteFill>
@@ -330,9 +329,11 @@ export const Crushed: React.FC<SceneProps> = ({cue}) => {
     <AbsoluteFill>
       <Paper />
       <Title kicker="OCTOBER–NOVEMBER 1915" text={frame < wh ? 'Crushed' : 'Now what?'} at={frame < wh ? 2 : wh} size={160} color={frame < wh ? INK : RED} />
-      <Exhibit src={`${PH}sinking.jpg`} label="THE ICE CRUSHES ENDURANCE" credit={CR.sinking} at={4} x={GM} y={600} w={920} h={580} rot={0} />
-      {frame >= sk ? <Stamp text="sunk" at={sk} x={540} y={900} rot={-8} size={130} sub="21 NOV 1915" /> : null}
-      {frame >= wh ? <Chip x={GM + 20} y={1270} at={wh} size={36} bg={RED}>28 MEN · NO SHIP · NO LAND</Chip> : null}
+      <Ship x={540} y={1190} s={0.95} at={2} tilt={-4 + p(frame, cue.w('crushed'), 30) * -12 + Math.sin(frame / 3) * (frame >= cue.w('crushed') && frame < sk ? 1.5 : 0)} sink={p(frame, sk, 40) * 300} />
+      <IceField y={1200} close={1 + p(frame, cue.w('crushed'), 30)} />
+      {frame >= cue.w('crushed') ? <Chip x={GM} y={660} at={cue.w('crushed')} size={36} bg={INK}>THE PACK ICE SQUEEZES THE HULL</Chip> : null}
+      {frame >= sk ? <Stamp text="sunk" at={sk} x={700} y={960} rot={-8} size={130} sub="21 NOV 1915" /> : null}
+      {frame >= wh ? <Chip x={GM} y={740} at={wh} size={36} bg={RED}>28 MEN · NO SHIP · NO LAND</Chip> : null}
       <Specks />
     </AbsoluteFill>
   );
@@ -368,7 +369,7 @@ export const Boats: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Title kicker="APRIL 1916 · 7 DAYS AT SEA" text={frame < n ? 'Three small boats' : '497 days'} at={frame < n ? 2 : n} size={150} color={frame < n ? INK : RED} />
+      <Title kicker="APRIL 1916 · 7 DAYS AT SEA" text={frame < n ? 'Three small boats' : 'Solid ground'} at={frame < n ? 2 : n} size={150} color={frame < n ? INK : RED} />
       {frame < n ? (
         <SAmap at={4}>
           <Route pts={FLOE} at={8} dur={Math.max(20, el - 8)} color={RED} />
@@ -577,11 +578,11 @@ export const AllSafe: React.FC<SceneProps> = ({cue}) => {
             {Array.from({length: 28}, (_, k) => {
               const on = frame >= ev + 2 + k;
               const cx = 160 + (k % 7) * 127;
-              const cy = 720 + Math.floor(k / 7) * 130;
+              const cy = 680 + Math.floor(k / 7) * 118;
               return <circle key={k} cx={cx} cy={cy} r={46} fill={on ? HI : 'none'} stroke={INK} strokeWidth={7} />;
             })}
           </svg>
-          <Stamp text="28 of 28" at={ev + 34} x={540} y={1250} rot={-6} size={100} color="#2f7d4f" />
+          <Stamp text="28 of 28" at={ev + 34} x={540} y={1240} rot={-4} size={80} color="#2f7d4f" />
         </>
       )}
       <Specks />
@@ -647,7 +648,7 @@ export const Ending: React.FC<SceneProps> = ({cue}) => {
   return (
     <AbsoluteFill>
       <Paper />
-      <Title kicker="APRIL 1912 · TWO YEARS EARLIER" text="Another ship, the ice" align="center" size={120} />
+      <Title kicker="APRIL 1912 · ANOTHER SHIP, THE ICE" text="Two years earlier" align="center" size={120} />
       {frame >= cue.w('1,500') ? <Chip x={330} y={560} at={cue.w('1,500')} size={36} bg={RED}>1,500 NEVER CAME HOME</Chip> : null}
       {frame >= w ? (
         <div style={{position: 'absolute', left: 390, top: 670, width: 300, transform: `rotate(-2deg) scale(${enter(frame, w).s})`, transformOrigin: '50% 100%'}}>
