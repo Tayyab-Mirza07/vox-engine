@@ -1,162 +1,162 @@
 {
- "title": "Apollo 13 (April 1970): the successful failure",
- "gap": 0.12,
- "tail": 1.0,
- "lines": [
-  "An explosion rips through their spacecraft, 200,000 miles from Earth. Three men are on their way to the Moon, and their oxygen is pouring out into space.",
-  "How do you bring three men home in a broken ship? And how did this disaster set a record that no human could beat for 56 years?",
-  "April 1970: Apollo 13, NASA's third Moon landing. The crew: Jim Lovell, Fred Haise, and Jack Swigert, who wasn't supposed to be there.",
-  "Days before launch, the original pilot, Ken Mattingly, was exposed to German measles. Swigert took his seat. Mattingly never got sick. Remember him.",
-  "Fifty-six hours in, Houston asked for a routine job: stir the oxygen tanks. Swigert flipped the switch, and the ship shook.",
-  "Then the famous words: \"Houston, we've had a problem.\" One oxygen tank was gone, the other draining fast. Why did that matter?",
-  "That oxygen also made their power and water. Their only ride home was dying. So where could three men survive?",
-  "In the lunar lander, Aquarius. They turned it into a lifeboat. But it was built for two men, for two days.",
-  "They needed four. So they shut almost everything down. The cabin fell to near freezing. Then a new killer appeared.",
-  "Carbon dioxide. The lander's air filters were running out, and the spares from the command module were square. The lander's holes were round.",
-  "In Houston, engineers emptied a box of what the crew had on board: plastic bags, cardboard, a hose, duct tape. Could a square peg fit a round hole?",
-  "It could. The crew built the \"mailbox\" from instructions read over the radio, and the carbon dioxide fell. But how do you get home from the Moon?",
-  "No turning around. They swung behind the Moon to slingshot back, and out there, they flew farther from Earth than any humans ever had.",
-  "But the command module had been dead for days. No one had ever restarted one in space. Who would work out how?",
-  "Engineers wrote the steps. And remember Ken Mattingly, grounded for measles? He tested them in a simulator, again and again.",
-  "On April 17th they hit the atmosphere. Radio blackout usually lasts four minutes. Four passed. Then five. Then six. Then: \"Okay, Joe.\" All three were alive.",
-  "Legend says the flight director said, \"Failure is not an option.\" He never did. That line was written for the 1995 movie.",
-  "But the record was real: 248,655 miles from Earth, set by accident. It stood for 56 years, until April 2026, when Artemis II flew farther.",
-  "A broken ship, and a crew that refused to quit. Watch 28 men survive the Antarctic ice next, and follow for more."
- ],
- "tts": [
-  "[serious] An explosion rips through their spacecraft, two hundred thousand miles from Earth. Three men are on their way to the Moon, and their oxygen is pouring out into space.",
-  "[curious] How do you bring three men home in a broken ship? And how did this disaster set a record that no human could beat for fifty-six years?",
-  "April nineteen seventy: Apollo 13, NASA's third Moon landing. The crew: Jim Lovell, Fred Haise, and Jack Swigert, who wasn't supposed to be there.",
-  "Days before launch, the original pilot, Ken Mattingly, was exposed to German measles. Swigert took his seat. Mattingly never got sick. Remember him.",
-  "[serious] Fifty-six hours in, Houston asked for a routine job: stir the oxygen tanks. Swigert flipped the switch, and the ship shook.",
-  "Then the famous words: \"Houston, we've had a problem.\" One oxygen tank was gone, the other draining fast. Why did that matter?",
-  "That oxygen also made their power and water. Their only ride home was dying. So where could three men survive?",
-  "In the lunar lander, Aquarius. They turned it into a lifeboat. But it was built for two men, for two days.",
-  "[serious] They needed four. So they shut almost everything down. The cabin fell to near freezing. Then a new killer appeared.",
-  "Carbon dioxide. The lander's air filters were running out, and the spares from the command module were square. The lander's holes were round.",
-  "[curious] In Houston, engineers emptied a box of what the crew had on board: plastic bags, cardboard, a hose, duct tape. Could a square peg fit a round hole?",
-  "It could. The crew built the \"mailbox\" from instructions read over the radio, and the carbon dioxide fell. But how do you get home from the Moon?",
-  "No turning around. They swung behind the Moon to slingshot back, and out there, they flew farther from Earth than any humans ever had.",
-  "But the command module had been dead for days. No one had ever restarted one in space. Who would work out how?",
-  "Engineers wrote the steps. And remember Ken Mattingly, grounded for measles? He tested them in a simulator, again and again.",
-  "[serious] On April seventeenth they hit the atmosphere. Radio blackout usually lasts four minutes. Four passed. Then five. Then six. Then: \"Okay, Joe.\" All three were alive.",
-  "[curious] Legend says the flight director said, \"Failure is not an option.\" He never did. That line was written for the nineteen ninety-five movie.",
-  "But the record was real: two hundred forty-eight thousand, six hundred fifty-five miles from Earth, set by accident. It stood for fifty-six years, until April twenty twenty-six, when Artemis II flew farther.",
-  "A broken ship, and a crew that refused to quit. Watch twenty-eight men survive the Antarctic ice next, and follow for more."
- ],
- "spoken": {
-  "200,000": "two hundred thousand",
-  "56": "fifty-six",
-  "1970.": "nineteen seventy.",
-  "17th": "seventeenth",
-  "1995": "nineteen ninety-five",
-  "248,655": "two hundred forty-eight thousand, six hundred fifty-five",
-  "2026,": "twenty twenty-six,",
-  "4,000": "four thousand",
-  "28": "twenty-eight",
-  "1970:": "nineteen seventy:"
- },
- "structure": {
-  "series": "SURVIVED #2",
-  "hook": "Explosion 200,000 miles from Earth, oxygen pouring into space (line 0) - no date in the hook",
-  "bigQuestion": "How do you bring three men home in a broken ship? (line 1)",
-  "masterLoop": "How did this disaster set a record no human could beat for 56 years? opened line 1, set line 12, closed line 17 (Artemis II, April 2026)",
-  "loops": [
-   {
-    "opens": 0,
-    "question": "What happens to the three men?",
-    "closes": 1
-   },
-   {
-    "opens": 2,
-    "question": "Why wasn't Swigert supposed to be there?",
-    "closes": 3
-   },
-   {
-    "opens": 3,
-    "question": "Why remember Mattingly?",
-    "closes": 14
-   },
-   {
-    "opens": 4,
-    "question": "What happened when he flipped the switch?",
-    "closes": 5
-   },
-   {
-    "opens": 5,
-    "question": "Why did losing oxygen matter so much?",
-    "closes": 6
-   },
-   {
-    "opens": 6,
-    "question": "Where could three men survive?",
-    "closes": 7
-   },
-   {
-    "opens": 7,
-    "question": "Built for two men, two days - they need four",
-    "closes": 8
-   },
-   {
-    "opens": 8,
-    "question": "What new killer?",
-    "closes": 9
-   },
-   {
-    "opens": 10,
-    "question": "Square peg in a round hole?",
-    "closes": 11
-   },
-   {
-    "opens": 11,
-    "question": "How do you get home from the Moon?",
-    "closes": 12
-   },
-   {
-    "opens": 13,
-    "question": "Who can restart a dead command module?",
-    "closes": 14
-   },
-   {
-    "opens": 15,
-    "question": "Will they survive the blackout?",
-    "closes": 15
-   },
-   {
-    "opens": 16,
-    "question": "Was 'Failure is not an option' real?",
-    "closes": 16
-   },
-   {
-    "opens": 1,
-    "question": "MASTER: the 56-year record",
-    "closes": 17
-   },
-   {
-    "opens": 18,
-    "question": "CTA -> Shackleton SURVIVED #1",
-    "closes": null
-   }
+  "title": "Apollo 13 (April 1970): the successful failure",
+  "gap": 0.12,
+  "tail": 1.0,
+  "lines": [
+    "An explosion rips through their spacecraft, 200,000 miles from Earth. Three men are on their way to the Moon, and their oxygen is pouring out into space.",
+    "How do you bring three men home in a broken ship? And how did this disaster set a record that no human could beat for 56 years?",
+    "April 1970: Apollo 13, NASA's third Moon landing. The crew: Jim Lovell, Fred Haise, and Jack Swigert, who wasn't supposed to be there.",
+    "Days before launch, the original pilot, Ken Mattingly, was exposed to German measles. Swigert took his seat. Mattingly never got sick. Remember him.",
+    "Fifty-six hours in, Houston asked for a routine job: stir the oxygen tanks. Swigert flipped the switch, and the ship shook.",
+    "Then the famous words: \"Houston, we've had a problem\". One oxygen tank was gone, the other draining fast. Why did that matter?",
+    "That oxygen also made their power and water. Their only ride home was dying. So where could three men survive?",
+    "In the lunar lander, Aquarius. They turned it into a lifeboat. But it was built for two men, for two days.",
+    "They needed four. So they shut almost everything down. The cabin fell to near freezing. Then a new killer appeared.",
+    "Carbon dioxide. The lander's air filters were running out, and the spares from the command module were square. The lander's holes were round.",
+    "In Houston, engineers emptied a box of what the crew had on board: plastic bags, cardboard, a hose, duct tape. Could a square peg fit a round hole?",
+    "It could. The crew built the \"mailbox\" from instructions read over the radio, and the carbon dioxide fell. But how do you get home from the Moon?",
+    "No turning around. They swung behind the Moon to slingshot back, and out there, they flew farther from Earth than any humans ever had.",
+    "But the command module had been dead for days. No one had ever restarted one in space. Who would work out how?",
+    "Engineers wrote the steps. And remember Ken Mattingly, grounded for measles? He tested them in a simulator, again and again.",
+    "On April 17th they hit the atmosphere. Radio blackout usually lasts four minutes. Four passed. Then five. Then six. Then: \"Okay, Joe\". All three were alive.",
+    "Legend says the flight director said, \"Failure is not an option\". He never did. That line was written for the 1995 movie.",
+    "But the record was real: 248,655 miles from Earth, set by accident. It stood for 56 years, until April 2026, when Artemis II flew farther.",
+    "A broken ship, and a crew that refused to quit. Watch 28 men survive the Antarctic ice next, and follow for more."
   ],
-  "rehooks": [
-   5,
-   8,
-   11,
-   13
+  "tts": [
+    "[serious] An explosion rips through their spacecraft, two hundred thousand miles from Earth. Three men are on their way to the Moon, and their oxygen is pouring out into space.",
+    "[curious] How do you bring three men home in a broken ship? And how did this disaster set a record that no human could beat for fifty-six years?",
+    "April nineteen seventy: Apollo thirteen, NASA's third Moon landing. The crew: Jim Lovell, Fred Haise, and Jack Swigert, who wasn't supposed to be there.",
+    "Days before launch, the original pilot, Ken Mattingly, was exposed to German measles. Swigert took his seat. Mattingly never got sick. Remember him.",
+    "[serious] Fifty-six hours in, Houston asked for a routine job: stir the oxygen tanks. Swigert flipped the switch, and the ship shook.",
+    "Then the famous words: \"Houston, we've had a problem.\" One oxygen tank was gone, the other draining fast. Why did that matter?",
+    "That oxygen also made their power and water. Their only ride home was dying. So where could three men survive?",
+    "In the lunar lander, Aquarius. They turned it into a lifeboat. But it was built for two men, for two days.",
+    "[serious] They needed four. So they shut almost everything down. The cabin fell to near freezing. Then a new killer appeared.",
+    "Carbon dioxide. The lander's air filters were running out, and the spares from the command module were square. The lander's holes were round.",
+    "[curious] In Houston, engineers emptied a box of what the crew had on board: plastic bags, cardboard, a hose, duct tape. Could a square peg fit a round hole?",
+    "It could. The crew built the \"mailbox\" from instructions read over the radio, and the carbon dioxide fell. But how do you get home from the Moon?",
+    "No turning around. They swung behind the Moon to slingshot back, and out there, they flew farther from Earth than any humans ever had.",
+    "But the command module had been dead for days. No one had ever restarted one in space. Who would work out how?",
+    "Engineers wrote the steps. And remember Ken Mattingly, grounded for measles? He tested them in a simulator, again and again.",
+    "[serious] On April seventeenth they hit the atmosphere. Radio blackout usually lasts four minutes. Four passed. Then five. Then six. Then: \"Okay, Joe.\" All three were alive.",
+    "[curious] Legend says the flight director said, \"Failure is not an option.\" He never did. That line was written for the nineteen ninety-five movie.",
+    "But the record was real: two hundred forty-eight thousand, six hundred fifty-five miles from Earth, set by accident. It stood for fifty-six years, until April twenty twenty-six, when Artemis Two flew farther.",
+    "A broken ship, and a crew that refused to quit. Watch twenty-eight men survive the Antarctic ice next, and follow for more."
   ],
-  "tension": "explosion, dying command module, freezing lifeboat, CO2 rising, dead ship to restart, long blackout",
-  "release": "'Okay, Joe' - all three alive (15)",
-  "twist": "'Houston, we've had a problem' (not 'have'); 'Failure is not an option' written for the 1995 film (16)",
-  "payoff": "accidental distance record 248,655 mi, broken only by Artemis II on 6 April 2026 (17)",
-  "cta": "Shackleton SURVIVED #1",
-  "5W1H": {
-   "who": "Jim Lovell, Fred Haise, Jack Swigert; Ken Mattingly; Mission Control",
-   "what": "oxygen tank explosion; lunar module used as lifeboat; all three survive",
-   "when": "11-17 April 1970 (explosion 13 April, ~56 h into the flight)",
-   "where": "~200,000 mi from Earth, around the Moon, splashdown South Pacific",
-   "why": "damaged oxygen tank (wiring insulation burnt before launch) exploded when stirred",
-   "how": "lunar module lifeboat, improvised CO2 adapter, free-return around the Moon, tested power-up steps"
-  }
- },
- "notes": "Sources: NASA Apollo 13 mission report and Apollo Flight Journal (mailbox adapter, Ed Smylie); NASA 'Putting a square peg in a round hole'; Smithsonian LiOH canister mock-up; Space.com / Al Jazeera 6 Apr 2026: Artemis II passed Apollo 13's 248,655 mi record, max ~252,760 mi. Mattingly tested (did not write) the power-up procedures - John Aaron's team wrote them. 'Failure is not an option' coined for Apollo 13 (1995 film)."
+  "spoken": {
+    "200,000": "two hundred thousand",
+    "56": "fifty-six",
+    "1970.": "nineteen seventy.",
+    "17th": "seventeenth",
+    "1995": "nineteen ninety-five",
+    "248,655": "two hundred forty-eight thousand, six hundred fifty-five",
+    "2026,": "twenty twenty-six,",
+    "4,000": "four thousand",
+    "28": "twenty-eight",
+    "1970:": "nineteen seventy:"
+  },
+  "structure": {
+    "series": "SURVIVED #2",
+    "hook": "Explosion 200,000 miles from Earth, oxygen pouring into space (line 0) - no date in the hook",
+    "bigQuestion": "How do you bring three men home in a broken ship? (line 1)",
+    "masterLoop": "How did this disaster set a record no human could beat for 56 years? opened line 1, set line 12, closed line 17 (Artemis II, April 2026)",
+    "loops": [
+      {
+        "opens": 0,
+        "question": "What happens to the three men?",
+        "closes": 1
+      },
+      {
+        "opens": 2,
+        "question": "Why wasn't Swigert supposed to be there?",
+        "closes": 3
+      },
+      {
+        "opens": 3,
+        "question": "Why remember Mattingly?",
+        "closes": 14
+      },
+      {
+        "opens": 4,
+        "question": "What happened when he flipped the switch?",
+        "closes": 5
+      },
+      {
+        "opens": 5,
+        "question": "Why did losing oxygen matter so much?",
+        "closes": 6
+      },
+      {
+        "opens": 6,
+        "question": "Where could three men survive?",
+        "closes": 7
+      },
+      {
+        "opens": 7,
+        "question": "Built for two men, two days - they need four",
+        "closes": 8
+      },
+      {
+        "opens": 8,
+        "question": "What new killer?",
+        "closes": 9
+      },
+      {
+        "opens": 10,
+        "question": "Square peg in a round hole?",
+        "closes": 11
+      },
+      {
+        "opens": 11,
+        "question": "How do you get home from the Moon?",
+        "closes": 12
+      },
+      {
+        "opens": 13,
+        "question": "Who can restart a dead command module?",
+        "closes": 14
+      },
+      {
+        "opens": 15,
+        "question": "Will they survive the blackout?",
+        "closes": 15
+      },
+      {
+        "opens": 16,
+        "question": "Was 'Failure is not an option' real?",
+        "closes": 16
+      },
+      {
+        "opens": 1,
+        "question": "MASTER: the 56-year record",
+        "closes": 17
+      },
+      {
+        "opens": 18,
+        "question": "CTA -> Shackleton SURVIVED #1",
+        "closes": null
+      }
+    ],
+    "rehooks": [
+      5,
+      8,
+      11,
+      13
+    ],
+    "tension": "explosion, dying command module, freezing lifeboat, CO2 rising, dead ship to restart, long blackout",
+    "release": "'Okay, Joe' - all three alive (15)",
+    "twist": "'Houston, we've had a problem' (not 'have'); 'Failure is not an option' written for the 1995 film (16)",
+    "payoff": "accidental distance record 248,655 mi, broken only by Artemis II on 6 April 2026 (17)",
+    "cta": "Shackleton SURVIVED #1",
+    "5W1H": {
+      "who": "Jim Lovell, Fred Haise, Jack Swigert; Ken Mattingly; Mission Control",
+      "what": "oxygen tank explosion; lunar module used as lifeboat; all three survive",
+      "when": "11-17 April 1970 (explosion 13 April, ~56 h into the flight)",
+      "where": "~200,000 mi from Earth, around the Moon, splashdown South Pacific",
+      "why": "damaged oxygen tank (wiring insulation burnt before launch) exploded when stirred",
+      "how": "lunar module lifeboat, improvised CO2 adapter, free-return around the Moon, tested power-up steps"
+    }
+  },
+  "notes": "Sources: NASA Apollo 13 mission report and Apollo Flight Journal (mailbox adapter, Ed Smylie); NASA 'Putting a square peg in a round hole'; Smithsonian LiOH canister mock-up; Space.com / Al Jazeera 6 Apr 2026: Artemis II passed Apollo 13's 248,655 mi record, max ~252,760 mi. Mattingly tested (did not write) the power-up procedures - John Aaron's team wrote them. 'Failure is not an option' coined for Apollo 13 (1995 film)."
 }

@@ -269,6 +269,14 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   (owner request). Dossier kit + drawn ship/ice field/boats/South Atlantic map/sextant/suns/mountains/boot/wreck (2022 wreck photos are copyrighted,
   so drawn and labelled); Hurley PD photos; Mary Celeste music re-used (trimmed); voice pauses trimmed; ~2:45; CTA to Titanic FINAL HOURS #2;
   cover `CoverShackleton`.
+- `Apollo13` — SURVIVED #2: Apollo 13 (Apr 1970: hook on the oxygen-tank explosion 200,000 mi out → master loop "how did a disaster set a
+  record for 56 years?" → Mattingly measles swap ("remember him") → 55:54 stir → "Houston, we've had a problem" → O₂ = power + water →
+  Aquarius lifeboat (2 men / 2 days) → near-freezing → CO₂, square vs round filters → the "mailbox" → free-return slingshot, farthest humans
+  → dead command module restart → callback: Mattingly in the simulator → 6-minute blackout, "Okay, Joe" → legend vs truth: "Failure is not an
+  option" written for the 1995 film → payoff: 248,655 mi record, beaten by Artemis II in April 2026); `src/apollo13/`, `public/apollo13/{vo,photos,cta,music.mp3}`.
+  Dossier kit + drawn Apollo stack (`Craft`: blast/vent/panel/lm/dark), O₂ gauges, thermometer, square-vs-round filter, box items,
+  Earth–Moon `Loop`, blackout `Timer`, record bars; 5 NASA PD photos; MH370 music re-used (atempo 0.965); voice pauses trimmed; 2:56;
+  CTA to Shackleton SURVIVED #1; cover `CoverApollo13`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
