@@ -30,7 +30,6 @@ type Shot = {
 };
 const ai = (n: string) => `truce/ai/${n}.jpg`;
 const ph = (n: string) => `truce/photos/${n}.jpg`;
-const IWM = 'Imperial War Museums · public domain';
 
 const SHOTS: Shot[] = [
   {src: ai('walk'), from: 0, zoom: [1.22, 1.04], pan: [0, 40]},
@@ -51,14 +50,12 @@ const SHOTS: Shot[] = [
   {src: ai('dawn'), from: S(7), zoom: [1.14, 1.02]},
   {src: ai('walk'), from: g(7, 'Remember') - 4, zoom: [1.04, 1.12]},
   {src: ai('crowd'), from: g(7, 'By') - 4, zoom: [1.12, 1.0], pan: [0, -20]},
-  {src: ph('truce1'), from: S(8), photo: {bg: ai('crowd'), credit: 'British & German troops, Christmas 1914 · ' + IWM}},
-  {src: ai('handshake'), from: g(8, 'shake') + 6, zoom: [1.0, 1.12]},
+  {src: ai('handshake'), from: S(8), zoom: [1.0, 1.12]},
   {src: ai('swap'), from: g(8, 'swap') - 4, zoom: [1.1, 1.0]},
   {src: ai('barber'), from: g(8, 'barber') - 4, zoom: [1.02, 1.12]},
   {src: ai('burial'), from: S(9), zoom: [1.12, 1.02]},
-  {src: ph('truce2'), from: g(9, 'then') - 4, photo: {bg: ai('burial'), credit: 'The Christmas Truce, 1914 · ' + IWM}},
+  {src: ai('crowd'), from: g(9, 'then') - 4, zoom: [1.16, 1.06], pan: [0, 30]},
   {src: ai('kickabout'), from: S(10), zoom: [1.0, 1.12]},
-  {src: ph('iln'), from: g(10, 'letters') - 4, photo: {bg: ai('kickabout'), credit: 'Illustrated London News, Jan 1915 · public domain', h: 640}},
   {src: ai('kickabout'), from: S(11), zoom: [1.16, 1.05], pan: [0, -40]},
   {src: ai('crowd'), from: S(12), zoom: [1.0, 1.1]},
   {src: ai('rifles'), from: g(12, 'some') - 4, zoom: [1.12, 1.02], pos: '50% 60%'},
@@ -304,7 +301,6 @@ const SFX: Fx[] = [
   {at: g(9, 'then') - 4, file: 'whoosh2', vol: 0.3},
   {at: g(10, 'Legend'), file: 'hit', vol: 0.45, shake: 5},
   {at: g(10, 'truth'), file: 'impact', vol: 0.45, shake: 5},
-  {at: g(10, 'letters') - 4, file: 'swipe', vol: 0.3},
   {at: g(11, 'never'), file: 'lk-gavel', vol: 0.5, shake: 6},
   {at: g(11, 'how'), file: 'riser', vol: 0.2, until: S(12)},
   {at: g(12, '100,000'), file: 'impact', vol: 0.5, shake: 6},
@@ -408,6 +404,7 @@ export const Truce: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem
       <During at={g(10, 'Legend')} until={g(10, 'truth') - 2}><Stamp text="LEGEND" at={g(10, 'Legend')} x={540} y={420} size={110} rot={-6} /></During>
       <Tag at={g(10, '3-2')} until={g(10, 'truth') - 2} x={420} y={1120} dx={180} dy={-300} text="GERMANY 3 – 2 ?" bg={HI} size={50} />
       <During at={g(10, 'truth')} until={S(11)}><Stamp text="TRUTH" at={g(10, 'truth')} x={540} y={250} size={90} rot={-4} color={OVER} /></During>
+      <Label at={g(10, 'letters')} until={S(11)} y={1180} text="LETTERS: TINS & CAPS FOR GOALS" size={36} />
       <During at={g(11, 'never')} until={S(12)}><Stamp text="NEVER PROVEN" at={g(11, 'never')} x={540} y={760} size={100} /></During>
       <Question at={g(11, 'how')} until={S(12)} text="HOW BIG WAS IT?" color={HI} y={330} />
       {/* 12 — scale */}

@@ -2,9 +2,8 @@
 
 ## Real photos (public domain)
 - `pope.jpg` — Pope Benedict XV, portrait c. 1915. Public domain. Wikimedia Commons: File:Benedictus_XV.jpg
-- `truce1.jpg` — British and German troops meeting in No Man's Land during the unofficial truce, Christmas 1914 (Northumberland Hussars, 7th Division). Imperial War Museums Q 50719. Public domain (UK Crown/expired copyright). Wikimedia Commons.
-- `truce2.jpg` — The Christmas Truce, 1914. Imperial War Museums Q 50721. Public domain. Wikimedia Commons.
-- `iln.jpg` — "Christmas Truce 1914", The Illustrated London News, January 1915. Public domain. Wikimedia Commons.
+
+(Wikimedia rate-limited the IWM truce photos on 16 Dec 2026, so the truce scenes use labelled AI illustrations only.)
 
 ## AI illustrations (labelled "AI ILLUSTRATION" on screen)
 `public/truce/ai/*.jpg` — 21 stills made with ElevenLabs (gpt-image-2.5-sunburst), 16 Dec 2026, upscaled to 1080x1920.
