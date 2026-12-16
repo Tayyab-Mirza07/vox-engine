@@ -277,6 +277,17 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Dossier kit + drawn Apollo stack (`Craft`: blast/vent/panel/lm/dark), O₂ gauges, thermometer, square-vs-round filter, box items,
   Earth–Moon `Loop`, blackout `Timer`, record bars; 5 NASA PD photos; MH370 music re-used (atempo 0.965); voice pauses trimmed; 2:56;
   CTA to Shackleton SURVIVED #1; cover `CoverApollo13`.
+- `Truce` — WWI · THE TRUCE, first full Short in the **illustrated + POV style** (owner request 16 Dec 2026, after comparing with
+  BizLeak/Saanjh Explanation): the Christmas Truce (hook: unarmed German walks toward British guns, nobody fires → master loop "how do you
+  stop a world war for one night / why never again?" → POV "you", a composite 19-year-old British private, Belgium Dec 1914 → Pope's appeal
+  refused → candles + trees, "Stille Nacht", "you no shoot, we no shoot" → Christmas morning in No Man's Land → swaps, barber, shared
+  burials → legend vs truth: the 3–2 match never proven → up to 100,000 men → generals' orders → 1915 artillery → 1916 never again →
+  last veteran Alfred Anderson d. 2005 aged 109); `src/truce/Video.tsx` (one file: SHOTS list of full-frame AI stills with Ken Burns +
+  cross-fades, pinned `Tag`s, `Label`s, spoken `Question`s, kit stamps/BigNum, drawn Western Front map, order card, snowfall),
+  `public/truce/{vo,ai,photos,cta,music.mp3}`. 21 ElevenLabs gpt-image-2.5-sunburst stills (~95 credits each with the MCP discount) +
+  PD photos (IWM truce photos, Benedict XV, ILN) as framed prints; Flannan music re-used (atempo 0.964); voice pauses trimmed with
+  `KEEP=0.22 python3 scripts/trim-vo.py public/truce/vo` (rawN → lineN, loudnorm -17); 2:54; CTA to Pearl Harbor FINAL HOURS #11;
+  cover `CoverTruce`. Test #1 of 3 for the illustrated style — compare its APV with the dossier Shorts.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

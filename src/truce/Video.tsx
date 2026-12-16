@@ -180,7 +180,7 @@ const FrontMap: React.FC<{at: number; until: number}> = ({at, until}) => {
   const pts: [number, number][] = [[250, 40], [232, 90], [210, 150], [190, 210], [200, 270], [168, 330], [120, 380], [60, 400]];
   const d = pts.map((p, k) => `${k ? 'L' : 'M'}${p[0]},${p[1]}`).join(' ');
   return (
-    <div style={{position: 'absolute', left: 580, top: 300, width: 420, transform: `rotate(2deg) scale(${e.s})`, transformOrigin: '50% 0', background: '#efe3c8', border: `6px solid ${INK}`, boxShadow: `10px 10px 0 ${OVER}`, padding: 14}}>
+    <div style={{position: 'absolute', left: 600, top: 760, width: 420, transform: `rotate(2deg) scale(${e.s})`, transformOrigin: '50% 0', background: '#efe3c8', border: `6px solid ${INK}`, boxShadow: `10px 10px 0 ${OVER}`, padding: 14}}>
       <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 20, letterSpacing: 2, color: RED, marginBottom: 6}}>WESTERN FRONT · DEC 1914</div>
       <svg width={388} height={430} viewBox="0 0 388 430">
         <path d="M0,20 C80,10 150,30 230,0 L388,0 L388,430 L0,430 Z" fill="#dfd2b2" />
@@ -237,9 +237,9 @@ const Ending: React.FC = () => {
     <AbsoluteFill>
       <AbsoluteFill style={{background: 'rgba(10,14,30,0.55)', opacity: interpolate(frame, [CTA_FROM, CTA_FROM + 10], [0, 1], {extrapolateRight: 'clamp'})}} />
       <Question at={CTA_FROM + 4} until={w} text="ONE NIGHT OF PEACE" y={420} size={110} />
-      {frame >= g(18, '1941') ? <Label at={g(18, '1941')} until={END} y={560} text="1941 · THE SURPRISE ATTACK" bg={RED} fg="#fff" size={40} /> : null}
+      {frame >= g(18, '1941') ? <Label at={g(18, '1941')} until={END} y={540} text="1941 · THE SURPRISE ATTACK" bg={RED} fg="#fff" size={40} /> : null}
       {frame >= w ? (
-        <div style={{position: 'absolute', left: 365, top: 680, width: 350, transform: `rotate(-2deg) scale(${enter(frame, w).s})`, transformOrigin: '50% 100%'}}>
+        <div style={{position: 'absolute', left: 320, top: 700, width: 440, transform: `rotate(-2deg) scale(${enter(frame, w).s})`, transformOrigin: '50% 100%'}}>
           <div style={{background: '#fffaf0', border: `8px solid ${INK}`, padding: 14, boxShadow: `14px 14px 0 ${OVER}`}}>
             <Img src={staticFile('truce/cta/pearlharbor.png')} style={{width: '100%', display: 'block'}} />
           </div>
@@ -247,7 +247,7 @@ const Ending: React.FC = () => {
         </div>
       ) : null}
       {frame >= fol ? (
-        <div style={{position: 'absolute', left: 540, top: 1260, transform: `translate(-50%, 0) scale(${enter(frame, fol).s * pulse})`, whiteSpace: 'nowrap', background: RED, color: PAPER_T, border: `7px solid ${INK}`, borderRadius: 999, padding: '4px 52px 8px', fontFamily: F.head, fontSize: 72, letterSpacing: 3, boxShadow: `8px 8px 0 ${INK}`}}>FOLLOW +</div>
+        <div style={{position: 'absolute', left: 540, top: 1250, transform: `translate(-50%, 0) scale(${enter(frame, fol).s * pulse})`, whiteSpace: 'nowrap', background: RED, color: PAPER_T, border: `7px solid ${INK}`, borderRadius: 999, padding: '4px 52px 8px', fontFamily: F.head, fontSize: 72, letterSpacing: 3, boxShadow: `8px 8px 0 ${INK}`}}>FOLLOW +</div>
       ) : null}
     </AbsoluteFill>
   );
@@ -383,7 +383,7 @@ export const Truce: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem
       <Label at={g(2, 'Five')} until={S(3)} y={330} text="5 MONTHS · HUNDREDS OF THOUSANDS DEAD" size={36} />
       {/* 3 — refusal */}
       <Label at={g(3, 'Pope') + 4} until={g(3, 'leaders') - 4} y={250} text="7 DEC 1914 · “LET THE GUNS FALL SILENT”" size={34} />
-      <Stamp text="REFUSED" at={g(3, 'refuse')} x={540} y={760} size={120} />
+      <During at={g(3, 'refuse')} until={S(4)}><Stamp text="REFUSED" at={g(3, 'refuse')} x={540} y={760} size={120} /></During>
       <Question at={g(3, 'who')} until={S(4)} text="SO WHO STOPS THE WAR?" y={1050} />
       {/* 4 — candles */}
       <Tag at={g(4, 'lights')} until={g(4, 'Little') - 4} x={540} y={770} dx={0} dy={-330} text="THE GERMAN TRENCH" />
@@ -411,7 +411,7 @@ export const Truce: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem
       <During at={g(11, 'never')} until={S(12)}><Stamp text="NEVER PROVEN" at={g(11, 'never')} x={540} y={760} size={100} /></During>
       <Question at={g(11, 'how')} until={S(12)} text="HOW BIG WAS IT?" color={HI} y={330} />
       {/* 12 — scale */}
-      <During at={g(12, '100,000')} until={g(12, 'some') - 4}><BigNum text="100,000" id="tr100k" at={g(12, '100,000')} y={760} size={250} /><Label at={g(12, '100,000') + 8} until={g(12, 'some') - 4} y={830} text="MEN · UP TO" size={40} /></During>
+      <During at={g(12, '100,000')} until={g(12, 'some') - 4}><BigNum text="100,000" id="tr100k" at={g(12, '100,000')} y={760} size={250} /><Label at={g(12, '100,000') + 8} until={g(12, 'some') - 4} y={930} text="MEN TOOK PART" size={44} /></During>
       <Label at={g(12, 'some')} until={g(12, 'when') - 4} y={300} text="SOME STILL DIED ON CHRISTMAS DAY" bg={RED} fg="#fff" size={38} />
       <Question at={g(12, 'when')} until={S(13)} text="AND THE GENERALS?" color={HI} y={340} />
       {/* 13 — orders */}
