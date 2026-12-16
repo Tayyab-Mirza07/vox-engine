@@ -158,7 +158,8 @@ const Label: React.FC<{at: number; until: number; y: number; text: string; bg?: 
 const Question: React.FC<{at: number; until: number; text: string; color?: string; y?: number; size?: number}> = ({at, until, text, color = PAPER_T, y = 330, size = 100}) => {
   const frame = useCurrentFrame();
   if (frame < at || frame >= until) return null;
-  const o = interpolate(frame, [at, at + 6, until - 6, until], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const fd = Math.max(1, Math.min(6, Math.floor((until - at) / 2) - 1));
+  const o = interpolate(frame, [at, at + fd, until - fd, until], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return <div style={{position: 'absolute', left: 70, right: 70, top: y, textAlign: 'center', opacity: o, fontFamily: F.head, fontSize: size, lineHeight: 1.02, color, textShadow: '0 6px 24px rgba(0,0,0,0.9)', transform: `translateY(${(1 - o) * 20}px)`}}>{text}</div>;
 };
 
@@ -383,10 +384,10 @@ export const Truce: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem
       <Question at={g(3, 'who')} until={S(4)} text="SO WHO STOPS THE WAR?" y={1050} />
       {/* 4 — candles */}
       <Tag at={g(4, 'lights')} until={g(4, 'Little') - 4} x={540} y={770} dx={0} dy={-330} text="THE GERMAN TRENCH" />
-      <Tag at={g(4, 'Little')} until={g(4, 'trap') - 2} x={560} y={900} dx={-180} dy={-380} text="CHRISTMAS TREES" bg={HI} />
-      <Question at={g(4, 'trap')} until={S(5)} text="IS IT A TRAP?" color={RED} y={340} size={120} />
+      <Tag at={g(4, 'Little')} until={g(4, 'trap') - 14} x={560} y={900} dx={-180} dy={-380} text="CHRISTMAS TREES" bg={HI} />
+      <Question at={g(4, 'trap') - 14} until={S(5) + 16} text="IS IT A TRAP?" color={RED} y={340} size={120} />
       {/* 5 — the song */}
-      <Label at={g(5, 'Stille')} until={g(5, 'your') - 4} y={300} text="♪ STILLE NACHT · SILENT NIGHT" bg={HI} />
+      <Label at={Math.max(g(5, 'Stille'), S(5) + 18)} until={g(5, 'your') - 4} y={300} text="♪ STILLE NACHT · SILENT NIGHT" bg={HI} />
       <Label at={g(5, 'your')} until={S(6)} y={300} text="♪ YOUR SIDE SINGS BACK" />
       {/* 6 — the call */}
       <Question at={g(6, 'shoot')} until={g(6, 'Would') - 2} text="“YOU NO SHOOT, WE NO SHOOT!”" y={380} />
@@ -396,8 +397,8 @@ export const Truce: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem
       <Label at={g(7, 'thousands')} until={S(8)} y={300} text="THOUSANDS IN NO MAN'S LAND" bg={HI} />
       {/* 8 — the swap */}
       <Label at={g(8, 'cigarettes')} until={g(8, 'barber') - 4} y={300} text="CIGARETTES · CHOCOLATE · BUTTONS" size={38} />
-      <Label at={g(8, 'barber')} until={g(8, 'harder') - 2} y={300} text="A GERMAN BARBER" bg={HI} />
-      <Question at={g(8, 'harder')} until={S(9)} text="A HARDER JOB FIRST" color={HI} y={340} />
+      <Label at={g(8, 'barber')} until={g(8, 'harder') - 8} y={300} text="A GERMAN BARBER" bg={HI} />
+      <Question at={g(8, 'harder') - 8} until={S(9) + 8} text="A HARDER JOB FIRST" color={HI} y={340} />
       {/* 9 — graves */}
       <Label at={g(9, 'side') } until={g(9, 'then') - 4} y={300} text="SIDE BY SIDE" />
       {/* 10–11 — legend vs truth */}
