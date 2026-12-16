@@ -237,7 +237,7 @@ const Ending: React.FC = () => {
       <Question at={CTA_FROM + 4} until={w} text="ONE NIGHT OF PEACE" y={420} size={110} />
       {frame >= g(18, '1941') ? <Label at={g(18, '1941')} until={END} y={540} text="1941 · THE SURPRISE ATTACK" bg={RED} fg="#fff" size={40} /> : null}
       {frame >= w ? (
-        <div style={{position: 'absolute', left: 320, top: 700, width: 440, transform: `rotate(-2deg) scale(${enter(frame, w).s})`, transformOrigin: '50% 100%'}}>
+        <div style={{position: 'absolute', left: 380, top: 640, width: 320, transform: `rotate(-2deg) scale(${enter(frame, w).s})`, transformOrigin: '50% 100%'}}>
           <div style={{background: '#fffaf0', border: `8px solid ${INK}`, padding: 14, boxShadow: `14px 14px 0 ${OVER}`}}>
             <Img src={staticFile('truce/cta/pearlharbor.png')} style={{width: '100%', display: 'block'}} />
           </div>
