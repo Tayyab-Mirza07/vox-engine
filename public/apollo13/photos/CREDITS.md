@@ -12,3 +12,8 @@ All photographs are NASA images (works of the US federal government), public dom
 
 On-screen credit lines are in `src/apollo13/scenes.tsx` (`CR`). The spacecraft, the damaged service module, the oxygen gauges,
 the Earth–Moon loop, the blackout timer and the record bars are drawings, not photos.
+
+## AI illustrations (illustrated-style test, `Apollo13Illus`)
+
+`public/apollo13/ai/{cabin,exterior,gauge,control,moon,launch}.jpg` were generated with ElevenLabs (gpt-image-2.5-sunburst, 16 Dec 2026)
+and are labelled "AI ILLUSTRATION" on screen. They show generic people, not the real crew; the real crew appear only in the NASA photo.
