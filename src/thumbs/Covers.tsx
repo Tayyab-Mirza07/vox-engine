@@ -7,6 +7,7 @@ import {Exhibit, F, Halftone, HI, PAPER, Paper, radial, RED, Specks, Stamp} from
 type Cover = {series: string; l1: string; l2: string; src: string; label: string; credit: string; stamp: string; tag: string; pos?: string; size?: number};
 
 export const COVERS: Record<string, Cover> = {
+  Alcatraz2: {series: 'ESCAPED', l1: 'NEVER', l2: 'FOUND.', src: 'alcatraz2/ai/raft.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · San Francisco Bay, June 1962', stamp: 'case open', tag: 'ALCATRAZ · DID THEY SURVIVE?', pos: '50% 55%'},
   Truce: {series: 'WWI', l1: 'THE WAR', l2: 'STOPPED.', src: 'truce/ai/crowd.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · Christmas Day 1914', stamp: 'one night', tag: 'THE CHRISTMAS TRUCE · 1914', pos: '50% 45%'},
   Kursk: {series: 'FINAL HOURS', l1: '23 SURVIVED.', l2: 'RUSSIA SAID NO.', src: 'kursk/photos/oscar.jpg', label: 'OSCAR-CLASS SUBMARINE', credit: 'U.S. Dept. of Defense · public domain', stamp: 'no rescue', tag: 'KURSK · AUGUST 2000'},
   Cropsey: {series: 'LEGEND vs TRUTH', l1: 'THE LEGEND', l2: 'WAS REAL.', src: 'cropsey/photos/willowbrook.jpg', label: 'WILLOWBROOK STATE SCHOOL', credit: 'NYPL · public domain', stamp: 'true story', tag: 'CROPSEY · STATEN ISLAND'},

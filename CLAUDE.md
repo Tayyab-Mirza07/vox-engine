@@ -288,6 +288,16 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   PD photos (IWM truce photos, Benedict XV, ILN) as framed prints; Flannan music re-used (atempo 0.964); voice pauses trimmed with
   `KEEP=0.22 python3 scripts/trim-vo.py public/truce/vo` (rawN → lineN, loudnorm -17); 2:54; CTA to Pearl Harbor FINAL HOURS #11;
   cover `CoverTruce`. Test #1 of 3 for the illustrated style — compare its APV with the dossier Shorts.
+- `Alcatraz2` — ESCAPED · ALCATRAZ PART 2, "did they survive?" (sequel to the top Short; illustrated style test #2): hook "never
+  found a single body" on a poster first frame (empty raincoat raft + NEVER FOUND.) → master loop "why is the government still hunting
+  them?" → 50°F water → 2014 TU Delft tide model (leave 11:30–midnight = land north of the Golden Gate; FBI's ~10 PM guess too early) →
+  paddle, vests, Anglin photo packet → freighter body sighting, never recovered → FBI closed 31 Dec 1979 → family claims (cards, FBI at
+  the funeral) → 1975 Brazil photo (expert "highly likely" vs doubters; photo itself not shown, only an illustration of the claim) → 2013
+  letter, inconclusive → Alcatraz closed Mar 1963 for cost → payoff: Marshals keep it open with no body, Morris b. 1926 = 100 in 2026;
+  `src/alcatraz2/Video.tsx` (Truce illustrated template + `trio` mugshot shot, drawn `BayMap`, typed `LetterCard`, rain),
+  `public/alcatraz2/{vo,ai,photos,cta,music.mp3}`; 16 AI stills + reused PD FBI/NPS photos; first earshot `az-*` effects (rain on water,
+  current, ship horn, helicopter, shutter, stamp, envelope); Fitzgerald music re-used (trimmed); voice pauses trimmed (KEEP 0.22); 2:43;
+  CTA to Alcatraz Part 1; cover `CoverAlcatraz2`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
