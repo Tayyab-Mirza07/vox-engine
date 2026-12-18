@@ -1,0 +1,2783 @@
+{
+ "total": 156.663,
+ "lines": [
+  {
+   "index": 0,
+   "file": "joughin/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 6.661,
+   "sentences": [
+    {
+     "text": "When the Titanic went down, one man rode the stern into the sea like an elevator.",
+     "start": 0.413,
+     "end": 5.389,
+     "words": [
+      {
+       "w": "When",
+       "start": 0.413,
+       "end": 0.684
+      },
+      {
+       "w": "the",
+       "start": 0.684,
+       "end": 0.906
+      },
+      {
+       "w": "Titanic",
+       "start": 0.906,
+       "end": 1.326
+      },
+      {
+       "w": "went",
+       "start": 1.326,
+       "end": 1.597
+      },
+      {
+       "w": "down,",
+       "start": 1.597,
+       "end": 1.868
+      },
+      {
+       "w": "one",
+       "start": 2.092,
+       "end": 2.346
+      },
+      {
+       "w": "man",
+       "start": 2.346,
+       "end": 2.6
+      },
+      {
+       "w": "rode",
+       "start": 2.6,
+       "end": 2.91
+      },
+      {
+       "w": "the",
+       "start": 2.91,
+       "end": 3.163
+      },
+      {
+       "w": "stern",
+       "start": 3.163,
+       "end": 3.53
+      },
+      {
+       "w": "into",
+       "start": 3.53,
+       "end": 3.839
+      },
+      {
+       "w": "the",
+       "start": 3.839,
+       "end": 4.093
+      },
+      {
+       "w": "sea",
+       "start": 4.093,
+       "end": 4.347
+      },
+      {
+       "w": "like",
+       "start": 4.347,
+       "end": 4.657
+      },
+      {
+       "w": "an",
+       "start": 4.657,
+       "end": 4.854
+      },
+      {
+       "w": "elevator.",
+       "start": 4.854,
+       "end": 5.389
+      }
+     ]
+    },
+    {
+     "text": "And he had been drinking.",
+     "start": 5.605,
+     "end": 6.911,
+     "words": [
+      {
+       "w": "And",
+       "start": 5.605,
+       "end": 5.819
+      },
+      {
+       "w": "he",
+       "start": 5.819,
+       "end": 5.985
+      },
+      {
+       "w": "had",
+       "start": 5.985,
+       "end": 6.199
+      },
+      {
+       "w": "been",
+       "start": 6.199,
+       "end": 6.46
+      },
+      {
+       "w": "drinking.",
+       "start": 6.46,
+       "end": 6.911
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "joughin/vo/line1.mp3",
+   "start": 7.011,
+   "dur": 9.482,
+   "sentences": [
+    {
+     "text": "The water was below freezing.",
+     "start": 7.011,
+     "end": 8.92,
+     "words": [
+      {
+       "w": "The",
+       "start": 7.011,
+       "end": 7.284
+      },
+      {
+       "w": "water",
+       "start": 7.284,
+       "end": 7.678
+      },
+      {
+       "w": "was",
+       "start": 7.678,
+       "end": 7.951
+      },
+      {
+       "w": "below",
+       "start": 7.951,
+       "end": 8.344
+      },
+      {
+       "w": "freezing.",
+       "start": 8.344,
+       "end": 8.92
+      }
+     ]
+    },
+    {
+     "text": "Most people in it died within minutes.",
+     "start": 9.156,
+     "end": 11.263,
+     "words": [
+      {
+       "w": "Most",
+       "start": 9.156,
+       "end": 9.435
+      },
+      {
+       "w": "people",
+       "start": 9.435,
+       "end": 9.816
+      },
+      {
+       "w": "in",
+       "start": 9.816,
+       "end": 9.993
+      },
+      {
+       "w": "it",
+       "start": 9.993,
+       "end": 10.171
+      },
+      {
+       "w": "died",
+       "start": 10.171,
+       "end": 10.45
+      },
+      {
+       "w": "within",
+       "start": 10.45,
+       "end": 10.831
+      },
+      {
+       "w": "minutes.",
+       "start": 10.831,
+       "end": 11.263
+      }
+     ]
+    },
+    {
+     "text": "He said he stayed in it for two hours.",
+     "start": 11.475,
+     "end": 13.735,
+     "words": [
+      {
+       "w": "He",
+       "start": 11.475,
+       "end": 11.661
+      },
+      {
+       "w": "said",
+       "start": 11.661,
+       "end": 11.953
+      },
+      {
+       "w": "he",
+       "start": 11.953,
+       "end": 12.139
+      },
+      {
+       "w": "stayed",
+       "start": 12.139,
+       "end": 12.538
+      },
+      {
+       "w": "in",
+       "start": 12.538,
+       "end": 12.724
+      },
+      {
+       "w": "it",
+       "start": 12.724,
+       "end": 12.911
+      },
+      {
+       "w": "for",
+       "start": 12.911,
+       "end": 13.15
+      },
+      {
+       "w": "two",
+       "start": 13.15,
+       "end": 13.389
+      },
+      {
+       "w": "hours.",
+       "start": 13.389,
+       "end": 13.735
+      }
+     ]
+    },
+    {
+     "text": "So was it the alcohol that saved him?",
+     "start": 13.964,
+     "end": 16.261,
+     "words": [
+      {
+       "w": "So",
+       "start": 13.964,
+       "end": 14.16
+      },
+      {
+       "w": "was",
+       "start": 14.16,
+       "end": 14.412
+      },
+      {
+       "w": "it",
+       "start": 14.412,
+       "end": 14.608
+      },
+      {
+       "w": "the",
+       "start": 14.608,
+       "end": 14.86
+      },
+      {
+       "w": "alcohol",
+       "start": 14.86,
+       "end": 15.337
+      },
+      {
+       "w": "that",
+       "start": 15.337,
+       "end": 15.645
+      },
+      {
+       "w": "saved",
+       "start": 15.645,
+       "end": 16.009
+      },
+      {
+       "w": "him?",
+       "start": 16.009,
+       "end": 16.261
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "joughin/vo/line2.mp3",
+   "start": 16.594,
+   "dur": 11.154,
+   "sentences": [
+    {
+     "text": "His name was Charles Joughin, the ship's chief baker, from near Liverpool, England.",
+     "start": 16.594,
+     "end": 21.374,
+     "words": [
+      {
+       "w": "His",
+       "start": 16.594,
+       "end": 16.845
+      },
+      {
+       "w": "name",
+       "start": 16.845,
+       "end": 17.153
+      },
+      {
+       "w": "was",
+       "start": 17.153,
+       "end": 17.404
+      },
+      {
+       "w": "Charles",
+       "start": 17.404,
+       "end": 17.88
+      },
+      {
+       "w": "Joughin,",
+       "start": 17.88,
+       "end": 18.355
+      },
+      {
+       "w": "the",
+       "start": 18.633,
+       "end": 18.859
+      },
+      {
+       "w": "ship's",
+       "start": 18.859,
+       "end": 19.186
+      },
+      {
+       "w": "chief",
+       "start": 19.186,
+       "end": 19.513
+      },
+      {
+       "w": "baker,",
+       "start": 19.513,
+       "end": 19.84
+      },
+      {
+       "w": "from",
+       "start": 20.018,
+       "end": 20.243
+      },
+      {
+       "w": "near",
+       "start": 20.243,
+       "end": 20.468
+      },
+      {
+       "w": "Liverpool,",
+       "start": 20.468,
+       "end": 20.898
+      },
+      {
+       "w": "England.",
+       "start": 20.898,
+       "end": 21.374
+      }
+     ]
+    },
+    {
+     "text": "At 11:40 PM on 14 April 1912, the Titanic hit an iceberg.",
+     "start": 21.609,
+     "end": 27.487,
+     "words": [
+      {
+       "w": "At",
+       "start": 21.609,
+       "end": 21.695
+      },
+      {
+       "w": "11:40",
+       "start": 21.695,
+       "end": 22
+      },
+      {
+       "w": "PM",
+       "start": 22,
+       "end": 22.086
+      },
+      {
+       "w": "on",
+       "start": 22.086,
+       "end": 22.171
+      },
+      {
+       "w": "14",
+       "start": 22.171,
+       "end": 22.452
+      },
+      {
+       "w": "April",
+       "start": 22.452,
+       "end": 22.611
+      },
+      {
+       "w": "1912,",
+       "start": 22.611,
+       "end": 22.99
+      },
+      {
+       "w": "the",
+       "start": 23.151,
+       "end": 23.812
+      },
+      {
+       "w": "Titanic",
+       "start": 23.812,
+       "end": 25.062
+      },
+      {
+       "w": "hit",
+       "start": 25.062,
+       "end": 25.723
+      },
+      {
+       "w": "an",
+       "start": 25.723,
+       "end": 26.237
+      },
+      {
+       "w": "iceberg.",
+       "start": 26.237,
+       "end": 27.487
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "joughin/vo/line3.mp3",
+   "start": 27.848,
+   "dur": 11.52,
+   "sentences": [
+    {
+     "text": "His first move wasn't to save himself.",
+     "start": 27.848,
+     "end": 30.218,
+     "words": [
+      {
+       "w": "His",
+       "start": 27.848,
+       "end": 28.111
+      },
+      {
+       "w": "first",
+       "start": 28.111,
+       "end": 28.492
+      },
+      {
+       "w": "move",
+       "start": 28.492,
+       "end": 28.814
+      },
+      {
+       "w": "wasn't",
+       "start": 28.814,
+       "end": 29.194
+      },
+      {
+       "w": "to",
+       "start": 29.194,
+       "end": 29.399
+      },
+      {
+       "w": "save",
+       "start": 29.399,
+       "end": 29.721
+      },
+      {
+       "w": "himself.",
+       "start": 29.721,
+       "end": 30.218
+      }
+     ]
+    },
+    {
+     "text": "He sent his bakers up with bread for the lifeboats.",
+     "start": 30.425,
+     "end": 33.139,
+     "words": [
+      {
+       "w": "He",
+       "start": 30.425,
+       "end": 30.594
+      },
+      {
+       "w": "sent",
+       "start": 30.594,
+       "end": 30.861
+      },
+      {
+       "w": "his",
+       "start": 30.861,
+       "end": 31.079
+      },
+      {
+       "w": "bakers",
+       "start": 31.079,
+       "end": 31.443
+      },
+      {
+       "w": "up",
+       "start": 31.443,
+       "end": 31.612
+      },
+      {
+       "w": "with",
+       "start": 31.612,
+       "end": 31.879
+      },
+      {
+       "w": "bread",
+       "start": 31.879,
+       "end": 32.194
+      },
+      {
+       "w": "for",
+       "start": 32.194,
+       "end": 32.412
+      },
+      {
+       "w": "the",
+       "start": 32.412,
+       "end": 32.63
+      },
+      {
+       "w": "lifeboats.",
+       "start": 32.63,
+       "end": 33.139
+      }
+     ]
+    },
+    {
+     "text": "Then he went to his cabin, and poured himself a drink.",
+     "start": 33.342,
+     "end": 36.411,
+     "words": [
+      {
+       "w": "Then",
+       "start": 33.342,
+       "end": 33.631
+      },
+      {
+       "w": "he",
+       "start": 33.631,
+       "end": 33.815
+      },
+      {
+       "w": "went",
+       "start": 33.815,
+       "end": 34.103
+      },
+      {
+       "w": "to",
+       "start": 34.103,
+       "end": 34.287
+      },
+      {
+       "w": "his",
+       "start": 34.287,
+       "end": 34.523
+      },
+      {
+       "w": "cabin,",
+       "start": 34.523,
+       "end": 34.865
+      },
+      {
+       "w": "and",
+       "start": 35.085,
+       "end": 35.287
+      },
+      {
+       "w": "poured",
+       "start": 35.287,
+       "end": 35.624
+      },
+      {
+       "w": "himself",
+       "start": 35.624,
+       "end": 36.007
+      },
+      {
+       "w": "a",
+       "start": 36.007,
+       "end": 36.119
+      },
+      {
+       "w": "drink.",
+       "start": 36.119,
+       "end": 36.411
+      }
+     ]
+    },
+    {
+     "text": "Why would the man in charge of a lifeboat do that?",
+     "start": 36.638,
+     "end": 39.114,
+     "words": [
+      {
+       "w": "Why",
+       "start": 36.638,
+       "end": 36.839
+      },
+      {
+       "w": "would",
+       "start": 36.839,
+       "end": 37.129
+      },
+      {
+       "w": "the",
+       "start": 37.129,
+       "end": 37.33
+      },
+      {
+       "w": "man",
+       "start": 37.33,
+       "end": 37.53
+      },
+      {
+       "w": "in",
+       "start": 37.53,
+       "end": 37.686
+      },
+      {
+       "w": "charge",
+       "start": 37.686,
+       "end": 38.021
+      },
+      {
+       "w": "of",
+       "start": 38.021,
+       "end": 38.177
+      },
+      {
+       "w": "a",
+       "start": 38.177,
+       "end": 38.289
+      },
+      {
+       "w": "lifeboat",
+       "start": 38.289,
+       "end": 38.712
+      },
+      {
+       "w": "do",
+       "start": 38.712,
+       "end": 38.868
+      },
+      {
+       "w": "that?",
+       "start": 38.868,
+       "end": 39.114
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "joughin/vo/line4.mp3",
+   "start": 39.468,
+   "dur": 12.539,
+   "sentences": [
+    {
+     "text": "Because he was in charge of one.",
+     "start": 39.468,
+     "end": 41.168,
+     "words": [
+      {
+       "w": "Because",
+       "start": 39.468,
+       "end": 39.875
+      },
+      {
+       "w": "he",
+       "start": 39.875,
+       "end": 40.043
+      },
+      {
+       "w": "was",
+       "start": 40.043,
+       "end": 40.258
+      },
+      {
+       "w": "in",
+       "start": 40.258,
+       "end": 40.426
+      },
+      {
+       "w": "charge",
+       "start": 40.426,
+       "end": 40.785
+      },
+      {
+       "w": "of",
+       "start": 40.785,
+       "end": 40.953
+      },
+      {
+       "w": "one.",
+       "start": 40.953,
+       "end": 41.168
+      }
+     ]
+    },
+    {
+     "text": "Lifeboat number 10.",
+     "start": 41.397,
+     "end": 42.694,
+     "words": [
+      {
+       "w": "Lifeboat",
+       "start": 41.397,
+       "end": 41.97
+      },
+      {
+       "w": "number",
+       "start": 41.97,
+       "end": 42.423
+      },
+      {
+       "w": "10.",
+       "start": 42.423,
+       "end": 42.694
+      }
+     ]
+    },
+    {
+     "text": "On the deck, he helped put women and children into it.",
+     "start": 42.943,
+     "end": 45.779,
+     "words": [
+      {
+       "w": "On",
+       "start": 42.943,
+       "end": 43.116
+      },
+      {
+       "w": "the",
+       "start": 43.116,
+       "end": 43.338
+      },
+      {
+       "w": "deck,",
+       "start": 43.338,
+       "end": 43.611
+      },
+      {
+       "w": "he",
+       "start": 43.806,
+       "end": 43.96
+      },
+      {
+       "w": "helped",
+       "start": 43.96,
+       "end": 44.289
+      },
+      {
+       "w": "put",
+       "start": 44.289,
+       "end": 44.486
+      },
+      {
+       "w": "women",
+       "start": 44.486,
+       "end": 44.771
+      },
+      {
+       "w": "and",
+       "start": 44.771,
+       "end": 44.968
+      },
+      {
+       "w": "children",
+       "start": 44.968,
+       "end": 45.385
+      },
+      {
+       "w": "into",
+       "start": 45.385,
+       "end": 45.626
+      },
+      {
+       "w": "it.",
+       "start": 45.626,
+       "end": 45.779
+      }
+     ]
+    },
+    {
+     "text": "Some were afraid, so the crew threw them in.",
+     "start": 46.008,
+     "end": 48.778,
+     "words": [
+      {
+       "w": "Some",
+       "start": 46.008,
+       "end": 46.323
+      },
+      {
+       "w": "were",
+       "start": 46.323,
+       "end": 46.639
+      },
+      {
+       "w": "afraid,",
+       "start": 46.639,
+       "end": 47.069
+      },
+      {
+       "w": "so",
+       "start": 47.292,
+       "end": 47.471
+      },
+      {
+       "w": "the",
+       "start": 47.471,
+       "end": 47.702
+      },
+      {
+       "w": "crew",
+       "start": 47.702,
+       "end": 47.984
+      },
+      {
+       "w": "threw",
+       "start": 47.984,
+       "end": 48.317
+      },
+      {
+       "w": "them",
+       "start": 48.317,
+       "end": 48.599
+      },
+      {
+       "w": "in.",
+       "start": 48.599,
+       "end": 48.778
+      }
+     ]
+    },
+    {
+     "text": "Then he could have climbed in himself.",
+     "start": 48.999,
+     "end": 50.934,
+     "words": [
+      {
+       "w": "Then",
+       "start": 48.999,
+       "end": 49.255
+      },
+      {
+       "w": "he",
+       "start": 49.255,
+       "end": 49.418
+      },
+      {
+       "w": "could",
+       "start": 49.418,
+       "end": 49.721
+      },
+      {
+       "w": "have",
+       "start": 49.721,
+       "end": 49.978
+      },
+      {
+       "w": "climbed",
+       "start": 49.978,
+       "end": 50.374
+      },
+      {
+       "w": "in",
+       "start": 50.374,
+       "end": 50.537
+      },
+      {
+       "w": "himself.",
+       "start": 50.537,
+       "end": 50.934
+      }
+     ]
+    },
+    {
+     "text": "He didn't.",
+     "start": 51.201,
+     "end": 51.737,
+     "words": [
+      {
+       "w": "He",
+       "start": 51.201,
+       "end": 51.389
+      },
+      {
+       "w": "didn't.",
+       "start": 51.389,
+       "end": 51.737
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "joughin/vo/line5.mp3",
+   "start": 52.107,
+   "dur": 7.053,
+   "sentences": [
+    {
+     "text": "The boat already had seamen to row it.",
+     "start": 52.107,
+     "end": 54.344,
+     "words": [
+      {
+       "w": "The",
+       "start": 52.107,
+       "end": 52.346
+      },
+      {
+       "w": "boat",
+       "start": 52.346,
+       "end": 52.639
+      },
+      {
+       "w": "already",
+       "start": 52.639,
+       "end": 53.092
+      },
+      {
+       "w": "had",
+       "start": 53.092,
+       "end": 53.332
+      },
+      {
+       "w": "seamen",
+       "start": 53.332,
+       "end": 53.731
+      },
+      {
+       "w": "to",
+       "start": 53.731,
+       "end": 53.918
+      },
+      {
+       "w": "row",
+       "start": 53.918,
+       "end": 54.157
+      },
+      {
+       "w": "it.",
+       "start": 54.157,
+       "end": 54.344
+      }
+     ]
+    },
+    {
+     "text": "So he stayed on the sinking ship, and went back down for another drink.",
+     "start": 54.562,
+     "end": 58.927,
+     "words": [
+      {
+       "w": "So",
+       "start": 54.562,
+       "end": 54.6
+      },
+      {
+       "w": "he",
+       "start": 54.6,
+       "end": 54.638
+      },
+      {
+       "w": "stayed",
+       "start": 54.638,
+       "end": 54.72
+      },
+      {
+       "w": "on",
+       "start": 54.72,
+       "end": 54.758
+      },
+      {
+       "w": "the",
+       "start": 54.758,
+       "end": 54.807
+      },
+      {
+       "w": "sinking",
+       "start": 54.807,
+       "end": 54.9
+      },
+      {
+       "w": "ship,",
+       "start": 54.9,
+       "end": 54.96
+      },
+      {
+       "w": "and",
+       "start": 55.168,
+       "end": 55.586
+      },
+      {
+       "w": "went",
+       "start": 55.586,
+       "end": 56.096
+      },
+      {
+       "w": "back",
+       "start": 56.096,
+       "end": 56.607
+      },
+      {
+       "w": "down",
+       "start": 56.607,
+       "end": 57.117
+      },
+      {
+       "w": "for",
+       "start": 57.117,
+       "end": 57.535
+      },
+      {
+       "w": "another",
+       "start": 57.535,
+       "end": 58.323
+      },
+      {
+       "w": "drink.",
+       "start": 58.323,
+       "end": 58.927
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "joughin/vo/line6.mp3",
+   "start": 59.26,
+   "dur": 9.979,
+   "sentences": [
+    {
+     "text": "Then he did something strange.",
+     "start": 59.26,
+     "end": 61.167,
+     "words": [
+      {
+       "w": "Then",
+       "start": 59.26,
+       "end": 59.583
+      },
+      {
+       "w": "he",
+       "start": 59.583,
+       "end": 59.788
+      },
+      {
+       "w": "did",
+       "start": 59.788,
+       "end": 60.052
+      },
+      {
+       "w": "something",
+       "start": 60.052,
+       "end": 60.668
+      },
+      {
+       "w": "strange.",
+       "start": 60.668,
+       "end": 61.167
+      }
+     ]
+    },
+    {
+     "text": "He threw dozens of deck chairs overboard.",
+     "start": 61.404,
+     "end": 63.985,
+     "words": [
+      {
+       "w": "He",
+       "start": 61.404,
+       "end": 61.607
+      },
+      {
+       "w": "threw",
+       "start": 61.607,
+       "end": 61.984
+      },
+      {
+       "w": "dozens",
+       "start": 61.984,
+       "end": 62.419
+      },
+      {
+       "w": "of",
+       "start": 62.419,
+       "end": 62.622
+      },
+      {
+       "w": "deck",
+       "start": 62.622,
+       "end": 62.941
+      },
+      {
+       "w": "chairs",
+       "start": 62.941,
+       "end": 63.376
+      },
+      {
+       "w": "overboard.",
+       "start": 63.376,
+       "end": 63.985
+      }
+     ]
+    },
+    {
+     "text": "Something to hold on to, for the people who would soon be in the water.",
+     "start": 64.223,
+     "end": 67.639,
+     "words": [
+      {
+       "w": "Something",
+       "start": 64.223,
+       "end": 64.72
+      },
+      {
+       "w": "to",
+       "start": 64.72,
+       "end": 64.886
+      },
+      {
+       "w": "hold",
+       "start": 64.886,
+       "end": 65.147
+      },
+      {
+       "w": "on",
+       "start": 65.147,
+       "end": 65.312
+      },
+      {
+       "w": "to,",
+       "start": 65.312,
+       "end": 65.478
+      },
+      {
+       "w": "for",
+       "start": 65.674,
+       "end": 65.847
+      },
+      {
+       "w": "the",
+       "start": 65.847,
+       "end": 66.021
+      },
+      {
+       "w": "people",
+       "start": 66.021,
+       "end": 66.31
+      },
+      {
+       "w": "who",
+       "start": 66.31,
+       "end": 66.483
+      },
+      {
+       "w": "would",
+       "start": 66.483,
+       "end": 66.734
+      },
+      {
+       "w": "soon",
+       "start": 66.734,
+       "end": 66.946
+      },
+      {
+       "w": "be",
+       "start": 66.946,
+       "end": 67.08
+      },
+      {
+       "w": "in",
+       "start": 67.08,
+       "end": 67.215
+      },
+      {
+       "w": "the",
+       "start": 67.215,
+       "end": 67.389
+      },
+      {
+       "w": "water.",
+       "start": 67.389,
+       "end": 67.639
+      }
+     ]
+    },
+    {
+     "text": "But what about him?",
+     "start": 67.868,
+     "end": 68.994,
+     "words": [
+      {
+       "w": "But",
+       "start": 67.868,
+       "end": 68.109
+      },
+      {
+       "w": "what",
+       "start": 68.109,
+       "end": 68.404
+      },
+      {
+       "w": "about",
+       "start": 68.404,
+       "end": 68.752
+      },
+      {
+       "w": "him?",
+       "start": 68.752,
+       "end": 68.994
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "joughin/vo/line7.mp3",
+   "start": 69.339,
+   "dur": 7.915,
+   "sentences": [
+    {
+     "text": "Around 2:15 in the morning, he heard a crash.",
+     "start": 69.339,
+     "end": 72.348,
+     "words": [
+      {
+       "w": "Around",
+       "start": 69.339,
+       "end": 69.714
+      },
+      {
+       "w": "2:15",
+       "start": 69.714,
+       "end": 70.29
+      },
+      {
+       "w": "in",
+       "start": 70.29,
+       "end": 70.466
+      },
+      {
+       "w": "the",
+       "start": 70.466,
+       "end": 70.691
+      },
+      {
+       "w": "morning,",
+       "start": 70.691,
+       "end": 71.117
+      },
+      {
+       "w": "he",
+       "start": 71.323,
+       "end": 71.512
+      },
+      {
+       "w": "heard",
+       "start": 71.512,
+       "end": 71.863
+      },
+      {
+       "w": "a",
+       "start": 71.863,
+       "end": 71.998
+      },
+      {
+       "w": "crash.",
+       "start": 71.998,
+       "end": 72.348
+      }
+     ]
+    },
+    {
+     "text": "The ship lurched.",
+     "start": 72.574,
+     "end": 73.69,
+     "words": [
+      {
+       "w": "The",
+       "start": 72.574,
+       "end": 72.846
+      },
+      {
+       "w": "ship",
+       "start": 72.846,
+       "end": 73.177
+      },
+      {
+       "w": "lurched.",
+       "start": 73.177,
+       "end": 73.69
+      }
+     ]
+    },
+    {
+     "text": "He climbed to the very back, and held on to the railing.",
+     "start": 73.939,
+     "end": 77.045,
+     "words": [
+      {
+       "w": "He",
+       "start": 73.939,
+       "end": 74.114
+      },
+      {
+       "w": "climbed",
+       "start": 74.114,
+       "end": 74.539
+      },
+      {
+       "w": "to",
+       "start": 74.539,
+       "end": 74.714
+      },
+      {
+       "w": "the",
+       "start": 74.714,
+       "end": 74.939
+      },
+      {
+       "w": "very",
+       "start": 74.939,
+       "end": 75.214
+      },
+      {
+       "w": "back,",
+       "start": 75.214,
+       "end": 75.489
+      },
+      {
+       "w": "and",
+       "start": 75.7,
+       "end": 75.901
+      },
+      {
+       "w": "held",
+       "start": 75.901,
+       "end": 76.148
+      },
+      {
+       "w": "on",
+       "start": 76.148,
+       "end": 76.305
+      },
+      {
+       "w": "to",
+       "start": 76.305,
+       "end": 76.462
+      },
+      {
+       "w": "the",
+       "start": 76.462,
+       "end": 76.664
+      },
+      {
+       "w": "railing.",
+       "start": 76.664,
+       "end": 77.045
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "joughin/vo/line8.mp3",
+   "start": 77.354,
+   "dur": 9.874,
+   "sentences": [
+    {
+     "text": "The stern rose into the air, then slid down.",
+     "start": 77.354,
+     "end": 80.373,
+     "words": [
+      {
+       "w": "The",
+       "start": 77.354,
+       "end": 77.64
+      },
+      {
+       "w": "stern",
+       "start": 77.64,
+       "end": 78.053
+      },
+      {
+       "w": "rose",
+       "start": 78.053,
+       "end": 78.402
+      },
+      {
+       "w": "into",
+       "start": 78.402,
+       "end": 78.752
+      },
+      {
+       "w": "the",
+       "start": 78.752,
+       "end": 79.038
+      },
+      {
+       "w": "air,",
+       "start": 79.038,
+       "end": 79.324
+      },
+      {
+       "w": "then",
+       "start": 79.324,
+       "end": 79.673
+      },
+      {
+       "w": "slid",
+       "start": 79.673,
+       "end": 80.023
+      },
+      {
+       "w": "down.",
+       "start": 80.023,
+       "end": 80.373
+      }
+     ]
+    },
+    {
+     "text": "Joughin held on and rode it down.",
+     "start": 80.711,
+     "end": 82.838,
+     "words": [
+      {
+       "w": "Joughin",
+       "start": 80.711,
+       "end": 81.207
+      },
+      {
+       "w": "held",
+       "start": 81.207,
+       "end": 81.527
+      },
+      {
+       "w": "on",
+       "start": 81.527,
+       "end": 81.731
+      },
+      {
+       "w": "and",
+       "start": 81.731,
+       "end": 81.993
+      },
+      {
+       "w": "rode",
+       "start": 81.993,
+       "end": 82.314
+      },
+      {
+       "w": "it",
+       "start": 82.314,
+       "end": 82.518
+      },
+      {
+       "w": "down.",
+       "start": 82.518,
+       "end": 82.838
+      }
+     ]
+    },
+    {
+     "text": "He said he stepped off into the sea, and his head barely went under.",
+     "start": 83.327,
+     "end": 86.949,
+     "words": [
+      {
+       "w": "He",
+       "start": 83.327,
+       "end": 83.483
+      },
+      {
+       "w": "said",
+       "start": 83.483,
+       "end": 83.73
+      },
+      {
+       "w": "he",
+       "start": 83.73,
+       "end": 83.886
+      },
+      {
+       "w": "stepped",
+       "start": 83.886,
+       "end": 84.267
+      },
+      {
+       "w": "off",
+       "start": 84.267,
+       "end": 84.468
+      },
+      {
+       "w": "into",
+       "start": 84.468,
+       "end": 84.714
+      },
+      {
+       "w": "the",
+       "start": 84.714,
+       "end": 84.916
+      },
+      {
+       "w": "sea,",
+       "start": 84.916,
+       "end": 85.117
+      },
+      {
+       "w": "and",
+       "start": 85.335,
+       "end": 85.548
+      },
+      {
+       "w": "his",
+       "start": 85.548,
+       "end": 85.762
+      },
+      {
+       "w": "head",
+       "start": 85.762,
+       "end": 86.023
+      },
+      {
+       "w": "barely",
+       "start": 86.023,
+       "end": 86.379
+      },
+      {
+       "w": "went",
+       "start": 86.379,
+       "end": 86.641
+      },
+      {
+       "w": "under.",
+       "start": 86.641,
+       "end": 86.949
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "joughin/vo/line9.mp3",
+   "start": 87.328,
+   "dur": 9.091,
+   "sentences": [
+    {
+     "text": "Now he was in the Atlantic, at 28 degrees Fahrenheit.",
+     "start": 87.328,
+     "end": 90.829,
+     "words": [
+      {
+       "w": "Now",
+       "start": 87.328,
+       "end": 87.564
+      },
+      {
+       "w": "he",
+       "start": 87.564,
+       "end": 87.747
+      },
+      {
+       "w": "was",
+       "start": 87.747,
+       "end": 87.983
+      },
+      {
+       "w": "in",
+       "start": 87.983,
+       "end": 88.167
+      },
+      {
+       "w": "the",
+       "start": 88.167,
+       "end": 88.403
+      },
+      {
+       "w": "Atlantic,",
+       "start": 88.403,
+       "end": 88.901
+      },
+      {
+       "w": "at",
+       "start": 89.135,
+       "end": 89.3
+      },
+      {
+       "w": "28",
+       "start": 89.3,
+       "end": 89.888
+      },
+      {
+       "w": "degrees",
+       "start": 89.888,
+       "end": 90.288
+      },
+      {
+       "w": "Fahrenheit.",
+       "start": 90.288,
+       "end": 90.829
+      }
+     ]
+    },
+    {
+     "text": "He told the inquiry he was just paddling and treading water.",
+     "start": 91.052,
+     "end": 94.224,
+     "words": [
+      {
+       "w": "He",
+       "start": 91.052,
+       "end": 91.221
+      },
+      {
+       "w": "told",
+       "start": 91.221,
+       "end": 91.488
+      },
+      {
+       "w": "the",
+       "start": 91.488,
+       "end": 91.706
+      },
+      {
+       "w": "inquiry",
+       "start": 91.706,
+       "end": 92.117
+      },
+      {
+       "w": "he",
+       "start": 92.117,
+       "end": 92.287
+      },
+      {
+       "w": "was",
+       "start": 92.287,
+       "end": 92.505
+      },
+      {
+       "w": "just",
+       "start": 92.505,
+       "end": 92.771
+      },
+      {
+       "w": "paddling",
+       "start": 92.771,
+       "end": 93.231
+      },
+      {
+       "w": "and",
+       "start": 93.231,
+       "end": 93.449
+      },
+      {
+       "w": "treading",
+       "start": 93.449,
+       "end": 93.909
+      },
+      {
+       "w": "water.",
+       "start": 93.909,
+       "end": 94.224
+      }
+     ]
+    },
+    {
+     "text": "For hours.",
+     "start": 94.452,
+     "end": 95.415,
+     "words": [
+      {
+       "w": "For",
+       "start": 94.452,
+       "end": 94.846
+      },
+      {
+       "w": "hours.",
+       "start": 94.846,
+       "end": 95.415
+      }
+     ]
+    },
+    {
+     "text": "How?",
+     "start": 95.623,
+     "end": 96.198,
+     "words": [
+      {
+       "w": "How?",
+       "start": 95.623,
+       "end": 96.198
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "joughin/vo/line10.mp3",
+   "start": 96.519,
+   "dur": 11.102,
+   "sentences": [
+    {
+     "text": "Near dawn, he found an overturned lifeboat, with men standing on its keel.",
+     "start": 96.519,
+     "end": 101.362,
+     "words": [
+      {
+       "w": "Near",
+       "start": 96.519,
+       "end": 96.914
+      },
+      {
+       "w": "dawn,",
+       "start": 96.914,
+       "end": 97.31
+      },
+      {
+       "w": "he",
+       "start": 97.547,
+       "end": 97.733
+      },
+      {
+       "w": "found",
+       "start": 97.733,
+       "end": 98.079
+      },
+      {
+       "w": "an",
+       "start": 98.079,
+       "end": 98.265
+      },
+      {
+       "w": "overturned",
+       "start": 98.265,
+       "end": 98.876
+      },
+      {
+       "w": "lifeboat,",
+       "start": 98.876,
+       "end": 99.381
+      },
+      {
+       "w": "with",
+       "start": 99.669,
+       "end": 99.951
+      },
+      {
+       "w": "men",
+       "start": 99.951,
+       "end": 100.182
+      },
+      {
+       "w": "standing",
+       "start": 100.182,
+       "end": 100.669
+      },
+      {
+       "w": "on",
+       "start": 100.669,
+       "end": 100.849
+      },
+      {
+       "w": "its",
+       "start": 100.849,
+       "end": 101.08
+      },
+      {
+       "w": "keel.",
+       "start": 101.08,
+       "end": 101.362
+      }
+     ]
+    },
+    {
+     "text": "There was no room.",
+     "start": 101.579,
+     "end": 102.578,
+     "words": [
+      {
+       "w": "There",
+       "start": 101.579,
+       "end": 101.904
+      },
+      {
+       "w": "was",
+       "start": 101.904,
+       "end": 102.128
+      },
+      {
+       "w": "no",
+       "start": 102.128,
+       "end": 102.303
+      },
+      {
+       "w": "room.",
+       "start": 102.303,
+       "end": 102.578
+      }
+     ]
+    },
+    {
+     "text": "A cook he knew reached down and held his hand, while his body stayed in the water.",
+     "start": 102.806,
+     "end": 107.361,
+     "words": [
+      {
+       "w": "A",
+       "start": 102.806,
+       "end": 102.937
+      },
+      {
+       "w": "cook",
+       "start": 102.937,
+       "end": 103.223
+      },
+      {
+       "w": "he",
+       "start": 103.223,
+       "end": 103.406
+      },
+      {
+       "w": "knew",
+       "start": 103.406,
+       "end": 103.693
+      },
+      {
+       "w": "reached",
+       "start": 103.693,
+       "end": 104.137
+      },
+      {
+       "w": "down",
+       "start": 104.137,
+       "end": 104.424
+      },
+      {
+       "w": "and",
+       "start": 104.424,
+       "end": 104.658
+      },
+      {
+       "w": "held",
+       "start": 104.658,
+       "end": 104.945
+      },
+      {
+       "w": "his",
+       "start": 104.945,
+       "end": 105.18
+      },
+      {
+       "w": "hand,",
+       "start": 105.18,
+       "end": 105.467
+      },
+      {
+       "w": "while",
+       "start": 105.684,
+       "end": 105.967
+      },
+      {
+       "w": "his",
+       "start": 105.967,
+       "end": 106.163
+      },
+      {
+       "w": "body",
+       "start": 106.163,
+       "end": 106.403
+      },
+      {
+       "w": "stayed",
+       "start": 106.403,
+       "end": 106.729
+      },
+      {
+       "w": "in",
+       "start": 106.729,
+       "end": 106.882
+      },
+      {
+       "w": "the",
+       "start": 106.882,
+       "end": 107.078
+      },
+      {
+       "w": "water.",
+       "start": 107.078,
+       "end": 107.361
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "joughin/vo/line11.mp3",
+   "start": 107.721,
+   "dur": 7.993,
+   "sentences": [
+    {
+     "text": "Then another lifeboat came, and took him in.",
+     "start": 107.721,
+     "end": 110.49,
+     "words": [
+      {
+       "w": "Then",
+       "start": 107.721,
+       "end": 108.065
+      },
+      {
+       "w": "another",
+       "start": 108.065,
+       "end": 108.597
+      },
+      {
+       "w": "lifeboat",
+       "start": 108.597,
+       "end": 109.191
+      },
+      {
+       "w": "came,",
+       "start": 109.191,
+       "end": 109.536
+      },
+      {
+       "w": "and",
+       "start": 109.743,
+       "end": 109.93
+      },
+      {
+       "w": "took",
+       "start": 109.93,
+       "end": 110.158
+      },
+      {
+       "w": "him",
+       "start": 110.158,
+       "end": 110.344
+      },
+      {
+       "w": "in.",
+       "start": 110.344,
+       "end": 110.49
+      }
+     ]
+    },
+    {
+     "text": "On the rescue ship Carpathia, his feet were badly swollen.",
+     "start": 110.722,
+     "end": 114.262,
+     "words": [
+      {
+       "w": "On",
+       "start": 110.722,
+       "end": 110.901
+      },
+      {
+       "w": "the",
+       "start": 110.901,
+       "end": 111.131
+      },
+      {
+       "w": "rescue",
+       "start": 111.131,
+       "end": 111.514
+      },
+      {
+       "w": "ship",
+       "start": 111.514,
+       "end": 111.795
+      },
+      {
+       "w": "Carpathia,",
+       "start": 111.795,
+       "end": 112.332
+      },
+      {
+       "w": "his",
+       "start": 112.59,
+       "end": 112.837
+      },
+      {
+       "w": "feet",
+       "start": 112.837,
+       "end": 113.138
+      },
+      {
+       "w": "were",
+       "start": 113.138,
+       "end": 113.44
+      },
+      {
+       "w": "badly",
+       "start": 113.44,
+       "end": 113.796
+      },
+      {
+       "w": "swollen.",
+       "start": 113.796,
+       "end": 114.262
+      }
+     ]
+    },
+    {
+     "text": "But he was alive.",
+     "start": 114.49,
+     "end": 115.714,
+     "words": [
+      {
+       "w": "But",
+       "start": 114.49,
+       "end": 114.78
+      },
+      {
+       "w": "he",
+       "start": 114.78,
+       "end": 115.005
+      },
+      {
+       "w": "was",
+       "start": 115.005,
+       "end": 115.295
+      },
+      {
+       "w": "alive.",
+       "start": 115.295,
+       "end": 115.714
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "joughin/vo/line12.mp3",
+   "start": 115.814,
+   "dur": 9.247,
+   "sentences": [
+    {
+     "text": "So, remember that drink?",
+     "start": 115.814,
+     "end": 117.363,
+     "words": [
+      {
+       "w": "So,",
+       "start": 115.814,
+       "end": 116.253
+      },
+      {
+       "w": "remember",
+       "start": 116.484,
+       "end": 116.873
+      },
+      {
+       "w": "that",
+       "start": 116.873,
+       "end": 117.097
+      },
+      {
+       "w": "drink?",
+       "start": 117.097,
+       "end": 117.363
+      }
+     ]
+    },
+    {
+     "text": "The legend says a bottle of whisky kept him warm.",
+     "start": 117.594,
+     "end": 120.3,
+     "words": [
+      {
+       "w": "The",
+       "start": 117.594,
+       "end": 117.82
+      },
+      {
+       "w": "legend",
+       "start": 117.82,
+       "end": 118.195
+      },
+      {
+       "w": "says",
+       "start": 118.195,
+       "end": 118.471
+      },
+      {
+       "w": "a",
+       "start": 118.471,
+       "end": 118.596
+      },
+      {
+       "w": "bottle",
+       "start": 118.596,
+       "end": 118.972
+      },
+      {
+       "w": "of",
+       "start": 118.972,
+       "end": 119.147
+      },
+      {
+       "w": "whisky",
+       "start": 119.147,
+       "end": 119.523
+      },
+      {
+       "w": "kept",
+       "start": 119.523,
+       "end": 119.799
+      },
+      {
+       "w": "him",
+       "start": 119.799,
+       "end": 120.024
+      },
+      {
+       "w": "warm.",
+       "start": 120.024,
+       "end": 120.3
+      }
+     ]
+    },
+    {
+     "text": "Science says the opposite.",
+     "start": 120.498,
+     "end": 122.069,
+     "words": [
+      {
+       "w": "Science",
+       "start": 120.498,
+       "end": 120.975
+      },
+      {
+       "w": "says",
+       "start": 120.975,
+       "end": 121.284
+      },
+      {
+       "w": "the",
+       "start": 121.284,
+       "end": 121.536
+      },
+      {
+       "w": "opposite.",
+       "start": 121.536,
+       "end": 122.069
+      }
+     ]
+    },
+    {
+     "text": "Alcohol makes your body lose heat faster.",
+     "start": 122.295,
+     "end": 124.816,
+     "words": [
+      {
+       "w": "Alcohol",
+       "start": 122.295,
+       "end": 122.777
+      },
+      {
+       "w": "makes",
+       "start": 122.777,
+       "end": 123.145
+      },
+      {
+       "w": "your",
+       "start": 123.145,
+       "end": 123.456
+      },
+      {
+       "w": "body",
+       "start": 123.456,
+       "end": 123.768
+      },
+      {
+       "w": "lose",
+       "start": 123.768,
+       "end": 124.079
+      },
+      {
+       "w": "heat",
+       "start": 124.079,
+       "end": 124.391
+      },
+      {
+       "w": "faster.",
+       "start": 124.391,
+       "end": 124.816
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "joughin/vo/line13.mp3",
+   "start": 125.161,
+   "dur": 10.371,
+   "sentences": [
+    {
+     "text": "So what saved him?",
+     "start": 125.161,
+     "end": 126.491,
+     "words": [
+      {
+       "w": "So",
+       "start": 125.161,
+       "end": 125.394
+      },
+      {
+       "w": "what",
+       "start": 125.394,
+       "end": 125.76
+      },
+      {
+       "w": "saved",
+       "start": 125.76,
+       "end": 126.192
+      },
+      {
+       "w": "him?",
+       "start": 126.192,
+       "end": 126.491
+      }
+     ]
+    },
+    {
+     "text": "He was a big, strong man.",
+     "start": 126.717,
+     "end": 128.493,
+     "words": [
+      {
+       "w": "He",
+       "start": 126.717,
+       "end": 126.947
+      },
+      {
+       "w": "was",
+       "start": 126.947,
+       "end": 127.243
+      },
+      {
+       "w": "a",
+       "start": 127.243,
+       "end": 127.408
+      },
+      {
+       "w": "big,",
+       "start": 127.408,
+       "end": 127.704
+      },
+      {
+       "w": "strong",
+       "start": 127.704,
+       "end": 128.197
+      },
+      {
+       "w": "man.",
+       "start": 128.197,
+       "end": 128.493
+      }
+     ]
+    },
+    {
+     "text": "He kept moving.",
+     "start": 128.726,
+     "end": 129.553,
+     "words": [
+      {
+       "w": "He",
+       "start": 128.726,
+       "end": 128.901
+      },
+      {
+       "w": "kept",
+       "start": 128.901,
+       "end": 129.177
+      },
+      {
+       "w": "moving.",
+       "start": 129.177,
+       "end": 129.553
+      }
+     ]
+    },
+    {
+     "text": "His head stayed above water.",
+     "start": 129.776,
+     "end": 131.42,
+     "words": [
+      {
+       "w": "His",
+       "start": 129.776,
+       "end": 130.019
+      },
+      {
+       "w": "head",
+       "start": 130.019,
+       "end": 130.315
+      },
+      {
+       "w": "stayed",
+       "start": 130.315,
+       "end": 130.719
+      },
+      {
+       "w": "above",
+       "start": 130.719,
+       "end": 131.069
+      },
+      {
+       "w": "water.",
+       "start": 131.069,
+       "end": 131.42
+      }
+     ]
+    },
+    {
+     "text": "And at the inquiry, he admitted to only half a glass of liqueur.",
+     "start": 131.626,
+     "end": 135.307,
+     "words": [
+      {
+       "w": "And",
+       "start": 131.626,
+       "end": 131.9
+      },
+      {
+       "w": "at",
+       "start": 131.9,
+       "end": 132.113
+      },
+      {
+       "w": "the",
+       "start": 132.113,
+       "end": 132.387
+      },
+      {
+       "w": "inquiry,",
+       "start": 132.387,
+       "end": 132.904
+      },
+      {
+       "w": "he",
+       "start": 133.18,
+       "end": 133.334
+      },
+      {
+       "w": "admitted",
+       "start": 133.334,
+       "end": 133.75
+      },
+      {
+       "w": "to",
+       "start": 133.75,
+       "end": 133.904
+      },
+      {
+       "w": "only",
+       "start": 133.904,
+       "end": 134.145
+      },
+      {
+       "w": "half",
+       "start": 134.145,
+       "end": 134.386
+      },
+      {
+       "w": "a",
+       "start": 134.386,
+       "end": 134.496
+      },
+      {
+       "w": "glass",
+       "start": 134.496,
+       "end": 134.781
+      },
+      {
+       "w": "of",
+       "start": 134.781,
+       "end": 134.934
+      },
+      {
+       "w": "liqueur.",
+       "start": 134.934,
+       "end": 135.307
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "joughin/vo/line14.mp3",
+   "start": 135.632,
+   "dur": 12.121,
+   "sentences": [
+    {
+     "text": "Joughin went back to sea, and lived until 1956, in New Jersey.",
+     "start": 135.632,
+     "end": 140.259,
+     "words": [
+      {
+       "w": "Joughin",
+       "start": 135.632,
+       "end": 136.097
+      },
+      {
+       "w": "went",
+       "start": 136.097,
+       "end": 136.398
+      },
+      {
+       "w": "back",
+       "start": 136.398,
+       "end": 136.699
+      },
+      {
+       "w": "to",
+       "start": 136.699,
+       "end": 136.89
+      },
+      {
+       "w": "sea,",
+       "start": 136.89,
+       "end": 137.136
+      },
+      {
+       "w": "and",
+       "start": 137.408,
+       "end": 137.656
+      },
+      {
+       "w": "lived",
+       "start": 137.656,
+       "end": 138.015
+      },
+      {
+       "w": "until",
+       "start": 138.015,
+       "end": 138.374
+      },
+      {
+       "w": "1956,",
+       "start": 138.374,
+       "end": 139.34
+      },
+      {
+       "w": "in",
+       "start": 139.34,
+       "end": 139.548
+      },
+      {
+       "w": "New",
+       "start": 139.548,
+       "end": 139.814
+      },
+      {
+       "w": "Jersey.",
+       "start": 139.814,
+       "end": 140.259
+      }
+     ]
+    },
+    {
+     "text": "He was 78.",
+     "start": 140.491,
+     "end": 141.392,
+     "words": [
+      {
+       "w": "He",
+       "start": 140.491,
+       "end": 140.637
+      },
+      {
+       "w": "was",
+       "start": 140.637,
+       "end": 140.826
+      },
+      {
+       "w": "78.",
+       "start": 140.826,
+       "end": 141.392
+      }
+     ]
+    },
+    {
+     "text": "And in the 1997 film, the man on the stern with a flask, next to Jack and Rose?",
+     "start": 141.61,
+     "end": 146.758,
+     "words": [
+      {
+       "w": "And",
+       "start": 141.61,
+       "end": 141.84
+      },
+      {
+       "w": "in",
+       "start": 141.84,
+       "end": 142.018
+      },
+      {
+       "w": "the",
+       "start": 142.018,
+       "end": 142.247
+      },
+      {
+       "w": "1997",
+       "start": 142.247,
+       "end": 143.292
+      },
+      {
+       "w": "film,",
+       "start": 143.292,
+       "end": 143.572
+      },
+      {
+       "w": "the",
+       "start": 143.81,
+       "end": 144.011
+      },
+      {
+       "w": "man",
+       "start": 144.011,
+       "end": 144.213
+      },
+      {
+       "w": "on",
+       "start": 144.213,
+       "end": 144.369
+      },
+      {
+       "w": "the",
+       "start": 144.369,
+       "end": 144.57
+      },
+      {
+       "w": "stern",
+       "start": 144.57,
+       "end": 144.861
+      },
+      {
+       "w": "with",
+       "start": 144.861,
+       "end": 145.107
+      },
+      {
+       "w": "a",
+       "start": 145.107,
+       "end": 145.219
+      },
+      {
+       "w": "flask,",
+       "start": 145.219,
+       "end": 145.51
+      },
+      {
+       "w": "next",
+       "start": 145.51,
+       "end": 145.79
+      },
+      {
+       "w": "to",
+       "start": 145.79,
+       "end": 145.968
+      },
+      {
+       "w": "Jack",
+       "start": 145.968,
+       "end": 146.249
+      },
+      {
+       "w": "and",
+       "start": 146.249,
+       "end": 146.478
+      },
+      {
+       "w": "Rose?",
+       "start": 146.478,
+       "end": 146.758
+      }
+     ]
+    },
+    {
+     "text": "That's him.",
+     "start": 146.992,
+     "end": 147.559,
+     "words": [
+      {
+       "w": "That's",
+       "start": 146.992,
+       "end": 147.327
+      },
+      {
+       "w": "him.",
+       "start": 147.327,
+       "end": 147.559
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "joughin/vo/line15.mp3",
+   "start": 147.853,
+   "dur": 7.811,
+   "sentences": [
+    {
+     "text": "The Titanic's last 160 minutes are in my Final Hours Short.",
+     "start": 147.853,
+     "end": 151.941,
+     "words": [
+      {
+       "w": "The",
+       "start": 147.853,
+       "end": 148.097
+      },
+      {
+       "w": "Titanic's",
+       "start": 148.097,
+       "end": 148.611
+      },
+      {
+       "w": "last",
+       "start": 148.611,
+       "end": 148.909
+      },
+      {
+       "w": "160",
+       "start": 148.909,
+       "end": 149.802
+      },
+      {
+       "w": "minutes",
+       "start": 149.802,
+       "end": 150.263
+      },
+      {
+       "w": "are",
+       "start": 150.263,
+       "end": 150.506
+      },
+      {
+       "w": "in",
+       "start": 150.506,
+       "end": 150.696
+      },
+      {
+       "w": "my",
+       "start": 150.696,
+       "end": 150.885
+      },
+      {
+       "w": "Final",
+       "start": 150.885,
+       "end": 151.237
+      },
+      {
+       "w": "Hours",
+       "start": 151.237,
+       "end": 151.589
+      },
+      {
+       "w": "Short.",
+       "start": 151.589,
+       "end": 151.941
+      }
+     ]
+    },
+    {
+     "text": "Watch it next, and follow for a new mystery every day.",
+     "start": 152.149,
+     "end": 155.422,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 152.149,
+       "end": 152.457
+      },
+      {
+       "w": "it",
+       "start": 152.457,
+       "end": 152.622
+      },
+      {
+       "w": "next,",
+       "start": 152.622,
+       "end": 152.883
+      },
+      {
+       "w": "and",
+       "start": 153.093,
+       "end": 153.337
+      },
+      {
+       "w": "follow",
+       "start": 153.337,
+       "end": 153.743
+      },
+      {
+       "w": "for",
+       "start": 153.743,
+       "end": 153.987
+      },
+      {
+       "w": "a",
+       "start": 153.987,
+       "end": 154.122
+      },
+      {
+       "w": "new",
+       "start": 154.122,
+       "end": 154.366
+      },
+      {
+       "w": "mystery",
+       "start": 154.366,
+       "end": 154.826
+      },
+      {
+       "w": "every",
+       "start": 154.826,
+       "end": 155.178
+      },
+      {
+       "w": "day.",
+       "start": 155.178,
+       "end": 155.422
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

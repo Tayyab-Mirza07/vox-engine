@@ -304,6 +304,18 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `public/alcatraz2/{vo,ai,photos,cta,music.mp3}`; 16 AI stills + reused PD FBI/NPS photos; first earshot `az-*` effects (rain on water,
   current, ship horn, helicopter, shutter, stamp, envelope); Fitzgerald music re-used (trimmed); voice pauses trimmed (KEEP 0.22); 2:43;
   CTA to Alcatraz Part 1; cover `CoverAlcatraz2`.
+- `Joughin` — SURVIVED #3, first **hybrid 3D** Short: Charles Joughin, the Titanic's chief baker (hook: rode the stern down "like
+  an elevator", had been drinking → master loop "was it the alcohol that saved him?" → bread to the boats, a drink → boat 10 (already
+  manned), stays → deck chairs overboard → ~2:15 crash, stern rail → rides it down, head barely under → 28°F, "paddling and treading
+  water" ~2 h → upturned collapsible at dawn, a cook holds his hand → another boat, Carpathia, swollen feet → legend vs truth: Walter
+  Lord's whisky bottle vs science (alcohol speeds heat loss) and his own "half a glass of liqueur" → d. 1956 NJ aged 78 → the man with
+  the flask in the 1997 film); `src/joughin/Video.tsx` (Alcatraz2 illustrated template + `clip` shots playing code-made 3D MP4s),
+  `public/joughin/{vo,ai,photos,3d,cta,music.mp3}`. 3D shots from our own C++ SDF ray marcher `scripts/joughin3d/shots.cpp`
+  (`./shots A|B|C|D w h first count` → RGB24 on stdout; A stern rising under stars, B deck chairs falling past the lit hull, C POV from
+  the stern rail riding down, D dawn upturned boat with silhouettes), rendered 720×1280 → lanczos 1080×1920, labelled "3D RECONSTRUCTION";
+  7 AI stills (water still redone as a back view: the first looked like a famous actor) + PD Joughin portrait, Titanic departure,
+  Carpathia lifeboat photo; earshot `jg-*` effects; Mary Celeste music re-used (trimmed); voice pauses trimmed; 2:37;
+  CTA to Titanic FINAL HOURS #2; cover `CoverJoughin`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
