@@ -76,6 +76,12 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
     installed with `pip install /home/user/tayyab-mirza07/earshot` (base install only: the `listen` extra needs Hugging Face, which the
     proxy blocks). `earshot make "<sound>" -o public/sfx/<ep>-<name>.wav` renders a fresh take (e.g. `waves/sand`, `typewriter/key`);
     use it for episode-specific effects (sea, radio static, typewriter, crowd) on top of the shared `public/sfx/` set.
+  - `cpp-3d-styles` (owner request 18 Dec 2026, third-party MIT repo by petergpt) — 630 code-made 3D film styles rendered in C++
+    (clang++/g++ + FFmpeg, no network). Install each session: `GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/petergpt/cpp-3d-styles
+    /home/user/ext/cpp-3d-styles && mkdir -p ~/.claude/skills && cp -r /home/user/ext/cpp-3d-styles/skills/code-to-video-cpp ~/.claude/skills/`
+    → skill `code-to-video-cpp`. `python3 -I ~/.claude/skills/code-to-video-cpp/scripts/styles.py find "<look>"` / `show N` / `extract N <dir>`,
+    then `<dir>/run.sh --preview <frame>` (tested: #503 rainy tram street renders fine). Use for 3D cinematic shots (ships, cities,
+    night streets) as full-frame stills/clips inside Remotion; render 1080×1920 for Shorts. Its "GPT-6.3-Astra review" step is not available here.
   - `VoiceStudio` — local TTS/transcription server (`http://localhost:3900`); needs the owner's PC (Remote Control) or a running backend.
     ElevenLabs stays the narrator voice; use VoiceStudio for word-level transcription/caption timing when it is reachable.
 
