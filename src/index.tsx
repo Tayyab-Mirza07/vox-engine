@@ -74,6 +74,7 @@ import {Apollo13Illus, ILLUS_FRAMES} from './apollo13/Illus';
 import {Truce, T as truce} from './truce/Video';
 import {Alcatraz2, T as alcatraz2} from './alcatraz2/Video';
 import {Joughin, T as joughin} from './joughin/Video';
+import {Birdman, T as birdman} from './birdman/Video';
 import {HorrorTest, HORROR_FRAMES} from './horrortest/Video';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
 import {Chapo, T as chapo} from './chapo/Video';
@@ -169,6 +170,7 @@ const Root: React.FC = () => (
       <Composition id="Truce" component={Truce} durationInFrames={truce.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="Alcatraz2" component={Alcatraz2} durationInFrames={alcatraz2.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="Joughin" component={Joughin} durationInFrames={joughin.totalFrames} fps={FPS} width={W} height={H} />
+      <Composition id="Birdman" component={Birdman} durationInFrames={birdman.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="HorrorTest" component={HorrorTest} durationInFrames={HORROR_FRAMES} fps={30} width={1920} height={1080} />
       {Object.keys(COVERS).map((id) => (
         <Composition key={id} id={`Cover${id}`} component={SeriesCover} defaultProps={{id}} durationInFrames={1} fps={FPS} width={W} height={H} />

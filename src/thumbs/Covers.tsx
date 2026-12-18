@@ -7,6 +7,7 @@ import {Exhibit, F, Halftone, HI, PAPER, Paper, radial, RED, Specks, Stamp} from
 type Cover = {series: string; l1: string; l2: string; src: string; label: string; credit: string; stamp: string; tag: string; pos?: string; size?: number};
 
 export const COVERS: Record<string, Cover> = {
+  Birdman: {series: 'ALCATRAZ', l1: 'NOT ONE', l2: 'BIRD.', src: 'birdman/ai/cell.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · an Alcatraz cell, 1940s', stamp: '0 birds', tag: 'THE BIRDMAN OF ALCATRAZ', pos: '50% 50%'},
   Joughin: {series: 'SURVIVED', l1: 'HE RODE IT', l2: 'DOWN.', src: 'joughin/ai/stern.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · Titanic stern, 15 April 1912', stamp: 'survived', tag: 'TITANIC · THE DRUNK BAKER', pos: '50% 45%'},
   Alcatraz2: {series: 'ESCAPED', l1: 'NEVER', l2: 'FOUND.', src: 'alcatraz2/ai/raft.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · San Francisco Bay, June 1962', stamp: 'case open', tag: 'ALCATRAZ · DID THEY SURVIVE?', pos: '50% 55%'},
   Truce: {series: 'WWI', l1: 'THE WAR', l2: 'STOPPED.', src: 'truce/ai/crowd.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · Christmas Day 1914', stamp: 'one night', tag: 'THE CHRISTMAS TRUCE · 1914', pos: '50% 45%'},

@@ -325,6 +325,18 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   7 AI stills (water still redone as a back view: the first looked like a famous actor) + PD Joughin portrait, Titanic departure,
   Carpathia lifeboat photo; earshot `jg-*` effects; Mary Celeste music re-used (trimmed); voice pauses trimmed; 2:37;
   CTA to Titanic FINAL HOURS #2; cover `CoverJoughin`.
+- `Birdman` — ALCATRAZ · THE BIRDMAN, second **hybrid 3D** Short: Robert Stroud, "the Birdman of Alcatraz" who never kept a bird on
+  Alcatraz (hook "Hollywood made him the gentle hero… killed two men… never kept a single bird" on a poster first frame "NOT ONE BIRD."
+  → master loop "how did a double killer become the Birdman?" → Juneau 1909 manslaughter, 12 years → 1916 Leavenworth guard killed →
+  death sentence, mother's plea to the First Lady → Wilson commutes 1920, solitary → sparrows, canaries, *Diseases of Canaries* (1933) →
+  officials: lab used to brew alcohol → 1942 Alcatraz, inmate 594, no birds for 17 years → 1955 book, 1962 Burt Lancaster film, 4 Oscar
+  nominations, campaigns → never freed, 1959 Springfield MO prison hospital, d. 21 Nov 1963 aged 73, 54 years inside (~42 alone), death
+  buried by the Kennedy assassination next day → payoff: birds at Leavenworth, Alcatraz = a killer in a cell, legend from a book + movie);
+  `src/birdman/Video.tsx` (Joughin template + `Compare` Leavenworth-vs-Alcatraz card), `public/birdman/{vo,ai,photos,3d,cta,music.mp3}`.
+  3D from `scripts/birdman3d/shots.cpp` (A Alcatraz at night: lit cellhouse, rotating lighthouse beams, SF lights; B island in morning fog;
+  C Leavenworth cell with canary cages + sun shaft, pull-back through the bars; ~7 min per 7 s shot at 720×1280), labelled "3D ILLUSTRATION";
+  8 AI stills + PD 1951 DOJ mugshot (Commons File:RobertStroud.jpg) + Wilson; earshot `bm-*` effects; Alcatraz Part 2 (Fitzgerald) music
+  re-used (trimmed); voice pauses trimmed; 2:41; CTA to Alcatraz Part 1; cover `CoverBirdman`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
