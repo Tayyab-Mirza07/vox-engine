@@ -18,6 +18,11 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   Raising the music further made it louder than the narrator in >1% of moments.
 - Hooks: never whispered. The first 3–4 seconds must land the most shocking image/line at normal-to-intense volume
   (open cold on the shock, explain after). Whisper tags are fine later in the story.
+- **Hook rules (owner, 18 Dec 2026, "make the hook impossible to skip"):** check every first line (first ~3 s) against
+  (1) **Simple** — one idea, everyday words, ≤ ~15 words, no date or name first; (2) **Stakes** — what is at risk is said or shown
+  at once (a life, a ship, a mystery that cost lives); (3) **Subject super clear** — the viewer knows WHO/WHAT it is about in 1–2 s,
+  with the famous anchor word spoken early ("Titanic", "Alcatraz") and the same subject on screen in frame 1; (4) *(4th principle still
+  to be confirmed by the owner)*. Record the check in `structure.hookCheck`.
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
