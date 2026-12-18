@@ -23,6 +23,10 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   at once (a life, a ship, a mystery that cost lives); (3) **Subject super clear** — the viewer knows WHO/WHAT it is about in 1–2 s,
   with the famous anchor word spoken early ("Titanic", "Alcatraz") and the same subject on screen in frame 1; (4) **Curiosity gap** — the line
   leaves one clear question the viewer needs answered (how? why? who?), opened in the hook and paid off later (the master loop). Record the check in `structure.hookCheck`.
+- **One-sentence idea / eye test (owner, 18 Dec 2026, Paddy Galloway reel):** before any script, write the video's idea as ONE
+  plain sentence a stranger gets in ~1 second ("I get that… I want to watch that"). If it needs a second clause or a complicated
+  title, the idea isn't ready — sharpen it or pick another topic. The title, the cover headline and the hook all say that same
+  sentence. Record it in `structure.oneLiner`.
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
