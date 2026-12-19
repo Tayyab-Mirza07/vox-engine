@@ -361,6 +361,10 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
   earthworks); 16 segments with 12-frame cross-fades; music = Isdal+Flannan+Fitz library tracks cross-faded; thumbnail `AquiryThumb` (16:9).
+- **German long-form channel (planned, owner 19 Dec 2026):** new German-language channel, Simplicissimus-like narrated illustrated
+  documentaries (16:9, 12–25 min), riding topics that trend in German with our own research/angle (never copy scripts/visuals/titles);
+  every German script proofread by a native speaker before voicing. First video brief saved in `docs/de/weihnachtsfrieden-brief.md`
+  (Weihnachtsfrieden 1914) — build it once ElevenLabs credits renew after 20 Dec (owner also buying ~30K extra credits).
 - Disk: Remotion leaves ~750 MB `/tmp/remotion-webpack-bundle-*` per render — delete them (`rm -rf /tmp/remotion-webpack-bundle-*`)
   before each long render or the disk fills ("No space left on device").
 - Viral cuts of finished Shorts: `scripts/cut-short.py <in> <out> a-b c-d …` (covers the progress bar, loudnorms) →
