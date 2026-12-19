@@ -1,0 +1,2870 @@
+{
+ "total": 173.87,
+ "lines": [
+  {
+   "index": 0,
+   "file": "truce/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 7.288,
+   "sentences": [
+    {
+     "text": "A German soldier climbs out of his trench.",
+     "start": 0.25,
+     "end": 2.625,
+     "words": [
+      {
+       "w": "A",
+       "start": 0.25,
+       "end": 0.379
+      },
+      {
+       "w": "German",
+       "start": 0.379,
+       "end": 0.766
+      },
+      {
+       "w": "soldier",
+       "start": 0.766,
+       "end": 1.205
+      },
+      {
+       "w": "climbs",
+       "start": 1.205,
+       "end": 1.592
+      },
+      {
+       "w": "out",
+       "start": 1.592,
+       "end": 1.825
+      },
+      {
+       "w": "of",
+       "start": 1.825,
+       "end": 2.005
+      },
+      {
+       "w": "his",
+       "start": 2.005,
+       "end": 2.238
+      },
+      {
+       "w": "trench.",
+       "start": 2.238,
+       "end": 2.625
+      }
+     ]
+    },
+    {
+     "text": "No rifle.",
+     "start": 2.851,
+     "end": 3.507,
+     "words": [
+      {
+       "w": "No",
+       "start": 2.851,
+       "end": 3.081
+      },
+      {
+       "w": "rifle.",
+       "start": 3.081,
+       "end": 3.507
+      }
+     ]
+    },
+    {
+     "text": "He walks straight toward the British guns, and nobody fires.",
+     "start": 3.729,
+     "end": 7.206,
+     "words": [
+      {
+       "w": "He",
+       "start": 3.729,
+       "end": 3.888
+      },
+      {
+       "w": "walks",
+       "start": 3.888,
+       "end": 4.182
+      },
+      {
+       "w": "straight",
+       "start": 4.182,
+       "end": 4.612
+      },
+      {
+       "w": "toward",
+       "start": 4.612,
+       "end": 4.952
+      },
+      {
+       "w": "the",
+       "start": 4.952,
+       "end": 5.156
+      },
+      {
+       "w": "British",
+       "start": 5.156,
+       "end": 5.54
+      },
+      {
+       "w": "guns,",
+       "start": 5.54,
+       "end": 5.789
+      },
+      {
+       "w": "and",
+       "start": 6.03,
+       "end": 6.316
+      },
+      {
+       "w": "nobody",
+       "start": 6.316,
+       "end": 6.793
+      },
+      {
+       "w": "fires.",
+       "start": 6.793,
+       "end": 7.206
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "truce/vo/line1.mp3",
+   "start": 7.618,
+   "dur": 11.703,
+   "sentences": [
+    {
+     "text": "In the deadliest war the world had ever seen, the shooting just stopped.",
+     "start": 7.618,
+     "end": 12.205,
+     "words": [
+      {
+       "w": "In",
+       "start": 7.618,
+       "end": 7.818
+      },
+      {
+       "w": "the",
+       "start": 7.818,
+       "end": 8.074
+      },
+      {
+       "w": "deadliest",
+       "start": 8.074,
+       "end": 8.672
+      },
+      {
+       "w": "war",
+       "start": 8.672,
+       "end": 8.929
+      },
+      {
+       "w": "the",
+       "start": 8.929,
+       "end": 9.185
+      },
+      {
+       "w": "world",
+       "start": 9.185,
+       "end": 9.556
+      },
+      {
+       "w": "had",
+       "start": 9.556,
+       "end": 9.812
+      },
+      {
+       "w": "ever",
+       "start": 9.812,
+       "end": 10.126
+      },
+      {
+       "w": "seen,",
+       "start": 10.126,
+       "end": 10.439
+      },
+      {
+       "w": "the",
+       "start": 10.665,
+       "end": 10.913
+      },
+      {
+       "w": "shooting",
+       "start": 10.913,
+       "end": 11.435
+      },
+      {
+       "w": "just",
+       "start": 11.435,
+       "end": 11.738
+      },
+      {
+       "w": "stopped.",
+       "start": 11.738,
+       "end": 12.205
+      }
+     ]
+    },
+    {
+     "text": "How do you stop a world war for one night, without asking the generals?",
+     "start": 12.42,
+     "end": 16.48,
+     "words": [
+      {
+       "w": "How",
+       "start": 12.42,
+       "end": 12.664
+      },
+      {
+       "w": "do",
+       "start": 12.664,
+       "end": 12.853
+      },
+      {
+       "w": "you",
+       "start": 12.853,
+       "end": 13.096
+      },
+      {
+       "w": "stop",
+       "start": 13.096,
+       "end": 13.393
+      },
+      {
+       "w": "a",
+       "start": 13.393,
+       "end": 13.528
+      },
+      {
+       "w": "world",
+       "start": 13.528,
+       "end": 13.879
+      },
+      {
+       "w": "war",
+       "start": 13.879,
+       "end": 14.122
+      },
+      {
+       "w": "for",
+       "start": 14.122,
+       "end": 14.366
+      },
+      {
+       "w": "one",
+       "start": 14.366,
+       "end": 14.609
+      },
+      {
+       "w": "night,",
+       "start": 14.609,
+       "end": 14.96
+      },
+      {
+       "w": "without",
+       "start": 15.144,
+       "end": 15.522
+      },
+      {
+       "w": "asking",
+       "start": 15.522,
+       "end": 15.857
+      },
+      {
+       "w": "the",
+       "start": 15.857,
+       "end": 16.057
+      },
+      {
+       "w": "generals?",
+       "start": 16.057,
+       "end": 16.48
+      }
+     ]
+    },
+    {
+     "text": "And why did they make sure it never happened again?",
+     "start": 16.693,
+     "end": 19.114,
+     "words": [
+      {
+       "w": "And",
+       "start": 16.693,
+       "end": 16.888
+      },
+      {
+       "w": "why",
+       "start": 16.888,
+       "end": 17.082
+      },
+      {
+       "w": "did",
+       "start": 17.082,
+       "end": 17.277
+      },
+      {
+       "w": "they",
+       "start": 17.277,
+       "end": 17.514
+      },
+      {
+       "w": "make",
+       "start": 17.514,
+       "end": 17.752
+      },
+      {
+       "w": "sure",
+       "start": 17.752,
+       "end": 17.99
+      },
+      {
+       "w": "it",
+       "start": 17.99,
+       "end": 18.141
+      },
+      {
+       "w": "never",
+       "start": 18.141,
+       "end": 18.422
+      },
+      {
+       "w": "happened",
+       "start": 18.422,
+       "end": 18.833
+      },
+      {
+       "w": "again?",
+       "start": 18.833,
+       "end": 19.114
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "truce/vo/line2.mp3",
+   "start": 19.401,
+   "dur": 12.225,
+   "sentences": [
+    {
+     "text": "December 1914, Belgium, on the Western Front.",
+     "start": 19.401,
+     "end": 22.038,
+     "words": [
+      {
+       "w": "December",
+       "start": 19.401,
+       "end": 19.819
+      },
+      {
+       "w": "1914,",
+       "start": 19.819,
+       "end": 20.06
+      },
+      {
+       "w": "Belgium,",
+       "start": 20.264,
+       "end": 21.337
+      },
+      {
+       "w": "on",
+       "start": 21.559,
+       "end": 21.632
+      },
+      {
+       "w": "the",
+       "start": 21.632,
+       "end": 21.726
+      },
+      {
+       "w": "Western",
+       "start": 21.726,
+       "end": 21.903
+      },
+      {
+       "w": "Front.",
+       "start": 21.903,
+       "end": 22.038
+      }
+     ]
+    },
+    {
+     "text": "You are 19.",
+     "start": 22.319,
+     "end": 23.294,
+     "words": [
+      {
+       "w": "You",
+       "start": 22.319,
+       "end": 22.67
+      },
+      {
+       "w": "are",
+       "start": 22.67,
+       "end": 23.021
+      },
+      {
+       "w": "19.",
+       "start": 23.021,
+       "end": 23.294
+      }
+     ]
+    },
+    {
+     "text": "The enemy trench is less than a hundred yards away.",
+     "start": 23.524,
+     "end": 27.352,
+     "words": [
+      {
+       "w": "The",
+       "start": 23.524,
+       "end": 23.831
+      },
+      {
+       "w": "enemy",
+       "start": 23.831,
+       "end": 24.276
+      },
+      {
+       "w": "trench",
+       "start": 24.276,
+       "end": 24.788
+      },
+      {
+       "w": "is",
+       "start": 24.788,
+       "end": 25.028
+      },
+      {
+       "w": "less",
+       "start": 25.028,
+       "end": 25.404
+      },
+      {
+       "w": "than",
+       "start": 25.404,
+       "end": 25.78
+      },
+      {
+       "w": "a",
+       "start": 25.78,
+       "end": 25.951
+      },
+      {
+       "w": "hundred",
+       "start": 25.951,
+       "end": 26.532
+      },
+      {
+       "w": "yards",
+       "start": 26.532,
+       "end": 26.976
+      },
+      {
+       "w": "away.",
+       "start": 26.976,
+       "end": 27.352
+      }
+     ]
+    },
+    {
+     "text": "Five months of war, and hundreds of thousands are already dead.",
+     "start": 27.568,
+     "end": 31.396,
+     "words": [
+      {
+       "w": "Five",
+       "start": 27.568,
+       "end": 27.88
+      },
+      {
+       "w": "months",
+       "start": 27.88,
+       "end": 28.305
+      },
+      {
+       "w": "of",
+       "start": 28.305,
+       "end": 28.503
+      },
+      {
+       "w": "war,",
+       "start": 28.503,
+       "end": 28.759
+      },
+      {
+       "w": "and",
+       "start": 28.759,
+       "end": 29.014
+      },
+      {
+       "w": "hundreds",
+       "start": 29.014,
+       "end": 29.553
+      },
+      {
+       "w": "of",
+       "start": 29.553,
+       "end": 29.751
+      },
+      {
+       "w": "thousands",
+       "start": 29.751,
+       "end": 30.346
+      },
+      {
+       "w": "are",
+       "start": 30.346,
+       "end": 30.602
+      },
+      {
+       "w": "already",
+       "start": 30.602,
+       "end": 31.084
+      },
+      {
+       "w": "dead.",
+       "start": 31.084,
+       "end": 31.396
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "truce/vo/line3.mp3",
+   "start": 31.706,
+   "dur": 11.624,
+   "sentences": [
+    {
+     "text": "Back home, they said it would be over by Christmas.",
+     "start": 31.706,
+     "end": 34.628,
+     "words": [
+      {
+       "w": "Back",
+       "start": 31.706,
+       "end": 32.128
+      },
+      {
+       "w": "home,",
+       "start": 32.128,
+       "end": 32.549
+      },
+      {
+       "w": "they",
+       "start": 32.759,
+       "end": 32.993
+      },
+      {
+       "w": "said",
+       "start": 32.993,
+       "end": 33.226
+      },
+      {
+       "w": "it",
+       "start": 33.226,
+       "end": 33.375
+      },
+      {
+       "w": "would",
+       "start": 33.375,
+       "end": 33.651
+      },
+      {
+       "w": "be",
+       "start": 33.651,
+       "end": 33.8
+      },
+      {
+       "w": "over",
+       "start": 33.8,
+       "end": 34.033
+      },
+      {
+       "w": "by",
+       "start": 34.033,
+       "end": 34.182
+      },
+      {
+       "w": "Christmas.",
+       "start": 34.182,
+       "end": 34.628
+      }
+     ]
+    },
+    {
+     "text": "It isn't.",
+     "start": 34.834,
+     "end": 35.357,
+     "words": [
+      {
+       "w": "It",
+       "start": 34.834,
+       "end": 35.038
+      },
+      {
+       "w": "isn't.",
+       "start": 35.038,
+       "end": 35.357
+      }
+     ]
+    },
+    {
+     "text": "In Rome, the Pope begs for the guns to fall silent on Christmas night.",
+     "start": 35.554,
+     "end": 39.792,
+     "words": [
+      {
+       "w": "In",
+       "start": 35.554,
+       "end": 35.811
+      },
+      {
+       "w": "Rome,",
+       "start": 35.811,
+       "end": 36.214
+      },
+      {
+       "w": "the",
+       "start": 36.375,
+       "end": 36.605
+      },
+      {
+       "w": "Pope",
+       "start": 36.605,
+       "end": 36.885
+      },
+      {
+       "w": "begs",
+       "start": 36.885,
+       "end": 37.166
+      },
+      {
+       "w": "for",
+       "start": 37.166,
+       "end": 37.395
+      },
+      {
+       "w": "the",
+       "start": 37.395,
+       "end": 37.625
+      },
+      {
+       "w": "guns",
+       "start": 37.625,
+       "end": 37.905
+      },
+      {
+       "w": "to",
+       "start": 37.905,
+       "end": 38.084
+      },
+      {
+       "w": "fall",
+       "start": 38.084,
+       "end": 38.364
+      },
+      {
+       "w": "silent",
+       "start": 38.364,
+       "end": 38.747
+      },
+      {
+       "w": "on",
+       "start": 38.747,
+       "end": 38.925
+      },
+      {
+       "w": "Christmas",
+       "start": 38.925,
+       "end": 39.461
+      },
+      {
+       "w": "night.",
+       "start": 39.461,
+       "end": 39.792
+      }
+     ]
+    },
+    {
+     "text": "The leaders refuse.",
+     "start": 40.004,
+     "end": 41.258,
+     "words": [
+      {
+       "w": "The",
+       "start": 40.004,
+       "end": 40.279
+      },
+      {
+       "w": "leaders",
+       "start": 40.279,
+       "end": 40.799
+      },
+      {
+       "w": "refuse.",
+       "start": 40.799,
+       "end": 41.258
+      }
+     ]
+    },
+    {
+     "text": "So who stops the war?",
+     "start": 41.465,
+     "end": 43.079,
+     "words": [
+      {
+       "w": "So",
+       "start": 41.465,
+       "end": 41.705
+      },
+      {
+       "w": "who",
+       "start": 41.705,
+       "end": 42.015
+      },
+      {
+       "w": "stops",
+       "start": 42.015,
+       "end": 42.461
+      },
+      {
+       "w": "the",
+       "start": 42.461,
+       "end": 42.77
+      },
+      {
+       "w": "war?",
+       "start": 42.77,
+       "end": 43.079
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "truce/vo/line4.mp3",
+   "start": 43.411,
+   "dur": 8.803,
+   "sentences": [
+    {
+     "text": "Christmas Eve.",
+     "start": 43.411,
+     "end": 44.35,
+     "words": [
+      {
+       "w": "Christmas",
+       "start": 43.411,
+       "end": 44.069
+      },
+      {
+       "w": "Eve.",
+       "start": 44.069,
+       "end": 44.35
+      }
+     ]
+    },
+    {
+     "text": "The ground is frozen hard.",
+     "start": 44.542,
+     "end": 46.32,
+     "words": [
+      {
+       "w": "The",
+       "start": 44.542,
+       "end": 44.823
+      },
+      {
+       "w": "ground",
+       "start": 44.823,
+       "end": 45.291
+      },
+      {
+       "w": "is",
+       "start": 45.291,
+       "end": 45.509
+      },
+      {
+       "w": "frozen",
+       "start": 45.509,
+       "end": 45.977
+      },
+      {
+       "w": "hard.",
+       "start": 45.977,
+       "end": 46.32
+      }
+     ]
+    },
+    {
+     "text": "Then you see lights along the German trench.",
+     "start": 46.533,
+     "end": 48.945,
+     "words": [
+      {
+       "w": "Then",
+       "start": 46.533,
+       "end": 46.809
+      },
+      {
+       "w": "you",
+       "start": 46.809,
+       "end": 47.035
+      },
+      {
+       "w": "see",
+       "start": 47.035,
+       "end": 47.261
+      },
+      {
+       "w": "lights",
+       "start": 47.261,
+       "end": 47.638
+      },
+      {
+       "w": "along",
+       "start": 47.638,
+       "end": 47.965
+      },
+      {
+       "w": "the",
+       "start": 47.965,
+       "end": 48.191
+      },
+      {
+       "w": "German",
+       "start": 48.191,
+       "end": 48.568
+      },
+      {
+       "w": "trench.",
+       "start": 48.568,
+       "end": 48.945
+      }
+     ]
+    },
+    {
+     "text": "Candles.",
+     "start": 49.162,
+     "end": 49.743,
+     "words": [
+      {
+       "w": "Candles.",
+       "start": 49.162,
+       "end": 49.743
+      }
+     ]
+    },
+    {
+     "text": "Little Christmas trees.",
+     "start": 49.957,
+     "end": 51.028,
+     "words": [
+      {
+       "w": "Little",
+       "start": 49.957,
+       "end": 50.285
+      },
+      {
+       "w": "Christmas",
+       "start": 50.285,
+       "end": 50.744
+      },
+      {
+       "w": "trees.",
+       "start": 50.744,
+       "end": 51.028
+      }
+     ]
+    },
+    {
+     "text": "Is it a trap?",
+     "start": 51.236,
+     "end": 52.214,
+     "words": [
+      {
+       "w": "Is",
+       "start": 51.236,
+       "end": 51.464
+      },
+      {
+       "w": "it",
+       "start": 51.464,
+       "end": 51.692
+      },
+      {
+       "w": "a",
+       "start": 51.692,
+       "end": 51.855
+      },
+      {
+       "w": "trap?",
+       "start": 51.855,
+       "end": 52.214
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "truce/vo/line5.mp3",
+   "start": 52.294,
+   "dur": 7.628,
+   "sentences": [
+    {
+     "text": "Then a song drifts across the dark.",
+     "start": 52.294,
+     "end": 54.802,
+     "words": [
+      {
+       "w": "Then",
+       "start": 52.294,
+       "end": 52.652
+      },
+      {
+       "w": "a",
+       "start": 52.652,
+       "end": 52.815
+      },
+      {
+       "w": "song",
+       "start": 52.815,
+       "end": 53.174
+      },
+      {
+       "w": "drifts",
+       "start": 53.174,
+       "end": 53.662
+      },
+      {
+       "w": "across",
+       "start": 53.662,
+       "end": 54.151
+      },
+      {
+       "w": "the",
+       "start": 54.151,
+       "end": 54.444
+      },
+      {
+       "w": "dark.",
+       "start": 54.444,
+       "end": 54.802
+      }
+     ]
+    },
+    {
+     "text": "Stille Nacht.",
+     "start": 55.003,
+     "end": 55.877,
+     "words": [
+      {
+       "w": "Stille",
+       "start": 55.003,
+       "end": 55.471
+      },
+      {
+       "w": "Nacht.",
+       "start": 55.471,
+       "end": 55.877
+      }
+     ]
+    },
+    {
+     "text": "Silent Night, in German.",
+     "start": 56.11,
+     "end": 57.752,
+     "words": [
+      {
+       "w": "Silent",
+       "start": 56.11,
+       "end": 56.575
+      },
+      {
+       "w": "Night,",
+       "start": 56.575,
+       "end": 56.978
+      },
+      {
+       "w": "in",
+       "start": 57.16,
+       "end": 57.349
+      },
+      {
+       "w": "German.",
+       "start": 57.349,
+       "end": 57.752
+      }
+     ]
+    },
+    {
+     "text": "And your side sings back.",
+     "start": 57.987,
+     "end": 59.704,
+     "words": [
+      {
+       "w": "And",
+       "start": 57.987,
+       "end": 58.268
+      },
+      {
+       "w": "your",
+       "start": 58.268,
+       "end": 58.611
+      },
+      {
+       "w": "side",
+       "start": 58.611,
+       "end": 58.955
+      },
+      {
+       "w": "sings",
+       "start": 58.955,
+       "end": 59.361
+      },
+      {
+       "w": "back.",
+       "start": 59.361,
+       "end": 59.704
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "truce/vo/line6.mp3",
+   "start": 60.002,
+   "dur": 5.251,
+   "sentences": [
+    {
+     "text": "A voice shouts in English: you no shoot, we no shoot!",
+     "start": 60.002,
+     "end": 63.901,
+     "words": [
+      {
+       "w": "A",
+       "start": 60.002,
+       "end": 60.151
+      },
+      {
+       "w": "voice",
+       "start": 60.151,
+       "end": 60.539
+      },
+      {
+       "w": "shouts",
+       "start": 60.539,
+       "end": 60.986
+      },
+      {
+       "w": "in",
+       "start": 60.986,
+       "end": 61.195
+      },
+      {
+       "w": "English:",
+       "start": 61.195,
+       "end": 61.702
+      },
+      {
+       "w": "you",
+       "start": 61.945,
+       "end": 62.194
+      },
+      {
+       "w": "no",
+       "start": 62.194,
+       "end": 62.389
+      },
+      {
+       "w": "shoot,",
+       "start": 62.389,
+       "end": 62.749
+      },
+      {
+       "w": "we",
+       "start": 63.022,
+       "end": 63.25
+      },
+      {
+       "w": "no",
+       "start": 63.25,
+       "end": 63.478
+      },
+      {
+       "w": "shoot!",
+       "start": 63.478,
+       "end": 63.901
+      }
+     ]
+    },
+    {
+     "text": "Would you climb out?",
+     "start": 64.133,
+     "end": 64.962,
+     "words": [
+      {
+       "w": "Would",
+       "start": 64.133,
+       "end": 64.378
+      },
+      {
+       "w": "you",
+       "start": 64.378,
+       "end": 64.547
+      },
+      {
+       "w": "climb",
+       "start": 64.547,
+       "end": 64.792
+      },
+      {
+       "w": "out?",
+       "start": 64.792,
+       "end": 64.962
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "truce/vo/line7.mp3",
+   "start": 65.332,
+   "dur": 9.352,
+   "sentences": [
+    {
+     "text": "At dawn, someone does.",
+     "start": 65.332,
+     "end": 67.125,
+     "words": [
+      {
+       "w": "At",
+       "start": 65.332,
+       "end": 65.606
+      },
+      {
+       "w": "dawn,",
+       "start": 65.606,
+       "end": 66.036
+      },
+      {
+       "w": "someone",
+       "start": 66.266,
+       "end": 66.788
+      },
+      {
+       "w": "does.",
+       "start": 66.788,
+       "end": 67.125
+      }
+     ]
+    },
+    {
+     "text": "Then another.",
+     "start": 67.332,
+     "end": 67.963,
+     "words": [
+      {
+       "w": "Then",
+       "start": 67.332,
+       "end": 67.58
+      },
+      {
+       "w": "another.",
+       "start": 67.58,
+       "end": 67.963
+      }
+     ]
+    },
+    {
+     "text": "Remember that German soldier with no rifle?",
+     "start": 68.186,
+     "end": 70.348,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 68.186,
+       "end": 68.627
+      },
+      {
+       "w": "that",
+       "start": 68.627,
+       "end": 68.883
+      },
+      {
+       "w": "German",
+       "start": 68.883,
+       "end": 69.232
+      },
+      {
+       "w": "soldier",
+       "start": 69.232,
+       "end": 69.627
+      },
+      {
+       "w": "with",
+       "start": 69.627,
+       "end": 69.883
+      },
+      {
+       "w": "no",
+       "start": 69.883,
+       "end": 70.046
+      },
+      {
+       "w": "rifle?",
+       "start": 70.046,
+       "end": 70.348
+      }
+     ]
+    },
+    {
+     "text": "By Christmas morning, thousands of men are standing in No Man's Land.",
+     "start": 70.571,
+     "end": 74.414,
+     "words": [
+      {
+       "w": "By",
+       "start": 70.571,
+       "end": 70.728
+      },
+      {
+       "w": "Christmas",
+       "start": 70.728,
+       "end": 71.199
+      },
+      {
+       "w": "morning,",
+       "start": 71.199,
+       "end": 71.581
+      },
+      {
+       "w": "thousands",
+       "start": 71.76,
+       "end": 72.312
+      },
+      {
+       "w": "of",
+       "start": 72.312,
+       "end": 72.496
+      },
+      {
+       "w": "men",
+       "start": 72.496,
+       "end": 72.732
+      },
+      {
+       "w": "are",
+       "start": 72.732,
+       "end": 72.969
+      },
+      {
+       "w": "standing",
+       "start": 72.969,
+       "end": 73.468
+      },
+      {
+       "w": "in",
+       "start": 73.468,
+       "end": 73.652
+      },
+      {
+       "w": "No",
+       "start": 73.652,
+       "end": 73.836
+      },
+      {
+       "w": "Man's",
+       "start": 73.836,
+       "end": 74.125
+      },
+      {
+       "w": "Land.",
+       "start": 74.125,
+       "end": 74.414
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "truce/vo/line8.mp3",
+   "start": 74.764,
+   "dur": 9.247,
+   "sentences": [
+    {
+     "text": "They shake hands.",
+     "start": 74.764,
+     "end": 75.757,
+     "words": [
+      {
+       "w": "They",
+       "start": 74.764,
+       "end": 75.059
+      },
+      {
+       "w": "shake",
+       "start": 75.059,
+       "end": 75.408
+      },
+      {
+       "w": "hands.",
+       "start": 75.408,
+       "end": 75.757
+      }
+     ]
+    },
+    {
+     "text": "They swap cigarettes, chocolate, buttons and sausages.",
+     "start": 75.988,
+     "end": 79.349,
+     "words": [
+      {
+       "w": "They",
+       "start": 75.988,
+       "end": 76.321
+      },
+      {
+       "w": "swap",
+       "start": 76.321,
+       "end": 76.654
+      },
+      {
+       "w": "cigarettes,",
+       "start": 76.654,
+       "end": 77.351
+      },
+      {
+       "w": "chocolate,",
+       "start": 77.351,
+       "end": 77.716
+      },
+      {
+       "w": "buttons",
+       "start": 77.989,
+       "end": 78.503
+      },
+      {
+       "w": "and",
+       "start": 78.503,
+       "end": 78.775
+      },
+      {
+       "w": "sausages.",
+       "start": 78.775,
+       "end": 79.349
+      }
+     ]
+    },
+    {
+     "text": "A German barber gives haircuts.",
+     "start": 79.575,
+     "end": 81.438,
+     "words": [
+      {
+       "w": "A",
+       "start": 79.575,
+       "end": 79.714
+      },
+      {
+       "w": "German",
+       "start": 79.714,
+       "end": 80.131
+      },
+      {
+       "w": "barber",
+       "start": 80.131,
+       "end": 80.548
+      },
+      {
+       "w": "gives",
+       "start": 80.548,
+       "end": 80.91
+      },
+      {
+       "w": "haircuts.",
+       "start": 80.91,
+       "end": 81.438
+      }
+     ]
+    },
+    {
+     "text": "But first, there was a harder job.",
+     "start": 81.646,
+     "end": 83.796,
+     "words": [
+      {
+       "w": "But",
+       "start": 81.646,
+       "end": 81.941
+      },
+      {
+       "w": "first,",
+       "start": 81.941,
+       "end": 82.367
+      },
+      {
+       "w": "there",
+       "start": 82.622,
+       "end": 82.921
+      },
+      {
+       "w": "was",
+       "start": 82.921,
+       "end": 83.128
+      },
+      {
+       "w": "a",
+       "start": 83.128,
+       "end": 83.243
+      },
+      {
+       "w": "harder",
+       "start": 83.243,
+       "end": 83.589
+      },
+      {
+       "w": "job.",
+       "start": 83.589,
+       "end": 83.796
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "truce/vo/line9.mp3",
+   "start": 84.092,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "They bury their dead, side by side, and pray together over the graves.",
+     "start": 84.255,
+     "end": 88.508,
+     "words": [
+      {
+       "w": "They",
+       "start": 84.255,
+       "end": 84.545
+      },
+      {
+       "w": "bury",
+       "start": 84.545,
+       "end": 84.835
+      },
+      {
+       "w": "their",
+       "start": 84.835,
+       "end": 85.178
+      },
+      {
+       "w": "dead,",
+       "start": 85.178,
+       "end": 85.468
+      },
+      {
+       "w": "side",
+       "start": 85.629,
+       "end": 86.015
+      },
+      {
+       "w": "by",
+       "start": 86.015,
+       "end": 86.261
+      },
+      {
+       "w": "side,",
+       "start": 86.261,
+       "end": 86.648
+      },
+      {
+       "w": "and",
+       "start": 86.844,
+       "end": 87.046
+      },
+      {
+       "w": "pray",
+       "start": 87.046,
+       "end": 87.293
+      },
+      {
+       "w": "together",
+       "start": 87.293,
+       "end": 87.721
+      },
+      {
+       "w": "over",
+       "start": 87.721,
+       "end": 87.968
+      },
+      {
+       "w": "the",
+       "start": 87.968,
+       "end": 88.17
+      },
+      {
+       "w": "graves.",
+       "start": 88.17,
+       "end": 88.508
+      }
+     ]
+    },
+    {
+     "text": "And then comes the most famous story of all.",
+     "start": 88.719,
+     "end": 91.393,
+     "words": [
+      {
+       "w": "And",
+       "start": 88.719,
+       "end": 88.967
+      },
+      {
+       "w": "then",
+       "start": 88.967,
+       "end": 89.27
+      },
+      {
+       "w": "comes",
+       "start": 89.27,
+       "end": 89.628
+      },
+      {
+       "w": "the",
+       "start": 89.628,
+       "end": 89.876
+      },
+      {
+       "w": "most",
+       "start": 89.876,
+       "end": 90.18
+      },
+      {
+       "w": "famous",
+       "start": 90.18,
+       "end": 90.593
+      },
+      {
+       "w": "story",
+       "start": 90.593,
+       "end": 90.952
+      },
+      {
+       "w": "of",
+       "start": 90.952,
+       "end": 91.144
+      },
+      {
+       "w": "all.",
+       "start": 91.144,
+       "end": 91.393
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "truce/vo/line10.mp3",
+   "start": 91.669,
+   "dur": 9.561,
+   "sentences": [
+    {
+     "text": "Legend says they played a football match, and Germany won 3-2.",
+     "start": 91.669,
+     "end": 95.653,
+     "words": [
+      {
+       "w": "Legend",
+       "start": 91.669,
+       "end": 92.125
+      },
+      {
+       "w": "says",
+       "start": 92.125,
+       "end": 92.46
+      },
+      {
+       "w": "they",
+       "start": 92.46,
+       "end": 92.794
+      },
+      {
+       "w": "played",
+       "start": 92.794,
+       "end": 93.25
+      },
+      {
+       "w": "a",
+       "start": 93.25,
+       "end": 93.402
+      },
+      {
+       "w": "football",
+       "start": 93.402,
+       "end": 93.98
+      },
+      {
+       "w": "match,",
+       "start": 93.98,
+       "end": 94.376
+      },
+      {
+       "w": "and",
+       "start": 94.376,
+       "end": 94.65
+      },
+      {
+       "w": "Germany",
+       "start": 94.65,
+       "end": 95.167
+      },
+      {
+       "w": "won",
+       "start": 95.167,
+       "end": 95.44
+      },
+      {
+       "w": "3-2.",
+       "start": 95.44,
+       "end": 95.653
+      }
+     ]
+    },
+    {
+     "text": "The truth?",
+     "start": 95.879,
+     "end": 96.369,
+     "words": [
+      {
+       "w": "The",
+       "start": 95.879,
+       "end": 96.079
+      },
+      {
+       "w": "truth?",
+       "start": 96.079,
+       "end": 96.369
+      }
+     ]
+    },
+    {
+     "text": "Soldiers' letters do describe kickabouts, with tins and caps for goals.",
+     "start": 96.61,
+     "end": 101.01,
+     "words": [
+      {
+       "w": "Soldiers'",
+       "start": 96.61,
+       "end": 97.171
+      },
+      {
+       "w": "letters",
+       "start": 97.171,
+       "end": 97.673
+      },
+      {
+       "w": "do",
+       "start": 97.673,
+       "end": 97.88
+      },
+      {
+       "w": "describe",
+       "start": 97.88,
+       "end": 98.441
+      },
+      {
+       "w": "kickabouts,",
+       "start": 98.441,
+       "end": 99.12
+      },
+      {
+       "w": "with",
+       "start": 99.12,
+       "end": 99.445
+      },
+      {
+       "w": "tins",
+       "start": 99.445,
+       "end": 99.77
+      },
+      {
+       "w": "and",
+       "start": 99.77,
+       "end": 100.036
+      },
+      {
+       "w": "caps",
+       "start": 100.036,
+       "end": 100.36
+      },
+      {
+       "w": "for",
+       "start": 100.36,
+       "end": 100.626
+      },
+      {
+       "w": "goals.",
+       "start": 100.626,
+       "end": 101.01
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "truce/vo/line11.mp3",
+   "start": 101.31,
+   "dur": 5.825,
+   "sentences": [
+    {
+     "text": "But a real, organised match has never been proven.",
+     "start": 101.31,
+     "end": 104.516,
+     "words": [
+      {
+       "w": "But",
+       "start": 101.31,
+       "end": 101.579
+      },
+      {
+       "w": "a",
+       "start": 101.579,
+       "end": 101.729
+      },
+      {
+       "w": "real,",
+       "start": 101.729,
+       "end": 102.059
+      },
+      {
+       "w": "organised",
+       "start": 102.059,
+       "end": 102.688
+      },
+      {
+       "w": "match",
+       "start": 102.688,
+       "end": 103.078
+      },
+      {
+       "w": "has",
+       "start": 103.078,
+       "end": 103.347
+      },
+      {
+       "w": "never",
+       "start": 103.347,
+       "end": 103.737
+      },
+      {
+       "w": "been",
+       "start": 103.737,
+       "end": 104.066
+      },
+      {
+       "w": "proven.",
+       "start": 104.066,
+       "end": 104.516
+      }
+     ]
+    },
+    {
+     "text": "So how big was this truce?",
+     "start": 104.731,
+     "end": 106.915,
+     "words": [
+      {
+       "w": "So",
+       "start": 104.731,
+       "end": 104.995
+      },
+      {
+       "w": "how",
+       "start": 104.995,
+       "end": 105.334
+      },
+      {
+       "w": "big",
+       "start": 105.334,
+       "end": 105.673
+      },
+      {
+       "w": "was",
+       "start": 105.673,
+       "end": 106.012
+      },
+      {
+       "w": "this",
+       "start": 106.012,
+       "end": 106.426
+      },
+      {
+       "w": "truce?",
+       "start": 106.426,
+       "end": 106.915
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "truce/vo/line12.mp3",
+   "start": 107.215,
+   "dur": 9.796,
+   "sentences": [
+    {
+     "text": "Up to 100,000 men took part along the front.",
+     "start": 107.215,
+     "end": 110.604,
+     "words": [
+      {
+       "w": "Up",
+       "start": 107.215,
+       "end": 107.414
+      },
+      {
+       "w": "to",
+       "start": 107.414,
+       "end": 107.614
+      },
+      {
+       "w": "100,000",
+       "start": 107.614,
+       "end": 108.724
+      },
+      {
+       "w": "men",
+       "start": 108.724,
+       "end": 108.981
+      },
+      {
+       "w": "took",
+       "start": 108.981,
+       "end": 109.294
+      },
+      {
+       "w": "part",
+       "start": 109.294,
+       "end": 109.607
+      },
+      {
+       "w": "along",
+       "start": 109.607,
+       "end": 109.978
+      },
+      {
+       "w": "the",
+       "start": 109.978,
+       "end": 110.234
+      },
+      {
+       "w": "front.",
+       "start": 110.234,
+       "end": 110.604
+      }
+     ]
+    },
+    {
+     "text": "But not everywhere.",
+     "start": 110.808,
+     "end": 111.697,
+     "words": [
+      {
+       "w": "But",
+       "start": 110.808,
+       "end": 111.003
+      },
+      {
+       "w": "not",
+       "start": 111.003,
+       "end": 111.198
+      },
+      {
+       "w": "everywhere.",
+       "start": 111.198,
+       "end": 111.697
+      }
+     ]
+    },
+    {
+     "text": "In some places, men were still shot on Christmas Day.",
+     "start": 111.9,
+     "end": 115.077,
+     "words": [
+      {
+       "w": "In",
+       "start": 111.9,
+       "end": 112.106
+      },
+      {
+       "w": "some",
+       "start": 112.106,
+       "end": 112.43
+      },
+      {
+       "w": "places,",
+       "start": 112.43,
+       "end": 112.871
+      },
+      {
+       "w": "men",
+       "start": 113.069,
+       "end": 113.292
+      },
+      {
+       "w": "were",
+       "start": 113.292,
+       "end": 113.565
+      },
+      {
+       "w": "still",
+       "start": 113.565,
+       "end": 113.887
+      },
+      {
+       "w": "shot",
+       "start": 113.887,
+       "end": 114.16
+      },
+      {
+       "w": "on",
+       "start": 114.16,
+       "end": 114.333
+      },
+      {
+       "w": "Christmas",
+       "start": 114.333,
+       "end": 114.854
+      },
+      {
+       "w": "Day.",
+       "start": 114.854,
+       "end": 115.077
+      }
+     ]
+    },
+    {
+     "text": "And when the generals found out?",
+     "start": 115.306,
+     "end": 116.751,
+     "words": [
+      {
+       "w": "And",
+       "start": 115.306,
+       "end": 115.492
+      },
+      {
+       "w": "when",
+       "start": 115.492,
+       "end": 115.719
+      },
+      {
+       "w": "the",
+       "start": 115.719,
+       "end": 115.905
+      },
+      {
+       "w": "generals",
+       "start": 115.905,
+       "end": 116.297
+      },
+      {
+       "w": "found",
+       "start": 116.297,
+       "end": 116.565
+      },
+      {
+       "w": "out?",
+       "start": 116.565,
+       "end": 116.751
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "truce/vo/line13.mp3",
+   "start": 117.091,
+   "dur": 8.856,
+   "sentences": [
+    {
+     "text": "They were furious.",
+     "start": 117.091,
+     "end": 118.513,
+     "words": [
+      {
+       "w": "They",
+       "start": 117.091,
+       "end": 117.492
+      },
+      {
+       "w": "were",
+       "start": 117.492,
+       "end": 117.893
+      },
+      {
+       "w": "furious.",
+       "start": 117.893,
+       "end": 118.513
+      }
+     ]
+    },
+    {
+     "text": "Orders came down: no more friendship with the enemy.",
+     "start": 118.751,
+     "end": 121.545,
+     "words": [
+      {
+       "w": "Orders",
+       "start": 118.751,
+       "end": 119.135
+      },
+      {
+       "w": "came",
+       "start": 119.135,
+       "end": 119.417
+      },
+      {
+       "w": "down:",
+       "start": 119.417,
+       "end": 119.699
+      },
+      {
+       "w": "no",
+       "start": 119.92,
+       "end": 120.074
+      },
+      {
+       "w": "more",
+       "start": 120.074,
+       "end": 120.315
+      },
+      {
+       "w": "friendship",
+       "start": 120.315,
+       "end": 120.82
+      },
+      {
+       "w": "with",
+       "start": 120.82,
+       "end": 121.062
+      },
+      {
+       "w": "the",
+       "start": 121.062,
+       "end": 121.26
+      },
+      {
+       "w": "enemy.",
+       "start": 121.26,
+       "end": 121.545
+      }
+     ]
+    },
+    {
+     "text": "Officers who allowed it could be court-martialled.",
+     "start": 121.771,
+     "end": 124.015,
+     "words": [
+      {
+       "w": "Officers",
+       "start": 121.771,
+       "end": 122.177
+      },
+      {
+       "w": "who",
+       "start": 122.177,
+       "end": 122.369
+      },
+      {
+       "w": "allowed",
+       "start": 122.369,
+       "end": 122.732
+      },
+      {
+       "w": "it",
+       "start": 122.732,
+       "end": 122.882
+      },
+      {
+       "w": "could",
+       "start": 122.882,
+       "end": 123.16
+      },
+      {
+       "w": "be",
+       "start": 123.16,
+       "end": 123.309
+      },
+      {
+       "w": "court-martialled.",
+       "start": 123.309,
+       "end": 124.015
+      }
+     ]
+    },
+    {
+     "text": "So would the men obey?",
+     "start": 124.28,
+     "end": 125.687,
+     "words": [
+      {
+       "w": "So",
+       "start": 124.28,
+       "end": 124.481
+      },
+      {
+       "w": "would",
+       "start": 124.481,
+       "end": 124.854
+      },
+      {
+       "w": "the",
+       "start": 124.854,
+       "end": 125.113
+      },
+      {
+       "w": "men",
+       "start": 125.113,
+       "end": 125.371
+      },
+      {
+       "w": "obey?",
+       "start": 125.371,
+       "end": 125.687
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "truce/vo/line14.mp3",
+   "start": 126.026,
+   "dur": 10.501,
+   "sentences": [
+    {
+     "text": "Christmas 1915, the generals made sure.",
+     "start": 126.026,
+     "end": 129.441,
+     "words": [
+      {
+       "w": "Christmas",
+       "start": 126.026,
+       "end": 127.124
+      },
+      {
+       "w": "1915,",
+       "start": 127.124,
+       "end": 127.7
+      },
+      {
+       "w": "the",
+       "start": 127.924,
+       "end": 128.197
+      },
+      {
+       "w": "generals",
+       "start": 128.197,
+       "end": 128.774
+      },
+      {
+       "w": "made",
+       "start": 128.774,
+       "end": 129.108
+      },
+      {
+       "w": "sure.",
+       "start": 129.108,
+       "end": 129.441
+      }
+     ]
+    },
+    {
+     "text": "Artillery was ordered to keep firing all day.",
+     "start": 129.668,
+     "end": 132.532,
+     "words": [
+      {
+       "w": "Artillery",
+       "start": 129.668,
+       "end": 130.281
+      },
+      {
+       "w": "was",
+       "start": 130.281,
+       "end": 130.544
+      },
+      {
+       "w": "ordered",
+       "start": 130.544,
+       "end": 131.041
+      },
+      {
+       "w": "to",
+       "start": 131.041,
+       "end": 131.246
+      },
+      {
+       "w": "keep",
+       "start": 131.246,
+       "end": 131.567
+      },
+      {
+       "w": "firing",
+       "start": 131.567,
+       "end": 132.006
+      },
+      {
+       "w": "all",
+       "start": 132.006,
+       "end": 132.269
+      },
+      {
+       "w": "day.",
+       "start": 132.269,
+       "end": 132.532
+      }
+     ]
+    },
+    {
+     "text": "A few small truces still broke out, and they were quickly stopped.",
+     "start": 132.747,
+     "end": 136.336,
+     "words": [
+      {
+       "w": "A",
+       "start": 132.747,
+       "end": 132.884
+      },
+      {
+       "w": "few",
+       "start": 132.884,
+       "end": 133.131
+      },
+      {
+       "w": "small",
+       "start": 133.131,
+       "end": 133.488
+      },
+      {
+       "w": "truces",
+       "start": 133.488,
+       "end": 133.9
+      },
+      {
+       "w": "still",
+       "start": 133.9,
+       "end": 134.256
+      },
+      {
+       "w": "broke",
+       "start": 134.256,
+       "end": 134.613
+      },
+      {
+       "w": "out,",
+       "start": 134.613,
+       "end": 134.86
+      },
+      {
+       "w": "and",
+       "start": 135.099,
+       "end": 135.27
+      },
+      {
+       "w": "they",
+       "start": 135.27,
+       "end": 135.479
+      },
+      {
+       "w": "were",
+       "start": 135.479,
+       "end": 135.689
+      },
+      {
+       "w": "quickly",
+       "start": 135.689,
+       "end": 136.012
+      },
+      {
+       "w": "stopped.",
+       "start": 136.012,
+       "end": 136.336
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "truce/vo/line15.mp3",
+   "start": 136.608,
+   "dur": 9.796,
+   "sentences": [
+    {
+     "text": "By Christmas 1916, after Verdun and the Somme, almost no one sang across No Man's Land.",
+     "start": 136.608,
+     "end": 142.879,
+     "words": [
+      {
+       "w": "By",
+       "start": 136.608,
+       "end": 136.937
+      },
+      {
+       "w": "Christmas",
+       "start": 136.937,
+       "end": 137.924
+      },
+      {
+       "w": "1916,",
+       "start": 137.924,
+       "end": 138.442
+      },
+      {
+       "w": "after",
+       "start": 138.672,
+       "end": 139.004
+      },
+      {
+       "w": "Verdun",
+       "start": 139.004,
+       "end": 139.386
+      },
+      {
+       "w": "and",
+       "start": 139.386,
+       "end": 139.616
+      },
+      {
+       "w": "the",
+       "start": 139.616,
+       "end": 139.845
+      },
+      {
+       "w": "Somme,",
+       "start": 139.845,
+       "end": 140.177
+      },
+      {
+       "w": "almost",
+       "start": 140.382,
+       "end": 140.818
+      },
+      {
+       "w": "no",
+       "start": 140.818,
+       "end": 141.021
+      },
+      {
+       "w": "one",
+       "start": 141.021,
+       "end": 141.283
+      },
+      {
+       "w": "sang",
+       "start": 141.283,
+       "end": 141.602
+      },
+      {
+       "w": "across",
+       "start": 141.602,
+       "end": 142.037
+      },
+      {
+       "w": "No",
+       "start": 142.037,
+       "end": 142.241
+      },
+      {
+       "w": "Man's",
+       "start": 142.241,
+       "end": 142.56
+      },
+      {
+       "w": "Land.",
+       "start": 142.56,
+       "end": 142.879
+      }
+     ]
+    },
+    {
+     "text": "The hate had grown too deep.",
+     "start": 143.109,
+     "end": 144.782,
+     "words": [
+      {
+       "w": "The",
+       "start": 143.109,
+       "end": 143.352
+      },
+      {
+       "w": "hate",
+       "start": 143.352,
+       "end": 143.649
+      },
+      {
+       "w": "had",
+       "start": 143.649,
+       "end": 143.892
+      },
+      {
+       "w": "grown",
+       "start": 143.892,
+       "end": 144.243
+      },
+      {
+       "w": "too",
+       "start": 144.243,
+       "end": 144.485
+      },
+      {
+       "w": "deep.",
+       "start": 144.485,
+       "end": 144.782
+      }
+     ]
+    },
+    {
+     "text": "It never happened again.",
+     "start": 144.977,
+     "end": 146.144,
+     "words": [
+      {
+       "w": "It",
+       "start": 144.977,
+       "end": 145.135
+      },
+      {
+       "w": "never",
+       "start": 145.135,
+       "end": 145.426
+      },
+      {
+       "w": "happened",
+       "start": 145.426,
+       "end": 145.852
+      },
+      {
+       "w": "again.",
+       "start": 145.852,
+       "end": 146.144
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "truce/vo/line16.mp3",
+   "start": 146.483,
+   "dur": 5.538,
+   "sentences": [
+    {
+     "text": "The war went on for three more Christmases.",
+     "start": 146.483,
+     "end": 149.212,
+     "words": [
+      {
+       "w": "The",
+       "start": 146.483,
+       "end": 146.745
+      },
+      {
+       "w": "war",
+       "start": 146.745,
+       "end": 147.006
+      },
+      {
+       "w": "went",
+       "start": 147.006,
+       "end": 147.325
+      },
+      {
+       "w": "on",
+       "start": 147.325,
+       "end": 147.528
+      },
+      {
+       "w": "for",
+       "start": 147.528,
+       "end": 147.79
+      },
+      {
+       "w": "three",
+       "start": 147.79,
+       "end": 148.167
+      },
+      {
+       "w": "more",
+       "start": 148.167,
+       "end": 148.486
+      },
+      {
+       "w": "Christmases.",
+       "start": 148.486,
+       "end": 149.212
+      }
+     ]
+    },
+    {
+     "text": "Millions more men never came home.",
+     "start": 149.431,
+     "end": 151.748,
+     "words": [
+      {
+       "w": "Millions",
+       "start": 149.431,
+       "end": 150.026
+      },
+      {
+       "w": "more",
+       "start": 150.026,
+       "end": 150.37
+      },
+      {
+       "w": "men",
+       "start": 150.37,
+       "end": 150.652
+      },
+      {
+       "w": "never",
+       "start": 150.652,
+       "end": 151.059
+      },
+      {
+       "w": "came",
+       "start": 151.059,
+       "end": 151.404
+      },
+      {
+       "w": "home.",
+       "start": 151.404,
+       "end": 151.748
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "truce/vo/line17.mp3",
+   "start": 152.101,
+   "dur": 10.71,
+   "sentences": [
+    {
+     "text": "The last known veteran of the truce, a Scotsman named Alfred Anderson, died in 2005, aged 109.",
+     "start": 152.101,
+     "end": 158.149,
+     "words": [
+      {
+       "w": "The",
+       "start": 152.101,
+       "end": 152.318
+      },
+      {
+       "w": "last",
+       "start": 152.318,
+       "end": 152.582
+      },
+      {
+       "w": "known",
+       "start": 152.582,
+       "end": 152.895
+      },
+      {
+       "w": "veteran",
+       "start": 152.895,
+       "end": 153.303
+      },
+      {
+       "w": "of",
+       "start": 153.303,
+       "end": 153.472
+      },
+      {
+       "w": "the",
+       "start": 153.472,
+       "end": 153.688
+      },
+      {
+       "w": "truce,",
+       "start": 153.688,
+       "end": 154.001
+      },
+      {
+       "w": "a",
+       "start": 154.248,
+       "end": 154.39
+      },
+      {
+       "w": "Scotsman",
+       "start": 154.39,
+       "end": 154.93
+      },
+      {
+       "w": "named",
+       "start": 154.93,
+       "end": 155.299
+      },
+      {
+       "w": "Alfred",
+       "start": 155.299,
+       "end": 155.725
+      },
+      {
+       "w": "Anderson,",
+       "start": 155.725,
+       "end": 156.265
+      },
+      {
+       "w": "died",
+       "start": 156.524,
+       "end": 156.91
+      },
+      {
+       "w": "in",
+       "start": 156.91,
+       "end": 157.156
+      },
+      {
+       "w": "2005,",
+       "start": 157.156,
+       "end": 157.542
+      },
+      {
+       "w": "aged",
+       "start": 157.542,
+       "end": 157.876
+      },
+      {
+       "w": "109.",
+       "start": 157.876,
+       "end": 158.149
+      }
+     ]
+    },
+    {
+     "text": "Remember that silent night?",
+     "start": 158.445,
+     "end": 161.422,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 158.445,
+       "end": 159.42
+      },
+      {
+       "w": "that",
+       "start": 159.42,
+       "end": 159.985
+      },
+      {
+       "w": "silent",
+       "start": 159.985,
+       "end": 160.755
+      },
+      {
+       "w": "night?",
+       "start": 160.755,
+       "end": 161.422
+      }
+     ]
+    },
+    {
+     "text": "He never forgot it.",
+     "start": 161.614,
+     "end": 162.812,
+     "words": [
+      {
+       "w": "He",
+       "start": 161.614,
+       "end": 161.814
+      },
+      {
+       "w": "never",
+       "start": 161.814,
+       "end": 162.184
+      },
+      {
+       "w": "forgot",
+       "start": 162.184,
+       "end": 162.612
+      },
+      {
+       "w": "it.",
+       "start": 162.612,
+       "end": 162.812
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "truce/vo/line18.mp3",
+   "start": 162.892,
+   "dur": 9.979,
+   "sentences": [
+    {
+     "text": "In 1914, the guns stopped for one night.",
+     "start": 162.892,
+     "end": 166.184,
+     "words": [
+      {
+       "w": "In",
+       "start": 162.892,
+       "end": 163.401
+      },
+      {
+       "w": "1914,",
+       "start": 163.401,
+       "end": 164.201
+      },
+      {
+       "w": "the",
+       "start": 164.466,
+       "end": 164.694
+      },
+      {
+       "w": "guns",
+       "start": 164.694,
+       "end": 164.971
+      },
+      {
+       "w": "stopped",
+       "start": 164.971,
+       "end": 165.401
+      },
+      {
+       "w": "for",
+       "start": 165.401,
+       "end": 165.628
+      },
+      {
+       "w": "one",
+       "start": 165.628,
+       "end": 165.855
+      },
+      {
+       "w": "night.",
+       "start": 165.855,
+       "end": 166.184
+      }
+     ]
+    },
+    {
+     "text": "In 1941, they started with a surprise attack.",
+     "start": 166.399,
+     "end": 169.724,
+     "words": [
+      {
+       "w": "In",
+       "start": 166.399,
+       "end": 166.882
+      },
+      {
+       "w": "1941,",
+       "start": 166.882,
+       "end": 167.64
+      },
+      {
+       "w": "they",
+       "start": 167.85,
+       "end": 168.114
+      },
+      {
+       "w": "started",
+       "start": 168.114,
+       "end": 168.522
+      },
+      {
+       "w": "with",
+       "start": 168.522,
+       "end": 168.787
+      },
+      {
+       "w": "a",
+       "start": 168.787,
+       "end": 168.907
+      },
+      {
+       "w": "surprise",
+       "start": 168.907,
+       "end": 169.363
+      },
+      {
+       "w": "attack.",
+       "start": 169.363,
+       "end": 169.724
+      }
+     ]
+    },
+    {
+     "text": "Watch Pearl Harbor next, and follow for more.",
+     "start": 169.972,
+     "end": 172.6,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 169.972,
+       "end": 170.347
+      },
+      {
+       "w": "Pearl",
+       "start": 170.347,
+       "end": 170.721
+      },
+      {
+       "w": "Harbor",
+       "start": 170.721,
+       "end": 171.153
+      },
+      {
+       "w": "next,",
+       "start": 171.153,
+       "end": 171.47
+      },
+      {
+       "w": "and",
+       "start": 171.697,
+       "end": 171.882
+      },
+      {
+       "w": "follow",
+       "start": 171.882,
+       "end": 172.189
+      },
+      {
+       "w": "for",
+       "start": 172.189,
+       "end": 172.374
+      },
+      {
+       "w": "more.",
+       "start": 172.374,
+       "end": 172.6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

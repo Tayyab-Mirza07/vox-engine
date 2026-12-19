@@ -1,0 +1,2552 @@
+{
+ "total": 166.144,
+ "lines": [
+  {
+   "index": 0,
+   "file": "bhopal/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 7.079,
+   "sentences": [
+    {
+     "text": "Half a million people went to sleep in Bhopal.",
+     "start": 0.25,
+     "end": 3.132,
+     "words": [
+      {
+       "w": "Half",
+       "start": 0.25,
+       "end": 0.564
+      },
+      {
+       "w": "a",
+       "start": 0.564,
+       "end": 0.707
+      },
+      {
+       "w": "million",
+       "start": 0.707,
+       "end": 1.192
+      },
+      {
+       "w": "people",
+       "start": 1.192,
+       "end": 1.62
+      },
+      {
+       "w": "went",
+       "start": 1.62,
+       "end": 1.934
+      },
+      {
+       "w": "to",
+       "start": 1.934,
+       "end": 2.133
+      },
+      {
+       "w": "sleep",
+       "start": 2.133,
+       "end": 2.504
+      },
+      {
+       "w": "in",
+       "start": 2.504,
+       "end": 2.704
+      },
+      {
+       "w": "Bhopal.",
+       "start": 2.704,
+       "end": 3.132
+      }
+     ]
+    },
+    {
+     "text": "Before sunrise, the air itself had turned into poison.",
+     "start": 3.663,
+     "end": 7.329,
+     "words": [
+      {
+       "w": "Before",
+       "start": 3.663,
+       "end": 4.136
+      },
+      {
+       "w": "sunrise,",
+       "start": 4.136,
+       "end": 4.672
+      },
+      {
+       "w": "the",
+       "start": 4.91,
+       "end": 5.173
+      },
+      {
+       "w": "air",
+       "start": 5.173,
+       "end": 5.435
+      },
+      {
+       "w": "itself",
+       "start": 5.435,
+       "end": 5.872
+      },
+      {
+       "w": "had",
+       "start": 5.872,
+       "end": 6.134
+      },
+      {
+       "w": "turned",
+       "start": 6.134,
+       "end": 6.571
+      },
+      {
+       "w": "into",
+       "start": 6.571,
+       "end": 6.892
+      },
+      {
+       "w": "poison.",
+       "start": 6.892,
+       "end": 7.329
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "bhopal/vo/line1.mp3",
+   "start": 7.679,
+   "dur": 3.422,
+   "sentences": [
+    {
+     "text": "These are the final hours of the Bhopal gas tragedy.",
+     "start": 7.679,
+     "end": 11.101,
+     "words": [
+      {
+       "w": "These",
+       "start": 7.679,
+       "end": 8.069
+      },
+      {
+       "w": "are",
+       "start": 8.069,
+       "end": 8.34
+      },
+      {
+       "w": "the",
+       "start": 8.34,
+       "end": 8.61
+      },
+      {
+       "w": "final",
+       "start": 8.61,
+       "end": 9
+      },
+      {
+       "w": "hours",
+       "start": 9,
+       "end": 9.39
+      },
+      {
+       "w": "of",
+       "start": 9.39,
+       "end": 9.6
+      },
+      {
+       "w": "the",
+       "start": 9.6,
+       "end": 9.87
+      },
+      {
+       "w": "Bhopal",
+       "start": 9.87,
+       "end": 10.321
+      },
+      {
+       "w": "gas",
+       "start": 10.321,
+       "end": 10.591
+      },
+      {
+       "w": "tragedy.",
+       "start": 10.591,
+       "end": 11.101
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "bhopal/vo/line2.mp3",
+   "start": 11.451,
+   "dur": 10.136,
+   "sentences": [
+    {
+     "text": "December 2nd, 1984.",
+     "start": 11.451,
+     "end": 13.682,
+     "words": [
+      {
+       "w": "December",
+       "start": 11.451,
+       "end": 12.118
+      },
+      {
+       "w": "2nd,",
+       "start": 12.118,
+       "end": 12.434
+      },
+      {
+       "w": "1984.",
+       "start": 12.656,
+       "end": 13.682
+      }
+     ]
+    },
+    {
+     "text": "Bhopal, India.",
+     "start": 14.167,
+     "end": 15.238,
+     "words": [
+      {
+       "w": "Bhopal,",
+       "start": 14.167,
+       "end": 14.741
+      },
+      {
+       "w": "India.",
+       "start": 14.741,
+       "end": 15.238
+      }
+     ]
+    },
+    {
+     "text": "On the edge of the city stands a pesticide factory, owned by the American company Union Carbide.",
+     "start": 15.809,
+     "end": 21.587,
+     "words": [
+      {
+       "w": "On",
+       "start": 15.809,
+       "end": 15.985
+      },
+      {
+       "w": "the",
+       "start": 15.985,
+       "end": 16.212
+      },
+      {
+       "w": "edge",
+       "start": 16.212,
+       "end": 16.488
+      },
+      {
+       "w": "of",
+       "start": 16.488,
+       "end": 16.664
+      },
+      {
+       "w": "the",
+       "start": 16.664,
+       "end": 16.891
+      },
+      {
+       "w": "city",
+       "start": 16.891,
+       "end": 17.167
+      },
+      {
+       "w": "stands",
+       "start": 17.167,
+       "end": 17.545
+      },
+      {
+       "w": "a",
+       "start": 17.545,
+       "end": 17.67
+      },
+      {
+       "w": "pesticide",
+       "start": 17.67,
+       "end": 18.198
+      },
+      {
+       "w": "factory,",
+       "start": 18.198,
+       "end": 18.626
+      },
+      {
+       "w": "owned",
+       "start": 18.894,
+       "end": 19.262
+      },
+      {
+       "w": "by",
+       "start": 19.262,
+       "end": 19.461
+      },
+      {
+       "w": "the",
+       "start": 19.461,
+       "end": 19.716
+      },
+      {
+       "w": "American",
+       "start": 19.716,
+       "end": 20.254
+      },
+      {
+       "w": "company",
+       "start": 20.254,
+       "end": 20.736
+      },
+      {
+       "w": "Union",
+       "start": 20.736,
+       "end": 21.105
+      },
+      {
+       "w": "Carbide.",
+       "start": 21.105,
+       "end": 21.587
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "bhopal/vo/line3.mp3",
+   "start": 21.937,
+   "dur": 9.482,
+   "sentences": [
+    {
+     "text": "Inside, a steel tank holds around forty tonnes of a chemical called methyl isocyanate.",
+     "start": 21.937,
+     "end": 27.53,
+     "words": [
+      {
+       "w": "Inside,",
+       "start": 21.937,
+       "end": 22.535
+      },
+      {
+       "w": "a",
+       "start": 22.779,
+       "end": 22.92
+      },
+      {
+       "w": "steel",
+       "start": 22.92,
+       "end": 23.285
+      },
+      {
+       "w": "tank",
+       "start": 23.285,
+       "end": 23.594
+      },
+      {
+       "w": "holds",
+       "start": 23.594,
+       "end": 23.96
+      },
+      {
+       "w": "around",
+       "start": 23.96,
+       "end": 24.381
+      },
+      {
+       "w": "forty",
+       "start": 24.381,
+       "end": 24.747
+      },
+      {
+       "w": "tonnes",
+       "start": 24.747,
+       "end": 25.169
+      },
+      {
+       "w": "of",
+       "start": 25.169,
+       "end": 25.365
+      },
+      {
+       "w": "a",
+       "start": 25.365,
+       "end": 25.506
+      },
+      {
+       "w": "chemical",
+       "start": 25.506,
+       "end": 26.04
+      },
+      {
+       "w": "called",
+       "start": 26.04,
+       "end": 26.462
+      },
+      {
+       "w": "methyl",
+       "start": 26.462,
+       "end": 26.883
+      },
+      {
+       "w": "isocyanate.",
+       "start": 26.883,
+       "end": 27.53
+      }
+     ]
+    },
+    {
+     "text": "M-I-C. Even a small leak can kill.",
+     "start": 28.005,
+     "end": 31.419,
+     "words": [
+      {
+       "w": "M-I-C.",
+       "start": 28.005,
+       "end": 28.451
+      },
+      {
+       "w": "Even",
+       "start": 28.451,
+       "end": 28.995
+      },
+      {
+       "w": "a",
+       "start": 28.995,
+       "end": 29.242
+      },
+      {
+       "w": "small",
+       "start": 29.242,
+       "end": 29.885
+      },
+      {
+       "w": "leak",
+       "start": 29.885,
+       "end": 30.43
+      },
+      {
+       "w": "can",
+       "start": 30.43,
+       "end": 30.875
+      },
+      {
+       "w": "kill.",
+       "start": 30.875,
+       "end": 31.419
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "bhopal/vo/line4.mp3",
+   "start": 31.769,
+   "dur": 7.837,
+   "sentences": [
+    {
+     "text": "The plant was losing money.",
+     "start": 31.769,
+     "end": 33.331,
+     "words": [
+      {
+       "w": "The",
+       "start": 31.769,
+       "end": 32.007
+      },
+      {
+       "w": "plant",
+       "start": 32.007,
+       "end": 32.351
+      },
+      {
+       "w": "was",
+       "start": 32.351,
+       "end": 32.59
+      },
+      {
+       "w": "losing",
+       "start": 32.59,
+       "end": 32.987
+      },
+      {
+       "w": "money.",
+       "start": 32.987,
+       "end": 33.331
+      }
+     ]
+    },
+    {
+     "text": "Staff had been cut.",
+     "start": 33.742,
+     "end": 34.85,
+     "words": [
+      {
+       "w": "Staff",
+       "start": 33.742,
+       "end": 34.085
+      },
+      {
+       "w": "had",
+       "start": 34.085,
+       "end": 34.322
+      },
+      {
+       "w": "been",
+       "start": 34.322,
+       "end": 34.613
+      },
+      {
+       "w": "cut.",
+       "start": 34.613,
+       "end": 34.85
+      }
+     ]
+    },
+    {
+     "text": "And the cooling system that kept the tank cold had been switched off months earlier.",
+     "start": 35.246,
+     "end": 39.606,
+     "words": [
+      {
+       "w": "And",
+       "start": 35.246,
+       "end": 35.461
+      },
+      {
+       "w": "the",
+       "start": 35.461,
+       "end": 35.675
+      },
+      {
+       "w": "cooling",
+       "start": 35.675,
+       "end": 36.08
+      },
+      {
+       "w": "system",
+       "start": 36.08,
+       "end": 36.437
+      },
+      {
+       "w": "that",
+       "start": 36.437,
+       "end": 36.699
+      },
+      {
+       "w": "kept",
+       "start": 36.699,
+       "end": 36.961
+      },
+      {
+       "w": "the",
+       "start": 36.961,
+       "end": 37.176
+      },
+      {
+       "w": "tank",
+       "start": 37.176,
+       "end": 37.438
+      },
+      {
+       "w": "cold",
+       "start": 37.438,
+       "end": 37.7
+      },
+      {
+       "w": "had",
+       "start": 37.7,
+       "end": 37.914
+      },
+      {
+       "w": "been",
+       "start": 37.914,
+       "end": 38.177
+      },
+      {
+       "w": "switched",
+       "start": 38.177,
+       "end": 38.629
+      },
+      {
+       "w": "off",
+       "start": 38.629,
+       "end": 38.844
+      },
+      {
+       "w": "months",
+       "start": 38.844,
+       "end": 39.201
+      },
+      {
+       "w": "earlier.",
+       "start": 39.201,
+       "end": 39.606
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "bhopal/vo/line5.mp3",
+   "start": 39.956,
+   "dur": 6.922,
+   "sentences": [
+    {
+     "text": "Around eleven at night, water got into Tank 610.",
+     "start": 39.956,
+     "end": 43.397,
+     "words": [
+      {
+       "w": "Around",
+       "start": 39.956,
+       "end": 40.345
+      },
+      {
+       "w": "eleven",
+       "start": 40.345,
+       "end": 40.733
+      },
+      {
+       "w": "at",
+       "start": 40.733,
+       "end": 40.915
+      },
+      {
+       "w": "night,",
+       "start": 40.915,
+       "end": 41.251
+      },
+      {
+       "w": "water",
+       "start": 41.501,
+       "end": 41.966
+      },
+      {
+       "w": "got",
+       "start": 41.966,
+       "end": 42.288
+      },
+      {
+       "w": "into",
+       "start": 42.288,
+       "end": 42.682
+      },
+      {
+       "w": "Tank",
+       "start": 42.682,
+       "end": 43.075
+      },
+      {
+       "w": "610.",
+       "start": 43.075,
+       "end": 43.397
+      }
+     ]
+    },
+    {
+     "text": "To this day, nobody agrees exactly how.",
+     "start": 43.963,
+     "end": 46.878,
+     "words": [
+      {
+       "w": "To",
+       "start": 43.963,
+       "end": 44.158
+      },
+      {
+       "w": "this",
+       "start": 44.158,
+       "end": 44.465
+      },
+      {
+       "w": "day,",
+       "start": 44.465,
+       "end": 44.716
+      },
+      {
+       "w": "nobody",
+       "start": 44.958,
+       "end": 45.472
+      },
+      {
+       "w": "agrees",
+       "start": 45.472,
+       "end": 45.987
+      },
+      {
+       "w": "exactly",
+       "start": 45.987,
+       "end": 46.57
+      },
+      {
+       "w": "how.",
+       "start": 46.57,
+       "end": 46.878
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "bhopal/vo/line6.mp3",
+   "start": 47.228,
+   "dur": 6.766,
+   "sentences": [
+    {
+     "text": "Workers felt their eyes burning.",
+     "start": 47.228,
+     "end": 49.172,
+     "words": [
+      {
+       "w": "Workers",
+       "start": 47.228,
+       "end": 47.707
+      },
+      {
+       "w": "felt",
+       "start": 47.707,
+       "end": 48.017
+      },
+      {
+       "w": "their",
+       "start": 48.017,
+       "end": 48.383
+      },
+      {
+       "w": "eyes",
+       "start": 48.383,
+       "end": 48.693
+      },
+      {
+       "w": "burning.",
+       "start": 48.693,
+       "end": 49.172
+      }
+     ]
+    },
+    {
+     "text": "The pressure kept rising.",
+     "start": 49.602,
+     "end": 51.056,
+     "words": [
+      {
+       "w": "The",
+       "start": 49.602,
+       "end": 49.844
+      },
+      {
+       "w": "pressure",
+       "start": 49.844,
+       "end": 50.356
+      },
+      {
+       "w": "kept",
+       "start": 50.356,
+       "end": 50.652
+      },
+      {
+       "w": "rising.",
+       "start": 50.652,
+       "end": 51.056
+      }
+     ]
+    },
+    {
+     "text": "They decided to deal with it after their tea break.",
+     "start": 51.604,
+     "end": 53.994,
+     "words": [
+      {
+       "w": "They",
+       "start": 51.604,
+       "end": 51.839
+      },
+      {
+       "w": "decided",
+       "start": 51.839,
+       "end": 52.202
+      },
+      {
+       "w": "to",
+       "start": 52.202,
+       "end": 52.351
+      },
+      {
+       "w": "deal",
+       "start": 52.351,
+       "end": 52.586
+      },
+      {
+       "w": "with",
+       "start": 52.586,
+       "end": 52.821
+      },
+      {
+       "w": "it",
+       "start": 52.821,
+       "end": 52.97
+      },
+      {
+       "w": "after",
+       "start": 52.97,
+       "end": 53.247
+      },
+      {
+       "w": "their",
+       "start": 53.247,
+       "end": 53.525
+      },
+      {
+       "w": "tea",
+       "start": 53.525,
+       "end": 53.717
+      },
+      {
+       "w": "break.",
+       "start": 53.717,
+       "end": 53.994
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "bhopal/vo/line7.mp3",
+   "start": 54.344,
+   "dur": 5.878,
+   "sentences": [
+    {
+     "text": "Shortly after midnight, the tank began to boil.",
+     "start": 54.344,
+     "end": 57.325,
+     "words": [
+      {
+       "w": "Shortly",
+       "start": 54.344,
+       "end": 54.768
+      },
+      {
+       "w": "after",
+       "start": 54.768,
+       "end": 55.093
+      },
+      {
+       "w": "midnight,",
+       "start": 55.093,
+       "end": 55.567
+      },
+      {
+       "w": "the",
+       "start": 55.804,
+       "end": 56.072
+      },
+      {
+       "w": "tank",
+       "start": 56.072,
+       "end": 56.4
+      },
+      {
+       "w": "began",
+       "start": 56.4,
+       "end": 56.788
+      },
+      {
+       "w": "to",
+       "start": 56.788,
+       "end": 56.997
+      },
+      {
+       "w": "boil.",
+       "start": 56.997,
+       "end": 57.325
+      }
+     ]
+    },
+    {
+     "text": "A white cloud burst out of the vent stack.",
+     "start": 57.737,
+     "end": 60.222,
+     "words": [
+      {
+       "w": "A",
+       "start": 57.737,
+       "end": 57.871
+      },
+      {
+       "w": "white",
+       "start": 57.871,
+       "end": 58.218
+      },
+      {
+       "w": "cloud",
+       "start": 58.218,
+       "end": 58.565
+      },
+      {
+       "w": "burst",
+       "start": 58.565,
+       "end": 58.913
+      },
+      {
+       "w": "out",
+       "start": 58.913,
+       "end": 59.153
+      },
+      {
+       "w": "of",
+       "start": 59.153,
+       "end": 59.34
+      },
+      {
+       "w": "the",
+       "start": 59.34,
+       "end": 59.581
+      },
+      {
+       "w": "vent",
+       "start": 59.581,
+       "end": 59.874
+      },
+      {
+       "w": "stack.",
+       "start": 59.874,
+       "end": 60.222
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "bhopal/vo/line8.mp3",
+   "start": 60.572,
+   "dur": 3.448,
+   "sentences": [
+    {
+     "text": "Every safety system that should have stopped it failed.",
+     "start": 60.572,
+     "end": 64.02,
+     "words": [
+      {
+       "w": "Every",
+       "start": 60.572,
+       "end": 60.948
+      },
+      {
+       "w": "safety",
+       "start": 60.948,
+       "end": 61.383
+      },
+      {
+       "w": "system",
+       "start": 61.383,
+       "end": 61.818
+      },
+      {
+       "w": "that",
+       "start": 61.818,
+       "end": 62.136
+      },
+      {
+       "w": "should",
+       "start": 62.136,
+       "end": 62.571
+      },
+      {
+       "w": "have",
+       "start": 62.571,
+       "end": 62.89
+      },
+      {
+       "w": "stopped",
+       "start": 62.89,
+       "end": 63.382
+      },
+      {
+       "w": "it",
+       "start": 63.382,
+       "end": 63.585
+      },
+      {
+       "w": "failed.",
+       "start": 63.585,
+       "end": 64.02
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "bhopal/vo/line9.mp3",
+   "start": 64.37,
+   "dur": 6.922,
+   "sentences": [
+    {
+     "text": "The gas scrubber didn't work.",
+     "start": 64.37,
+     "end": 66.022,
+     "words": [
+      {
+       "w": "The",
+       "start": 64.37,
+       "end": 64.614
+      },
+      {
+       "w": "gas",
+       "start": 64.614,
+       "end": 64.857
+      },
+      {
+       "w": "scrubber",
+       "start": 64.857,
+       "end": 65.372
+      },
+      {
+       "w": "didn't",
+       "start": 65.372,
+       "end": 65.724
+      },
+      {
+       "w": "work.",
+       "start": 65.724,
+       "end": 66.022
+      }
+     ]
+    },
+    {
+     "text": "The flare tower was down for repairs.",
+     "start": 66.513,
+     "end": 68.71,
+     "words": [
+      {
+       "w": "The",
+       "start": 66.513,
+       "end": 66.757
+      },
+      {
+       "w": "flare",
+       "start": 66.757,
+       "end": 67.11
+      },
+      {
+       "w": "tower",
+       "start": 67.11,
+       "end": 67.462
+      },
+      {
+       "w": "was",
+       "start": 67.462,
+       "end": 67.706
+      },
+      {
+       "w": "down",
+       "start": 67.706,
+       "end": 68.005
+      },
+      {
+       "w": "for",
+       "start": 68.005,
+       "end": 68.249
+      },
+      {
+       "w": "repairs.",
+       "start": 68.249,
+       "end": 68.71
+      }
+     ]
+    },
+    {
+     "text": "The water spray couldn't reach high enough.",
+     "start": 69.219,
+     "end": 71.292,
+     "words": [
+      {
+       "w": "The",
+       "start": 69.219,
+       "end": 69.424
+      },
+      {
+       "w": "water",
+       "start": 69.424,
+       "end": 69.72
+      },
+      {
+       "w": "spray",
+       "start": 69.72,
+       "end": 70.017
+      },
+      {
+       "w": "couldn't",
+       "start": 70.017,
+       "end": 70.404
+      },
+      {
+       "w": "reach",
+       "start": 70.404,
+       "end": 70.7
+      },
+      {
+       "w": "high",
+       "start": 70.7,
+       "end": 70.951
+      },
+      {
+       "w": "enough.",
+       "start": 70.951,
+       "end": 71.292
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "bhopal/vo/line10.mp3",
+   "start": 71.642,
+   "dur": 8.15,
+   "sentences": [
+    {
+     "text": "The gas was heavier than air.",
+     "start": 71.642,
+     "end": 73.392,
+     "words": [
+      {
+       "w": "The",
+       "start": 71.642,
+       "end": 71.888
+      },
+      {
+       "w": "gas",
+       "start": 71.888,
+       "end": 72.134
+      },
+      {
+       "w": "was",
+       "start": 72.134,
+       "end": 72.38
+      },
+      {
+       "w": "heavier",
+       "start": 72.38,
+       "end": 72.845
+      },
+      {
+       "w": "than",
+       "start": 72.845,
+       "end": 73.146
+      },
+      {
+       "w": "air.",
+       "start": 73.146,
+       "end": 73.392
+      }
+     ]
+    },
+    {
+     "text": "It rolled low through the streets, into the slums right next to the factory, where families were asleep.",
+     "start": 73.947,
+     "end": 79.792,
+     "words": [
+      {
+       "w": "It",
+       "start": 73.947,
+       "end": 74.124
+      },
+      {
+       "w": "rolled",
+       "start": 74.124,
+       "end": 74.502
+      },
+      {
+       "w": "low",
+       "start": 74.502,
+       "end": 74.729
+      },
+      {
+       "w": "through",
+       "start": 74.729,
+       "end": 75.158
+      },
+      {
+       "w": "the",
+       "start": 75.158,
+       "end": 75.385
+      },
+      {
+       "w": "streets,",
+       "start": 75.385,
+       "end": 75.814
+      },
+      {
+       "w": "into",
+       "start": 76.029,
+       "end": 76.303
+      },
+      {
+       "w": "the",
+       "start": 76.303,
+       "end": 76.526
+      },
+      {
+       "w": "slums",
+       "start": 76.526,
+       "end": 76.849
+      },
+      {
+       "w": "right",
+       "start": 76.849,
+       "end": 77.172
+      },
+      {
+       "w": "next",
+       "start": 77.172,
+       "end": 77.445
+      },
+      {
+       "w": "to",
+       "start": 77.445,
+       "end": 77.619
+      },
+      {
+       "w": "the",
+       "start": 77.619,
+       "end": 77.843
+      },
+      {
+       "w": "factory,",
+       "start": 77.843,
+       "end": 78.265
+      },
+      {
+       "w": "where",
+       "start": 78.265,
+       "end": 78.608
+      },
+      {
+       "w": "families",
+       "start": 78.608,
+       "end": 79.108
+      },
+      {
+       "w": "were",
+       "start": 79.108,
+       "end": 79.397
+      },
+      {
+       "w": "asleep.",
+       "start": 79.397,
+       "end": 79.792
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "bhopal/vo/line11.mp3",
+   "start": 80.142,
+   "dur": 7.105,
+   "sentences": [
+    {
+     "text": "People woke up choking, their eyes on fire.",
+     "start": 80.142,
+     "end": 83.07,
+     "words": [
+      {
+       "w": "People",
+       "start": 80.142,
+       "end": 80.569
+      },
+      {
+       "w": "woke",
+       "start": 80.569,
+       "end": 80.882
+      },
+      {
+       "w": "up",
+       "start": 80.882,
+       "end": 81.081
+      },
+      {
+       "w": "choking,",
+       "start": 81.081,
+       "end": 81.565
+      },
+      {
+       "w": "their",
+       "start": 81.73,
+       "end": 82.145
+      },
+      {
+       "w": "eyes",
+       "start": 82.145,
+       "end": 82.496
+      },
+      {
+       "w": "on",
+       "start": 82.496,
+       "end": 82.719
+      },
+      {
+       "w": "fire.",
+       "start": 82.719,
+       "end": 83.07
+      }
+     ]
+    },
+    {
+     "text": "They ran into the dark, and running only made them breathe in more.",
+     "start": 83.631,
+     "end": 87.248,
+     "words": [
+      {
+       "w": "They",
+       "start": 83.631,
+       "end": 83.896
+      },
+      {
+       "w": "ran",
+       "start": 83.896,
+       "end": 84.113
+      },
+      {
+       "w": "into",
+       "start": 84.113,
+       "end": 84.377
+      },
+      {
+       "w": "the",
+       "start": 84.377,
+       "end": 84.594
+      },
+      {
+       "w": "dark,",
+       "start": 84.594,
+       "end": 84.859
+      },
+      {
+       "w": "and",
+       "start": 85.027,
+       "end": 85.24
+      },
+      {
+       "w": "running",
+       "start": 85.24,
+       "end": 85.642
+      },
+      {
+       "w": "only",
+       "start": 85.642,
+       "end": 85.901
+      },
+      {
+       "w": "made",
+       "start": 85.901,
+       "end": 86.161
+      },
+      {
+       "w": "them",
+       "start": 86.161,
+       "end": 86.421
+      },
+      {
+       "w": "breathe",
+       "start": 86.421,
+       "end": 86.823
+      },
+      {
+       "w": "in",
+       "start": 86.823,
+       "end": 86.988
+      },
+      {
+       "w": "more.",
+       "start": 86.988,
+       "end": 87.248
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "bhopal/vo/line12.mp3",
+   "start": 87.598,
+   "dur": 3.944,
+   "sentences": [
+    {
+     "text": "The factory's public siren sounded, then was switched off.",
+     "start": 87.598,
+     "end": 91.542,
+     "words": [
+      {
+       "w": "The",
+       "start": 87.598,
+       "end": 87.87
+      },
+      {
+       "w": "factory's",
+       "start": 87.87,
+       "end": 88.445
+      },
+      {
+       "w": "public",
+       "start": 88.445,
+       "end": 88.899
+      },
+      {
+       "w": "siren",
+       "start": 88.899,
+       "end": 89.292
+      },
+      {
+       "w": "sounded,",
+       "start": 89.292,
+       "end": 89.807
+      },
+      {
+       "w": "then",
+       "start": 90.207,
+       "end": 90.513
+      },
+      {
+       "w": "was",
+       "start": 90.513,
+       "end": 90.763
+      },
+      {
+       "w": "switched",
+       "start": 90.763,
+       "end": 91.292
+      },
+      {
+       "w": "off.",
+       "start": 91.292,
+       "end": 91.542
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "bhopal/vo/line13.mp3",
+   "start": 91.892,
+   "dur": 5.825,
+   "sentences": [
+    {
+     "text": "Hospitals filled within hours.",
+     "start": 91.892,
+     "end": 93.969,
+     "words": [
+      {
+       "w": "Hospitals",
+       "start": 91.892,
+       "end": 92.574
+      },
+      {
+       "w": "filled",
+       "start": 92.574,
+       "end": 93.06
+      },
+      {
+       "w": "within",
+       "start": 93.06,
+       "end": 93.547
+      },
+      {
+       "w": "hours.",
+       "start": 93.547,
+       "end": 93.969
+      }
+     ]
+    },
+    {
+     "text": "Doctors didn't even know what the gas was, or how to treat it.",
+     "start": 94.375,
+     "end": 97.718,
+     "words": [
+      {
+       "w": "Doctors",
+       "start": 94.375,
+       "end": 94.803
+      },
+      {
+       "w": "didn't",
+       "start": 94.803,
+       "end": 95.129
+      },
+      {
+       "w": "even",
+       "start": 95.129,
+       "end": 95.406
+      },
+      {
+       "w": "know",
+       "start": 95.406,
+       "end": 95.682
+      },
+      {
+       "w": "what",
+       "start": 95.682,
+       "end": 95.958
+      },
+      {
+       "w": "the",
+       "start": 95.958,
+       "end": 96.185
+      },
+      {
+       "w": "gas",
+       "start": 96.185,
+       "end": 96.411
+      },
+      {
+       "w": "was,",
+       "start": 96.411,
+       "end": 96.637
+      },
+      {
+       "w": "or",
+       "start": 96.637,
+       "end": 96.813
+      },
+      {
+       "w": "how",
+       "start": 96.813,
+       "end": 97.039
+      },
+      {
+       "w": "to",
+       "start": 97.039,
+       "end": 97.215
+      },
+      {
+       "w": "treat",
+       "start": 97.215,
+       "end": 97.542
+      },
+      {
+       "w": "it.",
+       "start": 97.542,
+       "end": 97.718
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "bhopal/vo/line14.mp3",
+   "start": 98.068,
+   "dur": 5.329,
+   "sentences": [
+    {
+     "text": "By the time the leak stopped, around two in the morning, the cloud had spread across the city.",
+     "start": 98.068,
+     "end": 103.397,
+     "words": [
+      {
+       "w": "By",
+       "start": 98.068,
+       "end": 98.229
+      },
+      {
+       "w": "the",
+       "start": 98.229,
+       "end": 98.436
+      },
+      {
+       "w": "time",
+       "start": 98.436,
+       "end": 98.69
+      },
+      {
+       "w": "the",
+       "start": 98.69,
+       "end": 98.897
+      },
+      {
+       "w": "leak",
+       "start": 98.897,
+       "end": 99.15
+      },
+      {
+       "w": "stopped,",
+       "start": 99.15,
+       "end": 99.542
+      },
+      {
+       "w": "around",
+       "start": 99.696,
+       "end": 100.018
+      },
+      {
+       "w": "two",
+       "start": 100.018,
+       "end": 100.211
+      },
+      {
+       "w": "in",
+       "start": 100.211,
+       "end": 100.361
+      },
+      {
+       "w": "the",
+       "start": 100.361,
+       "end": 100.553
+      },
+      {
+       "w": "morning,",
+       "start": 100.553,
+       "end": 100.918
+      },
+      {
+       "w": "the",
+       "start": 101.27,
+       "end": 101.507
+      },
+      {
+       "w": "cloud",
+       "start": 101.507,
+       "end": 101.848
+      },
+      {
+       "w": "had",
+       "start": 101.848,
+       "end": 102.084
+      },
+      {
+       "w": "spread",
+       "start": 102.084,
+       "end": 102.478
+      },
+      {
+       "w": "across",
+       "start": 102.478,
+       "end": 102.872
+      },
+      {
+       "w": "the",
+       "start": 102.872,
+       "end": 103.108
+      },
+      {
+       "w": "city.",
+       "start": 103.108,
+       "end": 103.397
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "bhopal/vo/line15.mp3",
+   "start": 103.747,
+   "dur": 3.056,
+   "sentences": [
+    {
+     "text": "At sunrise, Bhopal woke up to silence.",
+     "start": 103.747,
+     "end": 106.803,
+     "words": [
+      {
+       "w": "At",
+       "start": 103.747,
+       "end": 104.014
+      },
+      {
+       "w": "sunrise,",
+       "start": 104.014,
+       "end": 104.664
+      },
+      {
+       "w": "Bhopal",
+       "start": 105.097,
+       "end": 105.546
+      },
+      {
+       "w": "woke",
+       "start": 105.546,
+       "end": 105.875
+      },
+      {
+       "w": "up",
+       "start": 105.875,
+       "end": 106.085
+      },
+      {
+       "w": "to",
+       "start": 106.085,
+       "end": 106.294
+      },
+      {
+       "w": "silence.",
+       "start": 106.294,
+       "end": 106.803
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "bhopal/vo/line16.mp3",
+   "start": 107.153,
+   "dur": 11.389,
+   "sentences": [
+    {
+     "text": "The official death toll is about three thousand eight hundred.",
+     "start": 107.153,
+     "end": 110.372,
+     "words": [
+      {
+       "w": "The",
+       "start": 107.153,
+       "end": 107.369
+      },
+      {
+       "w": "official",
+       "start": 107.369,
+       "end": 107.826
+      },
+      {
+       "w": "death",
+       "start": 107.826,
+       "end": 108.138
+      },
+      {
+       "w": "toll",
+       "start": 108.138,
+       "end": 108.402
+      },
+      {
+       "w": "is",
+       "start": 108.402,
+       "end": 108.57
+      },
+      {
+       "w": "about",
+       "start": 108.57,
+       "end": 108.883
+      },
+      {
+       "w": "three",
+       "start": 108.883,
+       "end": 109.195
+      },
+      {
+       "w": "thousand",
+       "start": 109.195,
+       "end": 109.652
+      },
+      {
+       "w": "eight",
+       "start": 109.652,
+       "end": 109.964
+      },
+      {
+       "w": "hundred.",
+       "start": 109.964,
+       "end": 110.372
+      }
+     ]
+    },
+    {
+     "text": "Other estimates say eight thousand died in the first weeks alone.",
+     "start": 111.025,
+     "end": 114.648,
+     "words": [
+      {
+       "w": "Other",
+       "start": 111.025,
+       "end": 111.359
+      },
+      {
+       "w": "estimates",
+       "start": 111.359,
+       "end": 111.899
+      },
+      {
+       "w": "say",
+       "start": 111.899,
+       "end": 112.13
+      },
+      {
+       "w": "eight",
+       "start": 112.13,
+       "end": 112.464
+      },
+      {
+       "w": "thousand",
+       "start": 112.464,
+       "end": 112.952
+      },
+      {
+       "w": "died",
+       "start": 112.952,
+       "end": 113.235
+      },
+      {
+       "w": "in",
+       "start": 113.235,
+       "end": 113.415
+      },
+      {
+       "w": "the",
+       "start": 113.415,
+       "end": 113.646
+      },
+      {
+       "w": "first",
+       "start": 113.646,
+       "end": 113.98
+      },
+      {
+       "w": "weeks",
+       "start": 113.98,
+       "end": 114.314
+      },
+      {
+       "w": "alone.",
+       "start": 114.314,
+       "end": 114.648
+      }
+     ]
+    },
+    {
+     "text": "It is still called the world's worst industrial disaster.",
+     "start": 115.199,
+     "end": 118.542,
+     "words": [
+      {
+       "w": "It",
+       "start": 115.199,
+       "end": 115.392
+      },
+      {
+       "w": "is",
+       "start": 115.392,
+       "end": 115.585
+      },
+      {
+       "w": "still",
+       "start": 115.585,
+       "end": 115.945
+      },
+      {
+       "w": "called",
+       "start": 115.945,
+       "end": 116.359
+      },
+      {
+       "w": "the",
+       "start": 116.359,
+       "end": 116.608
+      },
+      {
+       "w": "world's",
+       "start": 116.608,
+       "end": 117.022
+      },
+      {
+       "w": "worst",
+       "start": 117.022,
+       "end": 117.382
+      },
+      {
+       "w": "industrial",
+       "start": 117.382,
+       "end": 118.017
+      },
+      {
+       "w": "disaster.",
+       "start": 118.017,
+       "end": 118.542
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "bhopal/vo/line17.mp3",
+   "start": 118.892,
+   "dur": 12.069,
+   "sentences": [
+    {
+     "text": "And the man in charge?",
+     "start": 118.892,
+     "end": 119.926,
+     "words": [
+      {
+       "w": "And",
+       "start": 118.892,
+       "end": 119.082
+      },
+      {
+       "w": "the",
+       "start": 119.082,
+       "end": 119.272
+      },
+      {
+       "w": "man",
+       "start": 119.272,
+       "end": 119.462
+      },
+      {
+       "w": "in",
+       "start": 119.462,
+       "end": 119.61
+      },
+      {
+       "w": "charge?",
+       "start": 119.61,
+       "end": 119.926
+      }
+     ]
+    },
+    {
+     "text": "Four days later, Union Carbide's chairman, Warren Anderson, flew to India.",
+     "start": 120.451,
+     "end": 125.074,
+     "words": [
+      {
+       "w": "Four",
+       "start": 120.451,
+       "end": 120.737
+      },
+      {
+       "w": "days",
+       "start": 120.737,
+       "end": 121.023
+      },
+      {
+       "w": "later,",
+       "start": 121.023,
+       "end": 121.36
+      },
+      {
+       "w": "Union",
+       "start": 121.628,
+       "end": 121.999
+      },
+      {
+       "w": "Carbide's",
+       "start": 121.999,
+       "end": 122.542
+      },
+      {
+       "w": "chairman,",
+       "start": 122.542,
+       "end": 123.084
+      },
+      {
+       "w": "Warren",
+       "start": 123.084,
+       "end": 123.543
+      },
+      {
+       "w": "Anderson,",
+       "start": 123.543,
+       "end": 124.125
+      },
+      {
+       "w": "flew",
+       "start": 124.125,
+       "end": 124.461
+      },
+      {
+       "w": "to",
+       "start": 124.461,
+       "end": 124.676
+      },
+      {
+       "w": "India.",
+       "start": 124.676,
+       "end": 125.074
+      }
+     ]
+    },
+    {
+     "text": "He was arrested, released on bail within hours, and flown out.",
+     "start": 125.608,
+     "end": 129.375,
+     "words": [
+      {
+       "w": "He",
+       "start": 125.608,
+       "end": 125.77
+      },
+      {
+       "w": "was",
+       "start": 125.77,
+       "end": 125.979
+      },
+      {
+       "w": "arrested,",
+       "start": 125.979,
+       "end": 126.419
+      },
+      {
+       "w": "released",
+       "start": 126.677,
+       "end": 127.191
+      },
+      {
+       "w": "on",
+       "start": 127.191,
+       "end": 127.38
+      },
+      {
+       "w": "bail",
+       "start": 127.38,
+       "end": 127.678
+      },
+      {
+       "w": "within",
+       "start": 127.678,
+       "end": 128.083
+      },
+      {
+       "w": "hours,",
+       "start": 128.083,
+       "end": 128.435
+      },
+      {
+       "w": "and",
+       "start": 128.63,
+       "end": 128.846
+      },
+      {
+       "w": "flown",
+       "start": 128.846,
+       "end": 129.159
+      },
+      {
+       "w": "out.",
+       "start": 129.159,
+       "end": 129.375
+      }
+     ]
+    },
+    {
+     "text": "He never came back.",
+     "start": 129.899,
+     "end": 130.961,
+     "words": [
+      {
+       "w": "He",
+       "start": 129.899,
+       "end": 130.076
+      },
+      {
+       "w": "never",
+       "start": 130.076,
+       "end": 130.405
+      },
+      {
+       "w": "came",
+       "start": 130.405,
+       "end": 130.683
+      },
+      {
+       "w": "back.",
+       "start": 130.683,
+       "end": 130.961
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "bhopal/vo/line18.mp3",
+   "start": 131.311,
+   "dur": 9.038,
+   "sentences": [
+    {
+     "text": "In 1989, Union Carbide settled for four hundred seventy million dollars.",
+     "start": 131.311,
+     "end": 136.645,
+     "words": [
+      {
+       "w": "In",
+       "start": 131.311,
+       "end": 131.496
+      },
+      {
+       "w": "1989,",
+       "start": 131.496,
+       "end": 132.525
+      },
+      {
+       "w": "Union",
+       "start": 132.742,
+       "end": 133.118
+      },
+      {
+       "w": "Carbide",
+       "start": 133.118,
+       "end": 133.609
+      },
+      {
+       "w": "settled",
+       "start": 133.609,
+       "end": 134.101
+      },
+      {
+       "w": "for",
+       "start": 134.101,
+       "end": 134.361
+      },
+      {
+       "w": "four",
+       "start": 134.361,
+       "end": 134.679
+      },
+      {
+       "w": "hundred",
+       "start": 134.679,
+       "end": 135.171
+      },
+      {
+       "w": "seventy",
+       "start": 135.171,
+       "end": 135.662
+      },
+      {
+       "w": "million",
+       "start": 135.662,
+       "end": 136.154
+      },
+      {
+       "w": "dollars.",
+       "start": 136.154,
+       "end": 136.645
+      }
+     ]
+    },
+    {
+     "text": "Most survivors received only a few hundred dollars each.",
+     "start": 137.152,
+     "end": 140.349,
+     "words": [
+      {
+       "w": "Most",
+       "start": 137.152,
+       "end": 137.443
+      },
+      {
+       "w": "survivors",
+       "start": 137.443,
+       "end": 137.998
+      },
+      {
+       "w": "received",
+       "start": 137.998,
+       "end": 138.5
+      },
+      {
+       "w": "only",
+       "start": 138.5,
+       "end": 138.79
+      },
+      {
+       "w": "a",
+       "start": 138.79,
+       "end": 138.922
+      },
+      {
+       "w": "few",
+       "start": 138.922,
+       "end": 139.16
+      },
+      {
+       "w": "hundred",
+       "start": 139.16,
+       "end": 139.609
+      },
+      {
+       "w": "dollars",
+       "start": 139.609,
+       "end": 140.059
+      },
+      {
+       "w": "each.",
+       "start": 140.059,
+       "end": 140.349
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "bhopal/vo/line19.mp3",
+   "start": 140.699,
+   "dur": 6.818,
+   "sentences": [
+    {
+     "text": "In 2010, seven former Indian managers were finally convicted.",
+     "start": 140.699,
+     "end": 145.062,
+     "words": [
+      {
+       "w": "In",
+       "start": 140.699,
+       "end": 140.926
+      },
+      {
+       "w": "2010,",
+       "start": 140.926,
+       "end": 141.605
+      },
+      {
+       "w": "seven",
+       "start": 141.861,
+       "end": 142.236
+      },
+      {
+       "w": "former",
+       "start": 142.236,
+       "end": 142.669
+      },
+      {
+       "w": "Indian",
+       "start": 142.669,
+       "end": 143.101
+      },
+      {
+       "w": "managers",
+       "start": 143.101,
+       "end": 143.649
+      },
+      {
+       "w": "were",
+       "start": 143.649,
+       "end": 143.966
+      },
+      {
+       "w": "finally",
+       "start": 143.966,
+       "end": 144.457
+      },
+      {
+       "w": "convicted.",
+       "start": 144.457,
+       "end": 145.062
+      }
+     ]
+    },
+    {
+     "text": "Their sentence: two years.",
+     "start": 145.548,
+     "end": 147.517,
+     "words": [
+      {
+       "w": "Their",
+       "start": 145.548,
+       "end": 145.841
+      },
+      {
+       "w": "sentence:",
+       "start": 145.841,
+       "end": 146.269
+      },
+      {
+       "w": "two",
+       "start": 146.734,
+       "end": 147.054
+      },
+      {
+       "w": "years.",
+       "start": 147.054,
+       "end": 147.517
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "bhopal/vo/line20.mp3",
+   "start": 147.867,
+   "dur": 8.777,
+   "sentences": [
+    {
+     "text": "In 2025, more than three hundred tonnes of toxic waste were finally trucked away.",
+     "start": 147.867,
+     "end": 153.342,
+     "words": [
+      {
+       "w": "In",
+       "start": 147.867,
+       "end": 148.071
+      },
+      {
+       "w": "2025,",
+       "start": 148.071,
+       "end": 149.088
+      },
+      {
+       "w": "more",
+       "start": 149.279,
+       "end": 149.565
+      },
+      {
+       "w": "than",
+       "start": 149.565,
+       "end": 149.852
+      },
+      {
+       "w": "three",
+       "start": 149.852,
+       "end": 150.19
+      },
+      {
+       "w": "hundred",
+       "start": 150.19,
+       "end": 150.633
+      },
+      {
+       "w": "tonnes",
+       "start": 150.633,
+       "end": 151.024
+      },
+      {
+       "w": "of",
+       "start": 151.024,
+       "end": 151.206
+      },
+      {
+       "w": "toxic",
+       "start": 151.206,
+       "end": 151.545
+      },
+      {
+       "w": "waste",
+       "start": 151.545,
+       "end": 151.884
+      },
+      {
+       "w": "were",
+       "start": 151.884,
+       "end": 152.17
+      },
+      {
+       "w": "finally",
+       "start": 152.17,
+       "end": 152.613
+      },
+      {
+       "w": "trucked",
+       "start": 152.613,
+       "end": 153.056
+      },
+      {
+       "w": "away.",
+       "start": 153.056,
+       "end": 153.342
+      }
+     ]
+    },
+    {
+     "text": "Survivors say the water is still poisoned.",
+     "start": 153.814,
+     "end": 156.644,
+     "words": [
+      {
+       "w": "Survivors",
+       "start": 153.814,
+       "end": 154.467
+      },
+      {
+       "w": "say",
+       "start": 154.467,
+       "end": 154.747
+      },
+      {
+       "w": "the",
+       "start": 154.747,
+       "end": 155.027
+      },
+      {
+       "w": "water",
+       "start": 155.027,
+       "end": 155.431
+      },
+      {
+       "w": "is",
+       "start": 155.431,
+       "end": 155.649
+      },
+      {
+       "w": "still",
+       "start": 155.649,
+       "end": 156.053
+      },
+      {
+       "w": "poisoned.",
+       "start": 156.053,
+       "end": 156.644
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "bhopal/vo/line21.mp3",
+   "start": 156.994,
+   "dur": 7.549,
+   "sentences": [
+    {
+     "text": "Could this have been stopped?",
+     "start": 156.994,
+     "end": 158.175,
+     "words": [
+      {
+       "w": "Could",
+       "start": 156.994,
+       "end": 157.238
+      },
+      {
+       "w": "this",
+       "start": 157.238,
+       "end": 157.444
+      },
+      {
+       "w": "have",
+       "start": 157.444,
+       "end": 157.65
+      },
+      {
+       "w": "been",
+       "start": 157.65,
+       "end": 157.856
+      },
+      {
+       "w": "stopped?",
+       "start": 157.856,
+       "end": 158.175
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 158.684,
+     "end": 159.676,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 158.684,
+       "end": 158.89
+      },
+      {
+       "w": "me",
+       "start": 158.89,
+       "end": 159.021
+      },
+      {
+       "w": "in",
+       "start": 159.021,
+       "end": 159.152
+      },
+      {
+       "w": "the",
+       "start": 159.152,
+       "end": 159.321
+      },
+      {
+       "w": "comments.",
+       "start": 159.321,
+       "end": 159.676
+      }
+     ]
+    },
+    {
+     "text": "Then watch FINAL HOURS number four, Pompeii.",
+     "start": 160.073,
+     "end": 163.173,
+     "words": [
+      {
+       "w": "Then",
+       "start": 160.073,
+       "end": 160.398
+      },
+      {
+       "w": "watch",
+       "start": 160.398,
+       "end": 160.781
+      },
+      {
+       "w": "FINAL",
+       "start": 160.781,
+       "end": 161.164
+      },
+      {
+       "w": "HOURS",
+       "start": 161.164,
+       "end": 161.547
+      },
+      {
+       "w": "number",
+       "start": 161.547,
+       "end": 161.989
+      },
+      {
+       "w": "four,",
+       "start": 161.989,
+       "end": 162.313
+      },
+      {
+       "w": "Pompeii.",
+       "start": 162.603,
+       "end": 163.173
+      }
+     ]
+    },
+    {
+     "text": "And follow for more.",
+     "start": 163.535,
+     "end": 164.544,
+     "words": [
+      {
+       "w": "And",
+       "start": 163.535,
+       "end": 163.741
+      },
+      {
+       "w": "follow",
+       "start": 163.741,
+       "end": 164.085
+      },
+      {
+       "w": "for",
+       "start": 164.085,
+       "end": 164.291
+      },
+      {
+       "w": "more.",
+       "start": 164.291,
+       "end": 164.544
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1782 @@
+{
+ "total": 116.504,
+ "lines": [
+  {
+   "index": 0,
+   "file": "bundy/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.016,
+   "sentences": [
+    {
+     "text": "A killer starved himself for months.",
+     "start": 0.25,
+     "end": 2.554,
+     "words": [
+      {
+       "w": "A",
+       "start": 0.25,
+       "end": 0.398
+      },
+      {
+       "w": "killer",
+       "start": 0.398,
+       "end": 0.841
+      },
+      {
+       "w": "starved",
+       "start": 0.841,
+       "end": 1.343
+      },
+      {
+       "w": "himself",
+       "start": 1.343,
+       "end": 1.845
+      },
+      {
+       "w": "for",
+       "start": 1.845,
+       "end": 2.111
+      },
+      {
+       "w": "months.",
+       "start": 2.111,
+       "end": 2.554
+      }
+     ]
+    },
+    {
+     "text": "Just to fit through a hole in his jail ceiling.",
+     "start": 2.8,
+     "end": 5.266,
+     "words": [
+      {
+       "w": "Just",
+       "start": 2.8,
+       "end": 3.061
+      },
+      {
+       "w": "to",
+       "start": 3.061,
+       "end": 3.226
+      },
+      {
+       "w": "fit",
+       "start": 3.226,
+       "end": 3.44
+      },
+      {
+       "w": "through",
+       "start": 3.44,
+       "end": 3.843
+      },
+      {
+       "w": "a",
+       "start": 3.843,
+       "end": 3.961
+      },
+      {
+       "w": "hole",
+       "start": 3.961,
+       "end": 4.222
+      },
+      {
+       "w": "in",
+       "start": 4.222,
+       "end": 4.388
+      },
+      {
+       "w": "his",
+       "start": 4.388,
+       "end": 4.602
+      },
+      {
+       "w": "jail",
+       "start": 4.602,
+       "end": 4.862
+      },
+      {
+       "w": "ceiling.",
+       "start": 4.862,
+       "end": 5.266
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "bundy/vo/line1.mp3",
+   "start": 6.016,
+   "dur": 5.956,
+   "sentences": [
+    {
+     "text": "His name was Ted Bundy.",
+     "start": 6.016,
+     "end": 7.822,
+     "words": [
+      {
+       "w": "His",
+       "start": 6.016,
+       "end": 6.334
+      },
+      {
+       "w": "name",
+       "start": 6.334,
+       "end": 6.724
+      },
+      {
+       "w": "was",
+       "start": 6.724,
+       "end": 7.043
+      },
+      {
+       "w": "Ted",
+       "start": 7.043,
+       "end": 7.362
+      },
+      {
+       "w": "Bundy.",
+       "start": 7.362,
+       "end": 7.822
+      }
+     ]
+    },
+    {
+     "text": "One of the most notorious serial killers in American history.",
+     "start": 8.304,
+     "end": 11.701,
+     "words": [
+      {
+       "w": "One",
+       "start": 8.304,
+       "end": 8.536
+      },
+      {
+       "w": "of",
+       "start": 8.536,
+       "end": 8.716
+      },
+      {
+       "w": "the",
+       "start": 8.716,
+       "end": 8.948
+      },
+      {
+       "w": "most",
+       "start": 8.948,
+       "end": 9.231
+      },
+      {
+       "w": "notorious",
+       "start": 9.231,
+       "end": 9.771
+      },
+      {
+       "w": "serial",
+       "start": 9.771,
+       "end": 10.157
+      },
+      {
+       "w": "killers",
+       "start": 10.157,
+       "end": 10.595
+      },
+      {
+       "w": "in",
+       "start": 10.595,
+       "end": 10.775
+      },
+      {
+       "w": "American",
+       "start": 10.775,
+       "end": 11.264
+      },
+      {
+       "w": "history.",
+       "start": 11.264,
+       "end": 11.701
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "bundy/vo/line2.mp3",
+   "start": 12.721,
+   "dur": 8.856,
+   "sentences": [
+    {
+     "text": "June 1977.",
+     "start": 12.721,
+     "end": 14.57,
+     "words": [
+      {
+       "w": "June",
+       "start": 12.721,
+       "end": 13.098
+      },
+      {
+       "w": "1977.",
+       "start": 13.098,
+       "end": 14.57
+      }
+     ]
+    },
+    {
+     "text": "Aspen, Colorado.",
+     "start": 15.048,
+     "end": 16.153,
+     "words": [
+      {
+       "w": "Aspen,",
+       "start": 15.048,
+       "end": 15.497
+      },
+      {
+       "w": "Colorado.",
+       "start": 15.497,
+       "end": 16.153
+      }
+     ]
+    },
+    {
+     "text": "Bundy was acting as his own lawyer, so he was allowed into the courthouse law library.",
+     "start": 16.673,
+     "end": 21.577,
+     "words": [
+      {
+       "w": "Bundy",
+       "start": 16.673,
+       "end": 17.021
+      },
+      {
+       "w": "was",
+       "start": 17.021,
+       "end": 17.263
+      },
+      {
+       "w": "acting",
+       "start": 17.263,
+       "end": 17.665
+      },
+      {
+       "w": "as",
+       "start": 17.665,
+       "end": 17.853
+      },
+      {
+       "w": "his",
+       "start": 17.853,
+       "end": 18.094
+      },
+      {
+       "w": "own",
+       "start": 18.094,
+       "end": 18.336
+      },
+      {
+       "w": "lawyer,",
+       "start": 18.336,
+       "end": 18.738
+      },
+      {
+       "w": "so",
+       "start": 18.965,
+       "end": 19.133
+      },
+      {
+       "w": "he",
+       "start": 19.133,
+       "end": 19.301
+      },
+      {
+       "w": "was",
+       "start": 19.301,
+       "end": 19.516
+      },
+      {
+       "w": "allowed",
+       "start": 19.516,
+       "end": 19.924
+      },
+      {
+       "w": "into",
+       "start": 19.924,
+       "end": 20.187
+      },
+      {
+       "w": "the",
+       "start": 20.187,
+       "end": 20.403
+      },
+      {
+       "w": "courthouse",
+       "start": 20.403,
+       "end": 20.954
+      },
+      {
+       "w": "law",
+       "start": 20.954,
+       "end": 21.17
+      },
+      {
+       "w": "library.",
+       "start": 21.17,
+       "end": 21.577
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "bundy/vo/line3.mp3",
+   "start": 22.327,
+   "dur": 4.075,
+   "sentences": [
+    {
+     "text": "Then he jumped from a second floor window, and ran into the mountains.",
+     "start": 22.327,
+     "end": 26.402,
+     "words": [
+      {
+       "w": "Then",
+       "start": 22.327,
+       "end": 22.624
+      },
+      {
+       "w": "he",
+       "start": 22.624,
+       "end": 22.813
+      },
+      {
+       "w": "jumped",
+       "start": 22.813,
+       "end": 23.218
+      },
+      {
+       "w": "from",
+       "start": 23.218,
+       "end": 23.514
+      },
+      {
+       "w": "a",
+       "start": 23.514,
+       "end": 23.649
+      },
+      {
+       "w": "second",
+       "start": 23.649,
+       "end": 24.054
+      },
+      {
+       "w": "floor",
+       "start": 24.054,
+       "end": 24.405
+      },
+      {
+       "w": "window,",
+       "start": 24.405,
+       "end": 24.81
+      },
+      {
+       "w": "and",
+       "start": 24.81,
+       "end": 25.053
+      },
+      {
+       "w": "ran",
+       "start": 25.053,
+       "end": 25.296
+      },
+      {
+       "w": "into",
+       "start": 25.296,
+       "end": 25.592
+      },
+      {
+       "w": "the",
+       "start": 25.592,
+       "end": 25.835
+      },
+      {
+       "w": "mountains.",
+       "start": 25.835,
+       "end": 26.402
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "bundy/vo/line4.mp3",
+   "start": 27.152,
+   "dur": 6.008,
+   "sentences": [
+    {
+     "text": "He was free for six days, until a deputy spotted a car weaving on the road.",
+     "start": 27.152,
+     "end": 31.872,
+     "words": [
+      {
+       "w": "He",
+       "start": 27.152,
+       "end": 27.358
+      },
+      {
+       "w": "was",
+       "start": 27.358,
+       "end": 27.623
+      },
+      {
+       "w": "free",
+       "start": 27.623,
+       "end": 27.947
+      },
+      {
+       "w": "for",
+       "start": 27.947,
+       "end": 28.212
+      },
+      {
+       "w": "six",
+       "start": 28.212,
+       "end": 28.477
+      },
+      {
+       "w": "days,",
+       "start": 28.477,
+       "end": 28.801
+      },
+      {
+       "w": "until",
+       "start": 29.031,
+       "end": 29.373
+      },
+      {
+       "w": "a",
+       "start": 29.373,
+       "end": 29.504
+      },
+      {
+       "w": "deputy",
+       "start": 29.504,
+       "end": 29.899
+      },
+      {
+       "w": "spotted",
+       "start": 29.899,
+       "end": 30.346
+      },
+      {
+       "w": "a",
+       "start": 30.346,
+       "end": 30.477
+      },
+      {
+       "w": "car",
+       "start": 30.477,
+       "end": 30.714
+      },
+      {
+       "w": "weaving",
+       "start": 30.714,
+       "end": 31.161
+      },
+      {
+       "w": "on",
+       "start": 31.161,
+       "end": 31.345
+      },
+      {
+       "w": "the",
+       "start": 31.345,
+       "end": 31.582
+      },
+      {
+       "w": "road.",
+       "start": 31.582,
+       "end": 31.872
+      }
+     ]
+    },
+    {
+     "text": "It was Bundy.",
+     "start": 32.411,
+     "end": 33.16,
+     "words": [
+      {
+       "w": "It",
+       "start": 32.411,
+       "end": 32.592
+      },
+      {
+       "w": "was",
+       "start": 32.592,
+       "end": 32.824
+      },
+      {
+       "w": "Bundy.",
+       "start": 32.824,
+       "end": 33.16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "bundy/vo/line5.mp3",
+   "start": 33.91,
+   "dur": 5.982,
+   "sentences": [
+    {
+     "text": "They moved him to the Garfield County jail in Glenwood Springs.",
+     "start": 33.91,
+     "end": 37.31,
+     "words": [
+      {
+       "w": "They",
+       "start": 33.91,
+       "end": 34.183
+      },
+      {
+       "w": "moved",
+       "start": 34.183,
+       "end": 34.506
+      },
+      {
+       "w": "him",
+       "start": 34.506,
+       "end": 34.729
+      },
+      {
+       "w": "to",
+       "start": 34.729,
+       "end": 34.903
+      },
+      {
+       "w": "the",
+       "start": 34.903,
+       "end": 35.126
+      },
+      {
+       "w": "Garfield",
+       "start": 35.126,
+       "end": 35.598
+      },
+      {
+       "w": "County",
+       "start": 35.598,
+       "end": 35.97
+      },
+      {
+       "w": "jail",
+       "start": 35.97,
+       "end": 36.243
+      },
+      {
+       "w": "in",
+       "start": 36.243,
+       "end": 36.417
+      },
+      {
+       "w": "Glenwood",
+       "start": 36.417,
+       "end": 36.888
+      },
+      {
+       "w": "Springs.",
+       "start": 36.888,
+       "end": 37.31
+      }
+     ]
+    },
+    {
+     "text": "But he was already planning again.",
+     "start": 37.791,
+     "end": 39.892,
+     "words": [
+      {
+       "w": "But",
+       "start": 37.791,
+       "end": 38.047
+      },
+      {
+       "w": "he",
+       "start": 38.047,
+       "end": 38.246
+      },
+      {
+       "w": "was",
+       "start": 38.246,
+       "end": 38.501
+      },
+      {
+       "w": "already",
+       "start": 38.501,
+       "end": 38.984
+      },
+      {
+       "w": "planning",
+       "start": 38.984,
+       "end": 39.523
+      },
+      {
+       "w": "again.",
+       "start": 39.523,
+       "end": 39.892
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "bundy/vo/line6.mp3",
+   "start": 40.642,
+   "dur": 5.068,
+   "sentences": [
+    {
+     "text": "Above his cell, there was a light fixture in the ceiling.",
+     "start": 40.642,
+     "end": 43.497,
+     "words": [
+      {
+       "w": "Above",
+       "start": 40.642,
+       "end": 40.944
+      },
+      {
+       "w": "his",
+       "start": 40.944,
+       "end": 41.153
+      },
+      {
+       "w": "cell,",
+       "start": 41.153,
+       "end": 41.408
+      },
+      {
+       "w": "there",
+       "start": 41.408,
+       "end": 41.71
+      },
+      {
+       "w": "was",
+       "start": 41.71,
+       "end": 41.919
+      },
+      {
+       "w": "a",
+       "start": 41.919,
+       "end": 42.035
+      },
+      {
+       "w": "light",
+       "start": 42.035,
+       "end": 42.337
+      },
+      {
+       "w": "fixture",
+       "start": 42.337,
+       "end": 42.731
+      },
+      {
+       "w": "in",
+       "start": 42.731,
+       "end": 42.894
+      },
+      {
+       "w": "the",
+       "start": 42.894,
+       "end": 43.103
+      },
+      {
+       "w": "ceiling.",
+       "start": 43.103,
+       "end": 43.497
+      }
+     ]
+    },
+    {
+     "text": "A hole about one foot square.",
+     "start": 43.912,
+     "end": 45.71,
+     "words": [
+      {
+       "w": "A",
+       "start": 43.912,
+       "end": 44.052
+      },
+      {
+       "w": "hole",
+       "start": 44.052,
+       "end": 44.361
+      },
+      {
+       "w": "about",
+       "start": 44.361,
+       "end": 44.727
+      },
+      {
+       "w": "one",
+       "start": 44.727,
+       "end": 44.979
+      },
+      {
+       "w": "foot",
+       "start": 44.979,
+       "end": 45.289
+      },
+      {
+       "w": "square.",
+       "start": 45.289,
+       "end": 45.71
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "bundy/vo/line7.mp3",
+   "start": 46.46,
+   "dur": 7.21,
+   "sentences": [
+    {
+     "text": "Too small for him.",
+     "start": 46.46,
+     "end": 47.478,
+     "words": [
+      {
+       "w": "Too",
+       "start": 46.46,
+       "end": 46.689
+      },
+      {
+       "w": "small",
+       "start": 46.689,
+       "end": 47.02
+      },
+      {
+       "w": "for",
+       "start": 47.02,
+       "end": 47.249
+      },
+      {
+       "w": "him.",
+       "start": 47.249,
+       "end": 47.478
+      }
+     ]
+    },
+    {
+     "text": "So he made himself smaller.",
+     "start": 47.949,
+     "end": 49.698,
+     "words": [
+      {
+       "w": "So",
+       "start": 47.949,
+       "end": 48.156
+      },
+      {
+       "w": "he",
+       "start": 48.156,
+       "end": 48.364
+      },
+      {
+       "w": "made",
+       "start": 48.364,
+       "end": 48.69
+      },
+      {
+       "w": "himself",
+       "start": 48.69,
+       "end": 49.194
+      },
+      {
+       "w": "smaller.",
+       "start": 49.194,
+       "end": 49.698
+      }
+     ]
+    },
+    {
+     "text": "He ate less and less, and lost about thirty pounds.",
+     "start": 50.179,
+     "end": 53.67,
+     "words": [
+      {
+       "w": "He",
+       "start": 50.179,
+       "end": 50.406
+      },
+      {
+       "w": "ate",
+       "start": 50.406,
+       "end": 50.699
+      },
+      {
+       "w": "less",
+       "start": 50.699,
+       "end": 51.058
+      },
+      {
+       "w": "and",
+       "start": 51.058,
+       "end": 51.351
+      },
+      {
+       "w": "less,",
+       "start": 51.351,
+       "end": 51.709
+      },
+      {
+       "w": "and",
+       "start": 51.88,
+       "end": 52.136
+      },
+      {
+       "w": "lost",
+       "start": 52.136,
+       "end": 52.449
+      },
+      {
+       "w": "about",
+       "start": 52.449,
+       "end": 52.818
+      },
+      {
+       "w": "thirty",
+       "start": 52.818,
+       "end": 53.244
+      },
+      {
+       "w": "pounds.",
+       "start": 53.244,
+       "end": 53.67
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "bundy/vo/line8.mp3",
+   "start": 54.42,
+   "dur": 4.389,
+   "sentences": [
+    {
+     "text": "He got a hacksaw blade, and night after night, he worked on that ceiling.",
+     "start": 54.42,
+     "end": 58.808,
+     "words": [
+      {
+       "w": "He",
+       "start": 54.42,
+       "end": 54.603
+      },
+      {
+       "w": "got",
+       "start": 54.603,
+       "end": 54.838
+      },
+      {
+       "w": "a",
+       "start": 54.838,
+       "end": 54.969
+      },
+      {
+       "w": "hacksaw",
+       "start": 54.969,
+       "end": 55.413
+      },
+      {
+       "w": "blade,",
+       "start": 55.413,
+       "end": 55.753
+      },
+      {
+       "w": "and",
+       "start": 55.936,
+       "end": 56.17
+      },
+      {
+       "w": "night",
+       "start": 56.17,
+       "end": 56.507
+      },
+      {
+       "w": "after",
+       "start": 56.507,
+       "end": 56.844
+      },
+      {
+       "w": "night,",
+       "start": 56.844,
+       "end": 57.181
+      },
+      {
+       "w": "he",
+       "start": 57.37,
+       "end": 57.547
+      },
+      {
+       "w": "worked",
+       "start": 57.547,
+       "end": 57.925
+      },
+      {
+       "w": "on",
+       "start": 57.925,
+       "end": 58.102
+      },
+      {
+       "w": "that",
+       "start": 58.102,
+       "end": 58.379
+      },
+      {
+       "w": "ceiling.",
+       "start": 58.379,
+       "end": 58.808
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "bundy/vo/line9.mp3",
+   "start": 59.558,
+   "dur": 6.792,
+   "sentences": [
+    {
+     "text": "December 30th, 1977.",
+     "start": 59.558,
+     "end": 62.09,
+     "words": [
+      {
+       "w": "December",
+       "start": 59.558,
+       "end": 60.138
+      },
+      {
+       "w": "30th,",
+       "start": 60.138,
+       "end": 60.778
+      },
+      {
+       "w": "1977.",
+       "start": 60.778,
+       "end": 62.09
+      }
+     ]
+    },
+    {
+     "text": "Bundy squeezed through the hole, and crawled into the darkness above.",
+     "start": 62.676,
+     "end": 66.35,
+     "words": [
+      {
+       "w": "Bundy",
+       "start": 62.676,
+       "end": 62.995
+      },
+      {
+       "w": "squeezed",
+       "start": 62.995,
+       "end": 63.461
+      },
+      {
+       "w": "through",
+       "start": 63.461,
+       "end": 63.877
+      },
+      {
+       "w": "the",
+       "start": 63.877,
+       "end": 64.098
+      },
+      {
+       "w": "hole,",
+       "start": 64.098,
+       "end": 64.368
+      },
+      {
+       "w": "and",
+       "start": 64.536,
+       "end": 64.745
+      },
+      {
+       "w": "crawled",
+       "start": 64.745,
+       "end": 65.141
+      },
+      {
+       "w": "into",
+       "start": 65.141,
+       "end": 65.396
+      },
+      {
+       "w": "the",
+       "start": 65.396,
+       "end": 65.606
+      },
+      {
+       "w": "darkness",
+       "start": 65.606,
+       "end": 66.048
+      },
+      {
+       "w": "above.",
+       "start": 66.048,
+       "end": 66.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "bundy/vo/line10.mp3",
+   "start": 67.1,
+   "dur": 3.291,
+   "sentences": [
+    {
+     "text": "He found his way out of the building, and walked into the snow.",
+     "start": 67.1,
+     "end": 70.392,
+     "words": [
+      {
+       "w": "He",
+       "start": 67.1,
+       "end": 67.246
+      },
+      {
+       "w": "found",
+       "start": 67.246,
+       "end": 67.518
+      },
+      {
+       "w": "his",
+       "start": 67.518,
+       "end": 67.706
+      },
+      {
+       "w": "way",
+       "start": 67.706,
+       "end": 67.894
+      },
+      {
+       "w": "out",
+       "start": 67.894,
+       "end": 68.081
+      },
+      {
+       "w": "of",
+       "start": 68.081,
+       "end": 68.228
+      },
+      {
+       "w": "the",
+       "start": 68.228,
+       "end": 68.415
+      },
+      {
+       "w": "building,",
+       "start": 68.415,
+       "end": 68.812
+      },
+      {
+       "w": "and",
+       "start": 68.983,
+       "end": 69.214
+      },
+      {
+       "w": "walked",
+       "start": 69.214,
+       "end": 69.598
+      },
+      {
+       "w": "into",
+       "start": 69.598,
+       "end": 69.879
+      },
+      {
+       "w": "the",
+       "start": 69.879,
+       "end": 70.11
+      },
+      {
+       "w": "snow.",
+       "start": 70.11,
+       "end": 70.392
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "bundy/vo/line11.mp3",
+   "start": 71.142,
+   "dur": 2.717,
+   "sentences": [
+    {
+     "text": "Nobody noticed he was gone until the next day.",
+     "start": 71.142,
+     "end": 73.858,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 71.142,
+       "end": 71.545
+      },
+      {
+       "w": "noticed",
+       "start": 71.545,
+       "end": 72.002
+      },
+      {
+       "w": "he",
+       "start": 72.002,
+       "end": 72.191
+      },
+      {
+       "w": "was",
+       "start": 72.191,
+       "end": 72.433
+      },
+      {
+       "w": "gone",
+       "start": 72.433,
+       "end": 72.729
+      },
+      {
+       "w": "until",
+       "start": 72.729,
+       "end": 73.078
+      },
+      {
+       "w": "the",
+       "start": 73.078,
+       "end": 73.32
+      },
+      {
+       "w": "next",
+       "start": 73.32,
+       "end": 73.616
+      },
+      {
+       "w": "day.",
+       "start": 73.616,
+       "end": 73.858
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "bundy/vo/line12.mp3",
+   "start": 74.608,
+   "dur": 5.642,
+   "sentences": [
+    {
+     "text": "By then, he was halfway across the country.",
+     "start": 74.608,
+     "end": 77.136,
+     "words": [
+      {
+       "w": "By",
+       "start": 74.608,
+       "end": 74.85
+      },
+      {
+       "w": "then,",
+       "start": 74.85,
+       "end": 75.229
+      },
+      {
+       "w": "he",
+       "start": 75.413,
+       "end": 75.576
+      },
+      {
+       "w": "was",
+       "start": 75.576,
+       "end": 75.785
+      },
+      {
+       "w": "halfway",
+       "start": 75.785,
+       "end": 76.181
+      },
+      {
+       "w": "across",
+       "start": 76.181,
+       "end": 76.53
+      },
+      {
+       "w": "the",
+       "start": 76.53,
+       "end": 76.74
+      },
+      {
+       "w": "country.",
+       "start": 76.74,
+       "end": 77.136
+      }
+     ]
+    },
+    {
+     "text": "Chicago.",
+     "start": 77.633,
+     "end": 78.336,
+     "words": [
+      {
+       "w": "Chicago.",
+       "start": 77.633,
+       "end": 78.336
+      }
+     ]
+    },
+    {
+     "text": "Michigan.",
+     "start": 78.572,
+     "end": 79.15,
+     "words": [
+      {
+       "w": "Michigan.",
+       "start": 78.572,
+       "end": 79.15
+      }
+     ]
+    },
+    {
+     "text": "Then Florida.",
+     "start": 79.469,
+     "end": 80.251,
+     "words": [
+      {
+       "w": "Then",
+       "start": 79.469,
+       "end": 79.776
+      },
+      {
+       "w": "Florida.",
+       "start": 79.776,
+       "end": 80.251
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "bundy/vo/line13.mp3",
+   "start": 81.001,
+   "dur": 2.534,
+   "sentences": [
+    {
+     "text": "And in Florida, he killed again.",
+     "start": 81.001,
+     "end": 83.535,
+     "words": [
+      {
+       "w": "And",
+       "start": 81.001,
+       "end": 81.301
+      },
+      {
+       "w": "in",
+       "start": 81.301,
+       "end": 81.535
+      },
+      {
+       "w": "Florida,",
+       "start": 81.535,
+       "end": 82.103
+      },
+      {
+       "w": "he",
+       "start": 82.623,
+       "end": 82.806
+      },
+      {
+       "w": "killed",
+       "start": 82.806,
+       "end": 83.196
+      },
+      {
+       "w": "again.",
+       "start": 83.196,
+       "end": 83.535
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "bundy/vo/line14.mp3",
+   "start": 84.285,
+   "dur": 8.803,
+   "sentences": [
+    {
+     "text": "February 1978.",
+     "start": 84.285,
+     "end": 86.082,
+     "words": [
+      {
+       "w": "February",
+       "start": 84.285,
+       "end": 84.836
+      },
+      {
+       "w": "1978.",
+       "start": 84.836,
+       "end": 86.082
+      }
+     ]
+    },
+    {
+     "text": "Pensacola.",
+     "start": 86.554,
+     "end": 87.24,
+     "words": [
+      {
+       "w": "Pensacola.",
+       "start": 86.554,
+       "end": 87.24
+      }
+     ]
+    },
+    {
+     "text": "An officer stopped a stolen orange Volkswagen.",
+     "start": 87.835,
+     "end": 90.618,
+     "words": [
+      {
+       "w": "An",
+       "start": 87.835,
+       "end": 88.032
+      },
+      {
+       "w": "officer",
+       "start": 88.032,
+       "end": 88.51
+      },
+      {
+       "w": "stopped",
+       "start": 88.51,
+       "end": 88.988
+      },
+      {
+       "w": "a",
+       "start": 88.988,
+       "end": 89.129
+      },
+      {
+       "w": "stolen",
+       "start": 89.129,
+       "end": 89.55
+      },
+      {
+       "w": "orange",
+       "start": 89.55,
+       "end": 89.972
+      },
+      {
+       "w": "Volkswagen.",
+       "start": 89.972,
+       "end": 90.618
+      }
+     ]
+    },
+    {
+     "text": "Behind the wheel was Ted Bundy.",
+     "start": 91.13,
+     "end": 93.088,
+     "words": [
+      {
+       "w": "Behind",
+       "start": 91.13,
+       "end": 91.562
+      },
+      {
+       "w": "the",
+       "start": 91.562,
+       "end": 91.821
+      },
+      {
+       "w": "wheel",
+       "start": 91.821,
+       "end": 92.196
+      },
+      {
+       "w": "was",
+       "start": 92.196,
+       "end": 92.455
+      },
+      {
+       "w": "Ted",
+       "start": 92.455,
+       "end": 92.714
+      },
+      {
+       "w": "Bundy.",
+       "start": 92.714,
+       "end": 93.088
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "bundy/vo/line15.mp3",
+   "start": 93.838,
+   "dur": 4.989,
+   "sentences": [
+    {
+     "text": "This time, there was no escape.",
+     "start": 93.838,
+     "end": 95.967,
+     "words": [
+      {
+       "w": "This",
+       "start": 93.838,
+       "end": 94.198
+      },
+      {
+       "w": "time,",
+       "start": 94.198,
+       "end": 94.558
+      },
+      {
+       "w": "there",
+       "start": 94.718,
+       "end": 95.087
+      },
+      {
+       "w": "was",
+       "start": 95.087,
+       "end": 95.343
+      },
+      {
+       "w": "no",
+       "start": 95.343,
+       "end": 95.541
+      },
+      {
+       "w": "escape.",
+       "start": 95.541,
+       "end": 95.967
+      }
+     ]
+    },
+    {
+     "text": "He was executed in 1989.",
+     "start": 96.492,
+     "end": 98.827,
+     "words": [
+      {
+       "w": "He",
+       "start": 96.492,
+       "end": 96.693
+      },
+      {
+       "w": "was",
+       "start": 96.693,
+       "end": 96.953
+      },
+      {
+       "w": "executed",
+       "start": 96.953,
+       "end": 97.501
+      },
+      {
+       "w": "in",
+       "start": 97.501,
+       "end": 97.703
+      },
+      {
+       "w": "1989.",
+       "start": 97.703,
+       "end": 98.827
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "bundy/vo/line16.mp3",
+   "start": 99.577,
+   "dur": 4.18,
+   "sentences": [
+    {
+     "text": "One small hole in a ceiling.",
+     "start": 99.577,
+     "end": 101.737,
+     "words": [
+      {
+       "w": "One",
+       "start": 99.577,
+       "end": 99.891
+      },
+      {
+       "w": "small",
+       "start": 99.891,
+       "end": 100.344
+      },
+      {
+       "w": "hole",
+       "start": 100.344,
+       "end": 100.727
+      },
+      {
+       "w": "in",
+       "start": 100.727,
+       "end": 100.971
+      },
+      {
+       "w": "a",
+       "start": 100.971,
+       "end": 101.145
+      },
+      {
+       "w": "ceiling.",
+       "start": 101.145,
+       "end": 101.737
+      }
+     ]
+    },
+    {
+     "text": "And all the lives it cost.",
+     "start": 101.737,
+     "end": 103.757,
+     "words": [
+      {
+       "w": "And",
+       "start": 101.737,
+       "end": 102.05
+      },
+      {
+       "w": "all",
+       "start": 102.05,
+       "end": 102.364
+      },
+      {
+       "w": "the",
+       "start": 102.364,
+       "end": 102.677
+      },
+      {
+       "w": "lives",
+       "start": 102.677,
+       "end": 103.13
+      },
+      {
+       "w": "it",
+       "start": 103.13,
+       "end": 103.374
+      },
+      {
+       "w": "cost.",
+       "start": 103.374,
+       "end": 103.757
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "bundy/vo/line17.mp3",
+   "start": 104.507,
+   "dur": 10.397,
+   "sentences": [
+    {
+     "text": "Should that jail have stopped him?",
+     "start": 104.507,
+     "end": 106.098,
+     "words": [
+      {
+       "w": "Should",
+       "start": 104.507,
+       "end": 104.83
+      },
+      {
+       "w": "that",
+       "start": 104.83,
+       "end": 105.066
+      },
+      {
+       "w": "jail",
+       "start": 105.066,
+       "end": 105.303
+      },
+      {
+       "w": "have",
+       "start": 105.303,
+       "end": 105.539
+      },
+      {
+       "w": "stopped",
+       "start": 105.539,
+       "end": 105.905
+      },
+      {
+       "w": "him?",
+       "start": 105.905,
+       "end": 106.098
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 106.608,
+     "end": 107.59,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 106.608,
+       "end": 106.812
+      },
+      {
+       "w": "me",
+       "start": 106.812,
+       "end": 106.941
+      },
+      {
+       "w": "in",
+       "start": 106.941,
+       "end": 107.071
+      },
+      {
+       "w": "the",
+       "start": 107.071,
+       "end": 107.238
+      },
+      {
+       "w": "comments.",
+       "start": 107.238,
+       "end": 107.59
+      }
+     ]
+    },
+    {
+     "text": "Then watch ESCAPED number four, the wife who learned to fly a helicopter.",
+     "start": 108.067,
+     "end": 112.866,
+     "words": [
+      {
+       "w": "Then",
+       "start": 108.067,
+       "end": 108.127
+      },
+      {
+       "w": "watch",
+       "start": 108.127,
+       "end": 108.198
+      },
+      {
+       "w": "ESCAPED",
+       "start": 108.198,
+       "end": 108.291
+      },
+      {
+       "w": "number",
+       "start": 108.291,
+       "end": 108.373
+      },
+      {
+       "w": "four,",
+       "start": 108.373,
+       "end": 108.433
+      },
+      {
+       "w": "the",
+       "start": 108.593,
+       "end": 109.02
+      },
+      {
+       "w": "wife",
+       "start": 109.02,
+       "end": 109.543
+      },
+      {
+       "w": "who",
+       "start": 109.543,
+       "end": 109.97
+      },
+      {
+       "w": "learned",
+       "start": 109.97,
+       "end": 110.777
+      },
+      {
+       "w": "to",
+       "start": 110.777,
+       "end": 111.109
+      },
+      {
+       "w": "fly",
+       "start": 111.109,
+       "end": 111.537
+      },
+      {
+       "w": "a",
+       "start": 111.537,
+       "end": 111.774
+      },
+      {
+       "w": "helicopter.",
+       "start": 111.774,
+       "end": 112.866
+      }
+     ]
+    },
+    {
+     "text": "And follow for more escapes.",
+     "start": 113.282,
+     "end": 114.904,
+     "words": [
+      {
+       "w": "And",
+       "start": 113.282,
+       "end": 113.521
+      },
+      {
+       "w": "follow",
+       "start": 113.521,
+       "end": 113.92
+      },
+      {
+       "w": "for",
+       "start": 113.92,
+       "end": 114.159
+      },
+      {
+       "w": "more",
+       "start": 114.159,
+       "end": 114.452
+      },
+      {
+       "w": "escapes.",
+       "start": 114.452,
+       "end": 114.904
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

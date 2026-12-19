@@ -1,0 +1,151 @@
+{
+ "title": "Hiroo Onoda — the soldier who fought 29 years after WWII (1944–1974)",
+ "gap": 0.12,
+ "tail": 1.0,
+ "lines": [
+  "March 1974. A Japanese soldier walks out of the jungle in the Philippines, rifle in hand. For him, World War Two never ended.",
+  "It had ended 29 years earlier. So why was he still fighting? And why was the man who found him hunting for a yeti?",
+  "Hiroo Onoda was a lieutenant trained in guerrilla war. In 1944, Japan sent him to Lubang, a small island near Manila.",
+  "His orders: never surrender, never take your own life. His commander promised: whatever happens, we'll come back for you.",
+  "In 1945, American troops landed. Onoda and three men fled into the hills. Months later, they found a leaflet: the war is over.",
+  "They called it a trick. Then planes dropped the official surrender order. Onoda found mistakes in it, and called it fake.",
+  "So the war went on, year after year, on bananas, coconuts and stolen rice.",
+  "One man walked away and surrendered. Another was shot dead. To Onoda, it proved the enemy was still out there.",
+  "Japan sent search teams and family letters. Then a loudspeaker called his name. It was his own brother.",
+  "Onoda heard him, and stayed hidden. He thought it was an enemy trick. In 1959, Japan declared him dead.",
+  "But he wasn't. And here's what the legend leaves out. To the people of Lubang, he was no hero.",
+  "Over the years, his group is believed to have killed about 30 local people.",
+  "In 1972, police shot his last companion. Onoda was alone, and still at war. So who could ever reach him?",
+  "Not an army. A 24-year-old dropout, Norio Suzuki, who set out to find Lieutenant Onoda, a panda, and the Abominable Snowman, in that order.",
+  "He camped alone. After four days, a thin man with a rifle walked up to him. It was Onoda.",
+  "But Onoda refused to come home. He would only surrender if his own commander ordered it. Was that man even alive?",
+  "He was. Major Taniguchi, now a bookseller, kept his promise. On March 9th, 1974, he flew to Lubang and read the final order: stop fighting.",
+  "Onoda saluted and handed over his sword. President Marcos pardoned him, and Japan welcomed him home a hero.",
+  "He died in 2014, aged 91. And the yeti hunter? Suzuki found his panda. In 1986, he died in a Himalayan avalanche, still looking for the yeti.",
+  "Was Onoda loyal, or did he refuse the truth? Tell me below. His war began at Pearl Harbor. Watch its final hours next, and follow for more."
+ ],
+ "tts": [
+  "[serious] March nineteen seventy-four. A Japanese soldier walks out of the jungle in the Philippines, rifle in hand. For him, World War Two never ended.",
+  "[curious] It had ended twenty-nine years earlier. So why was he still fighting? And why was the man who found him hunting for a yeti?",
+  "Hiroo Onoda was a lieutenant trained in guerrilla war. In nineteen forty-four, Japan sent him to Lubang, a small island near Manila.",
+  "His orders: never surrender, never take your own life. His commander promised: whatever happens, we'll come back for you.",
+  "In nineteen forty-five, American troops landed. Onoda and three men fled into the hills. Months later, they found a leaflet: the war is over.",
+  "They called it a trick. Then planes dropped the official surrender order. Onoda found mistakes in it, and called it fake.",
+  "So the war went on, year after year, on bananas, coconuts and stolen rice.",
+  "One man walked away and surrendered. Another was shot dead. To Onoda, it proved the enemy was still out there.",
+  "Japan sent search teams and family letters. Then a loudspeaker called his name. It was his own brother.",
+  "Onoda heard him, and stayed hidden. He thought it was an enemy trick. In nineteen fifty-nine, Japan declared him dead.",
+  "[serious] But he wasn't. And here's what the legend leaves out. To the people of Lubang, he was no hero.",
+  "[softly] Over the years, his group is believed to have killed about thirty local people.",
+  "In nineteen seventy-two, police shot his last companion. Onoda was alone, and still at war. So who could ever reach him?",
+  "[curious] Not an army. A twenty-four-year-old dropout, Norio Suzuki, who set out to find Lieutenant Onoda, a panda, and the Abominable Snowman, in that order.",
+  "He camped alone. After four days, a thin man with a rifle walked up to him. It was Onoda.",
+  "But Onoda refused to come home. He would only surrender if his own commander ordered it. Was that man even alive?",
+  "He was. Major Taniguchi, now a bookseller, kept his promise. On March ninth, nineteen seventy-four, he flew to Lubang and read the final order: stop fighting.",
+  "Onoda saluted and handed over his sword. President Marcos pardoned him, and Japan welcomed him home a hero.",
+  "He died in twenty fourteen, aged ninety-one. And the yeti hunter? Suzuki found his panda. In nineteen eighty-six, he died in a Himalayan avalanche, still looking for the yeti.",
+  "Was Onoda loyal, or did he refuse the truth? Tell me below. His war began at Pearl Harbor. Watch its final hours next, and follow for more."
+ ],
+ "spoken": {
+  "1974.": "nineteen seventy-four.",
+  "1974,": "nineteen seventy-four,",
+  "29": "twenty-nine",
+  "1944,": "nineteen forty-four,",
+  "1945,": "nineteen forty-five,",
+  "1959,": "nineteen fifty-nine,",
+  "30": "thirty",
+  "1972,": "nineteen seventy-two,",
+  "24-year-old": "twenty-four-year-old",
+  "9th,": "ninth,",
+  "2014,": "twenty fourteen,",
+  "91.": "ninety-one.",
+  "1986,": "nineteen eighty-six,"
+ },
+ "structure": {
+  "hook": "March 1974, a Japanese soldier walks out of the jungle with his rifle; for him WWII never ended (line 0)",
+  "bigQuestion": "Why was he still fighting 29 years later? (line 1)",
+  "masterLoop": "Why was the man who found him hunting for a yeti? opened line 1, partly closed line 13, called back and closed line 18",
+  "loops": [
+   {
+    "opens": 1,
+    "question": "Why was he still fighting?",
+    "closes": 3
+   },
+   {
+    "opens": 3,
+    "question": "Will they come back for him?",
+    "closes": 16
+   },
+   {
+    "opens": 4,
+    "question": "The leaflet says the war is over: do they believe it?",
+    "closes": 5
+   },
+   {
+    "opens": 6,
+    "question": "How long can four men last?",
+    "closes": 7
+   },
+   {
+    "opens": 8,
+    "question": "His own brother calls: does he come out?",
+    "closes": 9
+   },
+   {
+    "opens": 9,
+    "question": "Declared dead, but was he?",
+    "closes": 10
+   },
+   {
+    "opens": 10,
+    "question": "Why was he no hero on Lubang?",
+    "closes": 11
+   },
+   {
+    "opens": 12,
+    "question": "Who could ever reach him?",
+    "closes": 13
+   },
+   {
+    "opens": 13,
+    "question": "Does the dropout find him?",
+    "closes": 14
+   },
+   {
+    "opens": 15,
+    "question": "Is the commander even alive?",
+    "closes": 16
+   },
+   {
+    "opens": 17,
+    "question": "What became of Onoda and the yeti hunter?",
+    "closes": 18
+   },
+   {
+    "opens": 19,
+    "question": "How did his war begin? -> Pearl Harbor FINAL HOURS",
+    "closes": null
+   }
+  ],
+  "rehooks": [
+   5,
+   9,
+   12,
+   15
+  ],
+  "tension": "leaflets, surrender order, brother's voice all rejected; alone after 1972",
+  "release": "Taniguchi reads the final order (16)",
+  "twist": "legend vs truth: no hero to the people of Lubang (10-11)",
+  "payoff": "Suzuki found Onoda in four days, then the panda; died searching for the yeti (14, 18)",
+  "cta": "Pearl Harbor FINAL HOURS #11",
+  "5W1H": {
+   "who": "Lt Hiroo Onoda; Norio Suzuki; Maj. Yoshimi Taniguchi",
+   "what": "holdout who kept fighting after WWII",
+   "when": "Dec 1944 - 9/10 Mar 1974",
+   "where": "Lubang Island, Philippines",
+   "why": "orders never to surrender; believed every surrender message was enemy propaganda",
+   "how": "lived off the land; ended only when his former commander relieved him of duty"
+  }
+ },
+ "notes": "Sources: Wikipedia 'Hiroo Onoda', 'Norio Suzuki (explorer)', 'Japanese holdout'; USNI News 17 Jan 2014; nippon.com 'March 12, 1974'; History Hit; Inquirer 'Hiroo Onoda: Hero or villain?'. Sent to Lubang Dec 1944 (26 Dec); US landed 28 Feb 1945; Oct 1945 leaflet 'The war ended on August 15. Come down from the mountains!'; late-1945 surrender order leaflets judged fake; Akatsu left Sept 1949, surrendered Mar 1950; Shimada killed 7 May 1954; brother's voice on loudspeaker; declared dead 1959; Kozuka killed by police 19 Oct 1972; allegedly up to ~30 civilians killed (stated as 'believed'); Suzuki (b. Apr 1949) found him 20 Feb 1974 after four days; Taniguchi (bookseller) relieved him 9 Mar 1974; surrendered 10 Mar, sword to Marcos 11 Mar, pardoned; died 16 Jan 2014 aged 91; Suzuki found a panda, reported a yeti sighting, died in an avalanche on Dhaulagiri Nov 1986. Victims never named or shown."
+}

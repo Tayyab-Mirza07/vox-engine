@@ -1,0 +1,2589 @@
+{
+ "total": 169.833,
+ "lines": [
+  {
+   "index": 0,
+   "file": "hindenburg/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 12.643,
+   "sentences": [
+    {
+     "text": "Seven twenty-five in the evening.",
+     "start": 0.25,
+     "end": 1.892,
+     "words": [
+      {
+       "w": "Seven",
+       "start": 0.25,
+       "end": 0.559
+      },
+      {
+       "w": "twenty-five",
+       "start": 0.559,
+       "end": 1.107
+      },
+      {
+       "w": "in",
+       "start": 1.107,
+       "end": 1.274
+      },
+      {
+       "w": "the",
+       "start": 1.274,
+       "end": 1.488
+      },
+      {
+       "w": "evening.",
+       "start": 1.488,
+       "end": 1.892
+      }
+     ]
+    },
+    {
+     "text": "A giant airship, longer than three jumbo jets, is about to land in New Jersey.",
+     "start": 2.218,
+     "end": 7.094,
+     "words": [
+      {
+       "w": "A",
+       "start": 2.218,
+       "end": 2.364
+      },
+      {
+       "w": "giant",
+       "start": 2.364,
+       "end": 2.743
+      },
+      {
+       "w": "airship,",
+       "start": 2.743,
+       "end": 3.24
+      },
+      {
+       "w": "longer",
+       "start": 3.24,
+       "end": 3.678
+      },
+      {
+       "w": "than",
+       "start": 3.678,
+       "end": 3.999
+      },
+      {
+       "w": "three",
+       "start": 3.999,
+       "end": 4.379
+      },
+      {
+       "w": "jumbo",
+       "start": 4.379,
+       "end": 4.758
+      },
+      {
+       "w": "jets,",
+       "start": 4.758,
+       "end": 5.079
+      },
+      {
+       "w": "is",
+       "start": 5.079,
+       "end": 5.284
+      },
+      {
+       "w": "about",
+       "start": 5.284,
+       "end": 5.663
+      },
+      {
+       "w": "to",
+       "start": 5.663,
+       "end": 5.868
+      },
+      {
+       "w": "land",
+       "start": 5.868,
+       "end": 6.189
+      },
+      {
+       "w": "in",
+       "start": 6.189,
+       "end": 6.393
+      },
+      {
+       "w": "New",
+       "start": 6.393,
+       "end": 6.656
+      },
+      {
+       "w": "Jersey.",
+       "start": 6.656,
+       "end": 7.094
+      }
+     ]
+    },
+    {
+     "text": "In about thirty seconds, it burns down to a skeleton, in front of the cameras.",
+     "start": 8.234,
+     "end": 12.893,
+     "words": [
+      {
+       "w": "In",
+       "start": 8.234,
+       "end": 8.404
+      },
+      {
+       "w": "about",
+       "start": 8.404,
+       "end": 8.719
+      },
+      {
+       "w": "thirty",
+       "start": 8.719,
+       "end": 9.082
+      },
+      {
+       "w": "seconds,",
+       "start": 9.082,
+       "end": 9.494
+      },
+      {
+       "w": "it",
+       "start": 9.658,
+       "end": 9.842
+      },
+      {
+       "w": "burns",
+       "start": 9.842,
+       "end": 10.182
+      },
+      {
+       "w": "down",
+       "start": 10.182,
+       "end": 10.47
+      },
+      {
+       "w": "to",
+       "start": 10.47,
+       "end": 10.654
+      },
+      {
+       "w": "a",
+       "start": 10.654,
+       "end": 10.784
+      },
+      {
+       "w": "skeleton,",
+       "start": 10.784,
+       "end": 11.282
+      },
+      {
+       "w": "in",
+       "start": 11.668,
+       "end": 11.829
+      },
+      {
+       "w": "front",
+       "start": 11.829,
+       "end": 12.13
+      },
+      {
+       "w": "of",
+       "start": 12.13,
+       "end": 12.292
+      },
+      {
+       "w": "the",
+       "start": 12.292,
+       "end": 12.5
+      },
+      {
+       "w": "cameras.",
+       "start": 12.5,
+       "end": 12.893
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "hindenburg/vo/line1.mp3",
+   "start": 13.143,
+   "dur": 2.534,
+   "sentences": [
+    {
+     "text": "These are the Hindenburg's final hours.",
+     "start": 13.143,
+     "end": 15.677,
+     "words": [
+      {
+       "w": "These",
+       "start": 13.143,
+       "end": 13.545
+      },
+      {
+       "w": "are",
+       "start": 13.545,
+       "end": 13.823
+      },
+      {
+       "w": "the",
+       "start": 13.823,
+       "end": 14.101
+      },
+      {
+       "w": "Hindenburg's",
+       "start": 14.101,
+       "end": 14.874
+      },
+      {
+       "w": "final",
+       "start": 14.874,
+       "end": 15.275
+      },
+      {
+       "w": "hours.",
+       "start": 15.275,
+       "end": 15.677
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "hindenburg/vo/line2.mp3",
+   "start": 15.927,
+   "dur": 11.494,
+   "sentences": [
+    {
+     "text": "May 1937.",
+     "start": 15.927,
+     "end": 17.582,
+     "words": [
+      {
+       "w": "May",
+       "start": 15.927,
+       "end": 16.225
+      },
+      {
+       "w": "1937.",
+       "start": 16.225,
+       "end": 17.582
+      }
+     ]
+    },
+    {
+     "text": "The Hindenburg is the largest aircraft ever to fly.",
+     "start": 18.043,
+     "end": 21.212,
+     "words": [
+      {
+       "w": "The",
+       "start": 18.043,
+       "end": 18.3
+      },
+      {
+       "w": "Hindenburg",
+       "start": 18.3,
+       "end": 18.957
+      },
+      {
+       "w": "is",
+       "start": 18.957,
+       "end": 19.157
+      },
+      {
+       "w": "the",
+       "start": 19.157,
+       "end": 19.414
+      },
+      {
+       "w": "largest",
+       "start": 19.414,
+       "end": 19.899
+      },
+      {
+       "w": "aircraft",
+       "start": 19.899,
+       "end": 20.441
+      },
+      {
+       "w": "ever",
+       "start": 20.441,
+       "end": 20.755
+      },
+      {
+       "w": "to",
+       "start": 20.755,
+       "end": 20.955
+      },
+      {
+       "w": "fly.",
+       "start": 20.955,
+       "end": 21.212
+      }
+     ]
+    },
+    {
+     "text": "Eight hundred feet long, almost as long as the Titanic.",
+     "start": 21.701,
+     "end": 25.081,
+     "words": [
+      {
+       "w": "Eight",
+       "start": 21.701,
+       "end": 22.033
+      },
+      {
+       "w": "hundred",
+       "start": 22.033,
+       "end": 22.466
+      },
+      {
+       "w": "feet",
+       "start": 22.466,
+       "end": 22.747
+      },
+      {
+       "w": "long,",
+       "start": 22.747,
+       "end": 23.027
+      },
+      {
+       "w": "almost",
+       "start": 23.378,
+       "end": 23.765
+      },
+      {
+       "w": "as",
+       "start": 23.765,
+       "end": 23.945
+      },
+      {
+       "w": "long",
+       "start": 23.945,
+       "end": 24.229
+      },
+      {
+       "w": "as",
+       "start": 24.229,
+       "end": 24.41
+      },
+      {
+       "w": "the",
+       "start": 24.41,
+       "end": 24.642
+      },
+      {
+       "w": "Titanic.",
+       "start": 24.642,
+       "end": 25.081
+      }
+     ]
+    },
+    {
+     "text": "A luxury hotel in the sky.",
+     "start": 25.467,
+     "end": 27.421,
+     "words": [
+      {
+       "w": "A",
+       "start": 25.467,
+       "end": 25.636
+      },
+      {
+       "w": "luxury",
+       "start": 25.636,
+       "end": 26.141
+      },
+      {
+       "w": "hotel",
+       "start": 26.141,
+       "end": 26.579
+      },
+      {
+       "w": "in",
+       "start": 26.579,
+       "end": 26.815
+      },
+      {
+       "w": "the",
+       "start": 26.815,
+       "end": 27.118
+      },
+      {
+       "w": "sky.",
+       "start": 27.118,
+       "end": 27.421
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "hindenburg/vo/line3.mp3",
+   "start": 27.671,
+   "dur": 10.292,
+   "sentences": [
+    {
+     "text": "Cabins, a dining room, a lounge with huge windows, even a smoking room.",
+     "start": 27.671,
+     "end": 32.889,
+     "words": [
+      {
+       "w": "Cabins,",
+       "start": 27.671,
+       "end": 28.196
+      },
+      {
+       "w": "a",
+       "start": 28.196,
+       "end": 28.379
+      },
+      {
+       "w": "dining",
+       "start": 28.379,
+       "end": 28.927
+      },
+      {
+       "w": "room,",
+       "start": 28.927,
+       "end": 29.329
+      },
+      {
+       "w": "a",
+       "start": 29.542,
+       "end": 29.697
+      },
+      {
+       "w": "lounge",
+       "start": 29.697,
+       "end": 30.162
+      },
+      {
+       "w": "with",
+       "start": 30.162,
+       "end": 30.503
+      },
+      {
+       "w": "huge",
+       "start": 30.503,
+       "end": 30.844
+      },
+      {
+       "w": "windows,",
+       "start": 30.844,
+       "end": 31.37
+      },
+      {
+       "w": "even",
+       "start": 31.679,
+       "end": 31.982
+      },
+      {
+       "w": "a",
+       "start": 31.982,
+       "end": 32.119
+      },
+      {
+       "w": "smoking",
+       "start": 32.119,
+       "end": 32.587
+      },
+      {
+       "w": "room.",
+       "start": 32.587,
+       "end": 32.889
+      }
+     ]
+    },
+    {
+     "text": "On a ship held up by seven million cubic feet of hydrogen.",
+     "start": 34.065,
+     "end": 37.694,
+     "words": [
+      {
+       "w": "On",
+       "start": 34.065,
+       "end": 34.263
+      },
+      {
+       "w": "a",
+       "start": 34.263,
+       "end": 34.405
+      },
+      {
+       "w": "ship",
+       "start": 34.405,
+       "end": 34.717
+      },
+      {
+       "w": "held",
+       "start": 34.717,
+       "end": 35.029
+      },
+      {
+       "w": "up",
+       "start": 35.029,
+       "end": 35.227
+      },
+      {
+       "w": "by",
+       "start": 35.227,
+       "end": 35.426
+      },
+      {
+       "w": "seven",
+       "start": 35.426,
+       "end": 35.794
+      },
+      {
+       "w": "million",
+       "start": 35.794,
+       "end": 36.276
+      },
+      {
+       "w": "cubic",
+       "start": 36.276,
+       "end": 36.645
+      },
+      {
+       "w": "feet",
+       "start": 36.645,
+       "end": 36.957
+      },
+      {
+       "w": "of",
+       "start": 36.957,
+       "end": 37.155
+      },
+      {
+       "w": "hydrogen.",
+       "start": 37.155,
+       "end": 37.694
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "hindenburg/vo/line4.mp3",
+   "start": 38.213,
+   "dur": 7.471,
+   "sentences": [
+    {
+     "text": "Hydrogen burns.",
+     "start": 38.213,
+     "end": 39.442,
+     "words": [
+      {
+       "w": "Hydrogen",
+       "start": 38.213,
+       "end": 38.943
+      },
+      {
+       "w": "burns.",
+       "start": 38.943,
+       "end": 39.442
+      }
+     ]
+    },
+    {
+     "text": "The safer gas, helium, came from the United States, and America would not sell it to Germany.",
+     "start": 39.894,
+     "end": 45.684,
+     "words": [
+      {
+       "w": "The",
+       "start": 39.894,
+       "end": 40.158
+      },
+      {
+       "w": "safer",
+       "start": 40.158,
+       "end": 40.54
+      },
+      {
+       "w": "gas,",
+       "start": 40.54,
+       "end": 40.805
+      },
+      {
+       "w": "helium,",
+       "start": 40.805,
+       "end": 41.516
+      },
+      {
+       "w": "came",
+       "start": 41.716,
+       "end": 41.977
+      },
+      {
+       "w": "from",
+       "start": 41.977,
+       "end": 42.237
+      },
+      {
+       "w": "the",
+       "start": 42.237,
+       "end": 42.45
+      },
+      {
+       "w": "United",
+       "start": 42.45,
+       "end": 42.806
+      },
+      {
+       "w": "States,",
+       "start": 42.806,
+       "end": 43.161
+      },
+      {
+       "w": "and",
+       "start": 43.411,
+       "end": 43.638
+      },
+      {
+       "w": "America",
+       "start": 43.638,
+       "end": 44.068
+      },
+      {
+       "w": "would",
+       "start": 44.068,
+       "end": 44.396
+      },
+      {
+       "w": "not",
+       "start": 44.396,
+       "end": 44.623
+      },
+      {
+       "w": "sell",
+       "start": 44.623,
+       "end": 44.901
+      },
+      {
+       "w": "it",
+       "start": 44.901,
+       "end": 45.078
+      },
+      {
+       "w": "to",
+       "start": 45.078,
+       "end": 45.255
+      },
+      {
+       "w": "Germany.",
+       "start": 45.255,
+       "end": 45.684
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "hindenburg/vo/line5.mp3",
+   "start": 45.934,
+   "dur": 8.411,
+   "sentences": [
+    {
+     "text": "On May 3rd, the Hindenburg leaves Frankfurt, Germany, for Lakehurst, New Jersey, on the US East Coast.",
+     "start": 45.934,
+     "end": 51.999,
+     "words": [
+      {
+       "w": "On",
+       "start": 45.934,
+       "end": 46.184
+      },
+      {
+       "w": "May",
+       "start": 46.184,
+       "end": 46.504
+      },
+      {
+       "w": "3rd,",
+       "start": 46.504,
+       "end": 46.825
+      },
+      {
+       "w": "the",
+       "start": 47.044,
+       "end": 47.238
+      },
+      {
+       "w": "Hindenburg",
+       "start": 47.238,
+       "end": 47.734
+      },
+      {
+       "w": "leaves",
+       "start": 47.734,
+       "end": 48.057
+      },
+      {
+       "w": "Frankfurt,",
+       "start": 48.057,
+       "end": 48.51
+      },
+      {
+       "w": "Germany,",
+       "start": 48.51,
+       "end": 48.981
+      },
+      {
+       "w": "for",
+       "start": 48.981,
+       "end": 49.23
+      },
+      {
+       "w": "Lakehurst,",
+       "start": 49.23,
+       "end": 49.812
+      },
+      {
+       "w": "New",
+       "start": 49.812,
+       "end": 50.061
+      },
+      {
+       "w": "Jersey,",
+       "start": 50.061,
+       "end": 50.476
+      },
+      {
+       "w": "on",
+       "start": 50.476,
+       "end": 50.67
+      },
+      {
+       "w": "the",
+       "start": 50.67,
+       "end": 50.919
+      },
+      {
+       "w": "US",
+       "start": 50.919,
+       "end": 51.335
+      },
+      {
+       "w": "East",
+       "start": 51.335,
+       "end": 51.639
+      },
+      {
+       "w": "Coast.",
+       "start": 51.639,
+       "end": 51.999
+      }
+     ]
+    },
+    {
+     "text": "Ninety-seven people are aboard.",
+     "start": 52.488,
+     "end": 54.346,
+     "words": [
+      {
+       "w": "Ninety-seven",
+       "start": 52.488,
+       "end": 53.214
+      },
+      {
+       "w": "people",
+       "start": 53.214,
+       "end": 53.649
+      },
+      {
+       "w": "are",
+       "start": 53.649,
+       "end": 53.91
+      },
+      {
+       "w": "aboard.",
+       "start": 53.91,
+       "end": 54.346
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "hindenburg/vo/line6.mp3",
+   "start": 54.596,
+   "dur": 8.986,
+   "sentences": [
+    {
+     "text": "Headwinds slow it down.",
+     "start": 54.596,
+     "end": 56.001,
+     "words": [
+      {
+       "w": "Headwinds",
+       "start": 54.596,
+       "end": 55.186
+      },
+      {
+       "w": "slow",
+       "start": 55.186,
+       "end": 55.495
+      },
+      {
+       "w": "it",
+       "start": 55.495,
+       "end": 55.692
+      },
+      {
+       "w": "down.",
+       "start": 55.692,
+       "end": 56.001
+      }
+     ]
+    },
+    {
+     "text": "It was due on the morning of May 6th.",
+     "start": 56.627,
+     "end": 58.793,
+     "words": [
+      {
+       "w": "It",
+       "start": 56.627,
+       "end": 56.81
+      },
+      {
+       "w": "was",
+       "start": 56.81,
+       "end": 57.045
+      },
+      {
+       "w": "due",
+       "start": 57.045,
+       "end": 57.279
+      },
+      {
+       "w": "on",
+       "start": 57.279,
+       "end": 57.462
+      },
+      {
+       "w": "the",
+       "start": 57.462,
+       "end": 57.697
+      },
+      {
+       "w": "morning",
+       "start": 57.697,
+       "end": 58.141
+      },
+      {
+       "w": "of",
+       "start": 58.141,
+       "end": 58.324
+      },
+      {
+       "w": "May",
+       "start": 58.324,
+       "end": 58.559
+      },
+      {
+       "w": "6th.",
+       "start": 58.559,
+       "end": 58.793
+      }
+     ]
+    },
+    {
+     "text": "That afternoon, it drifts over Manhattan, past the Empire State Building.",
+     "start": 59.3,
+     "end": 63.582,
+     "words": [
+      {
+       "w": "That",
+       "start": 59.3,
+       "end": 59.608
+      },
+      {
+       "w": "afternoon,",
+       "start": 59.608,
+       "end": 60.196
+      },
+      {
+       "w": "it",
+       "start": 60.196,
+       "end": 60.401
+      },
+      {
+       "w": "drifts",
+       "start": 60.401,
+       "end": 60.841
+      },
+      {
+       "w": "over",
+       "start": 60.841,
+       "end": 61.164
+      },
+      {
+       "w": "Manhattan,",
+       "start": 61.164,
+       "end": 61.781
+      },
+      {
+       "w": "past",
+       "start": 61.999,
+       "end": 62.259
+      },
+      {
+       "w": "the",
+       "start": 62.259,
+       "end": 62.471
+      },
+      {
+       "w": "Empire",
+       "start": 62.471,
+       "end": 62.826
+      },
+      {
+       "w": "State",
+       "start": 62.826,
+       "end": 63.133
+      },
+      {
+       "w": "Building.",
+       "start": 63.133,
+       "end": 63.582
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "hindenburg/vo/line7.mp3",
+   "start": 63.832,
+   "dur": 8.359,
+   "sentences": [
+    {
+     "text": "But over Lakehurst, thunderstorms roll in.",
+     "start": 63.832,
+     "end": 66.938,
+     "words": [
+      {
+       "w": "But",
+       "start": 63.832,
+       "end": 64.15
+      },
+      {
+       "w": "over",
+       "start": 64.15,
+       "end": 64.538
+      },
+      {
+       "w": "Lakehurst,",
+       "start": 64.538,
+       "end": 65.279
+      },
+      {
+       "w": "thunderstorms",
+       "start": 65.279,
+       "end": 66.303
+      },
+      {
+       "w": "roll",
+       "start": 66.303,
+       "end": 66.691
+      },
+      {
+       "w": "in.",
+       "start": 66.691,
+       "end": 66.938
+      }
+     ]
+    },
+    {
+     "text": "The airship circles for hours, waiting.",
+     "start": 67.537,
+     "end": 70.234,
+     "words": [
+      {
+       "w": "The",
+       "start": 67.537,
+       "end": 67.807
+      },
+      {
+       "w": "airship",
+       "start": 67.807,
+       "end": 68.318
+      },
+      {
+       "w": "circles",
+       "start": 68.318,
+       "end": 68.828
+      },
+      {
+       "w": "for",
+       "start": 68.828,
+       "end": 69.098
+      },
+      {
+       "w": "hours,",
+       "start": 69.098,
+       "end": 69.488
+      },
+      {
+       "w": "waiting.",
+       "start": 69.754,
+       "end": 70.234
+      }
+     ]
+    },
+    {
+     "text": "Remember those storms.",
+     "start": 70.824,
+     "end": 72.191,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 70.824,
+       "end": 71.377
+      },
+      {
+       "w": "those",
+       "start": 71.377,
+       "end": 71.755
+      },
+      {
+       "w": "storms.",
+       "start": 71.755,
+       "end": 72.191
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "hindenburg/vo/line8.mp3",
+   "start": 72.441,
+   "dur": 10.083,
+   "sentences": [
+    {
+     "text": "Just after 7 PM, the weather clears.",
+     "start": 72.441,
+     "end": 75.102,
+     "words": [
+      {
+       "w": "Just",
+       "start": 72.441,
+       "end": 72.77
+      },
+      {
+       "w": "after",
+       "start": 72.77,
+       "end": 73.16
+      },
+      {
+       "w": "7",
+       "start": 73.16,
+       "end": 73.549
+      },
+      {
+       "w": "PM,",
+       "start": 73.549,
+       "end": 73.938
+      },
+      {
+       "w": "the",
+       "start": 74.136,
+       "end": 74.348
+      },
+      {
+       "w": "weather",
+       "start": 74.348,
+       "end": 74.748
+      },
+      {
+       "w": "clears.",
+       "start": 74.748,
+       "end": 75.102
+      }
+     ]
+    },
+    {
+     "text": "The Hindenburg comes in fast, with a sharp turn.",
+     "start": 75.526,
+     "end": 78.266,
+     "words": [
+      {
+       "w": "The",
+       "start": 75.526,
+       "end": 75.765
+      },
+      {
+       "w": "Hindenburg",
+       "start": 75.765,
+       "end": 76.377
+      },
+      {
+       "w": "comes",
+       "start": 76.377,
+       "end": 76.723
+      },
+      {
+       "w": "in",
+       "start": 76.723,
+       "end": 76.909
+      },
+      {
+       "w": "fast,",
+       "start": 76.909,
+       "end": 77.202
+      },
+      {
+       "w": "with",
+       "start": 77.202,
+       "end": 77.495
+      },
+      {
+       "w": "a",
+       "start": 77.495,
+       "end": 77.628
+      },
+      {
+       "w": "sharp",
+       "start": 77.628,
+       "end": 77.974
+      },
+      {
+       "w": "turn.",
+       "start": 77.974,
+       "end": 78.266
+      }
+     ]
+    },
+    {
+     "text": "At 7:21, the landing ropes drop to the men on the ground.",
+     "start": 78.697,
+     "end": 82.236,
+     "words": [
+      {
+       "w": "At",
+       "start": 78.697,
+       "end": 78.907
+      },
+      {
+       "w": "7:21,",
+       "start": 78.907,
+       "end": 79.835
+      },
+      {
+       "w": "the",
+       "start": 80.024,
+       "end": 80.212
+      },
+      {
+       "w": "landing",
+       "start": 80.212,
+       "end": 80.567
+      },
+      {
+       "w": "ropes",
+       "start": 80.567,
+       "end": 80.838
+      },
+      {
+       "w": "drop",
+       "start": 80.838,
+       "end": 81.067
+      },
+      {
+       "w": "to",
+       "start": 81.067,
+       "end": 81.213
+      },
+      {
+       "w": "the",
+       "start": 81.213,
+       "end": 81.401
+      },
+      {
+       "w": "men",
+       "start": 81.401,
+       "end": 81.589
+      },
+      {
+       "w": "on",
+       "start": 81.589,
+       "end": 81.735
+      },
+      {
+       "w": "the",
+       "start": 81.735,
+       "end": 81.923
+      },
+      {
+       "w": "ground.",
+       "start": 81.923,
+       "end": 82.236
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "hindenburg/vo/line9.mp3",
+   "start": 82.774,
+   "dur": 4.232,
+   "sentences": [
+    {
+     "text": "Four minutes later, people below see a small flame near the tail.",
+     "start": 82.774,
+     "end": 87.006,
+     "words": [
+      {
+       "w": "Four",
+       "start": 82.774,
+       "end": 83.072
+      },
+      {
+       "w": "minutes",
+       "start": 83.072,
+       "end": 83.532
+      },
+      {
+       "w": "later,",
+       "start": 83.532,
+       "end": 83.884
+      },
+      {
+       "w": "people",
+       "start": 84.117,
+       "end": 84.555
+      },
+      {
+       "w": "below",
+       "start": 84.555,
+       "end": 84.934
+      },
+      {
+       "w": "see",
+       "start": 84.934,
+       "end": 85.197
+      },
+      {
+       "w": "a",
+       "start": 85.197,
+       "end": 85.343
+      },
+      {
+       "w": "small",
+       "start": 85.343,
+       "end": 85.722
+      },
+      {
+       "w": "flame",
+       "start": 85.722,
+       "end": 86.102
+      },
+      {
+       "w": "near",
+       "start": 86.102,
+       "end": 86.423
+      },
+      {
+       "w": "the",
+       "start": 86.423,
+       "end": 86.685
+      },
+      {
+       "w": "tail.",
+       "start": 86.685,
+       "end": 87.006
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "hindenburg/vo/line10.mp3",
+   "start": 87.256,
+   "dur": 7.367,
+   "sentences": [
+    {
+     "text": "In seconds, the hydrogen erupts.",
+     "start": 87.256,
+     "end": 89.481,
+     "words": [
+      {
+       "w": "In",
+       "start": 87.256,
+       "end": 87.489
+      },
+      {
+       "w": "seconds,",
+       "start": 87.489,
+       "end": 88.053
+      },
+      {
+       "w": "the",
+       "start": 88.053,
+       "end": 88.352
+      },
+      {
+       "w": "hydrogen",
+       "start": 88.352,
+       "end": 88.983
+      },
+      {
+       "w": "erupts.",
+       "start": 88.983,
+       "end": 89.481
+      }
+     ]
+    },
+    {
+     "text": "The tail drops.",
+     "start": 89.687,
+     "end": 90.728,
+     "words": [
+      {
+       "w": "The",
+       "start": 89.687,
+       "end": 89.971
+      },
+      {
+       "w": "tail",
+       "start": 89.971,
+       "end": 90.318
+      },
+      {
+       "w": "drops.",
+       "start": 90.318,
+       "end": 90.728
+      }
+     ]
+    },
+    {
+     "text": "The whole ship falls, burning, to the ground in about half a minute.",
+     "start": 90.893,
+     "end": 94.623,
+     "words": [
+      {
+       "w": "The",
+       "start": 90.893,
+       "end": 91.043
+      },
+      {
+       "w": "whole",
+       "start": 91.043,
+       "end": 91.26
+      },
+      {
+       "w": "ship",
+       "start": 91.26,
+       "end": 91.444
+      },
+      {
+       "w": "falls,",
+       "start": 91.444,
+       "end": 91.662
+      },
+      {
+       "w": "burning,",
+       "start": 91.818,
+       "end": 92.513
+      },
+      {
+       "w": "to",
+       "start": 92.513,
+       "end": 92.693
+      },
+      {
+       "w": "the",
+       "start": 92.693,
+       "end": 92.925
+      },
+      {
+       "w": "ground",
+       "start": 92.925,
+       "end": 93.311
+      },
+      {
+       "w": "in",
+       "start": 93.311,
+       "end": 93.491
+      },
+      {
+       "w": "about",
+       "start": 93.491,
+       "end": 93.825
+      },
+      {
+       "w": "half",
+       "start": 93.825,
+       "end": 94.108
+      },
+      {
+       "w": "a",
+       "start": 94.108,
+       "end": 94.237
+      },
+      {
+       "w": "minute.",
+       "start": 94.237,
+       "end": 94.623
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "hindenburg/vo/line11.mp3",
+   "start": 94.873,
+   "dur": 7.549,
+   "sentences": [
+    {
+     "text": "A radio reporter is recording the landing.",
+     "start": 94.873,
+     "end": 97.158,
+     "words": [
+      {
+       "w": "A",
+       "start": 94.873,
+       "end": 94.998
+      },
+      {
+       "w": "radio",
+       "start": 94.998,
+       "end": 95.325
+      },
+      {
+       "w": "reporter",
+       "start": 95.325,
+       "end": 95.802
+      },
+      {
+       "w": "is",
+       "start": 95.802,
+       "end": 95.978
+      },
+      {
+       "w": "recording",
+       "start": 95.978,
+       "end": 96.505
+      },
+      {
+       "w": "the",
+       "start": 96.505,
+       "end": 96.731
+      },
+      {
+       "w": "landing.",
+       "start": 96.731,
+       "end": 97.158
+      }
+     ]
+    },
+    {
+     "text": "His voice breaks.",
+     "start": 97.691,
+     "end": 98.74,
+     "words": [
+      {
+       "w": "His",
+       "start": 97.691,
+       "end": 97.946
+      },
+      {
+       "w": "voice",
+       "start": 97.946,
+       "end": 98.315
+      },
+      {
+       "w": "breaks.",
+       "start": 98.315,
+       "end": 98.74
+      }
+     ]
+    },
+    {
+     "text": "It's burst into flames!",
+     "start": 99.148,
+     "end": 100.973,
+     "words": [
+      {
+       "w": "It's",
+       "start": 99.148,
+       "end": 99.49
+      },
+      {
+       "w": "burst",
+       "start": 99.49,
+       "end": 99.984
+      },
+      {
+       "w": "into",
+       "start": 99.984,
+       "end": 100.403
+      },
+      {
+       "w": "flames!",
+       "start": 100.403,
+       "end": 100.973
+      }
+     ]
+    },
+    {
+     "text": "Oh, the humanity!",
+     "start": 100.973,
+     "end": 102.422,
+     "words": [
+      {
+       "w": "Oh,",
+       "start": 100.973,
+       "end": 101.263
+      },
+      {
+       "w": "the",
+       "start": 101.263,
+       "end": 101.635
+      },
+      {
+       "w": "humanity!",
+       "start": 101.635,
+       "end": 102.422
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "hindenburg/vo/line12.mp3",
+   "start": 102.672,
+   "dur": 7.863,
+   "sentences": [
+    {
+     "text": "And yet, of the ninety-seven people aboard, sixty-two survive.",
+     "start": 102.672,
+     "end": 107.027,
+     "words": [
+      {
+       "w": "And",
+       "start": 102.672,
+       "end": 102.986
+      },
+      {
+       "w": "yet,",
+       "start": 102.986,
+       "end": 103.299
+      },
+      {
+       "w": "of",
+       "start": 103.299,
+       "end": 103.543
+      },
+      {
+       "w": "the",
+       "start": 103.543,
+       "end": 103.857
+      },
+      {
+       "w": "ninety-seven",
+       "start": 103.857,
+       "end": 104.728
+      },
+      {
+       "w": "people",
+       "start": 104.728,
+       "end": 105.25
+      },
+      {
+       "w": "aboard,",
+       "start": 105.25,
+       "end": 105.773
+      },
+      {
+       "w": "sixty-two",
+       "start": 105.773,
+       "end": 106.435
+      },
+      {
+       "w": "survive.",
+       "start": 106.435,
+       "end": 107.027
+      }
+     ]
+    },
+    {
+     "text": "Thirty-six people die, one of them on the ground.",
+     "start": 107.575,
+     "end": 110.535,
+     "words": [
+      {
+       "w": "Thirty-six",
+       "start": 107.575,
+       "end": 108.271
+      },
+      {
+       "w": "people",
+       "start": 108.271,
+       "end": 108.768
+      },
+      {
+       "w": "die,",
+       "start": 108.768,
+       "end": 109.066
+      },
+      {
+       "w": "one",
+       "start": 109.402,
+       "end": 109.578
+      },
+      {
+       "w": "of",
+       "start": 109.578,
+       "end": 109.715
+      },
+      {
+       "w": "them",
+       "start": 109.715,
+       "end": 109.929
+      },
+      {
+       "w": "on",
+       "start": 109.929,
+       "end": 110.066
+      },
+      {
+       "w": "the",
+       "start": 110.066,
+       "end": 110.242
+      },
+      {
+       "w": "ground.",
+       "start": 110.242,
+       "end": 110.535
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "hindenburg/vo/line13.mp3",
+   "start": 110.785,
+   "dur": 10.109,
+   "sentences": [
+    {
+     "text": "So what lit the fire?",
+     "start": 110.785,
+     "end": 112.295,
+     "words": [
+      {
+       "w": "So",
+       "start": 110.785,
+       "end": 111.01
+      },
+      {
+       "w": "what",
+       "start": 111.01,
+       "end": 111.363
+      },
+      {
+       "w": "lit",
+       "start": 111.363,
+       "end": 111.652
+      },
+      {
+       "w": "the",
+       "start": 111.652,
+       "end": 111.941
+      },
+      {
+       "w": "fire?",
+       "start": 111.941,
+       "end": 112.295
+      }
+     ]
+    },
+    {
+     "text": "For years, many believed it was sabotage.",
+     "start": 112.805,
+     "end": 115.485,
+     "words": [
+      {
+       "w": "For",
+       "start": 112.805,
+       "end": 113.082
+      },
+      {
+       "w": "years,",
+       "start": 113.082,
+       "end": 113.483
+      },
+      {
+       "w": "many",
+       "start": 113.483,
+       "end": 113.822
+      },
+      {
+       "w": "believed",
+       "start": 113.822,
+       "end": 114.407
+      },
+      {
+       "w": "it",
+       "start": 114.407,
+       "end": 114.623
+      },
+      {
+       "w": "was",
+       "start": 114.623,
+       "end": 114.9
+      },
+      {
+       "w": "sabotage.",
+       "start": 114.9,
+       "end": 115.485
+      }
+     ]
+    },
+    {
+     "text": "A bomb.",
+     "start": 115.862,
+     "end": 116.509,
+     "words": [
+      {
+       "w": "A",
+       "start": 115.862,
+       "end": 116.064
+      },
+      {
+       "w": "bomb.",
+       "start": 116.064,
+       "end": 116.509
+      }
+     ]
+    },
+    {
+     "text": "But both the American and German investigations found no proof.",
+     "start": 116.957,
+     "end": 120.894,
+     "words": [
+      {
+       "w": "But",
+       "start": 116.957,
+       "end": 117.217
+      },
+      {
+       "w": "both",
+       "start": 117.217,
+       "end": 117.536
+      },
+      {
+       "w": "the",
+       "start": 117.536,
+       "end": 117.796
+      },
+      {
+       "w": "American",
+       "start": 117.796,
+       "end": 118.346
+      },
+      {
+       "w": "and",
+       "start": 118.346,
+       "end": 118.607
+      },
+      {
+       "w": "German",
+       "start": 118.607,
+       "end": 119.041
+      },
+      {
+       "w": "investigations",
+       "start": 119.041,
+       "end": 119.939
+      },
+      {
+       "w": "found",
+       "start": 119.939,
+       "end": 120.315
+      },
+      {
+       "w": "no",
+       "start": 120.315,
+       "end": 120.518
+      },
+      {
+       "w": "proof.",
+       "start": 120.518,
+       "end": 120.894
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "hindenburg/vo/line14.mp3",
+   "start": 121.144,
+   "dur": 9.091,
+   "sentences": [
+    {
+     "text": "In 1997, a former NASA engineer blamed the paint on its skin, saying it burned like rocket fuel.",
+     "start": 121.144,
+     "end": 128.216,
+     "words": [
+      {
+       "w": "In",
+       "start": 121.144,
+       "end": 121.343
+      },
+      {
+       "w": "1997,",
+       "start": 121.343,
+       "end": 122.51
+      },
+      {
+       "w": "a",
+       "start": 122.675,
+       "end": 122.815
+      },
+      {
+       "w": "former",
+       "start": 122.815,
+       "end": 123.234
+      },
+      {
+       "w": "NASA",
+       "start": 123.234,
+       "end": 123.542
+      },
+      {
+       "w": "engineer",
+       "start": 123.542,
+       "end": 124.074
+      },
+      {
+       "w": "blamed",
+       "start": 124.074,
+       "end": 124.494
+      },
+      {
+       "w": "the",
+       "start": 124.494,
+       "end": 124.745
+      },
+      {
+       "w": "paint",
+       "start": 124.745,
+       "end": 125.109
+      },
+      {
+       "w": "on",
+       "start": 125.109,
+       "end": 125.305
+      },
+      {
+       "w": "its",
+       "start": 125.305,
+       "end": 125.557
+      },
+      {
+       "w": "skin,",
+       "start": 125.557,
+       "end": 125.865
+      },
+      {
+       "w": "saying",
+       "start": 126.081,
+       "end": 126.514
+      },
+      {
+       "w": "it",
+       "start": 126.514,
+       "end": 126.716
+      },
+      {
+       "w": "burned",
+       "start": 126.716,
+       "end": 127.149
+      },
+      {
+       "w": "like",
+       "start": 127.149,
+       "end": 127.466
+      },
+      {
+       "w": "rocket",
+       "start": 127.466,
+       "end": 127.899
+      },
+      {
+       "w": "fuel.",
+       "start": 127.899,
+       "end": 128.216
+      }
+     ]
+    },
+    {
+     "text": "Most experts disagree.",
+     "start": 128.742,
+     "end": 130.235,
+     "words": [
+      {
+       "w": "Most",
+       "start": 128.742,
+       "end": 129.091
+      },
+      {
+       "w": "experts",
+       "start": 129.091,
+       "end": 129.631
+      },
+      {
+       "w": "disagree.",
+       "start": 129.631,
+       "end": 130.235
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "hindenburg/vo/line15.mp3",
+   "start": 130.485,
+   "dur": 7.654,
+   "sentences": [
+    {
+     "text": "The most accepted answer: that sharp turn may have snapped a wire and torn a gas cell.",
+     "start": 130.485,
+     "end": 135.903,
+     "words": [
+      {
+       "w": "The",
+       "start": 130.485,
+       "end": 130.7
+      },
+      {
+       "w": "most",
+       "start": 130.7,
+       "end": 130.963
+      },
+      {
+       "w": "accepted",
+       "start": 130.963,
+       "end": 131.417
+      },
+      {
+       "w": "answer:",
+       "start": 131.417,
+       "end": 131.775
+      },
+      {
+       "w": "that",
+       "start": 132.304,
+       "end": 132.602
+      },
+      {
+       "w": "sharp",
+       "start": 132.602,
+       "end": 132.954
+      },
+      {
+       "w": "turn",
+       "start": 132.954,
+       "end": 133.251
+      },
+      {
+       "w": "may",
+       "start": 133.251,
+       "end": 133.495
+      },
+      {
+       "w": "have",
+       "start": 133.495,
+       "end": 133.792
+      },
+      {
+       "w": "snapped",
+       "start": 133.792,
+       "end": 134.252
+      },
+      {
+       "w": "a",
+       "start": 134.252,
+       "end": 134.388
+      },
+      {
+       "w": "wire",
+       "start": 134.388,
+       "end": 134.685
+      },
+      {
+       "w": "and",
+       "start": 134.685,
+       "end": 134.929
+      },
+      {
+       "w": "torn",
+       "start": 134.929,
+       "end": 135.227
+      },
+      {
+       "w": "a",
+       "start": 135.227,
+       "end": 135.362
+      },
+      {
+       "w": "gas",
+       "start": 135.362,
+       "end": 135.605
+      },
+      {
+       "w": "cell.",
+       "start": 135.605,
+       "end": 135.903
+      }
+     ]
+    },
+    {
+     "text": "Hydrogen leaked out near the tail.",
+     "start": 136.393,
+     "end": 138.139,
+     "words": [
+      {
+       "w": "Hydrogen",
+       "start": 136.393,
+       "end": 136.841
+      },
+      {
+       "w": "leaked",
+       "start": 136.841,
+       "end": 137.195
+      },
+      {
+       "w": "out",
+       "start": 137.195,
+       "end": 137.407
+      },
+      {
+       "w": "near",
+       "start": 137.407,
+       "end": 137.667
+      },
+      {
+       "w": "the",
+       "start": 137.667,
+       "end": 137.879
+      },
+      {
+       "w": "tail.",
+       "start": 137.879,
+       "end": 138.139
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "hindenburg/vo/line16.mp3",
+   "start": 138.389,
+   "dur": 9.378,
+   "sentences": [
+    {
+     "text": "And the storm had charged the air with static electricity.",
+     "start": 138.389,
+     "end": 141.514,
+     "words": [
+      {
+       "w": "And",
+       "start": 138.389,
+       "end": 138.612
+      },
+      {
+       "w": "the",
+       "start": 138.612,
+       "end": 138.835
+      },
+      {
+       "w": "storm",
+       "start": 138.835,
+       "end": 139.158
+      },
+      {
+       "w": "had",
+       "start": 139.158,
+       "end": 139.381
+      },
+      {
+       "w": "charged",
+       "start": 139.381,
+       "end": 139.802
+      },
+      {
+       "w": "the",
+       "start": 139.802,
+       "end": 140.026
+      },
+      {
+       "w": "air",
+       "start": 140.026,
+       "end": 140.249
+      },
+      {
+       "w": "with",
+       "start": 140.249,
+       "end": 140.522
+      },
+      {
+       "w": "static",
+       "start": 140.522,
+       "end": 140.894
+      },
+      {
+       "w": "electricity.",
+       "start": 140.894,
+       "end": 141.514
+      }
+     ]
+    },
+    {
+     "text": "When the wet ropes touched the ground, a spark jumped.",
+     "start": 142.046,
+     "end": 145.031,
+     "words": [
+      {
+       "w": "When",
+       "start": 142.046,
+       "end": 142.279
+      },
+      {
+       "w": "the",
+       "start": 142.279,
+       "end": 142.47
+      },
+      {
+       "w": "wet",
+       "start": 142.47,
+       "end": 142.662
+      },
+      {
+       "w": "ropes",
+       "start": 142.662,
+       "end": 142.937
+      },
+      {
+       "w": "touched",
+       "start": 142.937,
+       "end": 143.298
+      },
+      {
+       "w": "the",
+       "start": 143.298,
+       "end": 143.489
+      },
+      {
+       "w": "ground,",
+       "start": 143.489,
+       "end": 143.808
+      },
+      {
+       "w": "a",
+       "start": 144.059,
+       "end": 144.207
+      },
+      {
+       "w": "spark",
+       "start": 144.207,
+       "end": 144.589
+      },
+      {
+       "w": "jumped.",
+       "start": 144.589,
+       "end": 145.031
+      }
+     ]
+    },
+    {
+     "text": "The storms lit the match.",
+     "start": 146.131,
+     "end": 147.767,
+     "words": [
+      {
+       "w": "The",
+       "start": 146.131,
+       "end": 146.399
+      },
+      {
+       "w": "storms",
+       "start": 146.399,
+       "end": 146.845
+      },
+      {
+       "w": "lit",
+       "start": 146.845,
+       "end": 147.113
+      },
+      {
+       "w": "the",
+       "start": 147.113,
+       "end": 147.38
+      },
+      {
+       "w": "match.",
+       "start": 147.38,
+       "end": 147.767
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "hindenburg/vo/line17.mp3",
+   "start": 148.017,
+   "dur": 8.882,
+   "sentences": [
+    {
+     "text": "Half a minute ended the age of the giant passenger airships.",
+     "start": 148.017,
+     "end": 151.551,
+     "words": [
+      {
+       "w": "Half",
+       "start": 148.017,
+       "end": 148.314
+      },
+      {
+       "w": "a",
+       "start": 148.314,
+       "end": 148.448
+      },
+      {
+       "w": "minute",
+       "start": 148.448,
+       "end": 148.853
+      },
+      {
+       "w": "ended",
+       "start": 148.853,
+       "end": 149.204
+      },
+      {
+       "w": "the",
+       "start": 149.204,
+       "end": 149.447
+      },
+      {
+       "w": "age",
+       "start": 149.447,
+       "end": 149.69
+      },
+      {
+       "w": "of",
+       "start": 149.69,
+       "end": 149.878
+      },
+      {
+       "w": "the",
+       "start": 149.878,
+       "end": 150.121
+      },
+      {
+       "w": "giant",
+       "start": 150.121,
+       "end": 150.472
+      },
+      {
+       "w": "passenger",
+       "start": 150.472,
+       "end": 151.039
+      },
+      {
+       "w": "airships.",
+       "start": 151.039,
+       "end": 151.551
+      }
+     ]
+    },
+    {
+     "text": "The last survivor was eight years old that night.",
+     "start": 152.116,
+     "end": 154.618,
+     "words": [
+      {
+       "w": "The",
+       "start": 152.116,
+       "end": 152.326
+      },
+      {
+       "w": "last",
+       "start": 152.326,
+       "end": 152.583
+      },
+      {
+       "w": "survivor",
+       "start": 152.583,
+       "end": 153.028
+      },
+      {
+       "w": "was",
+       "start": 153.028,
+       "end": 153.238
+      },
+      {
+       "w": "eight",
+       "start": 153.238,
+       "end": 153.542
+      },
+      {
+       "w": "years",
+       "start": 153.542,
+       "end": 153.846
+      },
+      {
+       "w": "old",
+       "start": 153.846,
+       "end": 154.056
+      },
+      {
+       "w": "that",
+       "start": 154.056,
+       "end": 154.314
+      },
+      {
+       "w": "night.",
+       "start": 154.314,
+       "end": 154.618
+      }
+     ]
+    },
+    {
+     "text": "He lived until 2019.",
+     "start": 155.255,
+     "end": 156.898,
+     "words": [
+      {
+       "w": "He",
+       "start": 155.255,
+       "end": 155.435
+      },
+      {
+       "w": "lived",
+       "start": 155.435,
+       "end": 155.769
+      },
+      {
+       "w": "until",
+       "start": 155.769,
+       "end": 156.102
+      },
+      {
+       "w": "2019.",
+       "start": 156.102,
+       "end": 156.898
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "hindenburg/vo/line18.mp3",
+   "start": 157.148,
+   "dur": 11.285,
+   "sentences": [
+    {
+     "text": "Would you have boarded the Hindenburg?",
+     "start": 157.148,
+     "end": 158.727,
+     "words": [
+      {
+       "w": "Would",
+       "start": 157.148,
+       "end": 157.399
+      },
+      {
+       "w": "you",
+       "start": 157.399,
+       "end": 157.572
+      },
+      {
+       "w": "have",
+       "start": 157.572,
+       "end": 157.784
+      },
+      {
+       "w": "boarded",
+       "start": 157.784,
+       "end": 158.111
+      },
+      {
+       "w": "the",
+       "start": 158.111,
+       "end": 158.284
+      },
+      {
+       "w": "Hindenburg?",
+       "start": 158.284,
+       "end": 158.727
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 159.183,
+     "end": 160.184,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 159.183,
+       "end": 159.391
+      },
+      {
+       "w": "me",
+       "start": 159.391,
+       "end": 159.523
+      },
+      {
+       "w": "in",
+       "start": 159.523,
+       "end": 159.655
+      },
+      {
+       "w": "the",
+       "start": 159.655,
+       "end": 159.825
+      },
+      {
+       "w": "comments.",
+       "start": 159.825,
+       "end": 160.184
+      }
+     ]
+    },
+    {
+     "text": "Then watch Amelia Earhart's final hours, from the same year, 1937.",
+     "start": 160.619,
+     "end": 165.722,
+     "words": [
+      {
+       "w": "Then",
+       "start": 160.619,
+       "end": 160.985
+      },
+      {
+       "w": "watch",
+       "start": 160.985,
+       "end": 161.417
+      },
+      {
+       "w": "Amelia",
+       "start": 161.417,
+       "end": 161.916
+      },
+      {
+       "w": "Earhart's",
+       "start": 161.916,
+       "end": 162.548
+      },
+      {
+       "w": "final",
+       "start": 162.548,
+       "end": 162.98
+      },
+      {
+       "w": "hours,",
+       "start": 162.98,
+       "end": 163.412
+      },
+      {
+       "w": "from",
+       "start": 163.588,
+       "end": 163.815
+      },
+      {
+       "w": "the",
+       "start": 163.815,
+       "end": 164.001
+      },
+      {
+       "w": "same",
+       "start": 164.001,
+       "end": 164.229
+      },
+      {
+       "w": "year,",
+       "start": 164.229,
+       "end": 164.456
+      },
+      {
+       "w": "1937.",
+       "start": 164.7,
+       "end": 165.722
+      }
+     ]
+    },
+    {
+     "text": "And follow for a new mystery every day.",
+     "start": 166.059,
+     "end": 168.433,
+     "words": [
+      {
+       "w": "And",
+       "start": 166.059,
+       "end": 166.307
+      },
+      {
+       "w": "follow",
+       "start": 166.307,
+       "end": 166.722
+      },
+      {
+       "w": "for",
+       "start": 166.722,
+       "end": 166.97
+      },
+      {
+       "w": "a",
+       "start": 166.97,
+       "end": 167.108
+      },
+      {
+       "w": "new",
+       "start": 167.108,
+       "end": 167.357
+      },
+      {
+       "w": "mystery",
+       "start": 167.357,
+       "end": 167.826
+      },
+      {
+       "w": "every",
+       "start": 167.826,
+       "end": 168.185
+      },
+      {
+       "w": "day.",
+       "start": 168.185,
+       "end": 168.433
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
