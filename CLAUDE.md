@@ -346,6 +346,17 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   C Leavenworth cell with canary cages + sun shaft, pull-back through the bars; ~7 min per 7 s shot at 720×1280), labelled "3D ILLUSTRATION";
   8 AI stills + PD 1951 DOJ mugshot (Commons File:RobertStroud.jpg) + Wilson; earshot `bm-*` effects; Alcatraz Part 2 (Fitzgerald) music
   re-used (trimmed); voice pauses trimmed; 2:41; CTA to Alcatraz Part 1; cover `CoverBirdman`.
+- `Battle` — ALCATRAZ · THE BATTLE, third **hybrid 3D** Short and first with the **A/B/C quiz card**: the Battle of Alcatraz (hook "Six
+  prisoners on Alcatraz got guns. The US Marines had to come…" on a poster first frame "THEY GOT GUNS." → master loop "one small key"
+  → Bernard Coy sweeps, watches the gun gallery → homemade bar spreader, loses weight → 2 May 1946 through the bars, pistol + rifle →
+  key 107 to the yard door → 9 officers in 2 cells, key not found → wrong keys jam the lock → Cretzer fires on the hostages → an officer
+  killed, Marines drill the roof and drop grenades → 2 days, San Francisco watches → quiz "where did the officer hide key 107? A swallowed
+  B toilet C window" → B, his cell toilet (BOP) → Coy/Cretzer/Hubbard dead 4 May, Shockley + Thompson executed 1948 → Carnes, 19, spared,
+  the only survivor → CTA 1962 escape); `src/battle/Video.tsx` (Birdman template + `Quiz` card, `wk(line, k)` word-index cues),
+  `public/battle/{vo,ai,photos,3d,cta,music.mp3}`. 3D from `scripts/battle3d/shots.cpp` (A island at night with smoke plume, roof
+  searchlights, patrol boats; B cellhouse dolly towards the gun gallery; C Marines on the roof with grenade flashes; 540×960 → lanczos
+  1080×1920 via `scripts/battle3d/render.sh`), labelled "3D ILLUSTRATION"; 6 AI stills + NPS PD photos; officers not named, no victims shown;
+  earshot `bt-*` effects; Alcatraz Part 1 music re-used (trimmed); voice pauses trimmed; 2:29; CTA to Alcatraz Part 1; cover `CoverBattle`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

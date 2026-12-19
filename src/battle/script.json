@@ -1,0 +1,124 @@
+{
+  "title": "The Day Prisoners Took Over Alcatraz",
+  "gap": 0.1,
+  "tail": 1.0,
+  "lines": [
+    "Six prisoners on Alcatraz got guns. The US Marines had to come and take the prison back.",
+    "And their whole escape failed because of one small key. Alcatraz, May 1946, the toughest prison in America.",
+    "Bernard Coy, a bank robber, swept the cellhouse floors. And while he swept, he watched the gun gallery, a steel cage where an armed guard looked down on every cell. So how do you break into a cage?",
+    "Coy found the answer in the bars. From scrap parts, he built a homemade bar spreader. Then he stopped eating, and lost weight.",
+    "On May 2nd, he greased his body and forced two bars apart. He squeezed through, beat the guard, and took a pistol and a rifle. Six men now had guns. So why weren't they free?",
+    "Because the door to the yard needed one key: key 107. Past that door lay the dock, and a boat.",
+    "They locked nine officers in two cells and searched every key ring. Key 107 wasn't there.",
+    "They tried key after key, until the wrong keys jammed the lock. Six armed men were now trapped inside their own escape. What would they do?",
+    "One of them, Joseph Cretzer, opened fire on the cells full of hostages. Officers were badly wounded. One of them would not survive.",
+    "Another officer was killed as guards fought back. Then the Marines arrived. They drilled holes in the roof, and dropped grenades inside.",
+    "For almost two days, San Francisco watched from the hills, as smoke rose from the Rock.",
+    "So where was key 107? The officer who carried it hid it before he was locked up. Your guess: A, he swallowed it. B, a toilet. C, out a window. Comment your answer.",
+    "The answer is B. He dropped it into his cell toilet. Remember the key that wrecked the plan? Because of it, six armed men never got out.",
+    "On May 4th, the leaders, Coy, Cretzer and Hubbard, were found dead in a corridor. Shockley and Thompson went to the gas chamber in 1948. But the sixth man got a different ending.",
+    "Clarence Carnes was only 19. The jury spared him from death, and he was the only one of the six to survive.",
+    "Sixteen years later, three men left Alcatraz without firing a shot, and were never found. Watch my Alcatraz Short next, and follow for a new mystery every day."
+  ],
+  "tts": [
+    "[serious] Six prisoners on Alcatraz got guns. The US Marines had to come and take the prison back.",
+    "[curious] And their whole escape failed... because of one small key. [serious] Alcatraz, May nineteen forty-six. The toughest prison in America.",
+    "Bernard Coy, a bank robber, swept the cellhouse floors. And while he swept, he watched the gun gallery, a steel cage where an armed guard looked down on every cell. [curious] So how do you break into a cage?",
+    "Coy found the answer in the bars. From scrap parts, he built a homemade bar spreader. Then he stopped eating... and lost weight.",
+    "On May second, he greased his body and forced two bars apart. He squeezed through, beat the guard, and took a pistol and a rifle. [serious] Six men now had guns. [curious] So why weren't they free?",
+    "Because the door to the yard needed one key: key one-oh-seven. Past that door lay the dock... and a boat.",
+    "They locked nine officers in two cells and searched every key ring. [serious] Key one-oh-seven wasn't there.",
+    "They tried key after key, until the wrong keys jammed the lock. Six armed men were now trapped inside their own escape. [curious] What would they do?",
+    "[serious] One of them, Joseph Cretzer, opened fire on the cells full of hostages. Officers were badly wounded. One of them would not survive.",
+    "Another officer was killed as guards fought back. Then the Marines arrived. They drilled holes in the roof... and dropped grenades inside.",
+    "For almost two days, San Francisco watched from the hills, as smoke rose from the Rock.",
+    "[curious] So where was key one-oh-seven? The officer who carried it hid it before he was locked up. Your guess: A, he swallowed it. B, a toilet. C, out a window. Comment your answer.",
+    "The answer is B. He dropped it into his cell toilet. Remember the key that wrecked the plan? Because of it... six armed men never got out.",
+    "On May fourth, the leaders, Coy, Cretzer and Hubbard, were found dead in a corridor. Shockley and Thompson went to the gas chamber in nineteen forty-eight. [curious] But the sixth man got a different ending.",
+    "Clarence Carnes was only nineteen. The jury spared him from death... and he was the only one of the six to survive.",
+    "Sixteen years later, three men left Alcatraz without firing a shot... and were never found. Watch my Alcatraz Short next, and follow for a new mystery every day."
+  ],
+  "structure": {
+    "oneLiner": "Six prisoners on Alcatraz got guns, and the US Marines had to take the prison back.",
+    "hook": "Line 0: six armed prisoners + Marines retaking Alcatraz; Alcatraz island at night in frame 1 (3D) with a poster 'THEY GOT GUNS.'; no date first",
+    "hookCheck": {
+      "simple": "two short sentences, everyday words, 16 words",
+      "stakes": "armed prisoners, a prison lost, hostages",
+      "subject": "'Alcatraz' is the 4th word + the island on screen in frame 1",
+      "curiosityGap": "how did one small key wreck the plan? (master loop, line 1 → closes line 12)"
+    },
+    "bigQuestion": "How did one small key stop six armed men?",
+    "masterLoop": {
+      "opens": 1,
+      "question": "why did one small key make the whole escape fail?",
+      "closes": 12
+    },
+    "loops": [
+      {
+        "opens": 2,
+        "question": "how do you break into a cage?",
+        "closes": 4
+      },
+      {
+        "opens": 4,
+        "question": "six men had guns, so why weren't they free?",
+        "closes": 6
+      },
+      {
+        "opens": 7,
+        "question": "trapped: what would they do now?",
+        "closes": 9
+      },
+      {
+        "opens": 11,
+        "question": "quiz: where was key 107 hidden?",
+        "closes": 12
+      },
+      {
+        "opens": 13,
+        "question": "what ending did the sixth man get?",
+        "closes": 14
+      },
+      {
+        "opens": 15,
+        "question": "the 1962 escape (CTA to Alcatraz Part 1)",
+        "closes": "next Short"
+      }
+    ],
+    "quiz": {
+      "line": 11,
+      "question": "Where did the officer hide key 107?",
+      "options": [
+        "He swallowed it",
+        "In a toilet",
+        "Out a window"
+      ],
+      "answer": "B"
+    },
+    "rehooks": [
+      2,
+      4,
+      7,
+      11,
+      13
+    ],
+    "payoff": "Line 12: the key was in the cell toilet, so the armed men never left the cellhouse",
+    "cta": "Line 15: the 1962 escape → Alcatraz Part 1 thumbnail + follow",
+    "fiveW1H": {
+      "who": "Bernard Coy and five other inmates; officers held hostage (not named); Marines",
+      "what": "armed escape attempt that became a 2-day siege",
+      "when": "2-4 May 1946",
+      "where": "Alcatraz cellhouse, San Francisco Bay",
+      "why": "to reach the dock and a boat",
+      "how": "bar spreader into the gun gallery, then key 107 missing"
+    },
+    "factNotes": [
+      "BOP: Officer William Miller hid the recreation-yard key in the cell toilet; the inmates never found it (bop.gov, NPS)",
+      "Coy, a cellhouse orderly, spread the gun-gallery bars with a homemade spreader after losing weight and greasing his body (NPS 1946 escape exhibit)",
+      "Officers Miller and Stites died (not named on screen, per the victims rule); ~15 officers injured (BOP)",
+      "Marines drilled holes in the roof and dropped grenades (multiple accounts incl. NPS/military.com)",
+      "Coy, Cretzer, Hubbard found dead in the C-Block utility corridor; Shockley and Thompson executed at San Quentin, 3 Dec 1948; Carnes (19) got a second life sentence, the only one of the six to survive (NPS, History.com)",
+      "Not used: the disputed claim that Carnes refused an order to kill the hostages; Stroud's role in the 1962 film"
+    ]
+  }
+}
