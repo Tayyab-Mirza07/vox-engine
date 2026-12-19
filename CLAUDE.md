@@ -27,6 +27,13 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   plain sentence a stranger gets in ~1 second ("I get that… I want to watch that"). If it needs a second clause or a complicated
   title, the idea isn't ready — sharpen it or pick another topic. The title, the cover headline and the hook all say that same
   sentence. Record it in `structure.oneLiner`.
+- **Play-the-game quiz (owner, 19 Dec 2026, Adley/Viralish "human psychology" reel):** (1) target **90% retention in the first 6 s**
+  (hook rules above + subject on screen in frame 1); (2) every Short has **one A/B/C quiz moment** mid-story that turns the viewer
+  into a player ("Guess: how many birds did he keep on Alcatraz? A) 300 B) 2 C) 0 — comment, answer in 10 seconds" or POV
+  "You're on the stern at 2:15 AM. What do you do? A/B/C"): a spoken question + an on-screen A/B/C card, a short pause, then the
+  reveal (it is a loop: opens and closes within ~10–20 s). People comment because they want to feel smart → more reach.
+  (3) The **pinned comment repeats a quiz** (A/B/C) the viewer can answer before the end. Record it in `structure.quiz`
+  (`{line, question, options, answer}`).
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
