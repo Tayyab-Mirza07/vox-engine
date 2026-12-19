@@ -320,6 +320,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `public/alcatraz2/{vo,ai,photos,cta,music.mp3}`; 16 AI stills + reused PD FBI/NPS photos; first earshot `az-*` effects (rain on water,
   current, ship horn, helicopter, shutter, stamp, envelope); Fitzgerald music re-used (trimmed); voice pauses trimmed (KEEP 0.22); 2:43;
   CTA to Alcatraz Part 1; cover `CoverAlcatraz2`.
+  Result (owner, 19 Dec 2026, 25 h): 1.4K views ("1.3K more than usual", second push at ~23 h), 71% stayed to watch, AVD 2:08 of 2:43
+  (~78%), +7 subs, shared more than usual, 98.4% from the Shorts feed → the illustrated style + Alcatraz franchise works; make more Alcatraz episodes.
 - `Joughin` — SURVIVED #3, first **hybrid 3D** Short: Charles Joughin, the Titanic's chief baker (hook: rode the stern down "like
   an elevator", had been drinking → master loop "was it the alcohol that saved him?" → bread to the boats, a drink → boat 10 (already
   manned), stays → deck chairs overboard → ~2:15 crash, stern rail → rides it down, head barely under → 28°F, "paddling and treading
