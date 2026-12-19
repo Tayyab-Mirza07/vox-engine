@@ -31,7 +31,7 @@ Target: publish before Heiligabend if possible (else as the channel's first ever
 - German ElevenLabs narrator (test 2–3, calm documentary), Flannan library music (as Truce), wind/distant guns/candle/steps; own instrumental „Stille Nacht“ motif (tune PD, not a recording).
 
 ## Workflow
-English research → German script (Claude) → **native German proofreader (Fiverr, ~$20–40, 24 h)** → voice → Remotion 16:9 (Aquiry pipeline) → mix/master → 3 thumbnails (Test & Compare).
+English research → German script (Claude) → **no proofreader for video #1 (owner decision 19 Dec): write directly in German, double self-check, free LanguageTool pass, transcribe the voice to catch mispronunciations; watch German comments and hire a proofreader if they complain** → voice → Remotion 16:9 (Aquiry pipeline) → mix/master → 3 thumbnails (Test & Compare).
 
 ## Fact-check before script
 Christmas trees sent to the front; Saxon letters/diaries (e.g. Kurt Zehmisch) exact wording; Lt. Johannes Niemann's „3:2“ only as legend; ~100,000 estimate; 1915 orders; Anderson date; Messines 2014 memorial. Leave out the Hitler anecdote (single later source).
