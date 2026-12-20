@@ -346,6 +346,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   C Leavenworth cell with canary cages + sun shaft, pull-back through the bars; ~7 min per 7 s shot at 720×1280), labelled "3D ILLUSTRATION";
   8 AI stills + PD 1951 DOJ mugshot (Commons File:RobertStroud.jpg) + Wilson; earshot `bm-*` effects; Alcatraz Part 2 (Fitzgerald) music
   re-used (trimmed); voice pauses trimmed; 2:41; CTA to Alcatraz Part 1; cover `CoverBirdman`.
+  Result (owner, 20 Dec 2026, 25 h): 25 views, only 45.8% stayed to watch (54.2% swiped) vs Alcatraz Part 2 at 71% → the "NOT ONE BIRD."
+  poster first frame + a nickname most viewers no longer know lost them in the first second. Lesson: frame 1 must show the famous
+  anchor (Alcatraz island / the prison) as a picture with one plain stakes line; no puzzle text that needs context.
 - `Battle` — ALCATRAZ · THE BATTLE, third **hybrid 3D** Short and first with the **A/B/C quiz card**: the Battle of Alcatraz (hook "Six
   prisoners on Alcatraz got guns. The US Marines had to come…" on a poster first frame "THEY GOT GUNS." → master loop "one small key"
   → Bernard Coy sweeps, watches the gun gallery → homemade bar spreader, loses weight → 2 May 1946 through the bars, pistol + rifle →
