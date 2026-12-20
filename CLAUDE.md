@@ -112,6 +112,12 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
     → skill `code-to-video-cpp`. `python3 -I ~/.claude/skills/code-to-video-cpp/scripts/styles.py find "<look>"` / `show N` / `extract N <dir>`,
     then `<dir>/run.sh --preview <frame>` (tested: #503 rainy tram street renders fine). Use for 3D cinematic shots (ships, cities,
     night streets) as full-frame stills/clips inside Remotion; render 1080×1920 for Shorts. Its "GPT-6.3-Astra review" step is not available here.
+  - `image-multiple-angles-3d-camera` (owner request 20 Dec 2026) — Gradio + Three.js app that re-renders one image from a chosen camera
+    angle (8 azimuths × 4 elevations × close/medium/wide) with Qwen-Image-Edit-Plus via Alibaba DashScope. Not a Claude skill itself:
+    wrapped as the repo skill `skills/multi-angle-camera/SKILL.md` — install each session with
+    `mkdir -p ~/.claude/skills && cp -r skills/multi-angle-camera ~/.claude/skills/`. The DashScope backend needs a DashScope key and the
+    host `dashscope.aliyuncs.com` allowed; without them use the skill's ElevenLabs `creative_edit_image` path (approximate angles).
+    Only for our own AI stills / 3D frames, never real people's photos.
   - `VoiceStudio` — local TTS/transcription server (`http://localhost:3900`); needs the owner's PC (Remote Control) or a running backend.
     ElevenLabs stays the narrator voice; use VoiceStudio for word-level transcription/caption timing when it is reachable.
 
