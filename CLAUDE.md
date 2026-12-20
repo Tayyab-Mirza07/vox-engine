@@ -34,6 +34,20 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   reveal (it is a loop: opens and closes within ~10–20 s). People comment because they want to feel smart → more reach.
   (3) The **pinned comment repeats a quiz** (A/B/C) the viewer can answer before the end. Record it in `structure.quiz`
   (`{line, question, options, answer}`).
+- **Channel playbook (owner, 20 Dec 2026) — every new Short must pass these before any script work:**
+  (1) **One promise:** "Famous stories — the part nobody told you." Keep to 3 series: **ESCAPED** (Alcatraz, Barefoot Bandit…),
+  **FINAL HOURS** (Titanic, Pompeii, Bundy: 74–90% retention) and **SURVIVED** (Joughin, Apollo 13); no new series names.
+  (2) **Famous topic + unknown angle:** a 50-year-old American must recognise the topic's name at once AND find the angle new.
+  Famous + new angle worked (Alcatraz Part 2: 1.5K views, 71% stayed; Pompeii/Bundy FINAL HOURS); a little-known name with a
+  puzzle hook failed (Birdman: 25 views, 46% stayed). If either answer is "no", pick another topic.
+  (3) **Signature look:** keep the illustrated + 3D hybrid style. Frame 1 always uses the same design: a picture of the famous anchor
+  + 2–3 big words of stakes ("NEVER FOUND."); one cover template; one closing line ("Follow — every story here is true.").
+  (4) **Sequel the winners, drop the losers:** a Short with ≥65% "stayed to watch" gets a Part 2 / same-world follow-up; below that,
+  move on. Multi-part stories: build and test Part 1 first; every part opens with its own fresh hook (no recap) so it works alone
+  in the feed; link the next part via YouTube "Related video", a playlist and the pinned comment; don't post parts back to back.
+  (5) **Make the viewer play:** the A/B/C quiz (and POV lines) stay in every Short.
+  Time goes into the topic and the first 2 seconds first, visuals second. Ask the owner for "Viewed vs. swiped away" after ~48 h
+  and record the result under the episode.
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
