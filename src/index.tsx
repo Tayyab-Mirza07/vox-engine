@@ -76,6 +76,7 @@ import {Alcatraz2, T as alcatraz2} from './alcatraz2/Video';
 import {Joughin, T as joughin} from './joughin/Video';
 import {Birdman, T as birdman} from './birdman/Video';
 import {Battle, T as battle} from './battle/Video';
+import {Scott, T as scott} from './scott/Video';
 import {HorrorTest, HORROR_FRAMES} from './horrortest/Video';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
 import {Chapo, T as chapo} from './chapo/Video';
@@ -173,6 +174,7 @@ const Root: React.FC = () => (
       <Composition id="Joughin" component={Joughin} durationInFrames={joughin.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="Birdman" component={Birdman} durationInFrames={birdman.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="Battle" component={Battle} durationInFrames={battle.totalFrames} fps={FPS} width={W} height={H} />
+      <Composition id="Scott" component={Scott} durationInFrames={scott.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="HorrorTest" component={HorrorTest} durationInFrames={HORROR_FRAMES} fps={30} width={1920} height={1080} />
       {Object.keys(COVERS).map((id) => (
         <Composition key={id} id={`Cover${id}`} component={SeriesCover} defaultProps={{id}} durationInFrames={1} fps={FPS} width={W} height={H} />

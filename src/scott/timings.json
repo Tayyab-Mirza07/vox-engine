@@ -1,5 +1,5 @@
 {
- "total": 147.891,
+ "total": 149.876,
  "lines": [
   {
    "index": 0,
@@ -813,7 +813,7 @@
    "index": 5,
    "file": "scott/vo/line5.mp3",
    "start": 52.237,
-   "dur": 11.207,
+   "dur": 13.192,
    "sentences": [
     {
      "text": "They had no boat.",
@@ -897,7 +897,7 @@
     {
      "text": "A, a raincoat raft.",
      "start": 56.837,
-     "end": 58.525,
+     "end": 58.523,
      "words": [
       {
        "w": "A,",
@@ -912,12 +912,12 @@
       {
        "w": "raincoat",
        "start": 57.574,
-       "end": 58.176
+       "end": 58.175
       },
       {
        "w": "raft.",
-       "start": 58.176,
-       "end": 58.525
+       "start": 58.175,
+       "end": 58.523
       }
      ]
     },
@@ -945,12 +945,12 @@
     },
     {
      "text": "C, a wooden door.",
-     "start": 60.448,
+     "start": 60.451,
      "end": 62.037,
      "words": [
       {
        "w": "C,",
-       "start": 60.448,
+       "start": 60.451,
        "end": 60.92
       },
       {
@@ -997,123 +997,123 @@
   {
    "index": 6,
    "file": "scott/vo/line6.mp3",
-   "start": 63.544,
+   "start": 65.529,
    "dur": 7.236,
    "sentences": [
     {
      "text": "The answer is B. They blew up rubber gloves from the kitchen, and stuffed them into their shirt sleeves, like water wings.",
-     "start": 63.544,
-     "end": 70.564,
+     "start": 65.529,
+     "end": 72.549,
      "words": [
       {
        "w": "The",
-       "start": 63.544,
-       "end": 63.637
+       "start": 65.529,
+       "end": 65.623
       },
       {
        "w": "answer",
-       "start": 63.637,
-       "end": 63.793
+       "start": 65.623,
+       "end": 65.778
       },
       {
        "w": "is",
-       "start": 63.793,
-       "end": 63.866
+       "start": 65.778,
+       "end": 65.851
       },
       {
        "w": "B.",
-       "start": 63.866,
-       "end": 63.918
+       "start": 65.851,
+       "end": 65.903
       },
       {
        "w": "They",
-       "start": 63.918,
-       "end": 64.032
+       "start": 65.903,
+       "end": 66.017
       },
       {
        "w": "blew",
-       "start": 64.032,
-       "end": 64.146
+       "start": 66.017,
+       "end": 66.132
       },
       {
        "w": "up",
-       "start": 64.146,
-       "end": 64.219
+       "start": 66.132,
+       "end": 66.204
       },
       {
        "w": "rubber",
-       "start": 64.219,
-       "end": 64.375
+       "start": 66.204,
+       "end": 66.36
       },
       {
        "w": "gloves",
-       "start": 64.375,
-       "end": 64.53
+       "start": 66.36,
+       "end": 66.516
       },
       {
        "w": "from",
-       "start": 64.53,
-       "end": 64.645
+       "start": 66.516,
+       "end": 66.63
       },
       {
        "w": "the",
-       "start": 64.645,
-       "end": 64.738
+       "start": 66.63,
+       "end": 66.723
       },
       {
        "w": "kitchen,",
-       "start": 64.738,
-       "end": 64.915
+       "start": 66.723,
+       "end": 66.9
       },
       {
        "w": "and",
-       "start": 65.163,
-       "end": 65.567
+       "start": 67.148,
+       "end": 67.552
       },
       {
        "w": "stuffed",
-       "start": 65.567,
-       "end": 66.33
+       "start": 67.552,
+       "end": 68.316
       },
       {
        "w": "them",
-       "start": 66.33,
-       "end": 66.824
+       "start": 68.316,
+       "end": 68.81
       },
       {
        "w": "into",
-       "start": 66.824,
-       "end": 67.318
+       "start": 68.81,
+       "end": 69.304
       },
       {
        "w": "their",
-       "start": 67.318,
-       "end": 67.902
+       "start": 69.304,
+       "end": 69.887
       },
       {
        "w": "shirt",
-       "start": 67.902,
-       "end": 68.486
+       "start": 69.887,
+       "end": 70.471
       },
       {
        "w": "sleeves,",
-       "start": 68.486,
-       "end": 69.249
+       "start": 70.471,
+       "end": 71.234
       },
       {
        "w": "like",
-       "start": 69.478,
-       "end": 69.801
+       "start": 71.464,
+       "end": 71.786
       },
       {
        "w": "water",
-       "start": 69.801,
-       "end": 70.182
+       "start": 71.786,
+       "end": 72.168
       },
       {
        "w": "wings.",
-       "start": 70.182,
-       "end": 70.564
+       "start": 72.168,
+       "end": 72.549
       }
      ]
     }
@@ -1122,214 +1122,214 @@
   {
    "index": 7,
    "file": "scott/vo/line7.mp3",
-   "start": 70.88,
+   "start": 72.865,
    "dur": 11.05,
    "sentences": [
     {
      "text": "Parker had hurt his foot.",
-     "start": 70.88,
-     "end": 72.296,
+     "start": 72.865,
+     "end": 74.282,
      "words": [
       {
        "w": "Parker",
-       "start": 70.88,
-       "end": 71.266
+       "start": 72.865,
+       "end": 73.251
       },
       {
        "w": "had",
-       "start": 71.266,
-       "end": 71.498
+       "start": 73.251,
+       "end": 73.483
       },
       {
        "w": "hurt",
-       "start": 71.498,
-       "end": 71.781
+       "start": 73.483,
+       "end": 73.767
       },
       {
        "w": "his",
-       "start": 71.781,
-       "end": 72.013
+       "start": 73.767,
+       "end": 73.998
       },
       {
        "w": "foot.",
-       "start": 72.013,
-       "end": 72.296
+       "start": 73.998,
+       "end": 74.282
       }
      ]
     },
     {
      "text": "He made it only to a small rock about a hundred yards away, called Little Alcatraz, and guards found him there.",
-     "start": 72.509,
-     "end": 78.647,
+     "start": 74.494,
+     "end": 80.632,
      "words": [
       {
        "w": "He",
-       "start": 72.509,
-       "end": 72.68
+       "start": 74.494,
+       "end": 74.665
       },
       {
        "w": "made",
-       "start": 72.68,
-       "end": 72.948
+       "start": 74.665,
+       "end": 74.933
       },
       {
        "w": "it",
-       "start": 72.948,
-       "end": 73.119
+       "start": 74.933,
+       "end": 75.104
       },
       {
        "w": "only",
-       "start": 73.119,
-       "end": 73.387
+       "start": 75.104,
+       "end": 75.373
       },
       {
        "w": "to",
-       "start": 73.387,
-       "end": 73.558
+       "start": 75.373,
+       "end": 75.543
       },
       {
        "w": "a",
-       "start": 73.558,
-       "end": 73.68
+       "start": 75.543,
+       "end": 75.665
       },
       {
        "w": "small",
-       "start": 73.68,
-       "end": 73.997
+       "start": 75.665,
+       "end": 75.983
       },
       {
        "w": "rock",
-       "start": 73.997,
-       "end": 74.266
+       "start": 75.983,
+       "end": 76.251
       },
       {
        "w": "about",
-       "start": 74.266,
-       "end": 74.583
+       "start": 76.251,
+       "end": 76.568
       },
       {
        "w": "a",
-       "start": 74.583,
-       "end": 74.705
+       "start": 76.568,
+       "end": 76.69
       },
       {
        "w": "hundred",
-       "start": 74.705,
-       "end": 75.12
+       "start": 76.69,
+       "end": 77.105
       },
       {
        "w": "yards",
-       "start": 75.12,
-       "end": 75.437
+       "start": 77.105,
+       "end": 77.422
       },
       {
        "w": "away,",
-       "start": 75.437,
-       "end": 75.705
+       "start": 77.422,
+       "end": 77.69
       },
       {
        "w": "called",
-       "start": 75.858,
-       "end": 76.27
+       "start": 77.844,
+       "end": 78.255
       },
       {
        "w": "Little",
-       "start": 76.27,
-       "end": 76.681
+       "start": 78.255,
+       "end": 78.667
       },
       {
        "w": "Alcatraz,",
-       "start": 76.681,
-       "end": 77.203
+       "start": 78.667,
+       "end": 79.188
       },
       {
        "w": "and",
-       "start": 77.491,
-       "end": 77.667
+       "start": 79.476,
+       "end": 79.653
       },
       {
        "w": "guards",
-       "start": 77.667,
-       "end": 77.961
+       "start": 79.653,
+       "end": 79.946
       },
       {
        "w": "found",
-       "start": 77.961,
-       "end": 78.216
+       "start": 79.946,
+       "end": 80.201
       },
       {
        "w": "him",
-       "start": 78.216,
-       "end": 78.392
+       "start": 80.201,
+       "end": 80.377
       },
       {
        "w": "there.",
-       "start": 78.392,
-       "end": 78.647
+       "start": 80.377,
+       "end": 80.632
       }
      ]
     },
     {
      "text": "But Scott kept swimming.",
-     "start": 78.856,
-     "end": 80.27,
+     "start": 80.842,
+     "end": 82.255,
      "words": [
       {
        "w": "But",
-       "start": 78.856,
-       "end": 79.101
+       "start": 80.842,
+       "end": 81.086
       },
       {
        "w": "Scott",
-       "start": 79.101,
-       "end": 79.454
+       "start": 81.086,
+       "end": 81.44
       },
       {
        "w": "kept",
-       "start": 79.454,
-       "end": 79.753
+       "start": 81.44,
+       "end": 81.739
       },
       {
        "w": "swimming.",
-       "start": 79.753,
-       "end": 80.27
+       "start": 81.739,
+       "end": 82.255
       }
      ]
     },
     {
      "text": "Where would the water take him?",
-     "start": 80.489,
-     "end": 81.726,
+     "start": 82.474,
+     "end": 83.711,
      "words": [
       {
        "w": "Where",
-       "start": 80.489,
-       "end": 80.725
+       "start": 82.474,
+       "end": 82.711
       },
       {
        "w": "would",
-       "start": 80.725,
-       "end": 80.962
+       "start": 82.711,
+       "end": 82.947
       },
       {
        "w": "the",
-       "start": 80.962,
-       "end": 81.125
+       "start": 82.947,
+       "end": 83.111
       },
       {
        "w": "water",
-       "start": 81.125,
-       "end": 81.362
+       "start": 83.111,
+       "end": 83.347
       },
       {
        "w": "take",
-       "start": 81.362,
-       "end": 81.562
+       "start": 83.347,
+       "end": 83.547
       },
       {
        "w": "him?",
-       "start": 81.562,
-       "end": 81.726
+       "start": 83.547,
+       "end": 83.711
       }
      ]
     }
@@ -1338,135 +1338,135 @@
   {
    "index": 8,
    "file": "scott/vo/line8.mp3",
-   "start": 82.03,
+   "start": 84.015,
    "dur": 8.255,
    "sentences": [
     {
      "text": "The current pulled him west, toward the Golden Gate, where the bay meets the Pacific Ocean.",
-     "start": 82.03,
-     "end": 86.923,
+     "start": 84.015,
+     "end": 88.908,
      "words": [
       {
        "w": "The",
-       "start": 82.03,
-       "end": 82.257
+       "start": 84.015,
+       "end": 84.242
       },
       {
        "w": "current",
-       "start": 82.257,
-       "end": 82.685
+       "start": 84.242,
+       "end": 84.671
       },
       {
        "w": "pulled",
-       "start": 82.685,
-       "end": 83.064
+       "start": 84.671,
+       "end": 85.049
       },
       {
        "w": "him",
-       "start": 83.064,
-       "end": 83.291
+       "start": 85.049,
+       "end": 85.276
       },
       {
        "w": "west,",
-       "start": 83.291,
-       "end": 83.568
+       "start": 85.276,
+       "end": 85.554
       },
       {
        "w": "toward",
-       "start": 83.568,
-       "end": 83.97
+       "start": 85.554,
+       "end": 85.955
       },
       {
        "w": "the",
-       "start": 83.97,
-       "end": 84.211
+       "start": 85.955,
+       "end": 86.196
       },
       {
        "w": "Golden",
-       "start": 84.211,
-       "end": 84.612
+       "start": 86.196,
+       "end": 86.597
       },
       {
        "w": "Gate,",
-       "start": 84.612,
-       "end": 84.907
+       "start": 86.597,
+       "end": 86.892
       },
       {
        "w": "where",
-       "start": 85.131,
-       "end": 85.412
+       "start": 87.116,
+       "end": 87.397
       },
       {
        "w": "the",
-       "start": 85.412,
-       "end": 85.606
+       "start": 87.397,
+       "end": 87.591
       },
       {
        "w": "bay",
-       "start": 85.606,
-       "end": 85.8
+       "start": 87.591,
+       "end": 87.786
       },
       {
        "w": "meets",
-       "start": 85.8,
-       "end": 86.081
+       "start": 87.786,
+       "end": 88.066
       },
       {
        "w": "the",
-       "start": 86.081,
-       "end": 86.275
+       "start": 88.066,
+       "end": 88.261
       },
       {
        "w": "Pacific",
-       "start": 86.275,
-       "end": 86.642
+       "start": 88.261,
+       "end": 88.628
       },
       {
        "w": "Ocean.",
-       "start": 86.642,
-       "end": 86.923
+       "start": 88.628,
+       "end": 88.908
       }
      ]
     },
     {
      "text": "About three miles of cold, black water.",
-     "start": 87.132,
-     "end": 90.06,
+     "start": 89.117,
+     "end": 92.045,
      "words": [
       {
        "w": "About",
-       "start": 87.132,
-       "end": 87.591
+       "start": 89.117,
+       "end": 89.576
       },
       {
        "w": "three",
-       "start": 87.591,
-       "end": 88.049
+       "start": 89.576,
+       "end": 90.035
       },
       {
        "w": "miles",
-       "start": 88.049,
-       "end": 88.508
+       "start": 90.035,
+       "end": 90.493
       },
       {
        "w": "of",
-       "start": 88.508,
-       "end": 88.755
+       "start": 90.493,
+       "end": 90.74
       },
       {
        "w": "cold,",
-       "start": 88.755,
-       "end": 89.143
+       "start": 90.74,
+       "end": 91.128
       },
       {
        "w": "black",
-       "start": 89.143,
-       "end": 89.602
+       "start": 91.128,
+       "end": 91.587
       },
       {
        "w": "water.",
-       "start": 89.602,
-       "end": 90.06
+       "start": 91.587,
+       "end": 92.045
       }
      ]
     }
@@ -1475,165 +1475,165 @@
   {
    "index": 9,
    "file": "scott/vo/line9.mp3",
-   "start": 90.384,
+   "start": 92.37,
    "dur": 10.318,
    "sentences": [
     {
      "text": "That evening, teenagers near Fort Point, an old fort right under the Golden Gate Bridge, found a man on the rocks.",
-     "start": 90.384,
-     "end": 97.174,
+     "start": 92.37,
+     "end": 99.16,
      "words": [
       {
        "w": "That",
-       "start": 90.384,
-       "end": 90.666
+       "start": 92.37,
+       "end": 92.651
       },
       {
        "w": "evening,",
-       "start": 90.666,
-       "end": 91.101
+       "start": 92.651,
+       "end": 93.087
       },
       {
        "w": "teenagers",
-       "start": 91.325,
-       "end": 91.89
+       "start": 93.311,
+       "end": 93.875
       },
       {
        "w": "near",
-       "start": 91.89,
-       "end": 92.185
+       "start": 93.875,
+       "end": 94.17
       },
       {
        "w": "Fort",
-       "start": 92.185,
-       "end": 92.481
+       "start": 94.17,
+       "end": 94.466
       },
       {
        "w": "Point,",
-       "start": 92.481,
-       "end": 92.83
+       "start": 94.466,
+       "end": 94.815
       },
       {
        "w": "an",
-       "start": 93.114,
-       "end": 93.278
+       "start": 95.099,
+       "end": 95.263
       },
       {
        "w": "old",
-       "start": 93.278,
-       "end": 93.489
+       "start": 95.263,
+       "end": 95.474
       },
       {
        "w": "fort",
-       "start": 93.489,
-       "end": 93.747
+       "start": 95.474,
+       "end": 95.733
       },
       {
        "w": "right",
-       "start": 93.747,
-       "end": 94.052
+       "start": 95.733,
+       "end": 96.038
       },
       {
        "w": "under",
-       "start": 94.052,
-       "end": 94.357
+       "start": 96.038,
+       "end": 96.343
       },
       {
        "w": "the",
-       "start": 94.357,
-       "end": 94.569
+       "start": 96.343,
+       "end": 96.554
       },
       {
        "w": "Golden",
-       "start": 94.569,
-       "end": 94.921
+       "start": 96.554,
+       "end": 96.906
       },
       {
        "w": "Gate",
-       "start": 94.921,
-       "end": 95.179
+       "start": 96.906,
+       "end": 97.164
       },
       {
        "w": "Bridge,",
-       "start": 95.179,
-       "end": 95.531
+       "start": 97.164,
+       "end": 97.516
       },
       {
        "w": "found",
-       "start": 95.768,
-       "end": 96.094
+       "start": 97.753,
+       "end": 98.079
       },
       {
        "w": "a",
-       "start": 96.094,
-       "end": 96.22
+       "start": 98.079,
+       "end": 98.205
       },
       {
        "w": "man",
-       "start": 96.22,
-       "end": 96.446
+       "start": 98.205,
+       "end": 98.431
       },
       {
        "w": "on",
-       "start": 96.446,
-       "end": 96.622
+       "start": 98.431,
+       "end": 98.607
       },
       {
        "w": "the",
-       "start": 96.622,
-       "end": 96.848
+       "start": 98.607,
+       "end": 98.833
       },
       {
        "w": "rocks.",
-       "start": 96.848,
-       "end": 97.174
+       "start": 98.833,
+       "end": 99.16
       }
      ]
     },
     {
      "text": "He was unconscious, freezing, and close to death.",
-     "start": 97.399,
-     "end": 100.703,
+     "start": 99.385,
+     "end": 102.688,
      "words": [
       {
        "w": "He",
-       "start": 97.399,
-       "end": 97.582
+       "start": 99.385,
+       "end": 99.567
       },
       {
        "w": "was",
-       "start": 97.582,
-       "end": 97.816
+       "start": 99.567,
+       "end": 99.802
       },
       {
        "w": "unconscious,",
-       "start": 97.816,
-       "end": 98.467
+       "start": 99.802,
+       "end": 100.453
       },
       {
        "w": "freezing,",
-       "start": 98.684,
-       "end": 99.291
+       "start": 100.67,
+       "end": 101.276
       },
       {
        "w": "and",
-       "start": 99.522,
-       "end": 99.775
+       "start": 101.507,
+       "end": 101.76
       },
       {
        "w": "close",
-       "start": 99.775,
-       "end": 100.14
+       "start": 101.76,
+       "end": 102.126
       },
       {
        "w": "to",
-       "start": 100.14,
-       "end": 100.337
+       "start": 102.126,
+       "end": 102.322
       },
       {
        "w": "death.",
-       "start": 100.337,
-       "end": 100.703
+       "start": 102.322,
+       "end": 102.688
       }
      ]
     }
@@ -1642,154 +1642,154 @@
   {
    "index": 10,
    "file": "scott/vo/line10.mp3",
-   "start": 100.803,
+   "start": 102.788,
    "dur": 8.255,
    "sentences": [
     {
      "text": "Soldiers took him to an army hospital at the Presidio.",
-     "start": 100.803,
-     "end": 103.707,
+     "start": 102.788,
+     "end": 105.692,
      "words": [
       {
        "w": "Soldiers",
-       "start": 100.803,
-       "end": 101.27
+       "start": 102.788,
+       "end": 103.256
       },
       {
        "w": "took",
-       "start": 101.27,
-       "end": 101.541
+       "start": 103.256,
+       "end": 103.526
       },
       {
        "w": "him",
-       "start": 101.541,
-       "end": 101.762
+       "start": 103.526,
+       "end": 103.748
       },
       {
        "w": "to",
-       "start": 101.762,
-       "end": 101.935
+       "start": 103.748,
+       "end": 103.92
       },
       {
        "w": "an",
-       "start": 101.935,
-       "end": 102.107
+       "start": 103.92,
+       "end": 104.092
       },
       {
        "w": "army",
-       "start": 102.107,
-       "end": 102.378
+       "start": 104.092,
+       "end": 104.363
       },
       {
        "w": "hospital",
-       "start": 102.378,
-       "end": 102.845
+       "start": 104.363,
+       "end": 104.831
       },
       {
        "w": "at",
-       "start": 102.845,
-       "end": 103.018
+       "start": 104.831,
+       "end": 105.003
       },
       {
        "w": "the",
-       "start": 103.018,
-       "end": 103.239
+       "start": 105.003,
+       "end": 105.224
       },
       {
        "w": "Presidio.",
-       "start": 103.239,
-       "end": 103.707
+       "start": 105.224,
+       "end": 105.692
       }
      ]
     },
     {
      "text": "Then they looked at his clothes.",
-     "start": 103.918,
-     "end": 105.585,
+     "start": 105.903,
+     "end": 107.57,
      "words": [
       {
        "w": "Then",
-       "start": 103.918,
-       "end": 104.18
+       "start": 105.903,
+       "end": 106.165
       },
       {
        "w": "they",
-       "start": 104.18,
-       "end": 104.442
+       "start": 106.165,
+       "end": 106.427
       },
       {
        "w": "looked",
-       "start": 104.442,
-       "end": 104.799
+       "start": 106.427,
+       "end": 106.784
       },
       {
        "w": "at",
-       "start": 104.799,
-       "end": 104.965
+       "start": 106.784,
+       "end": 106.951
       },
       {
        "w": "his",
-       "start": 104.965,
-       "end": 105.18
+       "start": 106.951,
+       "end": 107.165
       },
       {
        "w": "clothes.",
-       "start": 105.18,
-       "end": 105.585
+       "start": 107.165,
+       "end": 107.57
       }
      ]
     },
     {
      "text": "Prison clothes.",
-     "start": 105.774,
-     "end": 106.727,
+     "start": 107.759,
+     "end": 108.712,
      "words": [
       {
        "w": "Prison",
-       "start": 105.774,
-       "end": 106.22
+       "start": 107.759,
+       "end": 108.206
       },
       {
        "w": "clothes.",
-       "start": 106.22,
-       "end": 106.727
+       "start": 108.206,
+       "end": 108.712
       }
      ]
     },
     {
      "text": "He was the man from Alcatraz.",
-     "start": 106.926,
-     "end": 108.793,
+     "start": 108.911,
+     "end": 110.779,
      "words": [
       {
        "w": "He",
-       "start": 106.926,
-       "end": 107.13
+       "start": 108.911,
+       "end": 109.115
       },
       {
        "w": "was",
-       "start": 107.13,
-       "end": 107.393
+       "start": 109.115,
+       "end": 109.378
       },
       {
        "w": "the",
-       "start": 107.393,
-       "end": 107.655
+       "start": 109.378,
+       "end": 109.641
       },
       {
        "w": "man",
-       "start": 107.655,
-       "end": 107.918
+       "start": 109.641,
+       "end": 109.903
       },
       {
        "w": "from",
-       "start": 107.918,
-       "end": 108.239
+       "start": 109.903,
+       "end": 110.224
       },
       {
        "w": "Alcatraz.",
-       "start": 108.239,
-       "end": 108.793
+       "start": 110.224,
+       "end": 110.779
       }
      ]
     }
@@ -1798,169 +1798,169 @@
   {
    "index": 11,
    "file": "scott/vo/line11.mp3",
-   "start": 109.157,
+   "start": 111.143,
    "dur": 8.542,
    "sentences": [
     {
      "text": "So did he escape?",
-     "start": 109.157,
-     "end": 110.488,
+     "start": 111.143,
+     "end": 112.473,
      "words": [
       {
        "w": "So",
-       "start": 109.157,
-       "end": 109.402
+       "start": 111.143,
+       "end": 111.388
       },
       {
        "w": "did",
-       "start": 109.402,
-       "end": 109.718
+       "start": 111.388,
+       "end": 111.703
       },
       {
        "w": "he",
-       "start": 109.718,
-       "end": 109.963
+       "start": 111.703,
+       "end": 111.948
       },
       {
        "w": "escape?",
-       "start": 109.963,
-       "end": 110.488
+       "start": 111.948,
+       "end": 112.473
       }
      ]
     },
     {
      "text": "Remember the question from the start?",
-     "start": 110.718,
-     "end": 112.215,
+     "start": 112.703,
+     "end": 114.201,
      "words": [
       {
        "w": "Remember",
-       "start": 110.718,
-       "end": 111.074
+       "start": 112.703,
+       "end": 113.059
       },
       {
        "w": "the",
-       "start": 111.074,
-       "end": 111.242
+       "start": 113.059,
+       "end": 113.227
       },
       {
        "w": "question",
-       "start": 111.242,
-       "end": 111.598
+       "start": 113.227,
+       "end": 113.583
       },
       {
        "w": "from",
-       "start": 111.598,
-       "end": 111.804
+       "start": 113.583,
+       "end": 113.789
       },
       {
        "w": "the",
-       "start": 111.804,
-       "end": 111.972
+       "start": 113.789,
+       "end": 113.957
       },
       {
        "w": "start?",
-       "start": 111.972,
-       "end": 112.215
+       "start": 113.957,
+       "end": 114.201
       }
      ]
     },
     {
      "text": "Scott reached the shore, but he never got away.",
-     "start": 112.447,
-     "end": 115.185,
+     "start": 114.432,
+     "end": 117.171,
      "words": [
       {
        "w": "Scott",
-       "start": 112.447,
-       "end": 112.785
+       "start": 114.432,
+       "end": 114.77
       },
       {
        "w": "reached",
-       "start": 112.785,
-       "end": 113.228
+       "start": 114.77,
+       "end": 115.213
       },
       {
        "w": "the",
-       "start": 113.228,
-       "end": 113.462
+       "start": 115.213,
+       "end": 115.447
       },
       {
        "w": "shore,",
-       "start": 113.462,
-       "end": 113.8
+       "start": 115.447,
+       "end": 115.786
       },
       {
        "w": "but",
-       "start": 114.029,
-       "end": 114.242
+       "start": 116.015,
+       "end": 116.227
       },
       {
        "w": "he",
-       "start": 114.242,
-       "end": 114.407
+       "start": 116.227,
+       "end": 116.392
       },
       {
        "w": "never",
-       "start": 114.407,
-       "end": 114.714
+       "start": 116.392,
+       "end": 116.699
       },
       {
        "w": "got",
-       "start": 114.714,
-       "end": 114.926
+       "start": 116.699,
+       "end": 116.911
       },
       {
        "w": "away.",
-       "start": 114.926,
-       "end": 115.185
+       "start": 116.911,
+       "end": 117.171
       }
      ]
     },
     {
      "text": "Within hours, he was back on the Rock.",
-     "start": 115.425,
-     "end": 117.699,
+     "start": 117.41,
+     "end": 119.685,
      "words": [
       {
        "w": "Within",
-       "start": 115.425,
-       "end": 115.841
+       "start": 117.41,
+       "end": 117.826
       },
       {
        "w": "hours,",
-       "start": 115.841,
-       "end": 116.202
+       "start": 117.826,
+       "end": 118.187
       },
       {
        "w": "he",
-       "start": 116.202,
-       "end": 116.396
+       "start": 118.187,
+       "end": 118.381
       },
       {
        "w": "was",
-       "start": 116.396,
-       "end": 116.645
+       "start": 118.381,
+       "end": 118.631
       },
       {
        "w": "back",
-       "start": 116.645,
-       "end": 116.951
+       "start": 118.631,
+       "end": 118.936
       },
       {
        "w": "on",
-       "start": 116.951,
-       "end": 117.145
+       "start": 118.936,
+       "end": 119.13
       },
       {
        "w": "the",
-       "start": 117.145,
-       "end": 117.394
+       "start": 119.13,
+       "end": 119.38
       },
       {
        "w": "Rock.",
-       "start": 117.394,
-       "end": 117.699
+       "start": 119.38,
+       "end": 119.685
       }
      ]
     }
@@ -1969,150 +1969,150 @@
   {
    "index": 12,
    "file": "scott/vo/line12.mp3",
-   "start": 117.799,
+   "start": 119.785,
    "dur": 9.744,
    "sentences": [
     {
      "text": "That is why the records call him recaptured, not escaped.",
-     "start": 117.799,
-     "end": 121.314,
+     "start": 119.785,
+     "end": 123.299,
      "words": [
       {
        "w": "That",
-       "start": 117.799,
-       "end": 118.08
+       "start": 119.785,
+       "end": 120.066
       },
       {
        "w": "is",
-       "start": 118.08,
-       "end": 118.259
+       "start": 120.066,
+       "end": 120.245
       },
       {
        "w": "why",
-       "start": 118.259,
-       "end": 118.489
+       "start": 120.245,
+       "end": 120.475
       },
       {
        "w": "the",
-       "start": 118.489,
-       "end": 118.719
+       "start": 120.475,
+       "end": 120.705
       },
       {
        "w": "records",
-       "start": 118.719,
-       "end": 119.154
+       "start": 120.705,
+       "end": 121.139
       },
       {
        "w": "call",
-       "start": 119.154,
-       "end": 119.435
+       "start": 121.139,
+       "end": 121.42
       },
       {
        "w": "him",
-       "start": 119.435,
-       "end": 119.665
+       "start": 121.42,
+       "end": 121.65
       },
       {
        "w": "recaptured,",
-       "start": 119.665,
-       "end": 120.253
+       "start": 121.65,
+       "end": 122.238
       },
       {
        "w": "not",
-       "start": 120.505,
-       "end": 120.785
+       "start": 122.491,
+       "end": 122.77
       },
       {
        "w": "escaped.",
-       "start": 120.785,
-       "end": 121.314
+       "start": 122.77,
+       "end": 123.299
       }
      ]
     },
     {
      "text": "But he proved what everyone said was impossible: a man could swim off Alcatraz, and live.",
-     "start": 121.539,
-     "end": 127.543,
+     "start": 123.524,
+     "end": 129.528,
      "words": [
       {
        "w": "But",
-       "start": 121.539,
-       "end": 121.769
+       "start": 123.524,
+       "end": 123.755
       },
       {
        "w": "he",
-       "start": 121.769,
-       "end": 121.948
+       "start": 123.755,
+       "end": 123.934
       },
       {
        "w": "proved",
-       "start": 121.948,
-       "end": 122.332
+       "start": 123.934,
+       "end": 124.318
       },
       {
        "w": "what",
-       "start": 122.332,
-       "end": 122.614
+       "start": 124.318,
+       "end": 124.599
       },
       {
        "w": "everyone",
-       "start": 122.614,
-       "end": 123.1
+       "start": 124.599,
+       "end": 125.085
       },
       {
        "w": "said",
-       "start": 123.1,
-       "end": 123.381
+       "start": 125.085,
+       "end": 125.367
       },
       {
        "w": "was",
-       "start": 123.381,
-       "end": 123.612
+       "start": 125.367,
+       "end": 125.597
       },
       {
        "w": "impossible:",
-       "start": 123.612,
-       "end": 124.2
+       "start": 125.597,
+       "end": 126.186
       },
       {
        "w": "a",
-       "start": 124.417,
-       "end": 124.574
+       "start": 126.402,
+       "end": 126.56
       },
       {
        "w": "man",
-       "start": 124.574,
-       "end": 124.858
+       "start": 126.56,
+       "end": 126.844
       },
       {
        "w": "could",
-       "start": 124.858,
-       "end": 125.269
+       "start": 126.844,
+       "end": 127.254
       },
       {
        "w": "swim",
-       "start": 125.269,
-       "end": 125.616
+       "start": 127.254,
+       "end": 127.601
       },
       {
        "w": "off",
-       "start": 125.616,
-       "end": 125.9
+       "start": 127.601,
+       "end": 127.885
       },
       {
        "w": "Alcatraz,",
-       "start": 125.9,
-       "end": 126.499
+       "start": 127.885,
+       "end": 128.485
       },
       {
        "w": "and",
-       "start": 126.723,
-       "end": 127.092
+       "start": 128.708,
+       "end": 129.077
       },
       {
        "w": "live.",
-       "start": 127.092,
-       "end": 127.543
+       "start": 129.077,
+       "end": 129.528
       }
      ]
     }
@@ -2121,140 +2121,140 @@
   {
    "index": 13,
    "file": "scott/vo/line13.mp3",
-   "start": 127.643,
+   "start": 129.628,
    "dur": 9.247,
    "sentences": [
     {
      "text": "Three months later, in March 1963, Alcatraz closed for good.",
-     "start": 127.643,
-     "end": 132.541,
+     "start": 129.628,
+     "end": 134.526,
      "words": [
       {
        "w": "Three",
-       "start": 127.643,
-       "end": 127.969
+       "start": 129.628,
+       "end": 129.955
       },
       {
        "w": "months",
-       "start": 127.969,
-       "end": 128.346
+       "start": 129.955,
+       "end": 130.331
       },
       {
        "w": "later,",
-       "start": 128.346,
-       "end": 128.672
+       "start": 130.331,
+       "end": 130.657
       },
       {
        "w": "in",
-       "start": 128.872,
-       "end": 129.273
+       "start": 130.858,
+       "end": 131.258
       },
       {
        "w": "March",
-       "start": 129.273,
-       "end": 130.017
+       "start": 131.258,
+       "end": 132.002
       },
       {
        "w": "1963,",
-       "start": 130.017,
-       "end": 130.646
+       "start": 132.002,
+       "end": 132.631
       },
       {
        "w": "Alcatraz",
-       "start": 130.879,
-       "end": 131.464
+       "start": 132.864,
+       "end": 133.449
       },
       {
        "w": "closed",
-       "start": 131.464,
-       "end": 131.925
+       "start": 133.449,
+       "end": 133.911
       },
       {
        "w": "for",
-       "start": 131.925,
-       "end": 132.202
+       "start": 133.911,
+       "end": 134.188
       },
       {
        "w": "good.",
-       "start": 132.202,
-       "end": 132.541
+       "start": 134.188,
+       "end": 134.526
       }
      ]
     },
     {
      "text": "The old prison cost too much to run, and the escapes did not help.",
-     "start": 132.778,
-     "end": 136.677,
+     "start": 134.763,
+     "end": 138.663,
      "words": [
       {
        "w": "The",
-       "start": 132.778,
-       "end": 133.016
+       "start": 134.763,
+       "end": 135.001
       },
       {
        "w": "old",
-       "start": 133.016,
-       "end": 133.254
+       "start": 135.001,
+       "end": 135.239
       },
       {
        "w": "prison",
-       "start": 133.254,
-       "end": 133.65
+       "start": 135.239,
+       "end": 135.636
       },
       {
        "w": "cost",
-       "start": 133.65,
-       "end": 133.941
+       "start": 135.636,
+       "end": 135.927
       },
       {
        "w": "too",
-       "start": 133.941,
-       "end": 134.179
+       "start": 135.927,
+       "end": 136.165
       },
       {
        "w": "much",
-       "start": 134.179,
-       "end": 134.47
+       "start": 136.165,
+       "end": 136.456
       },
       {
        "w": "to",
-       "start": 134.47,
-       "end": 134.655
+       "start": 136.456,
+       "end": 136.641
       },
       {
        "w": "run,",
-       "start": 134.655,
-       "end": 134.894
+       "start": 136.641,
+       "end": 136.879
       },
       {
        "w": "and",
-       "start": 135.109,
-       "end": 135.33
+       "start": 137.095,
+       "end": 137.315
       },
       {
        "w": "the",
-       "start": 135.33,
-       "end": 135.55
+       "start": 137.315,
+       "end": 137.536
       },
       {
        "w": "escapes",
-       "start": 135.55,
-       "end": 135.967
+       "start": 137.536,
+       "end": 137.952
       },
       {
        "w": "did",
-       "start": 135.967,
-       "end": 136.187
+       "start": 137.952,
+       "end": 138.173
       },
       {
        "w": "not",
-       "start": 136.187,
-       "end": 136.408
+       "start": 138.173,
+       "end": 138.393
       },
       {
        "w": "help.",
-       "start": 136.408,
-       "end": 136.677
+       "start": 138.393,
+       "end": 138.663
       }
      ]
     }
@@ -2263,182 +2263,182 @@
   {
    "index": 14,
    "file": "scott/vo/line14.mp3",
-   "start": 136.99,
+   "start": 138.976,
    "dur": 9.9,
    "sentences": [
     {
      "text": "Which brings back the three men on the raft.",
-     "start": 136.99,
-     "end": 139.38,
+     "start": 138.976,
+     "end": 141.366,
      "words": [
       {
        "w": "Which",
-       "start": 136.99,
-       "end": 137.311
+       "start": 138.976,
+       "end": 139.296
       },
       {
        "w": "brings",
-       "start": 137.311,
-       "end": 137.68
+       "start": 139.296,
+       "end": 139.666
       },
       {
        "w": "back",
-       "start": 137.68,
-       "end": 137.951
+       "start": 139.666,
+       "end": 139.937
       },
       {
        "w": "the",
-       "start": 137.951,
-       "end": 138.173
+       "start": 139.937,
+       "end": 140.158
       },
       {
        "w": "three",
-       "start": 138.173,
-       "end": 138.493
+       "start": 140.158,
+       "end": 140.479
       },
       {
        "w": "men",
-       "start": 138.493,
-       "end": 138.715
+       "start": 140.479,
+       "end": 140.7
       },
       {
        "w": "on",
-       "start": 138.715,
-       "end": 138.888
+       "start": 140.7,
+       "end": 140.873
       },
       {
        "w": "the",
-       "start": 138.888,
-       "end": 139.109
+       "start": 140.873,
+       "end": 141.095
       },
       {
        "w": "raft.",
-       "start": 139.109,
-       "end": 139.38
+       "start": 141.095,
+       "end": 141.366
       }
      ]
     },
     {
      "text": "If Scott could reach the shore, could they?",
-     "start": 139.595,
-     "end": 141.877,
+     "start": 141.581,
+     "end": 143.863,
      "words": [
       {
        "w": "If",
-       "start": 139.595,
-       "end": 139.76
+       "start": 141.581,
+       "end": 141.745
       },
       {
        "w": "Scott",
-       "start": 139.76,
-       "end": 140.066
+       "start": 141.745,
+       "end": 142.051
       },
       {
        "w": "could",
-       "start": 140.066,
-       "end": 140.371
+       "start": 142.051,
+       "end": 142.357
       },
       {
        "w": "reach",
-       "start": 140.371,
-       "end": 140.677
+       "start": 142.357,
+       "end": 142.662
       },
       {
        "w": "the",
-       "start": 140.677,
-       "end": 140.889
+       "start": 142.662,
+       "end": 142.874
       },
       {
        "w": "shore,",
-       "start": 140.889,
-       "end": 141.194
+       "start": 142.874,
+       "end": 143.18
       },
       {
        "w": "could",
-       "start": 141.386,
-       "end": 141.652
+       "start": 143.372,
+       "end": 143.638
       },
       {
        "w": "they?",
-       "start": 141.652,
-       "end": 141.877
+       "start": 143.638,
+       "end": 143.863
       }
      ]
     },
     {
      "text": "Watch my Alcatraz Part 2 next, and follow for a new mystery every day.",
-     "start": 142.102,
-     "end": 146.702,
+     "start": 144.087,
+     "end": 148.688,
      "words": [
       {
        "w": "Watch",
-       "start": 142.102,
-       "end": 142.53
+       "start": 144.087,
+       "end": 144.515
       },
       {
        "w": "my",
-       "start": 142.53,
-       "end": 142.761
+       "start": 144.515,
+       "end": 144.746
       },
       {
        "w": "Alcatraz",
-       "start": 142.761,
-       "end": 143.387
+       "start": 144.746,
+       "end": 145.372
       },
       {
        "w": "Part",
-       "start": 143.387,
-       "end": 143.749
+       "start": 145.372,
+       "end": 145.734
       },
       {
        "w": "2",
-       "start": 143.749,
-       "end": 143.914
+       "start": 145.734,
+       "end": 145.899
       },
       {
        "w": "next,",
-       "start": 143.914,
-       "end": 144.276
+       "start": 145.899,
+       "end": 146.261
       },
       {
        "w": "and",
-       "start": 144.489,
-       "end": 144.72
+       "start": 146.474,
+       "end": 146.706
       },
       {
        "w": "follow",
-       "start": 144.72,
-       "end": 145.106
+       "start": 146.706,
+       "end": 147.092
       },
       {
        "w": "for",
-       "start": 145.106,
-       "end": 145.338
+       "start": 147.092,
+       "end": 147.323
       },
       {
        "w": "a",
-       "start": 145.338,
-       "end": 145.467
+       "start": 147.323,
+       "end": 147.452
       },
       {
        "w": "new",
-       "start": 145.467,
-       "end": 145.698
+       "start": 147.452,
+       "end": 147.684
       },
       {
        "w": "mystery",
-       "start": 145.698,
-       "end": 146.136
+       "start": 147.684,
+       "end": 148.121
       },
       {
        "w": "every",
-       "start": 146.136,
-       "end": 146.471
+       "start": 148.121,
+       "end": 148.456
       },
       {
        "w": "day.",
-       "start": 146.471,
-       "end": 146.702
+       "start": 148.456,
+       "end": 148.688
       }
      ]
     }
