@@ -357,6 +357,19 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   searchlights, patrol boats; B cellhouse dolly towards the gun gallery; C Marines on the roof with grenade flashes; 540×960 → lanczos
   1080×1920 via `scripts/battle3d/render.sh`), labelled "3D ILLUSTRATION"; 6 AI stills + NPS PD photos; officers not named, no victims shown;
   earshot `bt-*` effects; Alcatraz Part 1 music re-used (trimmed); voice pauses trimmed; 2:29; CTA to Alcatraz Part 1; cover `CoverBattle`.
+- `Scott` — ALCATRAZ · THE SWIMMER, fourth **hybrid 3D** Short: John Paul Scott, the only prisoner known to have swum off Alcatraz
+  and reached the mainland (hook "One prisoner swam off Alcatraz and reached the shore alive… under the Golden Gate Bridge" on a poster
+  first frame "HE MADE IT TO SHORE." → master loop "why do the records say he never escaped?" → six months after the June raft men →
+  kitchen worker, basement window bars cut with string + cleaning powder → 16 Dec 1962 with Darl Parker, 50°F water → quiz "what did they
+  use to float? A raincoat raft B rubber gloves C a wooden door" → B, gloves blown up in shirt sleeves → Parker hurt his foot, caught on
+  Little Alcatraz → current west, ~3 mi (drawn bay map) → teenagers find him unconscious at Fort Point → Presidio army hospital, prison
+  clothes → back on the Rock within hours → "recaptured, not escaped", but a man could swim off Alcatraz and live → closed March 1963 →
+  CTA: could the June men? → Alcatraz Part 2); `src/scott/Video.tsx` (Battle template + `trio` mugshots, `BayMap`, titled `Quiz`),
+  `public/scott/{vo,ai,photos,3d,cta,music.mp3}`. 3D from `scripts/scott3d/shots.cpp` (A swimmer POV bobbing towards a lit unbranded
+  suspension-bridge tower, B wet rocks + old fort under the deck, flashlight sweep, tilt up; 540×960 → 1080×1920 via `scripts/scott3d/render.sh`,
+  ~18 min per 7 s shot) + Birdman island shots; 5 AI stills; PD National Archives Scott photo (#1403, 1959) + FBI/NPS photos; earshot `sc-*`
+  effects; Alcatraz Part 2 music re-used (trimmed); 2-s pause after the quiz (apad on line 5); 2:30; CTA to Alcatraz Part 2; cover `CoverScott`.
+  Wikimedia thumbs: only standard widths work (500px OK, 600px → HTTP 400).
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
