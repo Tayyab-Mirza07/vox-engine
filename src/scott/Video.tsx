@@ -31,6 +31,7 @@ type Shot = {
   photo?: {bg: string; credit: string; pos?: string; h?: number; w?: number};
   trio?: {bg: string};
   blur?: boolean;
+  real?: boolean;
 };
 const ai = (n: string) => `scott/ai/${n}.jpg`;
 const ph = (n: string) => `scott/photos/${n}.jpg`;
@@ -41,7 +42,7 @@ const SCOTT = 'John Paul Scott, Alcatraz #1403, 1959 · US National Archives at 
 const MESS = 'The Alcatraz mess hall · National Park Service · public domain';
 
 const SHOTS: Shot[] = [
-  {src: isl3('A'), from: 0, clip: {}},
+  {src: ph('island'), from: 0, zoom: [1.0, 1.08], pos: '57% 30%', real: true},
   {src: d3('B'), from: g(0, 'Teenagers') - 4, clip: {start: 40}},
   {src: ai('rocks'), from: S(1), zoom: [1.18, 1.04], pos: '50% 60%'},
   {src: ph('scott'), from: g(1, 'John') - 4, photo: {bg: ai('swim'), credit: SCOTT, h: 700, w: 560, pos: '50% 35%'}},
@@ -208,10 +209,14 @@ const Poster: React.FC<{until: number}> = ({until}) => {
   if (frame >= until) return null;
   const out = interpolate(frame, [until - 6, until], [1, 0], {extrapolateLeft: 'clamp'});
   return (
-    <div style={{position: 'absolute', left: 50, right: 50, top: 240, textAlign: 'center', opacity: out}}>
-      <div style={{display: 'inline-block', fontFamily: F.mono, fontWeight: 800, fontSize: 32, letterSpacing: 5, color: '#fff', background: RED, padding: '6px 18px'}}>ALCATRAZ · DECEMBER 1962</div>
-      <div style={{fontFamily: F.head, fontSize: 176, lineHeight: 0.95, color: PAPER_T, marginTop: 18, textShadow: '0 8px 30px rgba(0,0,0,0.95)'}}>HE MADE IT<br /><span style={{color: HI}}>TO SHORE.</span></div>
-    </div>
+    <AbsoluteFill style={{opacity: out}}>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 820, bottom: 0, background: 'linear-gradient(rgba(6,12,24,0), rgba(6,12,24,0.82) 22%, rgba(6,12,24,0.9))'}} />
+      <div style={{position: 'absolute', left: 50, right: 50, top: 905, textAlign: 'center'}}>
+        <div style={{display: 'inline-block', fontFamily: F.mono, fontWeight: 800, fontSize: 32, letterSpacing: 5, color: '#fff', background: RED, padding: '6px 18px'}}>ALCATRAZ · 1962</div>
+        <div style={{fontFamily: F.head, fontSize: 150, lineHeight: 0.98, color: PAPER_T, marginTop: 18, textShadow: '0 8px 30px rgba(0,0,0,0.95)'}}>HE SWAM OFF<br />ALCATRAZ…<br /><span style={{color: HI}}>…AND LIVED.</span></div>
+      </div>
+      <div style={{position: 'absolute', left: 0, right: 0, top: 1530, textAlign: 'center', fontFamily: F.mono, fontWeight: 800, fontSize: 20, color: '#fff', textShadow: '0 2px 6px #000', opacity: 0.85}}>REAL PHOTO · {ISLAND}</div>
+    </AbsoluteFill>
   );
 };
 
@@ -246,7 +251,7 @@ const Quiz: React.FC<{at: number; until: number; opts: [string, number][]; revea
 const AiLabel: React.FC = () => {
   const frame = useCurrentFrame();
   const s = shotAt(frame);
-  if (s.photo || s.trio || s.blur || frame >= CTA_FROM) return null;
+  if (s.photo || s.trio || s.blur || s.real || frame >= CTA_FROM) return null;
   const text = s.clip ? '3D ILLUSTRATION' : 'AI ILLUSTRATION';
   return <div style={{position: 'absolute', right: 40, top: 1300, fontFamily: F.mono, fontWeight: 800, fontSize: 20, letterSpacing: 2, color: '#fff', opacity: 0.75, background: 'rgba(0,0,0,0.45)', padding: '4px 10px'}}>{text}</div>;
 };
