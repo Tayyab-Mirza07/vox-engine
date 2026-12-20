@@ -7,6 +7,7 @@ import {Exhibit, F, Halftone, HI, PAPER, Paper, radial, RED, Specks, Stamp} from
 type Cover = {series: string; l1: string; l2: string; src: string; label: string; credit: string; stamp: string; tag: string; pos?: string; size?: number};
 
 export const COVERS: Record<string, Cover> = {
+  Colton: {series: 'ESCAPED', l1: 'NO LESSONS.', l2: 'HE STOLE A PLANE.', src: 'colton/ai/hangar.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · a hangar at night, Orcas Island 2008', stamp: 'age 17', tag: 'THE BAREFOOT BANDIT · PART 1', pos: '38% 50%'},
   Birdman: {series: 'ALCATRAZ', l1: 'NOT ONE', l2: 'BIRD.', src: 'birdman/ai/cell.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · an Alcatraz cell, 1940s', stamp: '0 birds', tag: 'THE BIRDMAN OF ALCATRAZ', pos: '50% 50%'},
   Battle: {series: 'ALCATRAZ', l1: 'THEY GOT', l2: 'GUNS.', src: 'battle/ai/door.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · a cellhouse door, Alcatraz 1946', stamp: 'key 107', tag: 'THE BATTLE OF ALCATRAZ · 1946', pos: '50% 50%'},
   Scott: {series: 'ALCATRAZ', l1: 'HE SWAM AWAY.', l2: 'AND LIVED.', src: 'scott/photos/island.jpg', label: 'ALCATRAZ ISLAND', credit: 'National Park Service · public domain', stamp: 'only one', tag: 'THE ONLY MAN WHO SWAM OFF ALCATRAZ', pos: '60% 50%'},

@@ -393,6 +393,18 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   ~18 min per 7 s shot) + Birdman island shots; 5 AI stills; PD National Archives Scott photo (#1403, 1959) + FBI/NPS photos; earshot `sc-*`
   effects; Alcatraz Part 2 music re-used (trimmed); 2-s pause after the quiz (apad on line 5); 2:30; CTA to Alcatraz Part 2; cover `CoverScott`.
   Wikimedia thumbs: only standard widths work (500px OK, 600px → HTTP 400).
+- `Colton` — ESCAPED · THE BAREFOOT BANDIT · PART 1 of 3 ("No Lessons"), first multi-part series (Part 1 tested first): Colton
+  Harris-Moore (hook "a teenager who had never taken a single flying lesson… stole a plane" on a poster first frame over the hangar still,
+  plane visible, "NO LESSONS. / STOLE A PLANE." → master loop "how do you fly a plane you have never flown?" → Camano Island → left alone,
+  break-ins by 10 (police say), felony by 12 → Apr 2008 walks out of a group home → forest "ghost" → Nov 2008 Orcas Island hangar Cessna →
+  quiz "how did he learn to fly? A pilot friend B sim game + manuals C air cadets" → B (investigators believe; never proved) → 12 Nov 2008
+  Cessna down on the Yakama reservation ~200 mi, cockpit empty → "Barefoot Bandit" nickname vs police: never barefoot at home → at least
+  four more planes, "next time a message" → Part 2 cliffhanger + CTA to Alcatraz Part 2); `src/colton/Video.tsx` (Scott template + drawn
+  `WaMap` home/orcas/flight, `Paper` headline card), `public/colton/{vo,ai,photos,3d,cta,music.mp3}`. He is alive: no photo, no AI likeness,
+  only a hooded figure from behind; plane owner/victims never named. 4 AI stills + 3D `scripts/colton3d/shots.cpp` (A: unmarked high-wing
+  plane over moonlit islands with nav lights/strobe) + CC BY-SA Camano aerial (Joe Mabel); earshot `ct-*` effects; Dillinger piano-noir
+  music re-used (trimmed); 2:12; cover `CoverColton`. Parts 2 ("C'ya!", chalk footprints, FBI) and 3 (Bahamas, boat chase, film money to
+  victims) only if Part 1 gets ≥65% stayed to watch.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
