@@ -31,7 +31,7 @@ Needs a DashScope API key (Alibaba Cloud Model Studio) and the host `dashscope.a
 `core.infer_camera_edit(image, azimuth, elevation, distance, seed, randomize_seed, negative_prompt)` from a script.
 Never commit the key; the repo's default in `core.py` is a placeholder.
 
-## Backend B — ElevenLabs creative_edit_image (no extra key, approximate angles)
+## Backend B — ElevenLabs creative_edit_image (DEFAULT for Chronos Galaxy, owner 20 Dec 2026; no extra key, approximate angles)
 Put the source still on a flow (creative_attach_reference_file or an asset node), then creative_edit_image with
 `connect_from` = that node and a prompt like:
 "Re-photograph this exact scene from a {azimuth}, {elevation}, {distance}. Keep the same place, objects, lighting, colours,
