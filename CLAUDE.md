@@ -405,6 +405,20 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   plane over moonlit islands with nav lights/strobe) + CC BY-SA Camano aerial (Joe Mabel); earshot `ct-*` effects; Dillinger piano-noir
   music re-used (trimmed); 2:12; cover `CoverColton`. Parts 2 ("C'ya!", chalk footprints, FBI) and 3 (Bahamas, boat chase, film money to
   victims) only if Part 1 gets ≥65% stayed to watch.
+- `Apollo8` — SURVIVED #4 (post 24 Dec 2026), first Short with **no written labels** (owner request 21 Dec 2026: "text likha hua
+  NAHI, uski jagah animated icons" + "3D photo" camera effect): hook "On Christmas Eve, three men flew behind the Moon. If one engine
+  failed, they would never come home." on the real Earthrise photo + poster "ONE ENGINE. / NO BACKUP." → master loop "would that one
+  engine bring them home?" → crew → sent early (landing craft not ready) → Soviet Zond with two tortoises → Saturn V 21 Dec → behind
+  the Moon, radio silence → LOI burn → far side → Earthrise → Christmas Eve broadcast, Genesis → TEI burn in silence → quiz "what did
+  Lovell say first? A home B Santa Claus C Merry Christmas" → B → splashdown 27 Dec, "You saved 1968" telegram → Anders "we discovered
+  the Earth" → CTA Apollo 13; `src/apollo8/Video.tsx` (lucide-react line icons in round badges, drawn on via `--off` stroke-dashoffset,
+  `Icons`/`Big`/`Badge` with pop + idle motion + red strike for "none", `MoonLoop` Earth→Moon diagram, icon quiz options),
+  `public/apollo8/{vo,ai,photos,3d,cta,music.mp3}`. 3D from `scripts/apollo8_3d/shots.cpp` (A Saturn V lift-off, B CSM burn over the
+  far side, C Earthrise 12 s, D three chutes at dawn, E far side from above; `render.sh`); depth-parallax "3D photo" clips from
+  `scripts/parallax.py <img> <out.mp4> --frames N --move dolly|left|right|up|down|orbit` (MiDaS v2.1 small ONNX, auto-downloaded to
+  ~/.cache/midas from the isl-org/MiDaS GitHub release; `pip install onnxruntime opencv-python-headless`). 6 NASA PD photos + 3 AI stills
+  (TV screen showed an Apollo 11 landing → replaced with the real lunar horizon); earshot `a8-*` effects; Shackleton (Mary Celeste)
+  music re-used (trimmed); 2:30; CTA to Apollo 13 SURVIVED #2; cover `CoverApollo8`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

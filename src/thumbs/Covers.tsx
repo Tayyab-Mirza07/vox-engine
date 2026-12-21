@@ -7,6 +7,7 @@ import {Exhibit, F, Halftone, HI, PAPER, Paper, radial, RED, Specks, Stamp} from
 type Cover = {series: string; l1: string; l2: string; src: string; label: string; credit: string; stamp: string; tag: string; pos?: string; size?: number};
 
 export const COVERS: Record<string, Cover> = {
+  Apollo8: {series: 'SURVIVED', l1: 'ONE ENGINE.', l2: 'NO BACKUP.', src: 'apollo8/photos/earthrise.jpg', label: 'EARTHRISE · 24 DEC 1968', credit: 'NASA / Bill Anders · public domain', stamp: 'behind the Moon', tag: 'APOLLO 8 · CHRISTMAS 1968', pos: '50% 50%'},
   Colton: {series: 'ESCAPED', l1: 'NO LESSONS.', l2: 'HE STOLE A PLANE.', src: 'colton/ai/hangar.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · a hangar at night, Orcas Island 2008', stamp: 'age 17', tag: 'THE BAREFOOT BANDIT · PART 1', pos: '38% 50%'},
   Birdman: {series: 'ALCATRAZ', l1: 'NOT ONE', l2: 'BIRD.', src: 'birdman/ai/cell.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · an Alcatraz cell, 1940s', stamp: '0 birds', tag: 'THE BIRDMAN OF ALCATRAZ', pos: '50% 50%'},
   Battle: {series: 'ALCATRAZ', l1: 'THEY GOT', l2: 'GUNS.', src: 'battle/ai/door.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · a cellhouse door, Alcatraz 1946', stamp: 'key 107', tag: 'THE BATTLE OF ALCATRAZ · 1946', pos: '50% 50%'},
