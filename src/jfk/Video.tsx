@@ -35,32 +35,31 @@ type Shot = {
   label?: string;
 };
 const d3 = (n: string) => `jfk/3d/${n}.mp4`;
-const ai = (n: string) => `jfk/ai/${n}.jpg`;
 const L3D = '3D ILLUSTRATION';
-const LAI = 'AI ILLUSTRATION · 3D PHOTO';
 const LWH = 'REAL PHOTO · WHITE HOUSE · CECIL STOUGHTON';
 
 const SHOTS: Shot[] = [
   {src: d3('p-portrait'), from: 0, clip: {start: 0, scale: 1.2, origin: '50% 40%'}, label: LWH},
   {src: d3('B'), from: wk(0, 13) - 4, clip: {start: 0}, label: L3D},
-  {src: d3('p-limo'), from: S(1), clip: {start: 0}, label: 'REAL PHOTO · DALLAS, 22 NOV 1963'},
+  {src: d3('p-limo'), from: S(1), clip: {start: 0, scale: 1.15, origin: '30% 60%'}, label: 'REAL PHOTO · DALLAS, 22 NOV 1963'},
   {src: d3('C'), from: wk(1, 6) - 4, clip: {start: 0}, label: L3D},
   {src: d3('C'), from: wk(1, 26) - 4, blur: true},
-  {src: d3('p-rain'), from: S(2), clip: {start: 0}, label: LAI},
+  {src: d3('A'), from: S(2), clip: {start: 0}, label: L3D},
   {src: d3('p-portrait'), from: wk(2, 10) - 4, clip: {start: 60, scale: 1.1}, label: LWH},
-  {src: d3('p-paper'), from: S(3), clip: {start: 0}, label: LAI},
+  {src: d3('p-portrait'), from: S(3), blur: true},
   {src: d3('B'), from: S(4), clip: {start: 0}, label: L3D},
-  {src: d3('A'), from: S(5), clip: {start: 0}, label: L3D},
+  {src: d3('A'), from: S(5), clip: {start: 100}, label: L3D},
   {src: d3('A'), from: wk(5, 13) - 4, blur: true},
-  {src: d3('p-car'), from: S(6), blur: true},
-  {src: d3('p-car'), from: S(7), clip: {start: 0}, label: LAI},
-  {src: d3('p-limo'), from: S(8), clip: {start: 60}, label: 'REAL PHOTO · DALLAS MORNING NEWS / WALT CISCO · 22 NOV 1963'},
-  {src: d3('p-depository'), from: S(9), clip: {start: 0}, label: 'REAL PHOTO · TEXAS SCHOOL BOOK DEPOSITORY · NOV 1963'},
+  {src: d3('p-limo'), from: S(6), blur: true},
+  {src: d3('p-limo'), from: S(7), clip: {start: 0, scale: 1.1, origin: '35% 70%'}, label: 'REAL PHOTO · DALLAS MORNING NEWS / WALT CISCO · 22 NOV 1963'},
+  {src: d3('p-limo'), from: S(8), clip: {start: 120, scale: 1.25, origin: '45% 65%'}, label: 'REAL PHOTO · DALLAS MORNING NEWS / WALT CISCO · 22 NOV 1963'},
+  {src: d3('p-depository'), from: S(9), clip: {start: 0}, label: 'REAL PHOTO · WARREN COMMISSION EXHIBIT 360'},
   {src: d3('B'), from: wk(9, 19) - 2, clip: {start: 150}, label: L3D},
   {src: d3('p-portrait'), from: S(10), clip: {start: 120}, gray: true, label: LWH},
-  {src: d3('p-oswald'), from: S(11), clip: {start: 0}, label: 'REAL PHOTO · DALLAS POLICE · 1963'},
-  {src: d3('p-tv'), from: wk(11, 18) - 4, clip: {start: 0}, label: LAI},
+  {src: d3('p-oswald'), from: S(11), clip: {start: 0}, label: 'REAL PHOTO · DALLAS POLICE · 23 NOV 1963'},
+  {src: d3('p-oswald'), from: wk(11, 18) - 4, blur: true},
   {src: d3('p-oath'), from: S(12), clip: {start: 0}, label: LWH + ' · AIR FORCE ONE'},
+  {src: d3('p-jackie'), from: wk(12, 14) - 4, clip: {start: 0}, label: LWH + ' · AIR FORCE ONE'},
   {src: d3('C'), from: S(14), clip: {start: 0}, label: L3D},
   {src: d3('p-portrait'), from: S(15), blur: true},
 ];

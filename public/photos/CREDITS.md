@@ -19,3 +19,11 @@ All NASA photographs, public domain (works of the US federal government), via Wi
 
 AI illustrations (ElevenLabs, labelled on screen): `public/apollo8/ai/` tv (TV screen replaced with a grainy crop of the
 real Earthrise lunar horizon), control, tortoise. 3D shots: `scripts/apollo8_3d/shots.cpp`.
+
+## JFK — FINAL HOURS #12 (`public/jfk/photos/`)
+- `portrait.jpg` — John F. Kennedy, White House color photo portrait, Cecil Stoughton (White House), public domain (US federal work). Wikimedia Commons: File:John F. Kennedy, White House color photo portrait.jpg
+- `limo.jpg` — the Kennedys in the Dallas motorcade, 22 Nov 1963, Walt Cisco / Dallas Morning News, public domain on Wikimedia Commons (File:JFK limousine.png).
+- `oswald.jpg` / `oswald-front.jpg` — Dallas Police booking photo, 23 Nov 1963, public domain on Wikimedia Commons (File:Lee Harvey Oswald arrest card 1963.jpg).
+- `depository.jpg` / `depository-crop.jpg` — Warren Commission Exhibit 360, Texas School Book Depository from Houston Street, public domain (US federal work). Commons: File:Texas School Book Depository from Houston Street, CE360.jpg
+- `oath.jpg` / `oath-crop.jpg` — Lyndon B. Johnson taking the oath of office aboard Air Force One, 22 Nov 1963, Cecil Stoughton (White House), public domain.
+- 3D shots (`public/jfk/3d/A|B|C.mp4`) are our own code renders (`scripts/jfk3d/shots.cpp`), labelled "3D ILLUSTRATION"; the building is generic, not a model of the real one. Zapruder film and photos of the shooting are not used.
