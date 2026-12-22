@@ -421,6 +421,17 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   ~/.cache/midas from the isl-org/MiDaS GitHub release; `pip install onnxruntime opencv-python-headless`). 6 NASA PD photos + 3 AI stills
   (TV screen showed an Apollo 11 landing → replaced with the real lunar horizon); earshot `a8-*` effects; Shackleton (Mary Celeste)
   music re-used (trimmed); 2:30; CTA to Apollo 13 SURVIVED #2; cover `CoverApollo8`.
+- `Jfk` — FINAL HOURS #12: JFK's last day (22 Nov 1963: hook "on the morning he died, Kennedy said how easy it would be to shoot a
+  president" → master loop "one thing from that day is locked away until 2103" → Fort Worth rain → black-bordered ad, "nut country" →
+  aides later wrote: high building, rifle → Air Force One lands, sun comes out → quiz "why was the roof left off? A hot B rain stopped C broken"
+  → B, bubble top not bulletproof → "you can't say Dallas doesn't love you" → 12:30 Depository, sixth-floor window → Parkland 1 PM, 46 →
+  Oswald "patsy", shot on live TV → LBJ oath, pink suit → "let them see what they've done" → payoff: the suit, never cleaned, sealed in
+  the National Archives until 2103); `src/jfk/Video.tsx` (Apollo 8 icon template), `public/jfk/{vo,photos,3d,cta,music.mp3}`. First 3D
+  shots with the **realistic lighting pipeline** in `scripts/jfk3d/shots.cpp` (soft shadows, AO, wet reflections, haze, spotlight volumetrics,
+  god rays, bloom, ACES, grain; A jet landing as clouds break, B generic brick building push-in to one open window, C archive vault box under
+  a beam); 5 PD photos as depth-parallax clips (Stoughton portrait + oath, Cisco motorcade, Dallas Police booking photo, Warren CE360); no AI
+  stills (ElevenLabs generation was down ~3 h); shooting, wounds and Zapruder film never shown; Kemper music re-used (trimmed); 2:36;
+  CTA to Pearl Harbor FINAL HOURS #11; cover `CoverJfk`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
