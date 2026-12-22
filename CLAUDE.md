@@ -380,6 +380,7 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   searchlights, patrol boats; B cellhouse dolly towards the gun gallery; C Marines on the roof with grenade flashes; 540×960 → lanczos
   1080×1920 via `scripts/battle3d/render.sh`), labelled "3D ILLUSTRATION"; 6 AI stills + NPS PD photos; officers not named, no victims shown;
   earshot `bt-*` effects; Alcatraz Part 1 music re-used (trimmed); voice pauses trimmed; 2:29; CTA to Alcatraz Part 1; cover `CoverBattle`.
+  Result (owner screenshot, 22 Dec 2026): 11 views after 1 d 20 h — the feed never pushed it.
 - `Scott` — ALCATRAZ · THE SWIMMER, fourth **hybrid 3D** Short: John Paul Scott, the only prisoner known to have swum off Alcatraz
   and reached the mainland (hook "One prisoner swam off Alcatraz and reached the shore alive… under the Golden Gate Bridge" on a poster
   first frame "HE MADE IT TO SHORE." → master loop "why do the records say he never escaped?" → six months after the June raft men →
@@ -405,6 +406,7 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   plane over moonlit islands with nav lights/strobe) + CC BY-SA Camano aerial (Joe Mabel); earshot `ct-*` effects; Dillinger piano-noir
   music re-used (trimmed); 2:12; cover `CoverColton`. Parts 2 ("C'ya!", chalk footprints, FBI) and 3 (Bahamas, boat chase, film money to
   victims) only if Part 1 gets ≥65% stayed to watch.
+  Result (owner screenshot, 22 Dec 2026): 12 views / 1 like after 21 h — flop; Parts 2–3 dropped.
 - `Apollo8` — SURVIVED #4 (post 24 Dec 2026), first Short with **no written labels** (owner request 21 Dec 2026: "text likha hua
   NAHI, uski jagah animated icons" + "3D photo" camera effect): hook "On Christmas Eve, three men flew behind the Moon. If one engine
   failed, they would never come home." on the real Earthrise photo + poster "ONE ENGINE. / NO BACKUP." → master loop "would that one
