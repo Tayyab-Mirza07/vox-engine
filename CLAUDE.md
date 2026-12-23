@@ -424,6 +424,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   ~/.cache/midas from the isl-org/MiDaS GitHub release; `pip install onnxruntime opencv-python-headless`). 6 NASA PD photos + 3 AI stills
   (TV screen showed an Apollo 11 landing → replaced with the real lunar horizon); earshot `a8-*` effects; Shackleton (Mary Celeste)
   music re-used (trimmed); 2:30; CTA to Apollo 13 SURVIVED #2; cover `CoverApollo8`.
+  Result (owner screenshots, 23 Dec 2026, 21 h; actually published 22 Dec): 326 views ("139 more than usual"), 79.9% APV, 12 likes,
+  #2 of last 10, 95.3% Shorts feed. Flat at ~25 views for 20 h, then the feed pushed it (55 → 319 in ~1 h) right after the cover was
+  switched to the hero layout (crew faces in front) on 23 Dec → keep the famous-face cover; post JFK with its hero cover.
 - `Jfk` — FINAL HOURS #12: JFK's last day (22 Nov 1963: hook "on the morning he died, Kennedy said how easy it would be to shoot a
   president" → master loop "one thing from that day is locked away until 2103" → Fort Worth rain → black-bordered ad, "nut country" →
   aides later wrote: high building, rifle → Air Force One lands, sun comes out → quiz "why was the roof left off? A hot B rain stopped C broken"
