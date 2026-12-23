@@ -46,6 +46,9 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   move on. Multi-part stories: build and test Part 1 first; every part opens with its own fresh hook (no recap) so it works alone
   in the feed; link the next part via YouTube "Related video", a playlist and the pinned comment; don't post parts back to back.
   (5) **Make the viewer play:** the A/B/C quiz (and POV lines) stay in every Short.
+  **Cover = famous face in front (owner, 23 Dec 2026):** every new cover uses the `hero` layout of `src/thumbs/Covers.tsx`
+  (`hero`, `heroPos`, `heroZoom`, `heroCredit`): the famous person's real PD/CC photo fills the cover, face big in the top half,
+  the 2-line headline over a dark fade below it, stamp kept off the face. No face available (a ship, a place) → the old exhibit layout.
   Time goes into the topic and the first 2 seconds first, visuals second. Ask the owner for "Viewed vs. swiped away" after ~48 h
   and record the result under the episode.
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),

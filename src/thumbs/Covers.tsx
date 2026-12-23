@@ -1,14 +1,16 @@
 import React from 'react';
-import {AbsoluteFill} from 'remotion';
+import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {Exhibit, F, Halftone, HI, PAPER, Paper, radial, RED, Specks, Stamp} from '../dossier/kit';
 
 /** One shared Shorts-cover theme for the whole channel: night dossier page, series chip,
  * two-line Anton headline (cream / yellow), one framed exhibit photo, a red stamp, a name·year label. */
-type Cover = {series: string; l1: string; l2: string; src: string; label: string; credit: string; stamp: string; tag: string; pos?: string; size?: number};
+type Cover = {series: string; l1: string; l2: string; src: string; label: string; credit: string; stamp: string; tag: string; pos?: string; size?: number;
+  /** famous person's photo, full-bleed in front (owner request 23 Dec 2026); heroPos = object-position, heroCredit = on-screen credit */
+  hero?: string; heroPos?: string; heroCredit?: string; heroZoom?: number};
 
 export const COVERS: Record<string, Cover> = {
-  Jfk: {series: 'FINAL HOURS', l1: 'HE SAID IT', l2: 'THAT MORNING.', src: 'jfk/photos/limo.jpg', label: 'DALLAS · 22 NOV 1963', credit: 'Walt Cisco, Dallas Morning News · public domain', stamp: '12:30 pm', tag: 'JFK · THE LAST DAY', pos: '50% 40%'},
-  Apollo8: {series: 'SURVIVED', l1: 'ONE ENGINE.', l2: 'NO BACKUP.', src: 'apollo8/photos/earthrise.jpg', label: 'EARTHRISE · 24 DEC 1968', credit: 'NASA / Bill Anders · public domain', stamp: 'behind the Moon', tag: 'APOLLO 8 · CHRISTMAS 1968', pos: '50% 50%'},
+  Jfk: {series: 'FINAL HOURS', l1: 'HE SAID IT', l2: 'THAT MORNING.', src: 'jfk/photos/limo.jpg', label: 'DALLAS · 22 NOV 1963', credit: 'Walt Cisco, Dallas Morning News · public domain', stamp: '12:30 pm', tag: 'JFK · THE LAST DAY', pos: '50% 40%', hero: 'jfk/photos/portrait.jpg', heroPos: '50% 18%', heroCredit: 'PHOTO: WHITE HOUSE / CECIL STOUGHTON · PD'},
+  Apollo8: {series: 'SURVIVED', l1: 'ONE ENGINE.', l2: 'NO BACKUP.', src: 'apollo8/photos/earthrise.jpg', label: 'EARTHRISE · 24 DEC 1968', credit: 'NASA / Bill Anders · public domain', stamp: 'behind the Moon', tag: 'APOLLO 8 · CHRISTMAS 1968', pos: '50% 50%', hero: 'apollo8/photos/crew.jpg', heroPos: '22% 28%', heroZoom: 1.45, heroCredit: 'PHOTO: NASA · PD'},
   Colton: {series: 'ESCAPED', l1: 'NO LESSONS.', l2: 'HE STOLE A PLANE.', src: 'colton/ai/hangar.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · a hangar at night, Orcas Island 2008', stamp: 'age 17', tag: 'THE BAREFOOT BANDIT · PART 1', pos: '38% 50%'},
   Birdman: {series: 'ALCATRAZ', l1: 'NOT ONE', l2: 'BIRD.', src: 'birdman/ai/cell.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · an Alcatraz cell, 1940s', stamp: '0 birds', tag: 'THE BIRDMAN OF ALCATRAZ', pos: '50% 50%'},
   Battle: {series: 'ALCATRAZ', l1: 'THEY GOT', l2: 'GUNS.', src: 'battle/ai/door.jpg', label: 'AI ILLUSTRATION', credit: 'AI illustration · a cellhouse door, Alcatraz 1946', stamp: 'key 107', tag: 'THE BATTLE OF ALCATRAZ · 1946', pos: '50% 50%'},
@@ -31,8 +33,32 @@ export const COVERS: Record<string, Cover> = {
   Lockerbie: {series: 'FINAL HOURS', l1: 'ONE RADIO', l2: 'BROUGHT IT DOWN.', src: 'lockerbie/photos/crash.jpg', label: 'LOCKERBIE · 21 DEC 1988', credit: 'AAIB · Open Government Licence', stamp: '270 lives', tag: 'PAN AM FLIGHT 103 · 1988'},
 };
 
+/** Hero layout: the famous person's face fills the cover, headline over a dark fade below the face. */
+const HeroCover: React.FC<{c: Cover}> = ({c}) => (
+  <AbsoluteFill style={{background: '#0b1022'}}>
+    <Img src={staticFile(c.hero!)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.heroPos ?? '50% 20%', filter: 'contrast(1.08) saturate(1.05)', transform: `scale(${c.heroZoom ?? 1})`, transformOrigin: c.heroPos ?? '50% 20%'}} />
+    <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(8,12,28,0.55) 0%, rgba(8,12,28,0) 16%, rgba(8,12,28,0) 46%, rgba(8,12,28,0.82) 62%, rgba(8,12,28,0.97) 78%)'}} />
+    <div style={{position: 'absolute', left: 80, top: 110, display: 'flex', alignItems: 'center', gap: 16}}>
+      <div style={{width: 50, height: 8, background: RED}} />
+      <span style={{fontFamily: F.mono, fontWeight: 800, fontSize: 34, letterSpacing: 5, color: PAPER, background: RED, padding: '6px 16px'}}>{c.series}</span>
+    </div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1060, textAlign: 'center', fontFamily: F.head, fontSize: c.size ?? 150, lineHeight: 1.02, color: PAPER, whiteSpace: 'nowrap', textShadow: '0 8px 30px rgba(0,0,0,0.7)'}}>
+      {c.l1}
+      <br />
+      <span style={{color: HI}}>{c.l2}</span>
+    </div>
+    <Stamp text={c.stamp} at={-10} x={330} y={1560} rot={-4} size={64} color="#ff5a48" />
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1440, textAlign: 'center'}}>
+      <span style={{fontFamily: F.mono, fontWeight: 800, fontSize: 40, letterSpacing: 4, color: '#1b2340', background: PAPER, padding: '8px 24px'}}>{c.tag}</span>
+    </div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1720, textAlign: 'center', fontFamily: F.mono, fontWeight: 800, fontSize: 26, letterSpacing: 8, color: PAPER, opacity: 0.55}}>CHRONOS GALAXY</div>
+    {c.heroCredit ? <div style={{position: 'absolute', right: 30, top: 175, fontFamily: F.mono, fontSize: 18, letterSpacing: 2, color: PAPER, opacity: 0.7}}>{c.heroCredit}</div> : null}
+  </AbsoluteFill>
+);
+
 export const SeriesCover: React.FC<{id: string}> = ({id}) => {
   const c = COVERS[id];
+  if (c.hero) return <HeroCover c={c} />;
   return (
     <AbsoluteFill>
       <Paper night />
