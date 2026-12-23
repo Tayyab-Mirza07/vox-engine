@@ -438,6 +438,19 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   a beam); 5 PD photos as depth-parallax clips (Stoughton portrait + oath, Cisco motorcade, Dallas Police booking photo, Warren CE360); no AI
   stills (ElevenLabs generation was down ~3 h); shooting, wounds and Zapruder film never shown; Kemper music re-used (trimmed); 2:36;
   CTA to Pearl Harbor FINAL HOURS #11; cover `CoverJfk`.
+- `Andes` — SURVIVED #5: the 1972 Andes crash (hook "a plane crashed high in the Andes. Within ten days, the world stopped looking." on a
+  poster first frame over the 3D night wreck, "SEARCH / CALLED OFF." → master loop "their rescue began with a note, tied to a rock. How?" →
+  Friday 13 Oct 1972, rugby team, 45 aboard → co-pilot thinks they are past the mountains, wing hits a ridge, glacier ~12,000 ft → 33 alive the
+  first night → quiz "how did they get drinking water? A radio battery B metal trays in the sun C body heat" → B → day 11 radio: search called off
+  → the pact (one spoken line, nothing shown) → late-October avalanche, 8 more die → 12 Dec three set off, one turns back, Parrado + Canessa →
+  summit, only peaks → river, a man on a horse → Sergio Catalán throws paper + pencil wrapped round a rock → callback "remember the note?" →
+  Catalán rides ~10 h, 22 Dec helicopters, last 8 on 23 Dec → 16 survived 72 days, Canessa became a children's heart doctor → CTA Shackleton);
+  `src/andes/Video.tsx` (JFK/Apollo 8 icon template + `Snow`, `Avalanche` wall, typed `Note` card), `public/andes/{vo,ai,3d,cta,music.mp3}`.
+  3D from `scripts/andes3d/shots.cpp` (ridged-multifractal Andes terrain with VALLEY/RIDGE modes, cloud sea, night sky; A unmarked twin-prop
+  over the peaks, B the wreck at night, C two figures on a ridge at dawn, D helicopter up the glacier, E summit 360° view; `render.sh`,
+  540×960 → 1080×1920) + 5 AI stills as depth-parallax clips (cabin, water trays, radio, river, rock). Survivors are alive and no free photos
+  exist: no faces, no real photos (Commons was rate-limiting); the dead are never named or shown. Flannan music re-used (atempo 0.953, music
+  only); earshot `an-*` effects; ~2:55; cover `CoverAndes` (exhibit layout, no face available).
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

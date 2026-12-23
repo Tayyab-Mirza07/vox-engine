@@ -27,3 +27,12 @@ real Earthrise lunar horizon), control, tortoise. 3D shots: `scripts/apollo8_3d/
 - `depository.jpg` / `depository-crop.jpg` — Warren Commission Exhibit 360, Texas School Book Depository from Houston Street, public domain (US federal work). Commons: File:Texas School Book Depository from Houston Street, CE360.jpg
 - `oath.jpg` / `oath-crop.jpg` — Lyndon B. Johnson taking the oath of office aboard Air Force One, 22 Nov 1963, Cecil Stoughton (White House), public domain.
 - 3D shots (`public/jfk/3d/A|B|C.mp4`) are our own code renders (`scripts/jfk3d/shots.cpp`), labelled "3D ILLUSTRATION"; the building is generic, not a model of the real one. Zapruder film and photos of the shooting are not used.
+
+## Andes 1972 — SURVIVED #5 (`public/andes/`)
+- No photos of the survivors or the dead are used: the survivors are alive and the 1972 photos are not freely licensed;
+  people appear only as small figures from behind or far away. Nothing of the dead is shown.
+- AI illustrations (ElevenLabs gpt-image-2.5-sunburst, labelled "AI ILLUSTRATION" on screen): `public/andes/ai/`
+  cabin, water, radio, river, rock (also as depth-parallax clips `public/andes/3d/p-*.mp4`, `scripts/parallax.py`).
+- 3D shots (`public/andes/3d/A–E.mp4`) are our own code renders (`scripts/andes3d/shots.cpp`), labelled "3D ILLUSTRATION";
+  the plane, wreck and helicopter are generic and unmarked, the mountains are procedural.
+- CTA still: a frame from our own Shackleton Short (`videos/shackleton-final.mp4`).

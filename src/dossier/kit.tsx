@@ -405,7 +405,8 @@ export const CaptionBar: React.FC<{lines: Line[]; top?: number}> = ({lines, top 
     <div style={{position: 'absolute', top, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
       <div style={{transform: `scale(${s})`, background: INK, borderRadius: 22, padding: '14px 36px 16px', boxShadow: `6px 6px 0 ${OVER}`, maxWidth: 900, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 16px', fontFamily: F.body, fontWeight: 800, fontSize: 58, lineHeight: 1.18, textTransform: 'uppercase', letterSpacing: 0.5}}>
         {c.words.map((w, i) => {
-          const active = t >= w.start - 0.04 && t < w.end;
+          const next = c.words[i + 1];
+          const active = t >= w.start - 0.04 && t < w.end && !(next && t >= next.start - 0.04);
           const spoken = t >= w.end;
           return (
             <span key={i} style={{color: active ? HI : PAPER, opacity: active || spoken ? 1 : 0.5, display: 'inline-block', transform: `scale(${active ? 1.06 : 1})`}}>{w.w}</span>
