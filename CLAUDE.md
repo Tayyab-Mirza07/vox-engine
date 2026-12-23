@@ -438,6 +438,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   a beam); 5 PD photos as depth-parallax clips (Stoughton portrait + oath, Cisco motorcade, Dallas Police booking photo, Warren CE360); no AI
   stills (ElevenLabs generation was down ~3 h); shooting, wounds and Zapruder film never shown; Kemper music re-used (trimmed); 2:36;
   CTA to Pearl Harbor FINAL HOURS #11; cover `CoverJfk`.
+  Result (owner screenshot, 23 Dec 2026, 3 h 40 min): 530 views, 5 likes — fastest start on the channel, posted with the hero cover
+  (JFK face). Same screen: Apollo 8 at 915 views / 24 likes after 1 d 3 h; channel hit 100 subscribers (12.6K views, 276 h watch time in 28 days).
+  → famous face cover + famous topic works; keep FINAL HOURS / SURVIVED on big names.
 - `Andes` — SURVIVED #5: the 1972 Andes crash (hook "a plane crashed high in the Andes. Within ten days, the world stopped looking." on a
   poster first frame over the 3D night wreck, "SEARCH / CALLED OFF." → master loop "their rescue began with a note, tied to a rock. How?" →
   Friday 13 Oct 1972, rugby team, 45 aboard → co-pilot thinks they are past the mountains, wing hits a ridge, glacier ~12,000 ft → 33 alive the
