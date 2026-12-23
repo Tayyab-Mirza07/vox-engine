@@ -10,6 +10,7 @@ type Cover = {series: string; l1: string; l2: string; src: string; label: string
 
 export const COVERS: Record<string, Cover> = {
   Andes: {series: 'SURVIVED', l1: 'SEARCH', l2: 'CALLED OFF.', src: 'andes/ai/water.png', label: 'AI ILLUSTRATION', credit: 'AI illustration · the wreck, the Andes 1972', stamp: '72 days', tag: 'THE ANDES · 1972', pos: '60% 12%'},
+  Hitler: {series: 'FINAL HOURS', l1: 'HE NEVER WON', l2: 'A MAJORITY.', src: 'hitler/photos/potsdam-h.jpg', label: '', credit: '', stamp: '444 – 94', tag: 'GERMANY · 1933', hero: 'hitler/photos/potsdam-h.jpg', heroPos: '55% 28%', heroZoom: 1, heroCredit: 'PHOTO: BUNDESARCHIV, BILD 183-S38324 / CC-BY-SA 3.0', size: 136},
   BundyFinal: {series: 'FINAL HOURS', l1: "TED BUNDY'S", l2: 'FINAL NIGHT.', src: 'bundyfinal/photos/mug.jpg', label: '', credit: '', stamp: '7:16 am', tag: 'BUNDY · 24 JAN 1989', hero: 'bundyfinal/photos/mug.jpg', heroPos: '50% 25%', heroZoom: 1, heroCredit: 'PHOTO: FLORIDA DOC · PD'},
   Bundy: {series: 'ESCAPED', l1: 'HE LOST 30 LBS', l2: 'TO ESCAPE.', src: 'bundy/photos/mug.jpg', label: '', credit: '', stamp: '1 ft hole', tag: 'TED BUNDY · 1977', hero: 'bundy/photos/mug.jpg', heroPos: '50% 25%', heroZoom: 1, heroCredit: 'PHOTO: FLORIDA DOC · PD', size: 136},
   Chapo: {series: 'ESCAPED', l1: 'HE ESCAPED', l2: 'IN THE SHOWER.', src: 'chapo/photos/mug.jpg', label: '', credit: '', stamp: '1 mile tunnel', tag: 'EL CHAPO · 2015', hero: 'chapo/photos/mug.jpg', heroPos: '50% 25%', heroZoom: 1, heroCredit: 'PHOTO: US DEA · PD', size: 136},

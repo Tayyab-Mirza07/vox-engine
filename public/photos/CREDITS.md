@@ -28,6 +28,19 @@ real Earthrise lunar horizon), control, tortoise. 3D shots: `scripts/apollo8_3d/
 - `oath.jpg` / `oath-crop.jpg` — Lyndon B. Johnson taking the oath of office aboard Air Force One, 22 Nov 1963, Cecil Stoughton (White House), public domain.
 - 3D shots (`public/jfk/3d/A|B|C.mp4`) are our own code renders (`scripts/jfk3d/shots.cpp`), labelled "3D ILLUSTRATION"; the building is generic, not a model of the real one. Zapruder film and photos of the shooting are not used.
 
+## Hitler 1933 — FINAL HOURS #13 (`public/hitler/`)
+- `photos/potsdam.jpg` (+ crops `potsdam-h/-hb/-shake.jpg`): "Tag von Potsdam, Adolf Hitler, Paul v. Hindenburg", 21 March 1933,
+  Bundesarchiv, Bild 183-S38324 / Theo Eisenhart, CC BY-SA 3.0 DE (Wikimedia Commons). Credit shown on screen and on the cover.
+- `photos/fire.jpg` (+ crop `fire-v.jpg`): "Reichstagsbrand.jpg", the Reichstag fire, 27 Feb 1933, Wikimedia Commons, listed as
+  public domain (credit "public domain" shown on screen). The Commons file page could not be re-checked in this session
+  (HTTP 429 rate limit) — confirm the licence tag before reusing the photo elsewhere.
+- No swastikas, party flags, armbands or emblems appear anywhere (photos and AI stills checked frame by frame).
+- AI illustrations (ElevenLabs gpt-image-2.5-sunburst, labelled "AI ILLUSTRATION"): `ai/` beerhall, cell, queue, opera
+  (also as depth-parallax clips `3d/p-*.mp4`, `scripts/parallax.py`).
+- 3D shots `3d/A.mp4` (a generic domed parliament burning at night) and `3d/B.mp4` (an opera-house hall, one figure standing)
+  are our own code renders (`scripts/hitler3d/shots.cpp`), labelled "3D ILLUSTRATION"; no real building is modelled.
+- CTA still: a frame from our own Hiroshima Short (`videos/hiroshima-final.mp4`).
+
 ## Andes 1972 — SURVIVED #5 (`public/andes/`)
 - No photos of the survivors or the dead are used: the survivors are alive and the 1972 photos are not freely licensed;
   people appear only as small figures from behind or far away. Nothing of the dead is shown.

@@ -81,6 +81,7 @@ import {Colton, T as colton} from './colton/Video';
 import {Apollo8, T as apollo8} from './apollo8/Video';
 import {Jfk, T as jfk} from './jfk/Video';
 import {Andes, T as andes} from './andes/Video';
+import {Hitler, T as hitler} from './hitler/Video';
 import {HorrorTest, HORROR_FRAMES} from './horrortest/Video';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
 import {Chapo, T as chapo} from './chapo/Video';
@@ -183,6 +184,7 @@ const Root: React.FC = () => (
       <Composition id="Apollo8" component={Apollo8} durationInFrames={apollo8.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="Jfk" component={Jfk} durationInFrames={jfk.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Andes" component={Andes} durationInFrames={andes.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="Hitler" component={Hitler} durationInFrames={hitler.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="HorrorTest" component={HorrorTest} durationInFrames={HORROR_FRAMES} fps={30} width={1920} height={1080} />
       {Object.keys(COVERS).map((id) => (
         <Composition key={id} id={`Cover${id}`} component={SeriesCover} defaultProps={{id}} durationInFrames={1} fps={FPS} width={W} height={H} />

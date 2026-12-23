@@ -1,0 +1,139 @@
+{
+ "title": "Hitler Never Won a Majority. So How Did He Take Germany?",
+ "gap": 0.12,
+ "tail": 1.2,
+ "lines": [
+  "He never won a majority. Yet in less than two months, Adolf Hitler took control of Germany.",
+  "And the strangest part? Germany's own parliament voted to give him that power. How does a democracy vote itself away?",
+  "Ten years earlier, in 1923, he tried to seize power by force, in a Munich beer hall. It failed in a day. He went to prison.",
+  "In his cell, he made a decision. Next time, he would not break the law. He would use it.",
+  "By 1932, Germany was desperate. Six million people out of work, fights in the streets every week. His party grew into the biggest in parliament.",
+  "But here is your guess. In the last free election, in November 1932, what share of the vote did his party get? A, thirty-three percent. B, fifty-one percent. C, seventy percent. Comment your answer.",
+  "The answer is A. Just one voter in three. His party had even lost two million votes. Many thought he was finished.",
+  "So who handed him power? Not the voters. A few old politicians, who believed they could control him.",
+  "On January 30th, 1933, President Hindenburg, eighty-five years old, made Hitler chancellor. One of the men around him boasted: in two months, we will push him into a corner.",
+  "They had four weeks. On February 27th, the parliament building burned. Hitler called it a communist plot.",
+  "The next day, a decree took away free speech, a free press, and protection from arrest without trial. Thousands of opponents were locked up.",
+  "Then he asked parliament for one more law: the power to make laws without parliament at all, for four years.",
+  "On March 23rd, the vote was held in an opera house. Armed storm troopers lined the walls. The Communist members were already banned. Some Social Democrats were already in custody.",
+  "One man stood up to say no. Otto Wels told them: you can take our freedom and our lives, but not our honor.",
+  "The count: four hundred forty-four to ninety-four. Remember the question? This is how a democracy voted itself away. Legally. By its own hand.",
+  "Seventeen months later, Hindenburg died. That same day, Hitler took his office too. And every soldier swore an oath, not to Germany, but to him personally.",
+  "What followed was a world war, and the murder of six million Jews in the Holocaust. It began with a vote. Follow, every story here is true, and watch how his war ended, over Hiroshima."
+ ],
+ "tts": [
+  "He never won a majority. [serious] Yet in less than two months... Adolf Hitler took control of Germany.",
+  "And the strangest part? Germany's own parliament voted to give him that power. [curious] How does a democracy... vote itself away?",
+  "Ten years earlier, in nineteen twenty-three, he tried to seize power by force, in a Munich beer hall. It failed in a day. He went to prison.",
+  "In his cell, he made a decision. [softly] Next time, he would not break the law. He would use it.",
+  "By nineteen thirty-two, Germany was desperate. Six million people out of work, fights in the streets every week. His party grew into the biggest in parliament.",
+  "But here is your guess. In the last free election, in November nineteen thirty-two, what share of the vote did his party get? A... thirty-three percent. B... fifty-one percent. C... seventy percent. Comment your answer.",
+  "The answer is A. Just one voter in three. His party had even lost two million votes. Many thought he was finished.",
+  "So who handed him power? [serious] Not the voters. A few old politicians, who believed they could control him.",
+  "On January thirtieth, nineteen thirty-three, President Hindenburg, eighty-five years old, made Hitler chancellor. One of the men around him boasted: in two months, we will push him into a corner.",
+  "They had four weeks. On February twenty-seventh, the parliament building burned. Hitler called it a communist plot.",
+  "The next day, a decree took away free speech, a free press, and protection from arrest without trial. Thousands of opponents were locked up.",
+  "Then he asked parliament for one more law: [serious] the power to make laws without parliament at all... for four years.",
+  "On March twenty-third, the vote was held in an opera house. Armed storm troopers lined the walls. The Communist members were already banned. Some Social Democrats were already in custody.",
+  "One man stood up to say no. Otto Wels told them: [firmly] you can take our freedom and our lives... but not our honor.",
+  "The count: four hundred forty-four to ninety-four. [softly] Remember the question? This is how a democracy voted itself away. Legally. By its own hand.",
+  "Seventeen months later, Hindenburg died. That same day, Hitler took his office too. And every soldier swore an oath... not to Germany, but to him personally.",
+  "[somber] What followed was a world war, and the murder of six million Jews in the Holocaust. It began with a vote. [warmly] Follow, every story here is true, and watch how his war ended, over Hiroshima."
+ ],
+ "spoken": {
+  "1923,": "nineteen twenty three",
+  "1932,": "nineteen thirty two",
+  "1932": "nineteen thirty two",
+  "30th,": "thirtieth",
+  "1933,": "nineteen thirty three",
+  "27th,": "twenty seventh",
+  "23rd,": "twenty third"
+ },
+ "structure": {
+  "series": "FINAL HOURS #13 · The 52 days that ended German democracy (30 Jan – 23 Mar 1933)",
+  "oneLiner": "Hitler never won a majority, and Germany's own parliament voted him the power.",
+  "hook": "He never won a majority. Yet in less than two months, Adolf Hitler took control of Germany.",
+  "hookCheck": {
+   "simple": "one idea, 16 words, everyday words",
+   "stakes": "control of a whole country",
+   "subject": "'Adolf Hitler' spoken at ~3 s; Hitler + Hindenburg Potsdam photo in frame 1",
+   "curiosityGap": "how, without a majority?"
+  },
+  "bigQuestion": "How does a democracy vote itself away?",
+  "loops": [
+   {
+    "opens": 1,
+    "question": "How does a democracy vote itself away? (master)",
+    "closes": 14
+   },
+   {
+    "opens": 2,
+    "question": "The putsch failed: what did he do next?",
+    "closes": 3
+   },
+   {
+    "opens": 4,
+    "question": "Biggest party: how many votes did he really have?",
+    "closes": 6
+   },
+   {
+    "opens": 6,
+    "question": "He was finished: so who handed him power?",
+    "closes": 8
+   },
+   {
+    "opens": 8,
+    "question": "Would they push him into a corner?",
+    "closes": 10
+   },
+   {
+    "opens": 11,
+    "question": "Would parliament give up its own power?",
+    "closes": 14
+   },
+   {
+    "opens": 16,
+    "question": "How did his war end? (CTA → Hiroshima)",
+    "closes": null
+   }
+  ],
+  "quiz": {
+   "line": 5,
+   "question": "In the last free election (Nov 1932), what share of the vote did Hitler's party get?",
+   "options": [
+    "A) 33%",
+    "B) 51%",
+    "C) 70%"
+   ],
+   "answer": "A"
+  },
+  "pinnedComment": "🧩 Quiz: how many members of parliament voted NO to giving Hitler the power? A) 0 B) 94 C) 444. Answer before the end 👇",
+  "rehooks": [
+   3,
+   6,
+   9,
+   11,
+   14
+  ],
+  "payoff": "Line 14: 444 to 94, democracy voted itself away legally; line 15: Hindenburg dies, army oath to Hitler.",
+  "cta": "Hiroshima FINAL HOURS #10 ('how his war ended')",
+  "fiveW1H": {
+   "who": "Hitler, Hindenburg, Papen (unnamed), Otto Wels",
+   "what": "legal seizure of power",
+   "when": "1923 putsch; Nov 1932; 30 Jan, 27–28 Feb, 23 Mar 1933; 2 Aug 1934",
+   "where": "Munich, Berlin (Reichstag, Kroll Opera House)",
+   "why": "conservatives thought they could control him; fire panic",
+   "how": "appointment → Reichstag Fire Decree → Enabling Act"
+  },
+  "factNotes": [
+   "Nov 1932: NSDAP 33.1%, lost ~2 million votes",
+   "Hitler appointed 30 Jan 1933; Hindenburg b. Oct 1847 = 85",
+   "Papen 'two months… push into a corner' (reported remark, GHDI)",
+   "Reichstag fire 27 Feb; decree 28 Feb suspended civil liberties, detention without trial",
+   "Enabling Act 23 Mar 1933, Kroll Opera House, SA inside and SS outside; 444–94; KPD mandates annulled 8 Mar; 26 SPD deputies in custody/fled; Wels the only speaker against",
+   "Hindenburg d. 2 Aug 1934; offices merged; Reichswehr oath to Hitler personally the same day",
+   "Putsch 8–9 Nov 1923; ~6 million unemployed 1932"
+  ],
+  "respect": "No swastikas or Nazi symbols on screen (photos cropped, AI stills checked); no glorifying music or speech clips; Holocaust stated plainly as a count, no victim images; tone educational."
+ }
+}

@@ -454,6 +454,19 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   540×960 → 1080×1920) + 5 AI stills as depth-parallax clips (cabin, water trays, radio, river, rock). Survivors are alive and no free photos
   exist: no faces, no real photos (Commons was rate-limiting); the dead are never named or shown. Flannan music re-used (atempo 0.953, music
   only); earshot `an-*` effects; ~2:55; cover `CoverAndes` (exhibit layout, no face available).
+- `Hitler` — FINAL HOURS #13: the 52 days that ended German democracy (hook "He never won a majority. Yet in less than two months,
+  Adolf Hitler took control of Germany." on the real Potsdam photo + poster "NEVER WON / A MAJORITY." → master loop "how does a democracy
+  vote itself away?" → 1923 beer-hall putsch fails, prison → "next time he would use the law" → 1932: 6 million unemployed, biggest party →
+  quiz "his share in the last free election? A 33% B 51% C 70%" → A, and he had lost 2 million votes → a few old politicians, Hindenburg (85)
+  appoints him 30 Jan 1933, Papen's reported "two months… corner" boast → 27 Feb Reichstag fire, "communist plot" → next-day decree →
+  Enabling Act, 23 Mar in the Kroll Opera House, SA inside, KPD banned, SPD deputies in custody → Otto Wels's speech → 444 to 94 (callback) →
+  Hindenburg dies Aug 1934, offices merged, army oath to Hitler personally → war + six million Jews murdered (count over a dark frame) →
+  CTA Hiroshima FINAL HOURS #10); `src/hitler/Video.tsx` (Andes icon template + typed quote `Card`s, `VoteCount` 444-vs-94 bars, quiz with
+  `answer` index), `public/hitler/{vo,ai,photos,3d,cta,music.mp3}`. 3D from `scripts/hitler3d/shots.cpp` (A generic domed parliament burning at
+  night with smoke, B dark opera hall with seated faceless deputies and one standing figure under a spotlight; `render.sh`, ~4 min per 8 s at
+  SPP 1) + 4 AI stills and 2 real photos (Bundesarchiv Potsdam handshake CC BY-SA, Reichstag fire PD) as depth-parallax clips. **No swastikas,
+  flags, armbands or party symbols anywhere.** Earshot `ht-*` effects (murmur, fire, rain, typewriter); Dyatlov music re-used (trimmed);
+  2:41; cover `CoverHitler` (hero = Hitler from the Potsdam photo, stamp "444 – 94").
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
