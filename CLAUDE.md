@@ -466,7 +466,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   night with smoke, B dark opera hall with seated faceless deputies and one standing figure under a spotlight; `render.sh`, ~4 min per 8 s at
   SPP 1) + 4 AI stills and 2 real photos (Bundesarchiv Potsdam handshake CC BY-SA, Reichstag fire PD) as depth-parallax clips. **No swastikas,
   flags, armbands or party symbols anywhere.** Earshot `ht-*` effects (murmur, fire, rain, typewriter); Dyatlov music re-used (trimmed);
-  2:41; cover `CoverHitler` (hero = Hitler from the Potsdam photo, stamp "444 – 94").
+  2:41; cover `CoverHitler` (hero = frontal Bundesarchiv portrait 183-H1216-0500-002 cropped above the armband/badges, stamp "444 – 94").
+  Result (owner, 24 Dec 2026, 2 h after upload): 200 views, 5 likes, APV not calculated yet (JFK pace for comparison: 530 views in 3 h 40 min).
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
