@@ -485,6 +485,22 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   items marked "No known restrictions"; NYWT&S/AP items are "publication may be restricted"). No Beria photo. Earshot `st-*`
   effects (door creak/open/shut/knock, floor creak, snow step, glasses, clock); Isdal music re-used (trimmed); 2:41; cover
   `CoverStalin` (hero = Stalin crop from the Yalta photo).
+  Upload planned by the owner: 25 Dec 2026, 7:30 PM (owner's local time).
+- `Lincoln` — FINAL HOURS #15: Lincoln's last day (14–15 Apr 1865: hook "the night Abraham Lincoln was shot, the one guard outside
+  his door had left. His chair was empty." on the real Gardner 1865 photo + poster "HIS GUARD / WAS GONE." → master loop "the killer's own
+  brother had saved Lincoln's son. How?" → war almost over → the ship dream ("before big news") → Ford's Theatre, Grant says no → Booth knew
+  the theatre → 8:30 Hail to the Chief → guard John Parker, "evidence" of a drink next door (NPS) → Booth waits for the biggest laugh → one shot
+  (never shown) → jump, spur on a flag, horse → quiz "where did Lincoln die? A theatre B White House C house across the street" → C, laid at an
+  angle → 7:22 AM, 56 → Seward stabbed, survived; Johnson's man got drunk → Booth in a Virginia barn, guard never punished → payoff: Edwin Booth
+  pulled Robert Lincoln off a New Jersey train platform → CTA JFK FINAL HOURS #12); `src/lincoln/Video.tsx` (Stalin icon template + dream
+  `Card`), `public/lincoln/{vo,photos,ai,3d,cta,music.mp3}`. Owner request: PD photos must look alive with perfect lighting → new
+  **`scripts/alive.py`** "alive photo" tool (MiDaS depth parallax from `scripts/parallax.py` + relighting from luminance relief normals, a moving
+  warm key light, light pool with flicker, optional `--rays`, `--dust`, depth `--haze`, sepia/warm/cool `--tone`, vignette, grain, gate weave):
+  `python3 scripts/alive.py <img> <out.mp4> --frames 330 --move dolly|left|right|up --light x:y --drift 0.3 [--pool 0.4 --rays --dust 140 --haze 0.1 --tone none]`
+  (~55 s per 90 frames; a blurred-depth relight gave halos round heads, so keep the luminance-relief normals). 8 LOC PD photos (all "No known
+  restrictions") + 5 AI stills, all as alive clips; 3D from `scripts/lincoln3d/shots.cpp` (A gaslit passage to the box door with the empty chair,
+  B the 1865 theatre from the stalls, plain unstarred bunting); earshot `lc-*` effects (laugh, applause, cheer, gasp, steam, horse, timpani, waves);
+  Mary Celeste music re-used (trimmed); 2:43; cover `CoverLincoln` (hero Gardner 1865, stamp "EMPTY CHAIR").
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

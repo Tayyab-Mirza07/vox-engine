@@ -64,3 +64,20 @@ real Earthrise lunar horizon), control, tortoise. 3D shots: `scripts/apollo8_3d/
 - 3D shots `3d/A|B|C.mp4` (a generic country house in a snowy forest, a corridor to a closed door, a generic red brick
   fortress wall) are our own code renders (`scripts/stalin3d/shots.cpp`), labelled "3D ILLUSTRATION"; no real building is modelled.
 - CTA still: a frame from our own Hitler Short (`videos/hitler-final.mp4`).
+
+## Lincoln 1865 — FINAL HOURS #15 (`public/lincoln/`)
+All photos: Library of Congress Prints & Photographs, rights "No known restrictions on publication"; credits shown on screen.
+Each is used as an "alive" clip (`3d/a-*.mp4`, `scripts/alive.py`: depth parallax + relighting, labelled with the photo credit).
+- `photos/lincoln.jpg` (frame 1, cover): Alexander Gardner, "Abraham Lincoln, Pres't U.S.", 1865, LC-DIG-ppmsca-19217, item 2008680385.
+- `photos/lincoln63.jpg`: Alexander Gardner, 8 Nov 1863, item scsm000972.
+- `photos/theatre.jpg`: "Ford's Theatre as it was in April 1865", stereograph, LC-DIG-stereo-1s53426, item 2024722981.
+- `photos/box.jpg`: the President's box at Ford's Theatre, April 1865, LC-DIG-cwpb-02961, item 2018671198.
+- `photos/booth.jpg`: John Wilkes Booth, Alexander Gardner c. 1865, LC-DIG-ppmsca-19233, item 2008680389.
+- `photos/poster.jpg`: War Department $100,000 reward poster, April 1865, LC-USZC4-5341, item 96521960.
+- `photos/edwin.jpg`: Edwin Booth, T. R. Burnham c. 1865, LC-DIG-ppmsca-49711, item 2016652136.
+- `photos/robert.jpg`: Robert Todd Lincoln, Brady studio c. 1865, LC-DIG-ppmsca-19229, item 2008680396.
+- AI illustrations (ElevenLabs gpt-image-2.5-sunburst, labelled "AI ILLUSTRATION"): `ai/` ship (the dream), saloon, room,
+  barn, train (also as alive clips); checked: no text, flags or readable signs, no real person's likeness.
+- 3D shots `3d/A|B.mp4` (gaslit passage with the empty chair, an 1860s theatre with plain unstarred bunting) are our own code
+  renders (`scripts/lincoln3d/shots.cpp`), labelled "3D ILLUSTRATION". The shooting and the wound are never shown.
+- CTA still: a frame from our own JFK Short (`videos/jfk-final.mp4`).

@@ -1,0 +1,2817 @@
+{
+ "total": 163.281,
+ "lines": [
+  {
+   "index": 0,
+   "file": "lincoln/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 6.087,
+   "sentences": [
+    {
+     "text": "The night Abraham Lincoln was shot, the one guard outside his door had left.",
+     "start": 0.25,
+     "end": 4.6,
+     "words": [
+      {
+       "w": "The",
+       "start": 0.25,
+       "end": 0.472
+      },
+      {
+       "w": "night",
+       "start": 0.472,
+       "end": 0.794
+      },
+      {
+       "w": "Abraham",
+       "start": 0.794,
+       "end": 1.214
+      },
+      {
+       "w": "Lincoln",
+       "start": 1.214,
+       "end": 1.634
+      },
+      {
+       "w": "was",
+       "start": 1.634,
+       "end": 1.856
+      },
+      {
+       "w": "shot,",
+       "start": 1.856,
+       "end": 2.128
+      },
+      {
+       "w": "the",
+       "start": 2.391,
+       "end": 2.617
+      },
+      {
+       "w": "one",
+       "start": 2.617,
+       "end": 2.843
+      },
+      {
+       "w": "guard",
+       "start": 2.843,
+       "end": 3.169
+      },
+      {
+       "w": "outside",
+       "start": 3.169,
+       "end": 3.596
+      },
+      {
+       "w": "his",
+       "start": 3.596,
+       "end": 3.822
+      },
+      {
+       "w": "door",
+       "start": 3.822,
+       "end": 4.098
+      },
+      {
+       "w": "had",
+       "start": 4.098,
+       "end": 4.324
+      },
+      {
+       "w": "left.",
+       "start": 4.324,
+       "end": 4.6
+      }
+     ]
+    },
+    {
+     "text": "His chair was empty.",
+     "start": 4.815,
+     "end": 6.049,
+     "words": [
+      {
+       "w": "His",
+       "start": 4.815,
+       "end": 5.067
+      },
+      {
+       "w": "chair",
+       "start": 5.067,
+       "end": 5.432
+      },
+      {
+       "w": "was",
+       "start": 5.432,
+       "end": 5.684
+      },
+      {
+       "w": "empty.",
+       "start": 5.684,
+       "end": 6.049
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "lincoln/vo/line1.mp3",
+   "start": 6.457,
+   "dur": 6.426,
+   "sentences": [
+    {
+     "text": "And the strangest part?",
+     "start": 6.457,
+     "end": 7.697,
+     "words": [
+      {
+       "w": "And",
+       "start": 6.457,
+       "end": 6.68
+      },
+      {
+       "w": "the",
+       "start": 6.68,
+       "end": 6.903
+      },
+      {
+       "w": "strangest",
+       "start": 6.903,
+       "end": 7.424
+      },
+      {
+       "w": "part?",
+       "start": 7.424,
+       "end": 7.697
+      }
+     ]
+    },
+    {
+     "text": "During the war, the killer's own brother had saved Lincoln's son.",
+     "start": 7.925,
+     "end": 11.979,
+     "words": [
+      {
+       "w": "During",
+       "start": 7.925,
+       "end": 8.356
+      },
+      {
+       "w": "the",
+       "start": 8.356,
+       "end": 8.615
+      },
+      {
+       "w": "war,",
+       "start": 8.615,
+       "end": 8.874
+      },
+      {
+       "w": "the",
+       "start": 9.072,
+       "end": 9.328
+      },
+      {
+       "w": "killer's",
+       "start": 9.328,
+       "end": 9.813
+      },
+      {
+       "w": "own",
+       "start": 9.813,
+       "end": 10.069
+      },
+      {
+       "w": "brother",
+       "start": 10.069,
+       "end": 10.554
+      },
+      {
+       "w": "had",
+       "start": 10.554,
+       "end": 10.81
+      },
+      {
+       "w": "saved",
+       "start": 10.81,
+       "end": 11.181
+      },
+      {
+       "w": "Lincoln's",
+       "start": 11.181,
+       "end": 11.722
+      },
+      {
+       "w": "son.",
+       "start": 11.722,
+       "end": 11.979
+      }
+     ]
+    },
+    {
+     "text": "How?",
+     "start": 12.196,
+     "end": 12.62,
+     "words": [
+      {
+       "w": "How?",
+       "start": 12.196,
+       "end": 12.62
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "lincoln/vo/line2.mp3",
+   "start": 13.003,
+   "dur": 9.535,
+   "sentences": [
+    {
+     "text": "April 14th, 1865.",
+     "start": 13.003,
+     "end": 14.122,
+     "words": [
+      {
+       "w": "April",
+       "start": 13.003,
+       "end": 13.418
+      },
+      {
+       "w": "14th,",
+       "start": 13.418,
+       "end": 13.77
+      },
+      {
+       "w": "1865.",
+       "start": 13.77,
+       "end": 14.122
+      }
+     ]
+    },
+    {
+     "text": "Washington.",
+     "start": 14.415,
+     "end": 15.571,
+     "words": [
+      {
+       "w": "Washington.",
+       "start": 14.415,
+       "end": 15.571
+      }
+     ]
+    },
+    {
+     "text": "Five days earlier, the South's main army had surrendered.",
+     "start": 15.859,
+     "end": 20.029,
+     "words": [
+      {
+       "w": "Five",
+       "start": 15.859,
+       "end": 16.021
+      },
+      {
+       "w": "days",
+       "start": 16.021,
+       "end": 16.183
+      },
+      {
+       "w": "earlier,",
+       "start": 16.183,
+       "end": 16.433
+      },
+      {
+       "w": "the",
+       "start": 16.655,
+       "end": 17.035
+      },
+      {
+       "w": "South's",
+       "start": 17.035,
+       "end": 17.668
+      },
+      {
+       "w": "main",
+       "start": 17.668,
+       "end": 18.131
+      },
+      {
+       "w": "army",
+       "start": 18.131,
+       "end": 18.595
+      },
+      {
+       "w": "had",
+       "start": 18.595,
+       "end": 18.975
+      },
+      {
+       "w": "surrendered.",
+       "start": 18.975,
+       "end": 20.029
+      }
+     ]
+    },
+    {
+     "text": "The Civil War was almost over.",
+     "start": 20.255,
+     "end": 22.26,
+     "words": [
+      {
+       "w": "The",
+       "start": 20.255,
+       "end": 20.528
+      },
+      {
+       "w": "Civil",
+       "start": 20.528,
+       "end": 20.923
+      },
+      {
+       "w": "War",
+       "start": 20.923,
+       "end": 21.197
+      },
+      {
+       "w": "was",
+       "start": 21.197,
+       "end": 21.47
+      },
+      {
+       "w": "almost",
+       "start": 21.47,
+       "end": 21.926
+      },
+      {
+       "w": "over.",
+       "start": 21.926,
+       "end": 22.26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "lincoln/vo/line3.mp3",
+   "start": 22.657,
+   "dur": 11.259,
+   "sentences": [
+    {
+     "text": "That morning, Lincoln told his cabinet about a dream he kept having: a strange ship, moving fast, toward a far, unknown shore.",
+     "start": 22.657,
+     "end": 31.072,
+     "words": [
+      {
+       "w": "That",
+       "start": 22.657,
+       "end": 22.966
+      },
+      {
+       "w": "morning,",
+       "start": 22.966,
+       "end": 23.444
+      },
+      {
+       "w": "Lincoln",
+       "start": 23.687,
+       "end": 24.094
+      },
+      {
+       "w": "told",
+       "start": 24.094,
+       "end": 24.357
+      },
+      {
+       "w": "his",
+       "start": 24.357,
+       "end": 24.573
+      },
+      {
+       "w": "cabinet",
+       "start": 24.573,
+       "end": 24.98
+      },
+      {
+       "w": "about",
+       "start": 24.98,
+       "end": 25.291
+      },
+      {
+       "w": "a",
+       "start": 25.291,
+       "end": 25.411
+      },
+      {
+       "w": "dream",
+       "start": 25.411,
+       "end": 25.723
+      },
+      {
+       "w": "he",
+       "start": 25.723,
+       "end": 25.89
+      },
+      {
+       "w": "kept",
+       "start": 25.89,
+       "end": 26.154
+      },
+      {
+       "w": "having:",
+       "start": 26.154,
+       "end": 26.513
+      },
+      {
+       "w": "a",
+       "start": 26.726,
+       "end": 26.974
+      },
+      {
+       "w": "strange",
+       "start": 26.974,
+       "end": 27.817
+      },
+      {
+       "w": "ship,",
+       "start": 27.817,
+       "end": 28.363
+      },
+      {
+       "w": "moving",
+       "start": 28.363,
+       "end": 28.657
+      },
+      {
+       "w": "fast,",
+       "start": 28.657,
+       "end": 28.872
+      },
+      {
+       "w": "toward",
+       "start": 29.126,
+       "end": 29.638
+      },
+      {
+       "w": "a",
+       "start": 29.638,
+       "end": 29.809
+      },
+      {
+       "w": "far,",
+       "start": 29.809,
+       "end": 30.116
+      },
+      {
+       "w": "unknown",
+       "start": 30.116,
+       "end": 30.658
+      },
+      {
+       "w": "shore.",
+       "start": 30.658,
+       "end": 31.072
+      }
+     ]
+    },
+    {
+     "text": "He said it always came before big news.",
+     "start": 31.265,
+     "end": 33.662,
+     "words": [
+      {
+       "w": "He",
+       "start": 31.265,
+       "end": 31.46
+      },
+      {
+       "w": "said",
+       "start": 31.46,
+       "end": 31.767
+      },
+      {
+       "w": "it",
+       "start": 31.767,
+       "end": 31.962
+      },
+      {
+       "w": "always",
+       "start": 31.962,
+       "end": 32.38
+      },
+      {
+       "w": "came",
+       "start": 32.38,
+       "end": 32.687
+      },
+      {
+       "w": "before",
+       "start": 32.687,
+       "end": 33.105
+      },
+      {
+       "w": "big",
+       "start": 33.105,
+       "end": 33.356
+      },
+      {
+       "w": "news.",
+       "start": 33.356,
+       "end": 33.662
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "lincoln/vo/line4.mp3",
+   "start": 34.036,
+   "dur": 7.079,
+   "sentences": [
+    {
+     "text": "That night, he and his wife Mary would see a comedy at Ford's Theatre.",
+     "start": 34.036,
+     "end": 38.026,
+     "words": [
+      {
+       "w": "That",
+       "start": 34.036,
+       "end": 34.303
+      },
+      {
+       "w": "night,",
+       "start": 34.303,
+       "end": 34.618
+      },
+      {
+       "w": "he",
+       "start": 34.902,
+       "end": 35.076
+      },
+      {
+       "w": "and",
+       "start": 35.076,
+       "end": 35.299
+      },
+      {
+       "w": "his",
+       "start": 35.299,
+       "end": 35.522
+      },
+      {
+       "w": "wife",
+       "start": 35.522,
+       "end": 35.795
+      },
+      {
+       "w": "Mary",
+       "start": 35.795,
+       "end": 36.067
+      },
+      {
+       "w": "would",
+       "start": 36.067,
+       "end": 36.39
+      },
+      {
+       "w": "see",
+       "start": 36.39,
+       "end": 36.613
+      },
+      {
+       "w": "a",
+       "start": 36.613,
+       "end": 36.737
+      },
+      {
+       "w": "comedy",
+       "start": 36.737,
+       "end": 37.108
+      },
+      {
+       "w": "at",
+       "start": 37.108,
+       "end": 37.282
+      },
+      {
+       "w": "Ford's",
+       "start": 37.282,
+       "end": 37.604
+      },
+      {
+       "w": "Theatre.",
+       "start": 37.604,
+       "end": 38.026
+      }
+     ]
+    },
+    {
+     "text": "General Grant was invited too.",
+     "start": 38.23,
+     "end": 39.929,
+     "words": [
+      {
+       "w": "General",
+       "start": 38.23,
+       "end": 38.674
+      },
+      {
+       "w": "Grant",
+       "start": 38.674,
+       "end": 39.014
+      },
+      {
+       "w": "was",
+       "start": 39.014,
+       "end": 39.25
+      },
+      {
+       "w": "invited",
+       "start": 39.25,
+       "end": 39.694
+      },
+      {
+       "w": "too.",
+       "start": 39.694,
+       "end": 39.929
+      }
+     ]
+    },
+    {
+     "text": "He said no.",
+     "start": 40.146,
+     "end": 41.115,
+     "words": [
+      {
+       "w": "He",
+       "start": 40.146,
+       "end": 40.417
+      },
+      {
+       "w": "said",
+       "start": 40.417,
+       "end": 40.844
+      },
+      {
+       "w": "no.",
+       "start": 40.844,
+       "end": 41.115
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "lincoln/vo/line5.mp3",
+   "start": 41.235,
+   "dur": 9.012,
+   "sentences": [
+    {
+     "text": "Across town, a famous actor heard the news.",
+     "start": 41.235,
+     "end": 44.158,
+     "words": [
+      {
+       "w": "Across",
+       "start": 41.235,
+       "end": 41.765
+      },
+      {
+       "w": "town,",
+       "start": 41.765,
+       "end": 42.154
+      },
+      {
+       "w": "a",
+       "start": 42.374,
+       "end": 42.509
+      },
+      {
+       "w": "famous",
+       "start": 42.509,
+       "end": 42.915
+      },
+      {
+       "w": "actor",
+       "start": 42.915,
+       "end": 43.266
+      },
+      {
+       "w": "heard",
+       "start": 43.266,
+       "end": 43.617
+      },
+      {
+       "w": "the",
+       "start": 43.617,
+       "end": 43.861
+      },
+      {
+       "w": "news.",
+       "start": 43.861,
+       "end": 44.158
+      }
+     ]
+    },
+    {
+     "text": "John Wilkes Booth knew that theatre like his own home.",
+     "start": 44.391,
+     "end": 47.462,
+     "words": [
+      {
+       "w": "John",
+       "start": 44.391,
+       "end": 44.677
+      },
+      {
+       "w": "Wilkes",
+       "start": 44.677,
+       "end": 45.068
+      },
+      {
+       "w": "Booth",
+       "start": 45.068,
+       "end": 45.406
+      },
+      {
+       "w": "knew",
+       "start": 45.406,
+       "end": 45.692
+      },
+      {
+       "w": "that",
+       "start": 45.692,
+       "end": 45.979
+      },
+      {
+       "w": "theatre",
+       "start": 45.979,
+       "end": 46.421
+      },
+      {
+       "w": "like",
+       "start": 46.421,
+       "end": 46.708
+      },
+      {
+       "w": "his",
+       "start": 46.708,
+       "end": 46.942
+      },
+      {
+       "w": "own",
+       "start": 46.942,
+       "end": 47.176
+      },
+      {
+       "w": "home.",
+       "start": 47.176,
+       "end": 47.462
+      }
+     ]
+    },
+    {
+     "text": "And he hated Lincoln for winning the war.",
+     "start": 47.675,
+     "end": 50.044,
+     "words": [
+      {
+       "w": "And",
+       "start": 47.675,
+       "end": 47.912
+      },
+      {
+       "w": "he",
+       "start": 47.912,
+       "end": 48.096
+      },
+      {
+       "w": "hated",
+       "start": 48.096,
+       "end": 48.439
+      },
+      {
+       "w": "Lincoln",
+       "start": 48.439,
+       "end": 48.886
+      },
+      {
+       "w": "for",
+       "start": 48.886,
+       "end": 49.123
+      },
+      {
+       "w": "winning",
+       "start": 49.123,
+       "end": 49.57
+      },
+      {
+       "w": "the",
+       "start": 49.57,
+       "end": 49.807
+      },
+      {
+       "w": "war.",
+       "start": 49.807,
+       "end": 50.044
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "lincoln/vo/line6.mp3",
+   "start": 50.368,
+   "dur": 7.262,
+   "sentences": [
+    {
+     "text": "Lincoln arrived late, around eight thirty.",
+     "start": 50.368,
+     "end": 52.937,
+     "words": [
+      {
+       "w": "Lincoln",
+       "start": 50.368,
+       "end": 50.876
+      },
+      {
+       "w": "arrived",
+       "start": 50.876,
+       "end": 51.385
+      },
+      {
+       "w": "late,",
+       "start": 51.385,
+       "end": 51.714
+      },
+      {
+       "w": "around",
+       "start": 52.002,
+       "end": 52.328
+      },
+      {
+       "w": "eight",
+       "start": 52.328,
+       "end": 52.611
+      },
+      {
+       "w": "thirty.",
+       "start": 52.611,
+       "end": 52.937
+      }
+     ]
+    },
+    {
+     "text": "The band played Hail to the Chief, and the crowd stood up and cheered.",
+     "start": 53.176,
+     "end": 57.359,
+     "words": [
+      {
+       "w": "The",
+       "start": 53.176,
+       "end": 53.414
+      },
+      {
+       "w": "band",
+       "start": 53.414,
+       "end": 53.705
+      },
+      {
+       "w": "played",
+       "start": 53.705,
+       "end": 54.101
+      },
+      {
+       "w": "Hail",
+       "start": 54.101,
+       "end": 54.392
+      },
+      {
+       "w": "to",
+       "start": 54.392,
+       "end": 54.577
+      },
+      {
+       "w": "the",
+       "start": 54.577,
+       "end": 54.815
+      },
+      {
+       "w": "Chief,",
+       "start": 54.815,
+       "end": 55.159
+      },
+      {
+       "w": "and",
+       "start": 55.402,
+       "end": 55.631
+      },
+      {
+       "w": "the",
+       "start": 55.631,
+       "end": 55.859
+      },
+      {
+       "w": "crowd",
+       "start": 55.859,
+       "end": 56.19
+      },
+      {
+       "w": "stood",
+       "start": 56.19,
+       "end": 56.52
+      },
+      {
+       "w": "up",
+       "start": 56.52,
+       "end": 56.698
+      },
+      {
+       "w": "and",
+       "start": 56.698,
+       "end": 56.927
+      },
+      {
+       "w": "cheered.",
+       "start": 56.927,
+       "end": 57.359
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "lincoln/vo/line7.mp3",
+   "start": 57.75,
+   "dur": 11.781,
+   "sentences": [
+    {
+     "text": "His guard that night was a police officer, John Parker.",
+     "start": 57.75,
+     "end": 60.934,
+     "words": [
+      {
+       "w": "His",
+       "start": 57.75,
+       "end": 57.962
+      },
+      {
+       "w": "guard",
+       "start": 57.962,
+       "end": 58.268
+      },
+      {
+       "w": "that",
+       "start": 58.268,
+       "end": 58.527
+      },
+      {
+       "w": "night",
+       "start": 58.527,
+       "end": 58.834
+      },
+      {
+       "w": "was",
+       "start": 58.834,
+       "end": 59.046
+      },
+      {
+       "w": "a",
+       "start": 59.046,
+       "end": 59.164
+      },
+      {
+       "w": "police",
+       "start": 59.164,
+       "end": 59.517
+      },
+      {
+       "w": "officer,",
+       "start": 59.517,
+       "end": 59.918
+      },
+      {
+       "w": "John",
+       "start": 60.189,
+       "end": 60.504
+      },
+      {
+       "w": "Parker.",
+       "start": 60.504,
+       "end": 60.934
+      }
+     ]
+    },
+    {
+     "text": "His job: sit outside the box.",
+     "start": 61.165,
+     "end": 63.14,
+     "words": [
+      {
+       "w": "His",
+       "start": 61.165,
+       "end": 61.412
+      },
+      {
+       "w": "job:",
+       "start": 61.412,
+       "end": 61.658
+      },
+      {
+       "w": "sit",
+       "start": 61.88,
+       "end": 62.137
+      },
+      {
+       "w": "outside",
+       "start": 62.137,
+       "end": 62.624
+      },
+      {
+       "w": "the",
+       "start": 62.624,
+       "end": 62.882
+      },
+      {
+       "w": "box.",
+       "start": 62.882,
+       "end": 63.14
+      }
+     ]
+    },
+    {
+     "text": "But there is evidence that at the break, he went next door for a drink.",
+     "start": 63.369,
+     "end": 67.133,
+     "words": [
+      {
+       "w": "But",
+       "start": 63.369,
+       "end": 63.584
+      },
+      {
+       "w": "there",
+       "start": 63.584,
+       "end": 63.894
+      },
+      {
+       "w": "is",
+       "start": 63.894,
+       "end": 64.06
+      },
+      {
+       "w": "evidence",
+       "start": 64.06,
+       "end": 64.513
+      },
+      {
+       "w": "that",
+       "start": 64.513,
+       "end": 64.775
+      },
+      {
+       "w": "at",
+       "start": 64.775,
+       "end": 64.942
+      },
+      {
+       "w": "the",
+       "start": 64.942,
+       "end": 65.157
+      },
+      {
+       "w": "break,",
+       "start": 65.157,
+       "end": 65.466
+      },
+      {
+       "w": "he",
+       "start": 65.669,
+       "end": 65.822
+      },
+      {
+       "w": "went",
+       "start": 65.822,
+       "end": 66.062
+      },
+      {
+       "w": "next",
+       "start": 66.062,
+       "end": 66.302
+      },
+      {
+       "w": "door",
+       "start": 66.302,
+       "end": 66.543
+      },
+      {
+       "w": "for",
+       "start": 66.543,
+       "end": 66.739
+      },
+      {
+       "w": "a",
+       "start": 66.739,
+       "end": 66.849
+      },
+      {
+       "w": "drink.",
+       "start": 66.849,
+       "end": 67.133
+      }
+     ]
+    },
+    {
+     "text": "Nobody knows if he ever came back.",
+     "start": 67.348,
+     "end": 69.326,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 67.348,
+       "end": 67.744
+      },
+      {
+       "w": "knows",
+       "start": 67.744,
+       "end": 68.086
+      },
+      {
+       "w": "if",
+       "start": 68.086,
+       "end": 68.271
+      },
+      {
+       "w": "he",
+       "start": 68.271,
+       "end": 68.456
+      },
+      {
+       "w": "ever",
+       "start": 68.456,
+       "end": 68.746
+      },
+      {
+       "w": "came",
+       "start": 68.746,
+       "end": 69.036
+      },
+      {
+       "w": "back.",
+       "start": 69.036,
+       "end": 69.326
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "lincoln/vo/line8.mp3",
+   "start": 69.651,
+   "dur": 7.941,
+   "sentences": [
+    {
+     "text": "So the way was open.",
+     "start": 69.651,
+     "end": 71.117,
+     "words": [
+      {
+       "w": "So",
+       "start": 69.651,
+       "end": 69.879
+      },
+      {
+       "w": "the",
+       "start": 69.879,
+       "end": 70.172
+      },
+      {
+       "w": "way",
+       "start": 70.172,
+       "end": 70.465
+      },
+      {
+       "w": "was",
+       "start": 70.465,
+       "end": 70.759
+      },
+      {
+       "w": "open.",
+       "start": 70.759,
+       "end": 71.117
+      }
+     ]
+    },
+    {
+     "text": "Booth knew the play by heart.",
+     "start": 71.332,
+     "end": 72.971,
+     "words": [
+      {
+       "w": "Booth",
+       "start": 71.332,
+       "end": 71.665
+      },
+      {
+       "w": "knew",
+       "start": 71.665,
+       "end": 71.947
+      },
+      {
+       "w": "the",
+       "start": 71.947,
+       "end": 72.177
+      },
+      {
+       "w": "play",
+       "start": 72.177,
+       "end": 72.459
+      },
+      {
+       "w": "by",
+       "start": 72.459,
+       "end": 72.638
+      },
+      {
+       "w": "heart.",
+       "start": 72.638,
+       "end": 72.971
+      }
+     ]
+    },
+    {
+     "text": "He waited for one line, the biggest laugh of the night, to cover the sound.",
+     "start": 73.214,
+     "end": 77.377,
+     "words": [
+      {
+       "w": "He",
+       "start": 73.214,
+       "end": 73.398
+      },
+      {
+       "w": "waited",
+       "start": 73.398,
+       "end": 73.795
+      },
+      {
+       "w": "for",
+       "start": 73.795,
+       "end": 74.032
+      },
+      {
+       "w": "one",
+       "start": 74.032,
+       "end": 74.27
+      },
+      {
+       "w": "line,",
+       "start": 74.27,
+       "end": 74.56
+      },
+      {
+       "w": "the",
+       "start": 74.848,
+       "end": 75.043
+      },
+      {
+       "w": "biggest",
+       "start": 75.043,
+       "end": 75.411
+      },
+      {
+       "w": "laugh",
+       "start": 75.411,
+       "end": 75.692
+      },
+      {
+       "w": "of",
+       "start": 75.692,
+       "end": 75.843
+      },
+      {
+       "w": "the",
+       "start": 75.843,
+       "end": 76.038
+      },
+      {
+       "w": "night,",
+       "start": 76.038,
+       "end": 76.319
+      },
+      {
+       "w": "to",
+       "start": 76.478,
+       "end": 76.628
+      },
+      {
+       "w": "cover",
+       "start": 76.628,
+       "end": 76.906
+      },
+      {
+       "w": "the",
+       "start": 76.906,
+       "end": 77.099
+      },
+      {
+       "w": "sound.",
+       "start": 77.099,
+       "end": 77.377
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "lincoln/vo/line9.mp3",
+   "start": 77.712,
+   "dur": 6.113,
+   "sentences": [
+    {
+     "text": "Just after ten, Booth stepped into the box, and fired one shot into the back of Lincoln's head.",
+     "start": 77.712,
+     "end": 83.825,
+     "words": [
+      {
+       "w": "Just",
+       "start": 77.712,
+       "end": 78.066
+      },
+      {
+       "w": "after",
+       "start": 78.066,
+       "end": 78.485
+      },
+      {
+       "w": "ten,",
+       "start": 78.485,
+       "end": 78.775
+      },
+      {
+       "w": "Booth",
+       "start": 78.988,
+       "end": 79.328
+      },
+      {
+       "w": "stepped",
+       "start": 79.328,
+       "end": 79.773
+      },
+      {
+       "w": "into",
+       "start": 79.773,
+       "end": 80.06
+      },
+      {
+       "w": "the",
+       "start": 80.06,
+       "end": 80.296
+      },
+      {
+       "w": "box,",
+       "start": 80.296,
+       "end": 80.531
+      },
+      {
+       "w": "and",
+       "start": 80.764,
+       "end": 81.015
+      },
+      {
+       "w": "fired",
+       "start": 81.015,
+       "end": 81.376
+      },
+      {
+       "w": "one",
+       "start": 81.376,
+       "end": 81.627
+      },
+      {
+       "w": "shot",
+       "start": 81.627,
+       "end": 81.933
+      },
+      {
+       "w": "into",
+       "start": 81.933,
+       "end": 82.239
+      },
+      {
+       "w": "the",
+       "start": 82.239,
+       "end": 82.489
+      },
+      {
+       "w": "back",
+       "start": 82.489,
+       "end": 82.795
+      },
+      {
+       "w": "of",
+       "start": 82.795,
+       "end": 82.99
+      },
+      {
+       "w": "Lincoln's",
+       "start": 82.99,
+       "end": 83.519
+      },
+      {
+       "w": "head.",
+       "start": 83.519,
+       "end": 83.825
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "lincoln/vo/line10.mp3",
+   "start": 83.945,
+   "dur": 8.882,
+   "sentences": [
+    {
+     "text": "Then he jumped about twelve feet to the stage, caught his spur on a flag, and hurt his leg.",
+     "start": 83.945,
+     "end": 89.223,
+     "words": [
+      {
+       "w": "Then",
+       "start": 83.945,
+       "end": 84.21
+      },
+      {
+       "w": "he",
+       "start": 84.21,
+       "end": 84.379
+      },
+      {
+       "w": "jumped",
+       "start": 84.379,
+       "end": 84.741
+      },
+      {
+       "w": "about",
+       "start": 84.741,
+       "end": 85.055
+      },
+      {
+       "w": "twelve",
+       "start": 85.055,
+       "end": 85.416
+      },
+      {
+       "w": "feet",
+       "start": 85.416,
+       "end": 85.682
+      },
+      {
+       "w": "to",
+       "start": 85.682,
+       "end": 85.851
+      },
+      {
+       "w": "the",
+       "start": 85.851,
+       "end": 86.068
+      },
+      {
+       "w": "stage,",
+       "start": 86.068,
+       "end": 86.382
+      },
+      {
+       "w": "caught",
+       "start": 86.661,
+       "end": 87.046
+      },
+      {
+       "w": "his",
+       "start": 87.046,
+       "end": 87.276
+      },
+      {
+       "w": "spur",
+       "start": 87.276,
+       "end": 87.558
+      },
+      {
+       "w": "on",
+       "start": 87.558,
+       "end": 87.737
+      },
+      {
+       "w": "a",
+       "start": 87.737,
+       "end": 87.865
+      },
+      {
+       "w": "flag,",
+       "start": 87.865,
+       "end": 88.147
+      },
+      {
+       "w": "and",
+       "start": 88.377,
+       "end": 88.577
+      },
+      {
+       "w": "hurt",
+       "start": 88.577,
+       "end": 88.822
+      },
+      {
+       "w": "his",
+       "start": 88.822,
+       "end": 89.023
+      },
+      {
+       "w": "leg.",
+       "start": 89.023,
+       "end": 89.223
+      }
+     ]
+    },
+    {
+     "text": "Still, he got out the back door, to a waiting horse.",
+     "start": 89.456,
+     "end": 92.587,
+     "words": [
+      {
+       "w": "Still,",
+       "start": 89.456,
+       "end": 89.923
+      },
+      {
+       "w": "he",
+       "start": 90.123,
+       "end": 90.274
+      },
+      {
+       "w": "got",
+       "start": 90.274,
+       "end": 90.469
+      },
+      {
+       "w": "out",
+       "start": 90.469,
+       "end": 90.663
+      },
+      {
+       "w": "the",
+       "start": 90.663,
+       "end": 90.857
+      },
+      {
+       "w": "back",
+       "start": 90.857,
+       "end": 91.095
+      },
+      {
+       "w": "door,",
+       "start": 91.095,
+       "end": 91.332
+      },
+      {
+       "w": "to",
+       "start": 91.585,
+       "end": 91.752
+      },
+      {
+       "w": "a",
+       "start": 91.752,
+       "end": 91.871
+      },
+      {
+       "w": "waiting",
+       "start": 91.871,
+       "end": 92.277
+      },
+      {
+       "w": "horse.",
+       "start": 92.277,
+       "end": 92.587
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "lincoln/vo/line11.mp3",
+   "start": 92.946,
+   "dur": 11.99,
+   "sentences": [
+    {
+     "text": "So here is your guess.",
+     "start": 92.946,
+     "end": 94.473,
+     "words": [
+      {
+       "w": "So",
+       "start": 92.946,
+       "end": 93.164
+      },
+      {
+       "w": "here",
+       "start": 93.164,
+       "end": 93.507
+      },
+      {
+       "w": "is",
+       "start": 93.507,
+       "end": 93.725
+      },
+      {
+       "w": "your",
+       "start": 93.725,
+       "end": 94.068
+      },
+      {
+       "w": "guess.",
+       "start": 94.068,
+       "end": 94.473
+      }
+     ]
+    },
+    {
+     "text": "Where did Lincoln die?",
+     "start": 94.697,
+     "end": 95.931,
+     "words": [
+      {
+       "w": "Where",
+       "start": 94.697,
+       "end": 95.031
+      },
+      {
+       "w": "did",
+       "start": 95.031,
+       "end": 95.262
+      },
+      {
+       "w": "Lincoln",
+       "start": 95.262,
+       "end": 95.699
+      },
+      {
+       "w": "die?",
+       "start": 95.699,
+       "end": 95.931
+      }
+     ]
+    },
+    {
+     "text": "A, in the theatre.",
+     "start": 96.144,
+     "end": 97.413,
+     "words": [
+      {
+       "w": "A,",
+       "start": 96.144,
+       "end": 96.507
+      },
+      {
+       "w": "in",
+       "start": 96.739,
+       "end": 96.882
+      },
+      {
+       "w": "the",
+       "start": 96.882,
+       "end": 97.066
+      },
+      {
+       "w": "theatre.",
+       "start": 97.066,
+       "end": 97.413
+      }
+     ]
+    },
+    {
+     "text": "B, at the White House.",
+     "start": 97.635,
+     "end": 99.164,
+     "words": [
+      {
+       "w": "B,",
+       "start": 97.635,
+       "end": 98.051
+      },
+      {
+       "w": "at",
+       "start": 98.269,
+       "end": 98.418
+      },
+      {
+       "w": "the",
+       "start": 98.418,
+       "end": 98.61
+      },
+      {
+       "w": "White",
+       "start": 98.61,
+       "end": 98.887
+      },
+      {
+       "w": "House.",
+       "start": 98.887,
+       "end": 99.164
+      }
+     ]
+    },
+    {
+     "text": "C, in a stranger's house across the street.",
+     "start": 99.386,
+     "end": 101.963,
+     "words": [
+      {
+       "w": "C,",
+       "start": 99.386,
+       "end": 99.833
+      },
+      {
+       "w": "in",
+       "start": 100.034,
+       "end": 100.193
+      },
+      {
+       "w": "a",
+       "start": 100.193,
+       "end": 100.306
+      },
+      {
+       "w": "stranger's",
+       "start": 100.306,
+       "end": 100.783
+      },
+      {
+       "w": "house",
+       "start": 100.783,
+       "end": 101.078
+      },
+      {
+       "w": "across",
+       "start": 101.078,
+       "end": 101.418
+      },
+      {
+       "w": "the",
+       "start": 101.418,
+       "end": 101.623
+      },
+      {
+       "w": "street.",
+       "start": 101.623,
+       "end": 101.963
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 102.181,
+     "end": 103.096,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 102.181,
+       "end": 102.543
+      },
+      {
+       "w": "your",
+       "start": 102.543,
+       "end": 102.777
+      },
+      {
+       "w": "answer.",
+       "start": 102.777,
+       "end": 103.096
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "lincoln/vo/line12.mp3",
+   "start": 105.057,
+   "dur": 9.822,
+   "sentences": [
+    {
+     "text": "The answer is C. Too weak for the ride home, he was carried across the street, into a boarding house.",
+     "start": 105.057,
+     "end": 111.011,
+     "words": [
+      {
+       "w": "The",
+       "start": 105.057,
+       "end": 105.178
+      },
+      {
+       "w": "answer",
+       "start": 105.178,
+       "end": 105.38
+      },
+      {
+       "w": "is",
+       "start": 105.38,
+       "end": 105.475
+      },
+      {
+       "w": "C.",
+       "start": 105.475,
+       "end": 105.542
+      },
+      {
+       "w": "Too",
+       "start": 105.542,
+       "end": 105.664
+      },
+      {
+       "w": "weak",
+       "start": 105.664,
+       "end": 105.812
+      },
+      {
+       "w": "for",
+       "start": 105.812,
+       "end": 105.933
+      },
+      {
+       "w": "the",
+       "start": 105.933,
+       "end": 106.055
+      },
+      {
+       "w": "ride",
+       "start": 106.055,
+       "end": 106.203
+      },
+      {
+       "w": "home,",
+       "start": 106.203,
+       "end": 106.352
+      },
+      {
+       "w": "he",
+       "start": 106.571,
+       "end": 106.713
+      },
+      {
+       "w": "was",
+       "start": 106.713,
+       "end": 106.895
+      },
+      {
+       "w": "carried",
+       "start": 106.895,
+       "end": 107.239
+      },
+      {
+       "w": "across",
+       "start": 107.239,
+       "end": 107.542
+      },
+      {
+       "w": "the",
+       "start": 107.542,
+       "end": 107.724
+      },
+      {
+       "w": "street,",
+       "start": 107.724,
+       "end": 108.028
+      },
+      {
+       "w": "into",
+       "start": 108.217,
+       "end": 108.858
+      },
+      {
+       "w": "a",
+       "start": 108.858,
+       "end": 109.148
+      },
+      {
+       "w": "boarding",
+       "start": 109.148,
+       "end": 110.254
+      },
+      {
+       "w": "house.",
+       "start": 110.254,
+       "end": 111.011
+      }
+     ]
+    },
+    {
+     "text": "He was so tall, they laid him across the bed, at an angle.",
+     "start": 111.243,
+     "end": 114.611,
+     "words": [
+      {
+       "w": "He",
+       "start": 111.243,
+       "end": 111.432
+      },
+      {
+       "w": "was",
+       "start": 111.432,
+       "end": 111.674
+      },
+      {
+       "w": "so",
+       "start": 111.674,
+       "end": 111.863
+      },
+      {
+       "w": "tall,",
+       "start": 111.863,
+       "end": 112.159
+      },
+      {
+       "w": "they",
+       "start": 112.159,
+       "end": 112.444
+      },
+      {
+       "w": "laid",
+       "start": 112.444,
+       "end": 112.728
+      },
+      {
+       "w": "him",
+       "start": 112.728,
+       "end": 112.961
+      },
+      {
+       "w": "across",
+       "start": 112.961,
+       "end": 113.349
+      },
+      {
+       "w": "the",
+       "start": 113.349,
+       "end": 113.582
+      },
+      {
+       "w": "bed,",
+       "start": 113.582,
+       "end": 113.815
+      },
+      {
+       "w": "at",
+       "start": 113.979,
+       "end": 114.143
+      },
+      {
+       "w": "an",
+       "start": 114.143,
+       "end": 114.307
+      },
+      {
+       "w": "angle.",
+       "start": 114.307,
+       "end": 114.611
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "lincoln/vo/line13.mp3",
+   "start": 114.999,
+   "dur": 7.811,
+   "sentences": [
+    {
+     "text": "Doctors stayed with him all night.",
+     "start": 114.999,
+     "end": 116.844,
+     "words": [
+      {
+       "w": "Doctors",
+       "start": 114.999,
+       "end": 115.422
+      },
+      {
+       "w": "stayed",
+       "start": 115.422,
+       "end": 115.797
+      },
+      {
+       "w": "with",
+       "start": 115.797,
+       "end": 116.071
+      },
+      {
+       "w": "him",
+       "start": 116.071,
+       "end": 116.295
+      },
+      {
+       "w": "all",
+       "start": 116.295,
+       "end": 116.52
+      },
+      {
+       "w": "night.",
+       "start": 116.52,
+       "end": 116.844
+      }
+     ]
+    },
+    {
+     "text": "He never woke up.",
+     "start": 117.017,
+     "end": 117.941,
+     "words": [
+      {
+       "w": "He",
+       "start": 117.017,
+       "end": 117.187
+      },
+      {
+       "w": "never",
+       "start": 117.187,
+       "end": 117.503
+      },
+      {
+       "w": "woke",
+       "start": 117.503,
+       "end": 117.771
+      },
+      {
+       "w": "up.",
+       "start": 117.771,
+       "end": 117.941
+      }
+     ]
+    },
+    {
+     "text": "At 7:22 the next morning, Abraham Lincoln died.",
+     "start": 118.148,
+     "end": 121.418,
+     "words": [
+      {
+       "w": "At",
+       "start": 118.148,
+       "end": 118.324
+      },
+      {
+       "w": "7:22",
+       "start": 118.324,
+       "end": 119.106
+      },
+      {
+       "w": "the",
+       "start": 119.106,
+       "end": 119.333
+      },
+      {
+       "w": "next",
+       "start": 119.333,
+       "end": 119.61
+      },
+      {
+       "w": "morning,",
+       "start": 119.61,
+       "end": 120.039
+      },
+      {
+       "w": "Abraham",
+       "start": 120.226,
+       "end": 120.676
+      },
+      {
+       "w": "Lincoln",
+       "start": 120.676,
+       "end": 121.127
+      },
+      {
+       "w": "died.",
+       "start": 121.127,
+       "end": 121.418
+      }
+     ]
+    },
+    {
+     "text": "He was fifty-six.",
+     "start": 121.597,
+     "end": 122.809,
+     "words": [
+      {
+       "w": "He",
+       "start": 121.597,
+       "end": 121.839
+      },
+      {
+       "w": "was",
+       "start": 121.839,
+       "end": 122.151
+      },
+      {
+       "w": "fifty-six.",
+       "start": 122.151,
+       "end": 122.809
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "lincoln/vo/line14.mp3",
+   "start": 122.929,
+   "dur": 10.344,
+   "sentences": [
+    {
+     "text": "And it was a bigger plot.",
+     "start": 122.929,
+     "end": 124.533,
+     "words": [
+      {
+       "w": "And",
+       "start": 122.929,
+       "end": 123.187
+      },
+      {
+       "w": "it",
+       "start": 123.187,
+       "end": 123.387
+      },
+      {
+       "w": "was",
+       "start": 123.387,
+       "end": 123.645
+      },
+      {
+       "w": "a",
+       "start": 123.645,
+       "end": 123.788
+      },
+      {
+       "w": "bigger",
+       "start": 123.788,
+       "end": 124.218
+      },
+      {
+       "w": "plot.",
+       "start": 124.218,
+       "end": 124.533
+      }
+     ]
+    },
+    {
+     "text": "That same night, another man stabbed the Secretary of State at home.",
+     "start": 124.757,
+     "end": 128.697,
+     "words": [
+      {
+       "w": "That",
+       "start": 124.757,
+       "end": 125.041
+      },
+      {
+       "w": "same",
+       "start": 125.041,
+       "end": 125.324
+      },
+      {
+       "w": "night,",
+       "start": 125.324,
+       "end": 125.66
+      },
+      {
+       "w": "another",
+       "start": 125.871,
+       "end": 126.304
+      },
+      {
+       "w": "man",
+       "start": 126.304,
+       "end": 126.533
+      },
+      {
+       "w": "stabbed",
+       "start": 126.533,
+       "end": 126.966
+      },
+      {
+       "w": "the",
+       "start": 126.966,
+       "end": 127.195
+      },
+      {
+       "w": "Secretary",
+       "start": 127.195,
+       "end": 127.73
+      },
+      {
+       "w": "of",
+       "start": 127.73,
+       "end": 127.908
+      },
+      {
+       "w": "State",
+       "start": 127.908,
+       "end": 128.239
+      },
+      {
+       "w": "at",
+       "start": 128.239,
+       "end": 128.417
+      },
+      {
+       "w": "home.",
+       "start": 128.417,
+       "end": 128.697
+      }
+     ]
+    },
+    {
+     "text": "He survived.",
+     "start": 128.929,
+     "end": 129.661,
+     "words": [
+      {
+       "w": "He",
+       "start": 128.929,
+       "end": 129.126
+      },
+      {
+       "w": "survived.",
+       "start": 129.126,
+       "end": 129.661
+      }
+     ]
+    },
+    {
+     "text": "The man sent to kill the Vice President got drunk instead.",
+     "start": 129.892,
+     "end": 133.007,
+     "words": [
+      {
+       "w": "The",
+       "start": 129.892,
+       "end": 130.113
+      },
+      {
+       "w": "man",
+       "start": 130.113,
+       "end": 130.333
+      },
+      {
+       "w": "sent",
+       "start": 130.333,
+       "end": 130.603
+      },
+      {
+       "w": "to",
+       "start": 130.603,
+       "end": 130.775
+      },
+      {
+       "w": "kill",
+       "start": 130.775,
+       "end": 131.045
+      },
+      {
+       "w": "the",
+       "start": 131.045,
+       "end": 131.265
+      },
+      {
+       "w": "Vice",
+       "start": 131.265,
+       "end": 131.535
+      },
+      {
+       "w": "President",
+       "start": 131.535,
+       "end": 132.05
+      },
+      {
+       "w": "got",
+       "start": 132.05,
+       "end": 132.271
+      },
+      {
+       "w": "drunk",
+       "start": 132.271,
+       "end": 132.59
+      },
+      {
+       "w": "instead.",
+       "start": 132.59,
+       "end": 133.007
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "lincoln/vo/line15.mp3",
+   "start": 133.394,
+   "dur": 9.195,
+   "sentences": [
+    {
+     "text": "Twelve days later, soldiers trapped Booth in a Virginia barn.",
+     "start": 133.394,
+     "end": 137.032,
+     "words": [
+      {
+       "w": "Twelve",
+       "start": 133.394,
+       "end": 133.811
+      },
+      {
+       "w": "days",
+       "start": 133.811,
+       "end": 134.118
+      },
+      {
+       "w": "later,",
+       "start": 134.118,
+       "end": 134.479
+      },
+      {
+       "w": "soldiers",
+       "start": 134.714,
+       "end": 135.198
+      },
+      {
+       "w": "trapped",
+       "start": 135.198,
+       "end": 135.631
+      },
+      {
+       "w": "Booth",
+       "start": 135.631,
+       "end": 135.962
+      },
+      {
+       "w": "in",
+       "start": 135.962,
+       "end": 136.14
+      },
+      {
+       "w": "a",
+       "start": 136.14,
+       "end": 136.268
+      },
+      {
+       "w": "Virginia",
+       "start": 136.268,
+       "end": 136.752
+      },
+      {
+       "w": "barn.",
+       "start": 136.752,
+       "end": 137.032
+      }
+     ]
+    },
+    {
+     "text": "He was shot, and died at dawn.",
+     "start": 137.244,
+     "end": 139.099,
+     "words": [
+      {
+       "w": "He",
+       "start": 137.244,
+       "end": 137.404
+      },
+      {
+       "w": "was",
+       "start": 137.404,
+       "end": 137.609
+      },
+      {
+       "w": "shot,",
+       "start": 137.609,
+       "end": 137.859
+      },
+      {
+       "w": "and",
+       "start": 138.102,
+       "end": 138.338
+      },
+      {
+       "w": "died",
+       "start": 138.338,
+       "end": 138.627
+      },
+      {
+       "w": "at",
+       "start": 138.627,
+       "end": 138.81
+      },
+      {
+       "w": "dawn.",
+       "start": 138.81,
+       "end": 139.099
+      }
+     ]
+    },
+    {
+     "text": "And the guard who left?",
+     "start": 139.312,
+     "end": 140.265,
+     "words": [
+      {
+       "w": "And",
+       "start": 139.312,
+       "end": 139.48
+      },
+      {
+       "w": "the",
+       "start": 139.48,
+       "end": 139.648
+      },
+      {
+       "w": "guard",
+       "start": 139.648,
+       "end": 139.891
+      },
+      {
+       "w": "who",
+       "start": 139.891,
+       "end": 140.059
+      },
+      {
+       "w": "left?",
+       "start": 140.059,
+       "end": 140.265
+      }
+     ]
+    },
+    {
+     "text": "He was never punished for that night.",
+     "start": 140.496,
+     "end": 142.3,
+     "words": [
+      {
+       "w": "He",
+       "start": 140.496,
+       "end": 140.652
+      },
+      {
+       "w": "was",
+       "start": 140.652,
+       "end": 140.852
+      },
+      {
+       "w": "never",
+       "start": 140.852,
+       "end": 141.142
+      },
+      {
+       "w": "punished",
+       "start": 141.142,
+       "end": 141.565
+      },
+      {
+       "w": "for",
+       "start": 141.565,
+       "end": 141.766
+      },
+      {
+       "w": "that",
+       "start": 141.766,
+       "end": 142.01
+      },
+      {
+       "w": "night.",
+       "start": 142.01,
+       "end": 142.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "lincoln/vo/line16.mp3",
+   "start": 142.709,
+   "dur": 11.886,
+   "sentences": [
+    {
+     "text": "So, remember Lincoln's son?",
+     "start": 142.709,
+     "end": 144.521,
+     "words": [
+      {
+       "w": "So,",
+       "start": 142.709,
+       "end": 143.119
+      },
+      {
+       "w": "remember",
+       "start": 143.368,
+       "end": 143.834
+      },
+      {
+       "w": "Lincoln's",
+       "start": 143.834,
+       "end": 144.3
+      },
+      {
+       "w": "son?",
+       "start": 144.3,
+       "end": 144.521
+      }
+     ]
+    },
+    {
+     "text": "During the war, Robert Lincoln slipped off a train platform in New Jersey.",
+     "start": 144.74,
+     "end": 148.942,
+     "words": [
+      {
+       "w": "During",
+       "start": 144.74,
+       "end": 145.123
+      },
+      {
+       "w": "the",
+       "start": 145.123,
+       "end": 145.353
+      },
+      {
+       "w": "war,",
+       "start": 145.353,
+       "end": 145.583
+      },
+      {
+       "w": "Robert",
+       "start": 145.844,
+       "end": 146.213
+      },
+      {
+       "w": "Lincoln",
+       "start": 146.213,
+       "end": 146.631
+      },
+      {
+       "w": "slipped",
+       "start": 146.631,
+       "end": 147.049
+      },
+      {
+       "w": "off",
+       "start": 147.049,
+       "end": 147.27
+      },
+      {
+       "w": "a",
+       "start": 147.27,
+       "end": 147.393
+      },
+      {
+       "w": "train",
+       "start": 147.393,
+       "end": 147.713
+      },
+      {
+       "w": "platform",
+       "start": 147.713,
+       "end": 148.18
+      },
+      {
+       "w": "in",
+       "start": 148.18,
+       "end": 148.352
+      },
+      {
+       "w": "New",
+       "start": 148.352,
+       "end": 148.574
+      },
+      {
+       "w": "Jersey.",
+       "start": 148.574,
+       "end": 148.942
+      }
+     ]
+    },
+    {
+     "text": "A stranger pulled him up by the collar.",
+     "start": 149.15,
+     "end": 151.209,
+     "words": [
+      {
+       "w": "A",
+       "start": 149.15,
+       "end": 149.27
+      },
+      {
+       "w": "stranger",
+       "start": 149.27,
+       "end": 149.725
+      },
+      {
+       "w": "pulled",
+       "start": 149.725,
+       "end": 150.084
+      },
+      {
+       "w": "him",
+       "start": 150.084,
+       "end": 150.299
+      },
+      {
+       "w": "up",
+       "start": 150.299,
+       "end": 150.467
+      },
+      {
+       "w": "by",
+       "start": 150.467,
+       "end": 150.634
+      },
+      {
+       "w": "the",
+       "start": 150.634,
+       "end": 150.85
+      },
+      {
+       "w": "collar.",
+       "start": 150.85,
+       "end": 151.209
+      }
+     ]
+    },
+    {
+     "text": "It was Edwin Booth, the killer's own brother.",
+     "start": 151.456,
+     "end": 154.329,
+     "words": [
+      {
+       "w": "It",
+       "start": 151.456,
+       "end": 151.66
+      },
+      {
+       "w": "was",
+       "start": 151.66,
+       "end": 151.921
+      },
+      {
+       "w": "Edwin",
+       "start": 151.921,
+       "end": 152.299
+      },
+      {
+       "w": "Booth,",
+       "start": 152.299,
+       "end": 152.677
+      },
+      {
+       "w": "the",
+       "start": 152.881,
+       "end": 153.132
+      },
+      {
+       "w": "killer's",
+       "start": 153.132,
+       "end": 153.605
+      },
+      {
+       "w": "own",
+       "start": 153.605,
+       "end": 153.856
+      },
+      {
+       "w": "brother.",
+       "start": 153.856,
+       "end": 154.329
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "lincoln/vo/line17.mp3",
+   "start": 154.714,
+   "dur": 7.367,
+   "sentences": [
+    {
+     "text": "Follow, every story here is true, and watch how JFK spent his last day, almost a hundred years later.",
+     "start": 154.714,
+     "end": 162.081,
+     "words": [
+      {
+       "w": "Follow,",
+       "start": 154.714,
+       "end": 155.19
+      },
+      {
+       "w": "every",
+       "start": 155.404,
+       "end": 155.797
+      },
+      {
+       "w": "story",
+       "start": 155.797,
+       "end": 156.191
+      },
+      {
+       "w": "here",
+       "start": 156.191,
+       "end": 156.524
+      },
+      {
+       "w": "is",
+       "start": 156.524,
+       "end": 156.735
+      },
+      {
+       "w": "true,",
+       "start": 156.735,
+       "end": 157.068
+      },
+      {
+       "w": "and",
+       "start": 157.301,
+       "end": 157.593
+      },
+      {
+       "w": "watch",
+       "start": 157.593,
+       "end": 158.015
+      },
+      {
+       "w": "how",
+       "start": 158.015,
+       "end": 158.306
+      },
+      {
+       "w": "JFK",
+       "start": 158.306,
+       "end": 158.598
+      },
+      {
+       "w": "spent",
+       "start": 158.598,
+       "end": 159.02
+      },
+      {
+       "w": "his",
+       "start": 159.02,
+       "end": 159.311
+      },
+      {
+       "w": "last",
+       "start": 159.311,
+       "end": 159.668
+      },
+      {
+       "w": "day,",
+       "start": 159.668,
+       "end": 159.96
+      },
+      {
+       "w": "almost",
+       "start": 160.172,
+       "end": 160.627
+      },
+      {
+       "w": "a",
+       "start": 160.627,
+       "end": 160.778
+      },
+      {
+       "w": "hundred",
+       "start": 160.778,
+       "end": 161.293
+      },
+      {
+       "w": "years",
+       "start": 161.293,
+       "end": 161.687
+      },
+      {
+       "w": "later.",
+       "start": 161.687,
+       "end": 162.081
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
