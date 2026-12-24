@@ -31,6 +31,8 @@ real Earthrise lunar horizon), control, tortoise. 3D shots: `scripts/apollo8_3d/
 ## Hitler 1933 — FINAL HOURS #13 (`public/hitler/`)
 - `photos/potsdam.jpg` (+ crops `potsdam-h/-hb/-shake.jpg`): "Tag von Potsdam, Adolf Hitler, Paul v. Hindenburg", 21 March 1933,
   Bundesarchiv, Bild 183-S38324 / Theo Eisenhart, CC BY-SA 3.0 DE (Wikimedia Commons). Credit shown on screen and on the cover.
+- `photos/portrait.jpg` (cover only): "Hitler portrait crop.jpg", from Bundesarchiv, Bild 183-H1216-0500-002, CC BY-SA 3.0 DE
+  (Wikimedia Commons); cropped to head and collar so the armband and badges (party symbols) are not shown.
 - `photos/fire.jpg` (+ crop `fire-v.jpg`): "Reichstagsbrand.jpg", the Reichstag fire, 27 Feb 1933, Wikimedia Commons, listed as
   public domain (credit "public domain" shown on screen). The Commons file page could not be re-checked in this session
   (HTTP 429 rate limit) — confirm the licence tag before reusing the photo elsewhere.
