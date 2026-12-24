@@ -51,3 +51,16 @@ real Earthrise lunar horizon), control, tortoise. 3D shots: `scripts/apollo8_3d/
 - 3D shots (`public/andes/3d/A–E.mp4`) are our own code renders (`scripts/andes3d/shots.cpp`), labelled "3D ILLUSTRATION";
   the plane, wreck and helicopter are generic and unmarked, the mountains are procedural.
 - CTA still: a frame from our own Shackleton Short (`videos/shackleton-final.mp4`).
+
+## Stalin 1953 — FINAL HOURS #14 (`public/stalin/`)
+- `photos/portrait.jpg` (frame 1, cover, depth-parallax `3d/p-portrait.mp4`): cropped from "Marshal Stalin and President
+  Roosevelt in conference" (Yalta, Feb 1945), AP wire photo from an original U.S. Army Signal Corps photo; Library of Congress
+  Prints & Photographs, LC-USZ62-113220, item 95508667 (https://www.loc.gov/item/95508667/), rights: "No known restrictions on
+  publication". Credit shown on screen and on the cover.
+- No photo of Beria or the other leaders is used (the LOC copies are AP/NYWT&S with "publication may be restricted"; Wikimedia
+  Commons was rate-limiting, HTTP 429). Stalin is never shown ill, dying or dead.
+- AI illustrations (ElevenLabs gpt-image-2.5-sunburst, labelled "AI ILLUSTRATION"): `ai/` guards, table, doctor, package,
+  watch, crowd (also as depth-parallax clips `3d/p-*.mp4`, `scripts/parallax.py`); checked: no text, flags or emblems in focus.
+- 3D shots `3d/A|B|C.mp4` (a generic country house in a snowy forest, a corridor to a closed door, a generic red brick
+  fortress wall) are our own code renders (`scripts/stalin3d/shots.cpp`), labelled "3D ILLUSTRATION"; no real building is modelled.
+- CTA still: a frame from our own Hitler Short (`videos/hitler-final.mp4`).

@@ -468,6 +468,23 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   flags, armbands or party symbols anywhere.** Earshot `ht-*` effects (murmur, fire, rain, typewriter); Dyatlov music re-used (trimmed);
   2:41; cover `CoverHitler` (hero = frontal Bundesarchiv portrait 183-H1216-0500-002 cropped above the armband/badges, stamp "444 – 94").
   Result (owner, 24 Dec 2026, 2 h after upload): 200 views, 5 likes, APV not calculated yet (JFK pace for comparison: 530 views in 3 h 40 min).
+- `Stalin` — FINAL HOURS #14: Stalin's last days (28 Feb – 5 Mar 1953: hook "Stalin lay dying on the floor for hours, his own
+  guards too scared to open the door" on the real Yalta photo + poster "NOBODY OPENED / THE DOOR." → master loop "did his own men
+  let him die?" → dinner at the country house with his four closest men until ~4 AM → "go to bed, I won't need you" (a guard's
+  account) → nobody dares go in all day → fear: even his doctors not safe → quiz "where was his personal doctor? A holiday B prison
+  C asleep next door" → B (Doctors' Plot) → late-night package, guard finds him on the floor, awake, unable to speak → Malenkov + Beria
+  arrive hours later, "Comrade Stalin is sleeping soundly. Don't disturb him." (guard's account) → no doctor until morning, >10 h
+  after he was found, stroke → dies 5 Mar 9:50 PM, daughter: raised one hand → funeral crush, at least 100 die (count only) → payoff:
+  Beria's "I took him out" (Molotov's recollection), poison never proven, but they waited; Beria shot that December → 1961 body
+  out of Lenin's tomb at night, Stalingrad renamed → CTA Hitler FINAL HOURS #13); `src/stalin/Video.tsx` (Hitler icon template +
+  typed quote `Card`s), `public/stalin/{vo,ai,photos,3d,cta,music.mp3}`. 3D from `scripts/stalin3d/shots.cpp` (A country house in a
+  snowy pine forest, one lit window, screen-space snowfall; B wood-panelled corridor to a closed door with light under it; C generic
+  red brick fortress wall with swallowtail merlons and a tower; `render.sh`, ~5–12 min per 9 s at SPP 1) + 6 AI stills and the
+  Yalta photo as depth-parallax clips. Commons was HTTP 429 the whole session → photo from the Library of Congress instead
+  (`www.loc.gov` search JSON `?fo=json` + `tile.loc.gov` master TIFF; added `www.loc.gov` to the environment 24 Dec 2026; use only
+  items marked "No known restrictions"; NYWT&S/AP items are "publication may be restricted"). No Beria photo. Earshot `st-*`
+  effects (door creak/open/shut/knock, floor creak, snow step, glasses, clock); Isdal music re-used (trimmed); 2:41; cover
+  `CoverStalin` (hero = Stalin crop from the Yalta photo).
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
