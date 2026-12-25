@@ -468,6 +468,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   flags, armbands or party symbols anywhere.** Earshot `ht-*` effects (murmur, fire, rain, typewriter); Dyatlov music re-used (trimmed);
   2:41; cover `CoverHitler` (hero = frontal Bundesarchiv portrait 183-H1216-0500-002 cropped above the armband/badges, stamp "444 – 94").
   Result (owner, 24 Dec 2026, 2 h after upload): 200 views, 5 likes, APV not calculated yet (JFK pace for comparison: 530 views in 3 h 40 min).
+  Owner, 25 Dec 2026: Hitler and JFK also did well ("hit chali") on the Facebook page and Instagram → keep posting every Short
+  on FB + IG; big-name FINAL HOURS (dictators, presidents) work across all three platforms. Numbers still to collect.
 - `Stalin` — FINAL HOURS #14: Stalin's last days (28 Feb – 5 Mar 1953: hook "Stalin lay dying on the floor for hours, his own
   guards too scared to open the door" on the real Yalta photo + poster "NOBODY OPENED / THE DOOR." → master loop "did his own men
   let him die?" → dinner at the country house with his four closest men until ~4 AM → "go to bed, I won't need you" (a guard's
