@@ -537,6 +537,21 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   PD paintings (David, Steuben engraving via LOC, Ney portrait, Andrieux Waterloo) + 5 AI stills, all as `scripts/alive.py` clips; 3D brig from
   `scripts/napoleon3d/shots.cpp`; earshot `np-*` effects (drum roll, cheer, flag, hooves, march, reload, thunder, rip, page); Mary Celeste
   music re-used (atempo 0.974); 2:56; cover `CoverNapoleon` (hero David face, stamp "1,000 MEN").
+- `Diana` — FINAL HOURS #16, first Short in the owner's preferred **lighthouse 3D look** + `animation-director` direction sheet
+  (`structure.direction`): Princess Diana's last night (hook "To escape the cameras, Princess Diana slipped out a back door. Three minutes
+  later, her car crashed." on the real 1997 photo + poster "SHE ESCAPED / THE CAMERAS." → master loop "four people in that car, only one
+  survived and he can't remember — so what happened?" → most photographed woman → summer with Dodi Fayed → 30 Aug Paris, motorbikes → the
+  ring (inquest: no proof of an engagement) → restaurant, private suite → decoy at the front, real car out the back (drawn `PlanCard`) →
+  Henri Paul, ~3× the French limit → 12:20 AM black Mercedes → Seine, Alma tunnel → quiz "how fast? A 30 B 60+ C 120" → B, ~65 →
+  12:23 small white car, 13th pillar (hard cut to black, never shown), no seatbelts → 4 AM, sons asleep in Scotland → 2.5 bn funeral,
+  sea of flowers → callback, 2008 London jury: unlawful killing, grossly negligent driving of Henri Paul and the chasing photographers,
+  white car never found → "the back door plan put her in the one car that crashed" → CTA JFK FINAL HOURS #12); `src/diana/Video.tsx`
+  (Napoleon icon template + `PlanCard`, `BigText`, `Blackout`; captions with one red keyword via the new `CaptionBar keys` prop),
+  `public/diana/{vo,photos,ai,3d,cta,music.mp3}`. 3D from `scripts/diana3d/shots.cpp` (look.h; A hotel back door + unbadged car with
+  anticipation/settle and camera flashes, B river road with lamp posts and water, C the underpass pillars (no car), D palace gates
+  with flowers + candles; `render.sh`, 540×960 → 1080×1920) + 5 EMPTY AI plates and the CC BY-SA 2.0 John Mathew Smith photo as alive
+  clips. No photos of Dodi, Henri Paul, Rees-Jones (alive) or the sons; paparazzi not named. Earshot `di-*` effects (shutters,
+  motorbike, engine, car doors, jet, glass, heart, gong); Kemper music re-used (trimmed); 2:56; cover `CoverDiana` (hero 1997 photo).
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

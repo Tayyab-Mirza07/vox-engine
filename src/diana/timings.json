@@ -1,0 +1,2895 @@
+{
+ "total": 174.576,
+ "lines": [
+  {
+   "index": 0,
+   "file": "diana/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 6.687,
+   "sentences": [
+    {
+     "text": "To escape the cameras, Princess Diana slipped out a back door.",
+     "start": 0.25,
+     "end": 4.036,
+     "words": [
+      {
+       "w": "To",
+       "start": 0.25,
+       "end": 0.442
+      },
+      {
+       "w": "escape",
+       "start": 0.442,
+       "end": 0.852
+      },
+      {
+       "w": "the",
+       "start": 0.852,
+       "end": 1.099
+      },
+      {
+       "w": "cameras,",
+       "start": 1.099,
+       "end": 1.564
+      },
+      {
+       "w": "Princess",
+       "start": 1.851,
+       "end": 2.339
+      },
+      {
+       "w": "Diana",
+       "start": 2.339,
+       "end": 2.673
+      },
+      {
+       "w": "slipped",
+       "start": 2.673,
+       "end": 3.11
+      },
+      {
+       "w": "out",
+       "start": 3.11,
+       "end": 3.342
+      },
+      {
+       "w": "a",
+       "start": 3.342,
+       "end": 3.47
+      },
+      {
+       "w": "back",
+       "start": 3.47,
+       "end": 3.753
+      },
+      {
+       "w": "door.",
+       "start": 3.753,
+       "end": 4.036
+      }
+     ]
+    },
+    {
+     "text": "Three minutes later, her car crashed.",
+     "start": 4.279,
+     "end": 6.699,
+     "words": [
+      {
+       "w": "Three",
+       "start": 4.279,
+       "end": 4.603
+      },
+      {
+       "w": "minutes",
+       "start": 4.603,
+       "end": 5.027
+      },
+      {
+       "w": "later,",
+       "start": 5.027,
+       "end": 5.35
+      },
+      {
+       "w": "her",
+       "start": 5.583,
+       "end": 5.87
+      },
+      {
+       "w": "car",
+       "start": 5.87,
+       "end": 6.157
+      },
+      {
+       "w": "crashed.",
+       "start": 6.157,
+       "end": 6.699
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "diana/vo/line1.mp3",
+   "start": 7.057,
+   "dur": 7.027,
+   "sentences": [
+    {
+     "text": "Four people were in that car.",
+     "start": 7.057,
+     "end": 8.747,
+     "words": [
+      {
+       "w": "Four",
+       "start": 7.057,
+       "end": 7.348
+      },
+      {
+       "w": "people",
+       "start": 7.348,
+       "end": 7.744
+      },
+      {
+       "w": "were",
+       "start": 7.744,
+       "end": 8.034
+      },
+      {
+       "w": "in",
+       "start": 8.034,
+       "end": 8.219
+      },
+      {
+       "w": "that",
+       "start": 8.219,
+       "end": 8.509
+      },
+      {
+       "w": "car.",
+       "start": 8.509,
+       "end": 8.747
+      }
+     ]
+    },
+    {
+     "text": "Only one survived, and he says he can't remember the crash.",
+     "start": 8.959,
+     "end": 12.532,
+     "words": [
+      {
+       "w": "Only",
+       "start": 8.959,
+       "end": 9.34
+      },
+      {
+       "w": "one",
+       "start": 9.34,
+       "end": 9.652
+      },
+      {
+       "w": "survived,",
+       "start": 9.652,
+       "end": 10.309
+      },
+      {
+       "w": "and",
+       "start": 10.521,
+       "end": 10.731
+      },
+      {
+       "w": "he",
+       "start": 10.731,
+       "end": 10.895
+      },
+      {
+       "w": "says",
+       "start": 10.895,
+       "end": 11.152
+      },
+      {
+       "w": "he",
+       "start": 11.152,
+       "end": 11.316
+      },
+      {
+       "w": "can't",
+       "start": 11.316,
+       "end": 11.573
+      },
+      {
+       "w": "remember",
+       "start": 11.573,
+       "end": 12.018
+      },
+      {
+       "w": "the",
+       "start": 12.018,
+       "end": 12.228
+      },
+      {
+       "w": "crash.",
+       "start": 12.228,
+       "end": 12.532
+      }
+     ]
+    },
+    {
+     "text": "So what happened?",
+     "start": 12.745,
+     "end": 14.084,
+     "words": [
+      {
+       "w": "So",
+       "start": 12.745,
+       "end": 12.999
+      },
+      {
+       "w": "what",
+       "start": 12.999,
+       "end": 13.397
+      },
+      {
+       "w": "happened?",
+       "start": 13.397,
+       "end": 14.084
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "diana/vo/line2.mp3",
+   "start": 14.204,
+   "dur": 8.856,
+   "sentences": [
+    {
+     "text": "August 1997.",
+     "start": 14.204,
+     "end": 14.773,
+     "words": [
+      {
+       "w": "August",
+       "start": 14.204,
+       "end": 14.532
+      },
+      {
+       "w": "1997.",
+       "start": 14.532,
+       "end": 14.773
+      }
+     ]
+    },
+    {
+     "text": "Diana is thirty-six, divorced from Prince Charles for a year, and the most photographed woman on Earth.",
+     "start": 14.925,
+     "end": 22.761,
+     "words": [
+      {
+       "w": "Diana",
+       "start": 14.925,
+       "end": 15.309
+      },
+      {
+       "w": "is",
+       "start": 15.309,
+       "end": 15.516
+      },
+      {
+       "w": "thirty-six,",
+       "start": 15.516,
+       "end": 16.136
+      },
+      {
+       "w": "divorced",
+       "start": 16.365,
+       "end": 16.701
+      },
+      {
+       "w": "from",
+       "start": 16.701,
+       "end": 16.895
+      },
+      {
+       "w": "Prince",
+       "start": 16.895,
+       "end": 17.161
+      },
+      {
+       "w": "Charles",
+       "start": 17.161,
+       "end": 17.461
+      },
+      {
+       "w": "for",
+       "start": 17.461,
+       "end": 17.621
+      },
+      {
+       "w": "a",
+       "start": 17.621,
+       "end": 17.709
+      },
+      {
+       "w": "year,",
+       "start": 17.709,
+       "end": 17.904
+      },
+      {
+       "w": "and",
+       "start": 18.123,
+       "end": 18.592
+      },
+      {
+       "w": "the",
+       "start": 18.592,
+       "end": 19.061
+      },
+      {
+       "w": "most",
+       "start": 19.061,
+       "end": 19.634
+      },
+      {
+       "w": "photographed",
+       "start": 19.634,
+       "end": 21.041
+      },
+      {
+       "w": "woman",
+       "start": 21.041,
+       "end": 21.719
+      },
+      {
+       "w": "on",
+       "start": 21.719,
+       "end": 22.083
+      },
+      {
+       "w": "Earth.",
+       "start": 22.083,
+       "end": 22.761
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "diana/vo/line3.mp3",
+   "start": 23.18,
+   "dur": 6.426,
+   "sentences": [
+    {
+     "text": "She has spent the summer by the sea with Dodi Fayed, son of the billionaire who owns the Ritz hotel in Paris.",
+     "start": 23.18,
+     "end": 29.381,
+     "words": [
+      {
+       "w": "She",
+       "start": 23.18,
+       "end": 23.406
+      },
+      {
+       "w": "has",
+       "start": 23.406,
+       "end": 23.632
+      },
+      {
+       "w": "spent",
+       "start": 23.632,
+       "end": 23.958
+      },
+      {
+       "w": "the",
+       "start": 23.958,
+       "end": 24.184
+      },
+      {
+       "w": "summer",
+       "start": 24.184,
+       "end": 24.561
+      },
+      {
+       "w": "by",
+       "start": 24.561,
+       "end": 24.737
+      },
+      {
+       "w": "the",
+       "start": 24.737,
+       "end": 24.963
+      },
+      {
+       "w": "sea",
+       "start": 24.963,
+       "end": 25.189
+      },
+      {
+       "w": "with",
+       "start": 25.189,
+       "end": 25.465
+      },
+      {
+       "w": "Dodi",
+       "start": 25.465,
+       "end": 25.742
+      },
+      {
+       "w": "Fayed,",
+       "start": 25.742,
+       "end": 26.068
+      },
+      {
+       "w": "son",
+       "start": 26.314,
+       "end": 26.539
+      },
+      {
+       "w": "of",
+       "start": 26.539,
+       "end": 26.713
+      },
+      {
+       "w": "the",
+       "start": 26.713,
+       "end": 26.938
+      },
+      {
+       "w": "billionaire",
+       "start": 26.938,
+       "end": 27.561
+      },
+      {
+       "w": "who",
+       "start": 27.561,
+       "end": 27.785
+      },
+      {
+       "w": "owns",
+       "start": 27.785,
+       "end": 28.059
+      },
+      {
+       "w": "the",
+       "start": 28.059,
+       "end": 28.284
+      },
+      {
+       "w": "Ritz",
+       "start": 28.284,
+       "end": 28.558
+      },
+      {
+       "w": "hotel",
+       "start": 28.558,
+       "end": 28.882
+      },
+      {
+       "w": "in",
+       "start": 28.882,
+       "end": 29.057
+      },
+      {
+       "w": "Paris.",
+       "start": 29.057,
+       "end": 29.381
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "diana/vo/line4.mp3",
+   "start": 29.726,
+   "dur": 7.262,
+   "sentences": [
+    {
+     "text": "On Saturday, August 30th, they fly into Paris for one night.",
+     "start": 29.726,
+     "end": 33.668,
+     "words": [
+      {
+       "w": "On",
+       "start": 29.726,
+       "end": 29.943
+      },
+      {
+       "w": "Saturday,",
+       "start": 29.943,
+       "end": 30.533
+      },
+      {
+       "w": "August",
+       "start": 30.533,
+       "end": 31.142
+      },
+      {
+       "w": "30th,",
+       "start": 31.142,
+       "end": 31.588
+      },
+      {
+       "w": "they",
+       "start": 31.795,
+       "end": 32.07
+      },
+      {
+       "w": "fly",
+       "start": 32.07,
+       "end": 32.294
+      },
+      {
+       "w": "into",
+       "start": 32.294,
+       "end": 32.569
+      },
+      {
+       "w": "Paris",
+       "start": 32.569,
+       "end": 32.894
+      },
+      {
+       "w": "for",
+       "start": 32.894,
+       "end": 33.119
+      },
+      {
+       "w": "one",
+       "start": 33.119,
+       "end": 33.343
+      },
+      {
+       "w": "night.",
+       "start": 33.343,
+       "end": 33.668
+      }
+     ]
+    },
+    {
+     "text": "Photographers on motorbikes follow them from the airport.",
+     "start": 33.907,
+     "end": 36.765,
+     "words": [
+      {
+       "w": "Photographers",
+       "start": 33.907,
+       "end": 34.586
+      },
+      {
+       "w": "on",
+       "start": 34.586,
+       "end": 34.75
+      },
+      {
+       "w": "motorbikes",
+       "start": 34.75,
+       "end": 35.289
+      },
+      {
+       "w": "follow",
+       "start": 35.289,
+       "end": 35.641
+      },
+      {
+       "w": "them",
+       "start": 35.641,
+       "end": 35.898
+      },
+      {
+       "w": "from",
+       "start": 35.898,
+       "end": 36.156
+      },
+      {
+       "w": "the",
+       "start": 36.156,
+       "end": 36.367
+      },
+      {
+       "w": "airport.",
+       "start": 36.367,
+       "end": 36.765
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "diana/vo/line5.mp3",
+   "start": 37.108,
+   "dur": 9.535,
+   "sentences": [
+    {
+     "text": "Why so many?",
+     "start": 37.108,
+     "end": 38.075,
+     "words": [
+      {
+       "w": "Why",
+       "start": 37.108,
+       "end": 37.43
+      },
+      {
+       "w": "so",
+       "start": 37.43,
+       "end": 37.681
+      },
+      {
+       "w": "many?",
+       "start": 37.681,
+       "end": 38.075
+      }
+     ]
+    },
+    {
+     "text": "Dodi had picked up a ring from a jeweller.",
+     "start": 38.294,
+     "end": 40.398,
+     "words": [
+      {
+       "w": "Dodi",
+       "start": 38.294,
+       "end": 38.543
+      },
+      {
+       "w": "had",
+       "start": 38.543,
+       "end": 38.747
+      },
+      {
+       "w": "picked",
+       "start": 38.747,
+       "end": 39.086
+      },
+      {
+       "w": "up",
+       "start": 39.086,
+       "end": 39.245
+      },
+      {
+       "w": "a",
+       "start": 39.245,
+       "end": 39.358
+      },
+      {
+       "w": "ring",
+       "start": 39.358,
+       "end": 39.606
+      },
+      {
+       "w": "from",
+       "start": 39.606,
+       "end": 39.855
+      },
+      {
+       "w": "a",
+       "start": 39.855,
+       "end": 39.968
+      },
+      {
+       "w": "jeweller.",
+       "start": 39.968,
+       "end": 40.398
+      }
+     ]
+    },
+    {
+     "text": "Every camera wanted the first picture of an engagement.",
+     "start": 40.641,
+     "end": 43.523,
+     "words": [
+      {
+       "w": "Every",
+       "start": 40.641,
+       "end": 40.956
+      },
+      {
+       "w": "camera",
+       "start": 40.956,
+       "end": 41.319
+      },
+      {
+       "w": "wanted",
+       "start": 41.319,
+       "end": 41.682
+      },
+      {
+       "w": "the",
+       "start": 41.682,
+       "end": 41.9
+      },
+      {
+       "w": "first",
+       "start": 41.9,
+       "end": 42.215
+      },
+      {
+       "w": "picture",
+       "start": 42.215,
+       "end": 42.627
+      },
+      {
+       "w": "of",
+       "start": 42.627,
+       "end": 42.796
+      },
+      {
+       "w": "an",
+       "start": 42.796,
+       "end": 42.966
+      },
+      {
+       "w": "engagement.",
+       "start": 42.966,
+       "end": 43.523
+      }
+     ]
+    },
+    {
+     "text": "The inquest later found no proof there was one.",
+     "start": 43.735,
+     "end": 46.643,
+     "words": [
+      {
+       "w": "The",
+       "start": 43.735,
+       "end": 43.989
+      },
+      {
+       "w": "inquest",
+       "start": 43.989,
+       "end": 44.469
+      },
+      {
+       "w": "later",
+       "start": 44.469,
+       "end": 44.836
+      },
+      {
+       "w": "found",
+       "start": 44.836,
+       "end": 45.203
+      },
+      {
+       "w": "no",
+       "start": 45.203,
+       "end": 45.401
+      },
+      {
+       "w": "proof",
+       "start": 45.401,
+       "end": 45.768
+      },
+      {
+       "w": "there",
+       "start": 45.768,
+       "end": 46.135
+      },
+      {
+       "w": "was",
+       "start": 46.135,
+       "end": 46.389
+      },
+      {
+       "w": "one.",
+       "start": 46.389,
+       "end": 46.643
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "diana/vo/line6.mp3",
+   "start": 46.763,
+   "dur": 7.288,
+   "sentences": [
+    {
+     "text": "That night, they try a restaurant.",
+     "start": 46.763,
+     "end": 48.607,
+     "words": [
+      {
+       "w": "That",
+       "start": 46.763,
+       "end": 47.039
+      },
+      {
+       "w": "night,",
+       "start": 47.039,
+       "end": 47.365
+      },
+      {
+       "w": "they",
+       "start": 47.582,
+       "end": 47.817
+      },
+      {
+       "w": "try",
+       "start": 47.817,
+       "end": 48.009
+      },
+      {
+       "w": "a",
+       "start": 48.009,
+       "end": 48.116
+      },
+      {
+       "w": "restaurant.",
+       "start": 48.116,
+       "end": 48.607
+      }
+     ]
+    },
+    {
+     "text": "Too many cameras outside.",
+     "start": 48.83,
+     "end": 50.25,
+     "words": [
+      {
+       "w": "Too",
+       "start": 48.83,
+       "end": 49.067
+      },
+      {
+       "w": "many",
+       "start": 49.067,
+       "end": 49.356
+      },
+      {
+       "w": "cameras",
+       "start": 49.356,
+       "end": 49.803
+      },
+      {
+       "w": "outside.",
+       "start": 49.803,
+       "end": 50.25
+      }
+     ]
+    },
+    {
+     "text": "They give up, go back to the Ritz, and eat in a private suite.",
+     "start": 50.457,
+     "end": 53.795,
+     "words": [
+      {
+       "w": "They",
+       "start": 50.457,
+       "end": 50.691
+      },
+      {
+       "w": "give",
+       "start": 50.691,
+       "end": 50.925
+      },
+      {
+       "w": "up,",
+       "start": 50.925,
+       "end": 51.073
+      },
+      {
+       "w": "go",
+       "start": 51.292,
+       "end": 51.449
+      },
+      {
+       "w": "back",
+       "start": 51.449,
+       "end": 51.695
+      },
+      {
+       "w": "to",
+       "start": 51.695,
+       "end": 51.852
+      },
+      {
+       "w": "the",
+       "start": 51.852,
+       "end": 52.054
+      },
+      {
+       "w": "Ritz,",
+       "start": 52.054,
+       "end": 52.3
+      },
+      {
+       "w": "and",
+       "start": 52.3,
+       "end": 52.525
+      },
+      {
+       "w": "eat",
+       "start": 52.525,
+       "end": 52.749
+      },
+      {
+       "w": "in",
+       "start": 52.749,
+       "end": 52.923
+      },
+      {
+       "w": "a",
+       "start": 52.923,
+       "end": 53.048
+      },
+      {
+       "w": "private",
+       "start": 53.048,
+       "end": 53.471
+      },
+      {
+       "w": "suite.",
+       "start": 53.471,
+       "end": 53.795
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "diana/vo/line7.mp3",
+   "start": 54.171,
+   "dur": 6.296,
+   "sentences": [
+    {
+     "text": "Then comes a plan.",
+     "start": 54.171,
+     "end": 55.446,
+     "words": [
+      {
+       "w": "Then",
+       "start": 54.171,
+       "end": 54.521
+      },
+      {
+       "w": "comes",
+       "start": 54.521,
+       "end": 54.936
+      },
+      {
+       "w": "a",
+       "start": 54.936,
+       "end": 55.095
+      },
+      {
+       "w": "plan.",
+       "start": 55.095,
+       "end": 55.446
+      }
+     ]
+    },
+    {
+     "text": "A decoy car will leave from the front of the hotel.",
+     "start": 55.644,
+     "end": 58.214,
+     "words": [
+      {
+       "w": "A",
+       "start": 55.644,
+       "end": 55.758
+      },
+      {
+       "w": "decoy",
+       "start": 55.758,
+       "end": 56.053
+      },
+      {
+       "w": "car",
+       "start": 56.053,
+       "end": 56.258
+      },
+      {
+       "w": "will",
+       "start": 56.258,
+       "end": 56.508
+      },
+      {
+       "w": "leave",
+       "start": 56.508,
+       "end": 56.804
+      },
+      {
+       "w": "from",
+       "start": 56.804,
+       "end": 57.054
+      },
+      {
+       "w": "the",
+       "start": 57.054,
+       "end": 57.259
+      },
+      {
+       "w": "front",
+       "start": 57.259,
+       "end": 57.554
+      },
+      {
+       "w": "of",
+       "start": 57.554,
+       "end": 57.713
+      },
+      {
+       "w": "the",
+       "start": 57.713,
+       "end": 57.918
+      },
+      {
+       "w": "hotel.",
+       "start": 57.918,
+       "end": 58.214
+      }
+     ]
+    },
+    {
+     "text": "The real car will slip out the back.",
+     "start": 58.411,
+     "end": 60.466,
+     "words": [
+      {
+       "w": "The",
+       "start": 58.411,
+       "end": 58.642
+      },
+      {
+       "w": "real",
+       "start": 58.642,
+       "end": 58.925
+      },
+      {
+       "w": "car",
+       "start": 58.925,
+       "end": 59.156
+      },
+      {
+       "w": "will",
+       "start": 59.156,
+       "end": 59.439
+      },
+      {
+       "w": "slip",
+       "start": 59.439,
+       "end": 59.721
+      },
+      {
+       "w": "out",
+       "start": 59.721,
+       "end": 59.952
+      },
+      {
+       "w": "the",
+       "start": 59.952,
+       "end": 60.184
+      },
+      {
+       "w": "back.",
+       "start": 60.184,
+       "end": 60.466
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "diana/vo/line8.mp3",
+   "start": 60.586,
+   "dur": 8.176,
+   "sentences": [
+    {
+     "text": "But the usual drivers are out front with the decoy.",
+     "start": 60.586,
+     "end": 63.326,
+     "words": [
+      {
+       "w": "But",
+       "start": 60.586,
+       "end": 60.807
+      },
+      {
+       "w": "the",
+       "start": 60.807,
+       "end": 61.027
+      },
+      {
+       "w": "usual",
+       "start": 61.027,
+       "end": 61.345
+      },
+      {
+       "w": "drivers",
+       "start": 61.345,
+       "end": 61.761
+      },
+      {
+       "w": "are",
+       "start": 61.761,
+       "end": 61.981
+      },
+      {
+       "w": "out",
+       "start": 61.981,
+       "end": 62.201
+      },
+      {
+       "w": "front",
+       "start": 62.201,
+       "end": 62.519
+      },
+      {
+       "w": "with",
+       "start": 62.519,
+       "end": 62.788
+      },
+      {
+       "w": "the",
+       "start": 62.788,
+       "end": 63.008
+      },
+      {
+       "w": "decoy.",
+       "start": 63.008,
+       "end": 63.326
+      }
+     ]
+    },
+    {
+     "text": "So who drives the real car?",
+     "start": 63.549,
+     "end": 65.35,
+     "words": [
+      {
+       "w": "So",
+       "start": 63.549,
+       "end": 63.759
+      },
+      {
+       "w": "who",
+       "start": 63.759,
+       "end": 64.029
+      },
+      {
+       "w": "drives",
+       "start": 64.029,
+       "end": 64.479
+      },
+      {
+       "w": "the",
+       "start": 64.479,
+       "end": 64.749
+      },
+      {
+       "w": "real",
+       "start": 64.749,
+       "end": 65.079
+      },
+      {
+       "w": "car?",
+       "start": 65.079,
+       "end": 65.35
+      }
+     ]
+    },
+    {
+     "text": "Henri Paul, the hotel's acting head of security.",
+     "start": 65.572,
+     "end": 68.538,
+     "words": [
+      {
+       "w": "Henri",
+       "start": 65.572,
+       "end": 65.98
+      },
+      {
+       "w": "Paul,",
+       "start": 65.98,
+       "end": 66.325
+      },
+      {
+       "w": "the",
+       "start": 66.533,
+       "end": 66.771
+      },
+      {
+       "w": "hotel's",
+       "start": 66.771,
+       "end": 67.166
+      },
+      {
+       "w": "acting",
+       "start": 67.166,
+       "end": 67.562
+      },
+      {
+       "w": "head",
+       "start": 67.562,
+       "end": 67.852
+      },
+      {
+       "w": "of",
+       "start": 67.852,
+       "end": 68.037
+      },
+      {
+       "w": "security.",
+       "start": 68.037,
+       "end": 68.538
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "diana/vo/line9.mp3",
+   "start": 68.883,
+   "dur": 7.784,
+   "sentences": [
+    {
+     "text": "He had gone off duty that evening, and was called back.",
+     "start": 68.883,
+     "end": 71.779,
+     "words": [
+      {
+       "w": "He",
+       "start": 68.883,
+       "end": 69.053
+      },
+      {
+       "w": "had",
+       "start": 69.053,
+       "end": 69.272
+      },
+      {
+       "w": "gone",
+       "start": 69.272,
+       "end": 69.54
+      },
+      {
+       "w": "off",
+       "start": 69.54,
+       "end": 69.759
+      },
+      {
+       "w": "duty",
+       "start": 69.759,
+       "end": 70.027
+      },
+      {
+       "w": "that",
+       "start": 70.027,
+       "end": 70.294
+      },
+      {
+       "w": "evening,",
+       "start": 70.294,
+       "end": 70.708
+      },
+      {
+       "w": "and",
+       "start": 70.708,
+       "end": 70.927
+      },
+      {
+       "w": "was",
+       "start": 70.927,
+       "end": 71.146
+      },
+      {
+       "w": "called",
+       "start": 71.146,
+       "end": 71.512
+      },
+      {
+       "w": "back.",
+       "start": 71.512,
+       "end": 71.779
+      }
+     ]
+    },
+    {
+     "text": "Tests later showed he had been drinking, about three times the French limit.",
+     "start": 72.003,
+     "end": 76.419,
+     "words": [
+      {
+       "w": "Tests",
+       "start": 72.003,
+       "end": 72.332
+      },
+      {
+       "w": "later",
+       "start": 72.332,
+       "end": 72.66
+      },
+      {
+       "w": "showed",
+       "start": 72.66,
+       "end": 73.039
+      },
+      {
+       "w": "he",
+       "start": 73.039,
+       "end": 73.215
+      },
+      {
+       "w": "had",
+       "start": 73.215,
+       "end": 73.443
+      },
+      {
+       "w": "been",
+       "start": 73.443,
+       "end": 73.72
+      },
+      {
+       "w": "drinking,",
+       "start": 73.72,
+       "end": 74.2
+      },
+      {
+       "w": "about",
+       "start": 74.404,
+       "end": 74.748
+      },
+      {
+       "w": "three",
+       "start": 74.748,
+       "end": 75.093
+      },
+      {
+       "w": "times",
+       "start": 75.093,
+       "end": 75.438
+      },
+      {
+       "w": "the",
+       "start": 75.438,
+       "end": 75.676
+      },
+      {
+       "w": "French",
+       "start": 75.676,
+       "end": 76.074
+      },
+      {
+       "w": "limit.",
+       "start": 76.074,
+       "end": 76.419
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "diana/vo/line10.mp3",
+   "start": 76.787,
+   "dur": 9.169,
+   "sentences": [
+    {
+     "text": "Twenty past midnight.",
+     "start": 76.787,
+     "end": 78.116,
+     "words": [
+      {
+       "w": "Twenty",
+       "start": 76.787,
+       "end": 77.23
+      },
+      {
+       "w": "past",
+       "start": 77.23,
+       "end": 77.555
+      },
+      {
+       "w": "midnight.",
+       "start": 77.555,
+       "end": 78.116
+      }
+     ]
+    },
+    {
+     "text": "Diana, Dodi and their bodyguard, Trevor Rees-Jones, get into a black Mercedes at the back door.",
+     "start": 78.342,
+     "end": 84.126,
+     "words": [
+      {
+       "w": "Diana,",
+       "start": 78.342,
+       "end": 78.722
+      },
+      {
+       "w": "Dodi",
+       "start": 78.722,
+       "end": 79.043
+      },
+      {
+       "w": "and",
+       "start": 79.043,
+       "end": 79.306
+      },
+      {
+       "w": "their",
+       "start": 79.306,
+       "end": 79.686
+      },
+      {
+       "w": "bodyguard,",
+       "start": 79.686,
+       "end": 80.3
+      },
+      {
+       "w": "Trevor",
+       "start": 80.3,
+       "end": 80.738
+      },
+      {
+       "w": "Rees-Jones,",
+       "start": 80.738,
+       "end": 81.351
+      },
+      {
+       "w": "get",
+       "start": 81.351,
+       "end": 81.614
+      },
+      {
+       "w": "into",
+       "start": 81.614,
+       "end": 81.935
+      },
+      {
+       "w": "a",
+       "start": 81.935,
+       "end": 82.082
+      },
+      {
+       "w": "black",
+       "start": 82.082,
+       "end": 82.461
+      },
+      {
+       "w": "Mercedes",
+       "start": 82.461,
+       "end": 83.016
+      },
+      {
+       "w": "at",
+       "start": 83.016,
+       "end": 83.221
+      },
+      {
+       "w": "the",
+       "start": 83.221,
+       "end": 83.484
+      },
+      {
+       "w": "back",
+       "start": 83.484,
+       "end": 83.805
+      },
+      {
+       "w": "door.",
+       "start": 83.805,
+       "end": 84.126
+      }
+     ]
+    },
+    {
+     "text": "Some photographers spot it.",
+     "start": 84.348,
+     "end": 85.721,
+     "words": [
+      {
+       "w": "Some",
+       "start": 84.348,
+       "end": 84.608
+      },
+      {
+       "w": "photographers",
+       "start": 84.608,
+       "end": 85.295
+      },
+      {
+       "w": "spot",
+       "start": 85.295,
+       "end": 85.555
+      },
+      {
+       "w": "it.",
+       "start": 85.555,
+       "end": 85.721
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "diana/vo/line11.mp3",
+   "start": 86.076,
+   "dur": 4.676,
+   "sentences": [
+    {
+     "text": "The car speeds along the river Seine, towards a tunnel under the Alma bridge.",
+     "start": 86.076,
+     "end": 90.557,
+     "words": [
+      {
+       "w": "The",
+       "start": 86.076,
+       "end": 86.321
+      },
+      {
+       "w": "car",
+       "start": 86.321,
+       "end": 86.565
+      },
+      {
+       "w": "speeds",
+       "start": 86.565,
+       "end": 86.973
+      },
+      {
+       "w": "along",
+       "start": 86.973,
+       "end": 87.327
+      },
+      {
+       "w": "the",
+       "start": 87.327,
+       "end": 87.571
+      },
+      {
+       "w": "river",
+       "start": 87.571,
+       "end": 87.925
+      },
+      {
+       "w": "Seine,",
+       "start": 87.925,
+       "end": 88.278
+      },
+      {
+       "w": "towards",
+       "start": 88.453,
+       "end": 88.874
+      },
+      {
+       "w": "a",
+       "start": 88.874,
+       "end": 88.998
+      },
+      {
+       "w": "tunnel",
+       "start": 88.998,
+       "end": 89.369
+      },
+      {
+       "w": "under",
+       "start": 89.369,
+       "end": 89.691
+      },
+      {
+       "w": "the",
+       "start": 89.691,
+       "end": 89.913
+      },
+      {
+       "w": "Alma",
+       "start": 89.913,
+       "end": 90.186
+      },
+      {
+       "w": "bridge.",
+       "start": 90.186,
+       "end": 90.557
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "diana/vo/line12.mp3",
+   "start": 90.872,
+   "dur": 12.069,
+   "sentences": [
+    {
+     "text": "So here is your guess.",
+     "start": 90.872,
+     "end": 92.239,
+     "words": [
+      {
+       "w": "So",
+       "start": 90.872,
+       "end": 91.067
+      },
+      {
+       "w": "here",
+       "start": 91.067,
+       "end": 91.374
+      },
+      {
+       "w": "is",
+       "start": 91.374,
+       "end": 91.569
+      },
+      {
+       "w": "your",
+       "start": 91.569,
+       "end": 91.876
+      },
+      {
+       "w": "guess.",
+       "start": 91.876,
+       "end": 92.239
+      }
+     ]
+    },
+    {
+     "text": "How fast was the car going in that tunnel?",
+     "start": 92.469,
+     "end": 95.29,
+     "words": [
+      {
+       "w": "How",
+       "start": 92.469,
+       "end": 92.742
+      },
+      {
+       "w": "fast",
+       "start": 92.742,
+       "end": 93.076
+      },
+      {
+       "w": "was",
+       "start": 93.076,
+       "end": 93.349
+      },
+      {
+       "w": "the",
+       "start": 93.349,
+       "end": 93.622
+      },
+      {
+       "w": "car",
+       "start": 93.622,
+       "end": 93.895
+      },
+      {
+       "w": "going",
+       "start": 93.895,
+       "end": 94.289
+      },
+      {
+       "w": "in",
+       "start": 94.289,
+       "end": 94.501
+      },
+      {
+       "w": "that",
+       "start": 94.501,
+       "end": 94.835
+      },
+      {
+       "w": "tunnel?",
+       "start": 94.835,
+       "end": 95.29
+      }
+     ]
+    },
+    {
+     "text": "A, thirty miles an hour.",
+     "start": 95.521,
+     "end": 97.231,
+     "words": [
+      {
+       "w": "A,",
+       "start": 95.521,
+       "end": 96.605
+      },
+      {
+       "w": "thirty",
+       "start": 96.831,
+       "end": 96.962
+      },
+      {
+       "w": "miles",
+       "start": 96.962,
+       "end": 97.075
+      },
+      {
+       "w": "an",
+       "start": 97.075,
+       "end": 97.136
+      },
+      {
+       "w": "hour.",
+       "start": 97.136,
+       "end": 97.231
+      }
+     ]
+    },
+    {
+     "text": "B, more than sixty.",
+     "start": 97.457,
+     "end": 99.102,
+     "words": [
+      {
+       "w": "B,",
+       "start": 97.457,
+       "end": 98.444
+      },
+      {
+       "w": "more",
+       "start": 98.669,
+       "end": 98.805
+      },
+      {
+       "w": "than",
+       "start": 98.805,
+       "end": 98.941
+      },
+      {
+       "w": "sixty.",
+       "start": 98.941,
+       "end": 99.102
+      }
+     ]
+    },
+    {
+     "text": "C, a hundred and twenty.",
+     "start": 99.33,
+     "end": 101.444,
+     "words": [
+      {
+       "w": "C,",
+       "start": 99.33,
+       "end": 100.298
+      },
+      {
+       "w": "a",
+       "start": 100.532,
+       "end": 100.631
+      },
+      {
+       "w": "hundred",
+       "start": 100.631,
+       "end": 100.968
+      },
+      {
+       "w": "and",
+       "start": 100.968,
+       "end": 101.147
+      },
+      {
+       "w": "twenty.",
+       "start": 101.147,
+       "end": 101.444
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 102.89,
+     "end": 102.941,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 102.89,
+       "end": 102.91
+      },
+      {
+       "w": "your",
+       "start": 102.91,
+       "end": 102.923
+      },
+      {
+       "w": "answer.",
+       "start": 102.923,
+       "end": 102.941
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "diana/vo/line13.mp3",
+   "start": 103.061,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "The answer is B. Investigators believe it was doing about sixty-five, more than twice the speed limit.",
+     "start": 103.061,
+     "end": 109.834,
+     "words": [
+      {
+       "w": "The",
+       "start": 103.061,
+       "end": 103.145
+      },
+      {
+       "w": "answer",
+       "start": 103.145,
+       "end": 103.285
+      },
+      {
+       "w": "is",
+       "start": 103.285,
+       "end": 103.35
+      },
+      {
+       "w": "B.",
+       "start": 103.35,
+       "end": 103.397
+      },
+      {
+       "w": "Investigators",
+       "start": 103.397,
+       "end": 103.668
+      },
+      {
+       "w": "believe",
+       "start": 103.668,
+       "end": 103.827
+      },
+      {
+       "w": "it",
+       "start": 103.827,
+       "end": 103.892
+      },
+      {
+       "w": "was",
+       "start": 103.892,
+       "end": 103.976
+      },
+      {
+       "w": "doing",
+       "start": 103.976,
+       "end": 104.098
+      },
+      {
+       "w": "about",
+       "start": 104.098,
+       "end": 104.219
+      },
+      {
+       "w": "sixty-five,",
+       "start": 104.219,
+       "end": 104.415
+      },
+      {
+       "w": "more",
+       "start": 104.641,
+       "end": 105.457
+      },
+      {
+       "w": "than",
+       "start": 105.457,
+       "end": 106.273
+      },
+      {
+       "w": "twice",
+       "start": 106.273,
+       "end": 107.237
+      },
+      {
+       "w": "the",
+       "start": 107.237,
+       "end": 107.905
+      },
+      {
+       "w": "speed",
+       "start": 107.905,
+       "end": 108.869
+      },
+      {
+       "w": "limit.",
+       "start": 108.869,
+       "end": 109.834
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "diana/vo/line14.mp3",
+   "start": 110.678,
+   "dur": 8.359,
+   "sentences": [
+    {
+     "text": "At 12:23 AM, it touched a small white car, swerved, and hit the thirteenth pillar.",
+     "start": 110.678,
+     "end": 116.763,
+     "words": [
+      {
+       "w": "At",
+       "start": 110.678,
+       "end": 110.905
+      },
+      {
+       "w": "12:23",
+       "start": 110.905,
+       "end": 112.104
+      },
+      {
+       "w": "AM,",
+       "start": 112.104,
+       "end": 112.331
+      },
+      {
+       "w": "it",
+       "start": 112.543,
+       "end": 112.729
+      },
+      {
+       "w": "touched",
+       "start": 112.729,
+       "end": 113.18
+      },
+      {
+       "w": "a",
+       "start": 113.18,
+       "end": 113.313
+      },
+      {
+       "w": "small",
+       "start": 113.313,
+       "end": 113.658
+      },
+      {
+       "w": "white",
+       "start": 113.658,
+       "end": 114.003
+      },
+      {
+       "w": "car,",
+       "start": 114.003,
+       "end": 114.242
+      },
+      {
+       "w": "swerved,",
+       "start": 114.46,
+       "end": 115.099
+      },
+      {
+       "w": "and",
+       "start": 115.353,
+       "end": 115.548
+      },
+      {
+       "w": "hit",
+       "start": 115.548,
+       "end": 115.744
+      },
+      {
+       "w": "the",
+       "start": 115.744,
+       "end": 115.939
+      },
+      {
+       "w": "thirteenth",
+       "start": 115.939,
+       "end": 116.438
+      },
+      {
+       "w": "pillar.",
+       "start": 116.438,
+       "end": 116.763
+      }
+     ]
+    },
+    {
+     "text": "Nobody in the back wore a seatbelt.",
+     "start": 117.002,
+     "end": 118.85,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 117.002,
+       "end": 117.362
+      },
+      {
+       "w": "in",
+       "start": 117.362,
+       "end": 117.53
+      },
+      {
+       "w": "the",
+       "start": 117.53,
+       "end": 117.746
+      },
+      {
+       "w": "back",
+       "start": 117.746,
+       "end": 118.01
+      },
+      {
+       "w": "wore",
+       "start": 118.01,
+       "end": 118.274
+      },
+      {
+       "w": "a",
+       "start": 118.274,
+       "end": 118.394
+      },
+      {
+       "w": "seatbelt.",
+       "start": 118.394,
+       "end": 118.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "diana/vo/line15.mp3",
+   "start": 119.157,
+   "dur": 6.322,
+   "sentences": [
+    {
+     "text": "Dodi and the driver died there.",
+     "start": 119.157,
+     "end": 120.997,
+     "words": [
+      {
+       "w": "Dodi",
+       "start": 119.157,
+       "end": 119.455
+      },
+      {
+       "w": "and",
+       "start": 119.455,
+       "end": 119.698
+      },
+      {
+       "w": "the",
+       "start": 119.698,
+       "end": 119.942
+      },
+      {
+       "w": "driver",
+       "start": 119.942,
+       "end": 120.348
+      },
+      {
+       "w": "died",
+       "start": 120.348,
+       "end": 120.645
+      },
+      {
+       "w": "there.",
+       "start": 120.645,
+       "end": 120.997
+      }
+     ]
+    },
+    {
+     "text": "Some photographers kept taking pictures.",
+     "start": 121.227,
+     "end": 123.359,
+     "words": [
+      {
+       "w": "Some",
+       "start": 121.227,
+       "end": 121.503
+      },
+      {
+       "w": "photographers",
+       "start": 121.503,
+       "end": 122.23
+      },
+      {
+       "w": "kept",
+       "start": 122.23,
+       "end": 122.506
+      },
+      {
+       "w": "taking",
+       "start": 122.506,
+       "end": 122.882
+      },
+      {
+       "w": "pictures.",
+       "start": 122.882,
+       "end": 123.359
+      }
+     ]
+    },
+    {
+     "text": "But Diana was still alive.",
+     "start": 123.57,
+     "end": 125.267,
+     "words": [
+      {
+       "w": "But",
+       "start": 123.57,
+       "end": 123.838
+      },
+      {
+       "w": "Diana",
+       "start": 123.838,
+       "end": 124.225
+      },
+      {
+       "w": "was",
+       "start": 124.225,
+       "end": 124.493
+      },
+      {
+       "w": "still",
+       "start": 124.493,
+       "end": 124.88
+      },
+      {
+       "w": "alive.",
+       "start": 124.88,
+       "end": 125.267
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "diana/vo/line16.mp3",
+   "start": 125.599,
+   "dur": 8.464,
+   "sentences": [
+    {
+     "text": "At 4 AM, Diana, Princess of Wales, was declared dead.",
+     "start": 125.599,
+     "end": 129.873,
+     "words": [
+      {
+       "w": "At",
+       "start": 125.599,
+       "end": 125.883
+      },
+      {
+       "w": "4",
+       "start": 125.883,
+       "end": 126.331
+      },
+      {
+       "w": "AM,",
+       "start": 126.331,
+       "end": 126.616
+      },
+      {
+       "w": "Diana,",
+       "start": 126.854,
+       "end": 127.377
+      },
+      {
+       "w": "Princess",
+       "start": 127.63,
+       "end": 128.14
+      },
+      {
+       "w": "of",
+       "start": 128.14,
+       "end": 128.328
+      },
+      {
+       "w": "Wales,",
+       "start": 128.328,
+       "end": 128.678
+      },
+      {
+       "w": "was",
+       "start": 128.922,
+       "end": 129.142
+      },
+      {
+       "w": "declared",
+       "start": 129.142,
+       "end": 129.605
+      },
+      {
+       "w": "dead.",
+       "start": 129.605,
+       "end": 129.873
+      }
+     ]
+    },
+    {
+     "text": "Her two sons, fifteen and twelve, were asleep in Scotland.",
+     "start": 130.075,
+     "end": 133.854,
+     "words": [
+      {
+       "w": "Her",
+       "start": 130.075,
+       "end": 130.354
+      },
+      {
+       "w": "two",
+       "start": 130.354,
+       "end": 130.633
+      },
+      {
+       "w": "sons,",
+       "start": 130.633,
+       "end": 130.975
+      },
+      {
+       "w": "fifteen",
+       "start": 131.215,
+       "end": 131.718
+      },
+      {
+       "w": "and",
+       "start": 131.718,
+       "end": 131.984
+      },
+      {
+       "w": "twelve,",
+       "start": 131.984,
+       "end": 132.428
+      },
+      {
+       "w": "were",
+       "start": 132.681,
+       "end": 132.929
+      },
+      {
+       "w": "asleep",
+       "start": 132.929,
+       "end": 133.268
+      },
+      {
+       "w": "in",
+       "start": 133.268,
+       "end": 133.426
+      },
+      {
+       "w": "Scotland.",
+       "start": 133.426,
+       "end": 133.854
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "diana/vo/line17.mp3",
+   "start": 134.182,
+   "dur": 8.229,
+   "sentences": [
+    {
+     "text": "A week later, about two and a half billion people watched her funeral.",
+     "start": 134.182,
+     "end": 138.41,
+     "words": [
+      {
+       "w": "A",
+       "start": 134.182,
+       "end": 134.333
+      },
+      {
+       "w": "week",
+       "start": 134.333,
+       "end": 134.663
+      },
+      {
+       "w": "later,",
+       "start": 134.663,
+       "end": 135.054
+      },
+      {
+       "w": "about",
+       "start": 135.275,
+       "end": 135.609
+      },
+      {
+       "w": "two",
+       "start": 135.609,
+       "end": 135.84
+      },
+      {
+       "w": "and",
+       "start": 135.84,
+       "end": 136.072
+      },
+      {
+       "w": "a",
+       "start": 136.072,
+       "end": 136.2
+      },
+      {
+       "w": "half",
+       "start": 136.2,
+       "end": 136.483
+      },
+      {
+       "w": "billion",
+       "start": 136.483,
+       "end": 136.92
+      },
+      {
+       "w": "people",
+       "start": 136.92,
+       "end": 137.305
+      },
+      {
+       "w": "watched",
+       "start": 137.305,
+       "end": 137.742
+      },
+      {
+       "w": "her",
+       "start": 137.742,
+       "end": 137.973
+      },
+      {
+       "w": "funeral.",
+       "start": 137.973,
+       "end": 138.41
+      }
+     ]
+    },
+    {
+     "text": "Outside her London home, people left a sea of flowers.",
+     "start": 138.647,
+     "end": 142.185,
+     "words": [
+      {
+       "w": "Outside",
+       "start": 138.647,
+       "end": 139.078
+      },
+      {
+       "w": "her",
+       "start": 139.078,
+       "end": 139.307
+      },
+      {
+       "w": "London",
+       "start": 139.307,
+       "end": 139.688
+      },
+      {
+       "w": "home,",
+       "start": 139.688,
+       "end": 139.967
+      },
+      {
+       "w": "people",
+       "start": 140.18,
+       "end": 140.65
+      },
+      {
+       "w": "left",
+       "start": 140.65,
+       "end": 140.995
+      },
+      {
+       "w": "a",
+       "start": 140.995,
+       "end": 141.151
+      },
+      {
+       "w": "sea",
+       "start": 141.151,
+       "end": 141.433
+      },
+      {
+       "w": "of",
+       "start": 141.433,
+       "end": 141.652
+      },
+      {
+       "w": "flowers.",
+       "start": 141.652,
+       "end": 142.185
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "diana/vo/line18.mp3",
+   "start": 142.531,
+   "dur": 8.072,
+   "sentences": [
+    {
+     "text": "So what happened in that tunnel?",
+     "start": 142.531,
+     "end": 144.37,
+     "words": [
+      {
+       "w": "So",
+       "start": 142.531,
+       "end": 142.715
+      },
+      {
+       "w": "what",
+       "start": 142.715,
+       "end": 143.004
+      },
+      {
+       "w": "happened",
+       "start": 143.004,
+       "end": 143.503
+      },
+      {
+       "w": "in",
+       "start": 143.503,
+       "end": 143.687
+      },
+      {
+       "w": "that",
+       "start": 143.687,
+       "end": 143.976
+      },
+      {
+       "w": "tunnel?",
+       "start": 143.976,
+       "end": 144.37
+      }
+     ]
+    },
+    {
+     "text": "Remember the one survivor, who can't remember?",
+     "start": 144.595,
+     "end": 147.096,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 144.595,
+       "end": 145.071
+      },
+      {
+       "w": "the",
+       "start": 145.071,
+       "end": 145.296
+      },
+      {
+       "w": "one",
+       "start": 145.296,
+       "end": 145.521
+      },
+      {
+       "w": "survivor,",
+       "start": 145.521,
+       "end": 145.996
+      },
+      {
+       "w": "who",
+       "start": 146.178,
+       "end": 146.39
+      },
+      {
+       "w": "can't",
+       "start": 146.39,
+       "end": 146.649
+      },
+      {
+       "w": "remember?",
+       "start": 146.649,
+       "end": 147.096
+      }
+     ]
+    },
+    {
+     "text": "In 2008, a London jury gave the answer.",
+     "start": 147.293,
+     "end": 150.359,
+     "words": [
+      {
+       "w": "In",
+       "start": 147.293,
+       "end": 147.71
+      },
+      {
+       "w": "2008,",
+       "start": 147.71,
+       "end": 148.366
+      },
+      {
+       "w": "a",
+       "start": 148.602,
+       "end": 148.735
+      },
+      {
+       "w": "London",
+       "start": 148.735,
+       "end": 149.134
+      },
+      {
+       "w": "jury",
+       "start": 149.134,
+       "end": 149.427
+      },
+      {
+       "w": "gave",
+       "start": 149.427,
+       "end": 149.72
+      },
+      {
+       "w": "the",
+       "start": 149.72,
+       "end": 149.96
+      },
+      {
+       "w": "answer.",
+       "start": 149.96,
+       "end": 150.359
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "diana/vo/line19.mp3",
+   "start": 150.723,
+   "dur": 9.012,
+   "sentences": [
+    {
+     "text": "Unlawful killing, by the grossly negligent driving of Henri Paul, and of the photographers chasing the car.",
+     "start": 150.723,
+     "end": 157.206,
+     "words": [
+      {
+       "w": "Unlawful",
+       "start": 150.723,
+       "end": 151.306
+      },
+      {
+       "w": "killing,",
+       "start": 151.306,
+       "end": 151.828
+      },
+      {
+       "w": "by",
+       "start": 152.054,
+       "end": 152.241
+      },
+      {
+       "w": "the",
+       "start": 152.241,
+       "end": 152.483
+      },
+      {
+       "w": "grossly",
+       "start": 152.483,
+       "end": 152.939
+      },
+      {
+       "w": "negligent",
+       "start": 152.939,
+       "end": 153.502
+      },
+      {
+       "w": "driving",
+       "start": 153.502,
+       "end": 153.958
+      },
+      {
+       "w": "of",
+       "start": 153.958,
+       "end": 154.145
+      },
+      {
+       "w": "Henri",
+       "start": 154.145,
+       "end": 154.494
+      },
+      {
+       "w": "Paul,",
+       "start": 154.494,
+       "end": 154.789
+      },
+      {
+       "w": "and",
+       "start": 155.019,
+       "end": 155.241
+      },
+      {
+       "w": "of",
+       "start": 155.241,
+       "end": 155.413
+      },
+      {
+       "w": "the",
+       "start": 155.413,
+       "end": 155.634
+      },
+      {
+       "w": "photographers",
+       "start": 155.634,
+       "end": 156.346
+      },
+      {
+       "w": "chasing",
+       "start": 156.346,
+       "end": 156.764
+      },
+      {
+       "w": "the",
+       "start": 156.764,
+       "end": 156.985
+      },
+      {
+       "w": "car.",
+       "start": 156.985,
+       "end": 157.206
+      }
+     ]
+    },
+    {
+     "text": "The small white car was never found.",
+     "start": 157.44,
+     "end": 159.47,
+     "words": [
+      {
+       "w": "The",
+       "start": 157.44,
+       "end": 157.671
+      },
+      {
+       "w": "small",
+       "start": 157.671,
+       "end": 158.005
+      },
+      {
+       "w": "white",
+       "start": 158.005,
+       "end": 158.339
+      },
+      {
+       "w": "car",
+       "start": 158.339,
+       "end": 158.571
+      },
+      {
+       "w": "was",
+       "start": 158.571,
+       "end": 158.802
+      },
+      {
+       "w": "never",
+       "start": 158.802,
+       "end": 159.136
+      },
+      {
+       "w": "found.",
+       "start": 159.136,
+       "end": 159.47
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "diana/vo/line20.mp3",
+   "start": 159.855,
+   "dur": 5.251,
+   "sentences": [
+    {
+     "text": "The back door plan, meant to protect her, put her in the one car that crashed.",
+     "start": 159.855,
+     "end": 164.827,
+     "words": [
+      {
+       "w": "The",
+       "start": 159.855,
+       "end": 160.108
+      },
+      {
+       "w": "back",
+       "start": 160.108,
+       "end": 160.418
+      },
+      {
+       "w": "door",
+       "start": 160.418,
+       "end": 160.728
+      },
+      {
+       "w": "plan,",
+       "start": 160.728,
+       "end": 161.037
+      },
+      {
+       "w": "meant",
+       "start": 161.287,
+       "end": 161.583
+      },
+      {
+       "w": "to",
+       "start": 161.583,
+       "end": 161.742
+      },
+      {
+       "w": "protect",
+       "start": 161.742,
+       "end": 162.129
+      },
+      {
+       "w": "her,",
+       "start": 162.129,
+       "end": 162.334
+      },
+      {
+       "w": "put",
+       "start": 162.552,
+       "end": 162.808
+      },
+      {
+       "w": "her",
+       "start": 162.808,
+       "end": 163.064
+      },
+      {
+       "w": "in",
+       "start": 163.064,
+       "end": 163.263
+      },
+      {
+       "w": "the",
+       "start": 163.263,
+       "end": 163.519
+      },
+      {
+       "w": "one",
+       "start": 163.519,
+       "end": 163.775
+      },
+      {
+       "w": "car",
+       "start": 163.775,
+       "end": 164.031
+      },
+      {
+       "w": "that",
+       "start": 164.031,
+       "end": 164.344
+      },
+      {
+       "w": "crashed.",
+       "start": 164.344,
+       "end": 164.827
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "diana/vo/line21.mp3",
+   "start": 165.226,
+   "dur": 8.15,
+   "sentences": [
+    {
+     "text": "Follow, every story here is true, and watch JFK's last day, the other day the whole world remembers where it was.",
+     "start": 165.226,
+     "end": 173.151,
+     "words": [
+      {
+       "w": "Follow,",
+       "start": 165.226,
+       "end": 165.7
+      },
+      {
+       "w": "every",
+       "start": 165.933,
+       "end": 166.329
+      },
+      {
+       "w": "story",
+       "start": 166.329,
+       "end": 166.725
+      },
+      {
+       "w": "here",
+       "start": 166.725,
+       "end": 167.059
+      },
+      {
+       "w": "is",
+       "start": 167.059,
+       "end": 167.273
+      },
+      {
+       "w": "true,",
+       "start": 167.273,
+       "end": 167.607
+      },
+      {
+       "w": "and",
+       "start": 167.822,
+       "end": 168.166
+      },
+      {
+       "w": "watch",
+       "start": 168.166,
+       "end": 168.663
+      },
+      {
+       "w": "JFK's",
+       "start": 168.663,
+       "end": 169.084
+      },
+      {
+       "w": "last",
+       "start": 169.084,
+       "end": 169.504
+      },
+      {
+       "w": "day,",
+       "start": 169.504,
+       "end": 169.848
+      },
+      {
+       "w": "the",
+       "start": 170.095,
+       "end": 170.332
+      },
+      {
+       "w": "other",
+       "start": 170.332,
+       "end": 170.675
+      },
+      {
+       "w": "day",
+       "start": 170.675,
+       "end": 170.912
+      },
+      {
+       "w": "the",
+       "start": 170.912,
+       "end": 171.149
+      },
+      {
+       "w": "whole",
+       "start": 171.149,
+       "end": 171.491
+      },
+      {
+       "w": "world",
+       "start": 171.491,
+       "end": 171.834
+      },
+      {
+       "w": "remembers",
+       "start": 171.834,
+       "end": 172.387
+      },
+      {
+       "w": "where",
+       "start": 172.387,
+       "end": 172.729
+      },
+      {
+       "w": "it",
+       "start": 172.729,
+       "end": 172.914
+      },
+      {
+       "w": "was.",
+       "start": 172.914,
+       "end": 173.151
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

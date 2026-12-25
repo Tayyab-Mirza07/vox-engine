@@ -84,6 +84,7 @@ import {Andes, T as andes} from './andes/Video';
 import {Hitler, T as hitler} from './hitler/Video';
 import {Stalin, T as stalin} from './stalin/Video';
 import {Lincoln, T as lincoln} from './lincoln/Video';
+import {Diana, T as diana} from './diana/Video';
 import {Napoleon, T as napoleon} from './napoleon/Video';
 import {HorrorTest, HORROR_FRAMES} from './horrortest/Video';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
@@ -190,6 +191,7 @@ const Root: React.FC = () => (
     <Composition id="Hitler" component={Hitler} durationInFrames={hitler.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Stalin" component={Stalin} durationInFrames={stalin.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Lincoln" component={Lincoln} durationInFrames={lincoln.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="Diana" component={Diana} durationInFrames={diana.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Napoleon" component={Napoleon} durationInFrames={napoleon.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="HorrorTest" component={HorrorTest} durationInFrames={HORROR_FRAMES} fps={30} width={1920} height={1080} />
       {Object.keys(COVERS).map((id) => (

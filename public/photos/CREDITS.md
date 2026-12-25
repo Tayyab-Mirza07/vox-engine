@@ -97,3 +97,14 @@ All real images are public domain; credits shown on screen. Each is used as an "
 - 3D shot `3d/A.mp4` (an unmarked brig leaving a moonlit island harbour) is our own code render (`scripts/napoleon3d/shots.cpp`),
   labelled "3D ILLUSTRATION".
 - CTA still: a frame from our own Alcatraz Short (same still as `public/alcatraz2/cta/alcatraz.jpg`).
+
+## Princess Diana 1997 — FINAL HOURS #16 (`public/diana/`)
+- `photos/d1997.jpg` (frame 1, cover, alive clips `3d/a-diana.mp4`, `3d/a-face.mp4`): Diana, Princess of Wales, 1997, photo by
+  John Mathew Smith (celebrity-photos.com), CC BY-SA 2.0, via Wikimedia Commons (File:Diana,_Princess_of_Wales_1997_(2).jpg).
+  Credit shown on screen and on the cover.
+- AI illustrations (ElevenLabs gpt-image-2.5-sunburst, labelled "AI ILLUSTRATION · EMPTY SCENE"): `ai/` yacht, jet (with parked,
+  unmanned motorbikes), suite (an empty dinner table), hospital (an empty corridor), castle (Highlands at night). All EMPTY plates:
+  no people, no text, no likeness of a real person.
+- 3D shots `3d/A–D.mp4` (hotel back door + unbadged car, river road, the underpass pillars — no car, no crash —, palace gates with
+  flowers and candles) are our own code renders (`scripts/diana3d/shots.cpp`), labelled "3D ILLUSTRATION".
+- No photos of Dodi Fayed, Henri Paul, Trevor Rees-Jones or the princes. CTA still: our own JFK cover (`videos/jfk-thumbnail.png`).
