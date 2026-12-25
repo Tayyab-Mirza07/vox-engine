@@ -560,6 +560,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
   earthworks); 16 segments with 12-frame cross-fades; music = Isdal+Flannan+Fitz library tracks cross-faded; thumbnail `AquiryThumb` (16:9).
+- **Hindi horror-mystery channel (planned, owner 25 Dec 2026):** plan in `docs/horror-channel-plan.md` (true haunted places, legend vs records,
+  lighthouse 3D + painted plates, Hindi ElevenLabs narrator). Not before 3–4 weeks of daily Chronos Shorts; then 3 test Shorts (Bhangarh,
+  Kuldhara, Dumas) and keep it only if one reaches ≥65% stayed to watch or 1K+ views.
 - **German long-form channel (planned, owner 19 Dec 2026):** new German-language channel, Simplicissimus-like narrated illustrated
   documentaries (16:9, 12–25 min), riding topics that trend in German with our own research/angle (never copy scripts/visuals/titles);
   video #1 without a proofreader (owner decision 19 Dec): write directly in German, self-check twice, transcribe the voice for mispronunciations, and add a native proofreader if German viewers complain. First video brief saved in `docs/de/weihnachtsfrieden-brief.md`
