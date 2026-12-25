@@ -4,7 +4,7 @@
 **One-liner:** Napoleon escaped from his island prison and took France back without a battle.
 **Length:** ~2:20–2:30 (ESCAPED rule: one escape + one gimmick).
 **Frame 1:** David's PD portrait of Napoleon (1812) + poster "HE ESCAPED. / TOOK FRANCE BACK."
-**Cover:** `CoverNapoleon`, hero layout, face from the David portrait, stamp "NO SHOT FIRED"? → use "1,000 MEN".
+**Cover:** `CoverNapoleon`, hero layout, face from the David portrait, stamp "1,000 MEN".
 **CTA:** Alcatraz Part 1 ("another island built so no one could leave").
 
 ## Hook check
