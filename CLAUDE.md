@@ -494,6 +494,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Result (owner, 24 Dec 2026, 2 h after upload): 200 views, 5 likes, APV not calculated yet (JFK pace for comparison: 530 views in 3 h 40 min).
   Owner, 25 Dec 2026: Hitler and JFK also did well ("hit chali") on the Facebook page and Instagram → keep posting every Short
   on FB + IG; big-name FINAL HOURS (dictators, presidents) work across all three platforms. Numbers still to collect.
+  Facebook reel result (owner screenshots, 25 Dec 2026, ~24 h): 1,527 views / 1.3K viewers, #1 of last 10 posts, non-follower views +577%
+  vs usual, 98.5% from Reels, 98.8% non-followers; 653 three-second views (~43%), 122 one-minute views (~8%): the curve loses most
+  viewers in the first 2–3 s; 21 reactions, 7 comments, 6 shares, 8 follows; audience 65+ 40%, 55–64 25%, 45–54 17%; US 38%, UK 11%, AU 8%.
   Followers since the JFK + Hitler uploads (owner, 25 Dec 2026): Facebook profile ~25, Instagram ~30.
 - `Stalin` — FINAL HOURS #14: Stalin's last days (28 Feb – 5 Mar 1953: hook "Stalin lay dying on the floor for hours, his own
   guards too scared to open the door" on the real Yalta photo + poster "NOBODY OPENED / THE DOOR." → master loop "did his own men
