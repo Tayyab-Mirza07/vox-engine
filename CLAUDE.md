@@ -121,6 +121,10 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
     `mkdir -p ~/.claude/skills && cp -r skills/multi-angle-camera ~/.claude/skills/`. The DashScope backend needs a DashScope key and the
     host `dashscope.aliyuncs.com` allowed; without them use the skill's ElevenLabs `creative_edit_image` path (approximate angles).
     Owner decision 20 Dec 2026: use the ElevenLabs path by default (no DashScope key). Only for our own AI stills / 3D frames, never real people's photos.
+  - `horror-story-studio` (owner request 25 Dec 2026, adapted from the owner's third-party "Horror Story Studio" skill text) —
+    `skills/horror-story-studio/SKILL.md`, install with `cp -r skills/horror-story-studio ~/.claude/skills/`. Only the painted-plate
+    shot grammar: EMPTY AI background plates (no people), code-drawn shadows/hands/props, flame flicker, push-ins, red circle on covers.
+    No fiction, no AI faces. First test: 3 shots in ESCAPED · Napoleon (`docs/napoleon-brief.md`).
   - `VoiceStudio` — local TTS/transcription server (`http://localhost:3900`); needs the owner's PC (Remote Control) or a running backend.
     ElevenLabs stays the narrator voice; use VoiceStudio for word-level transcription/caption timing when it is reachable.
 
