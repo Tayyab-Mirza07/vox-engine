@@ -115,6 +115,14 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
     → skill `code-to-video-cpp`. `python3 -I ~/.claude/skills/code-to-video-cpp/scripts/styles.py find "<look>"` / `show N` / `extract N <dir>`,
     then `<dir>/run.sh --preview <frame>` (tested: #503 rainy tram street renders fine). Use for 3D cinematic shots (ships, cities,
     night streets) as full-frame stills/clips inside Remotion; render 1080×1920 for Shorts. Its "GPT-6.3-Astra review" step is not available here.
+  - **3D look checklist (owner, 25 Dec 2026, "8 keywords for better 3D scenes" PDF)** — every new `scripts/<ep>3d/shots.cpp` includes
+    the shared header `scripts/lib3d/look.h` and ticks all 8: (1) procedural detail, no plain boxes (`woodPlanks`, `sailCloth`, repeated
+    posts/windows/ports, ropes); (2) PBR materials (`Mat` + `shadePBR`: rough stone/rope, grainy wood, shiny brass/wet surfaces);
+    (3) instancing (`opRep`/`cellId`/`cellRand`: crowds as faceless silhouettes, rails, windows, varied per copy); (4) soft shadows
+    (`softShadow`, `ao`); (5) water shader (`waterNormal` + `fresnel`, reflect the scene and lamps); (6) emissive lights (`Lamp`,
+    `lampLight`, `lampGlow`: the lamp glows AND lights the walls near it); (7) particles (`emitParticles` + `splatParticles`: spray,
+    sparks, embers, snow, dust, slow but visible); (8) bloom + grade (`postFrame` with `Grade`: golden highs, deep blue shadows, contrast).
+    First user: Napoleon brig v2 (`docs/img/napoleon-3d-before-after.jpg`, ~3 s/frame at 540×960 × 4 spp). No ElevenLabs credits: all local.
   - `image-multiple-angles-3d-camera` (owner request 20 Dec 2026) — Gradio + Three.js app that re-renders one image from a chosen camera
     angle (8 azimuths × 4 elevations × close/medium/wide) with Qwen-Image-Edit-Plus via Alibaba DashScope. Not a Claude skill itself:
     wrapped as the repo skill `skills/multi-angle-camera/SKILL.md` — install each session with
