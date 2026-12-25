@@ -133,6 +133,12 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
     `skills/horror-story-studio/SKILL.md`, install with `cp -r skills/horror-story-studio ~/.claude/skills/`. Only the painted-plate
     shot grammar: EMPTY AI background plates (no people), code-drawn shadows/hands/props, flame flicker, push-ins, red circle on covers.
     No fiction, no AI faces. First test: 3 shots in ESCAPED · Napoleon (`docs/napoleon-brief.md`).
+  - `animation-director` (owner request 25 Dec 2026, third-party MIT skill by @techmahawar) — `skills/animation-director/`
+    (install with `cp -r skills/animation-director ~/.claude/skills/`; our rules in `skills/animation-director/CHRONOS.md`).
+    **Every new video:** write the direction sheet (story beats + one peak with quiet before it, movement, light, camera, sound) into
+    `structure.direction` and apply Disney's 12 principles to all drawn props and 3D shots (ease, wind-up, overshoot/settle, lagging
+    ropes/cloth, never fully still). **Lighthouse 3D look** is the owner's preferred 3D style: storm/rain, warm lamp vs cold blue,
+    glowing screens, POV hands, handheld drift, bloom + particles, faceless figures, captions with one highlighted keyword.
   - `VoiceStudio` — local TTS/transcription server (`http://localhost:3900`); needs the owner's PC (Remote Control) or a running backend.
     ElevenLabs stays the narrator voice; use VoiceStudio for word-level transcription/caption timing when it is reachable.
 
@@ -484,6 +490,7 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Result (owner, 24 Dec 2026, 2 h after upload): 200 views, 5 likes, APV not calculated yet (JFK pace for comparison: 530 views in 3 h 40 min).
   Owner, 25 Dec 2026: Hitler and JFK also did well ("hit chali") on the Facebook page and Instagram → keep posting every Short
   on FB + IG; big-name FINAL HOURS (dictators, presidents) work across all three platforms. Numbers still to collect.
+  Followers since the JFK + Hitler uploads (owner, 25 Dec 2026): Facebook profile ~25, Instagram ~30.
 - `Stalin` — FINAL HOURS #14: Stalin's last days (28 Feb – 5 Mar 1953: hook "Stalin lay dying on the floor for hours, his own
   guards too scared to open the door" on the real Yalta photo + poster "NOBODY OPENED / THE DOOR." → master loop "did his own men
   let him die?" → dinner at the country house with his four closest men until ~4 AM → "go to bed, I won't need you" (a guard's
