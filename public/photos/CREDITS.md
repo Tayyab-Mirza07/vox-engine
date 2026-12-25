@@ -81,3 +81,19 @@ Each is used as an "alive" clip (`3d/a-*.mp4`, `scripts/alive.py`: depth paralla
 - 3D shots `3d/A|B.mp4` (gaslit passage with the empty chair, an 1860s theatre with plain unstarred bunting) are our own code
   renders (`scripts/lincoln3d/shots.cpp`), labelled "3D ILLUSTRATION". The shooting and the wound are never shown.
 - CTA still: a frame from our own JFK Short (`videos/jfk-final.mp4`).
+
+## Napoleon 1815 — ESCAPED (`public/napoleon/`)
+All real images are public domain; credits shown on screen. Each is used as an "alive" clip (`3d/a-*.mp4`, `scripts/alive.py`).
+- `photos/david.jpg`, `photos/david-face.jpg` (frame 1, cover): Jacques-Louis David, "The Emperor Napoleon in His Study at the
+  Tuileries", 1812, National Gallery of Art, Washington (Samuel H. Kress Collection), PD, via Wikimedia Commons.
+- `photos/elba.jpg`, `photos/elba-close.jpg`: "Napoleon's return from the Island of Elba, March 7th 1815", engraving by
+  J. Sanders after Charles de Steuben, c. 1875, Library of Congress item 2009633691, "No known restrictions on publication".
+- `photos/ney.jpg`: portrait of Marshal Michel Ney (Commons File:Marechal_Ney.jpg), PD (19th-century painting).
+- `photos/waterloo.jpg`: Clément-Auguste Andrieux, "La bataille de Waterloo", 1852, PD, via Wikimedia Commons (crop).
+- AI illustrations (ElevenLabs gpt-image-2.5-sunburst, labelled "AI ILLUSTRATION"): `ai/` study, harbour, helena (EMPTY
+  painted plates, the `horror-story-studio` test: no people; the bicorne shadow on the study wall is drawn in code), alps
+  (a column of soldiers seen from far behind, no faces), palace (a carriage leaving in rain, figures from behind). No text,
+  flags or real person's likeness.
+- 3D shot `3d/A.mp4` (an unmarked brig leaving a moonlit island harbour) is our own code render (`scripts/napoleon3d/shots.cpp`),
+  labelled "3D ILLUSTRATION".
+- CTA still: a frame from our own Alcatraz Short (same still as `public/alcatraz2/cta/alcatraz.jpg`).

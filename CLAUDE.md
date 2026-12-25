@@ -509,6 +509,19 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   restrictions") + 5 AI stills, all as alive clips; 3D from `scripts/lincoln3d/shots.cpp` (A gaslit passage to the box door with the empty chair,
   B the 1865 theatre from the stalls, plain unstarred bunting); earshot `lc-*` effects (laugh, applause, cheer, gasp, steam, horse, timpani, waves);
   Mary Celeste music re-used (trimmed); 2:43; cover `CoverLincoln` (hero Gardner 1865, stamp "EMPTY CHAIR").
+- `Napoleon` — ESCAPED · NAPOLEON: the escape from Elba (hook "They locked Napoleon on a tiny island. Ten months later, he sailed
+  back to take France." on David's 1812 portrait + poster "HE ESCAPED. / TOOK FRANCE BACK." → master loop "the soldiers sent to shoot him
+  cheered him instead. How?" → Apr 1814 abdication → Elba, emperor of ~12,000, British officer watching, ~1,000 soldiers → papers, unpopular
+  Louis XVIII, half-pay veterans → officer away, 26 Feb 1815 brig out of the harbour → royal warship passes, men below deck → 1 Mar landing,
+  Alps road (Route Napoléon) → 7 Mar Laffrey, regiment blocks the road → quiz "what did he do? A turned back B walked up alone C paid them" → B,
+  "here I am" (as the story is told) → they join him → Ney's "iron cage" → Ney joins, king flees 19 Mar, palace 20 Mar, no battle → legend vs
+  truth: the "monster → His Majesty" headlines list was made up later → ~100 days, Waterloo → Saint Helena, ~1,200 mi from Africa → d. 1821 aged 51
+  → CTA Alcatraz); `src/napoleon/Video.tsx` (Lincoln icon template + `RouteMap`, `BigCount`, `Stamp`), `public/napoleon/{vo,photos,ai,3d,cta,music.mp3}`.
+  **First `horror-story-studio` painted-plate test** (lines 5, 7, 19): EMPTY AI plates (Elba study, harbour steps, Saint Helena room) +
+  code-drawn bicorne shadow with candle flicker (`StudyShadow`), lantern flicker (`LanternGlow`), drifting light shaft (`LightShaft`).
+  PD paintings (David, Steuben engraving via LOC, Ney portrait, Andrieux Waterloo) + 5 AI stills, all as `scripts/alive.py` clips; 3D brig from
+  `scripts/napoleon3d/shots.cpp`; earshot `np-*` effects (drum roll, cheer, flag, hooves, march, reload, thunder, rip, page); Mary Celeste
+  music re-used (atempo 0.974); 2:56; cover `CoverNapoleon` (hero David face, stamp "1,000 MEN").
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
