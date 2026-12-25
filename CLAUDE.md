@@ -410,6 +410,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   music re-used (trimmed); 2:12; cover `CoverColton`. Parts 2 ("C'ya!", chalk footprints, FBI) and 3 (Bahamas, boat chase, film money to
   victims) only if Part 1 gets ≥65% stayed to watch.
   Result (owner screenshot, 22 Dec 2026): 12 views / 1 like after 21 h — flop; Parts 2–3 dropped.
+  Cover redone 25 Dec 2026 (owner request): hero layout with the AI cockpit still (hooded teen from behind, moonlit islands), labelled
+  "AI ILLUSTRATION · NOT A REAL PHOTO" (he is alive: never a real or AI face), tag "THE BAREFOOT BANDIT · 2008".
 - `Apollo8` — SURVIVED #4 (post 24 Dec 2026), first Short with **no written labels** (owner request 21 Dec 2026: "text likha hua
   NAHI, uski jagah animated icons" + "3D photo" camera effect): hook "On Christmas Eve, three men flew behind the Moon. If one engine
   failed, they would never come home." on the real Earthrise photo + poster "ONE ENGINE. / NO BACKUP." → master loop "would that one
