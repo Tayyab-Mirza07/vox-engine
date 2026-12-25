@@ -105,7 +105,7 @@ const ShotView: React.FC<{s: Shot; i: number}> = ({s, i}) => {
   if (s.clip) {
     return (
       <AbsoluteFill style={{opacity: op, background: '#000'}}>
-        <OffthreadVideo src={staticFile(s.src)} muted startFrom={fitClip(s.src, s.clip.start ?? 0, len).start} playbackRate={fitClip(s.src, s.clip.start ?? 0, len).rate} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${s.clip.scale ?? 1})`, transformOrigin: s.clip.origin ?? '50% 50%', filter: s.gray ? 'grayscale(1) brightness(0.8)' : undefined}} />
+        <OffthreadVideo src={staticFile(s.src)} muted startFrom={fitClip(s.src, s.clip.start ?? 0, len).start} playbackRate={fitClip(s.src, s.clip.start ?? 0, len).rate} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${(s.clip.scale ?? 1) * (1 + 0.05 * ease)}) translate(${0.6 * Math.sin(frame / 53 + i)}%, ${0.4 * Math.cos(frame / 61 + i)}%)`, transformOrigin: s.clip.origin ?? '50% 50%', filter: s.gray ? 'grayscale(1) brightness(0.8)' : undefined}} />
         <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0) 20%, rgba(0,0,0,0) 64%, rgba(0,0,0,0.55) 100%)'}} />
       </AbsoluteFill>
     );
@@ -233,6 +233,21 @@ const Flash: React.FC = () => {
     if (d >= 0 && d < 8) o = Math.max(o, 1 - d / 8);
   }
   return o > 0 ? <AbsoluteFill style={{background: '#fff', opacity: o * 0.45, mixBlendMode: 'screen'}} /> : null;
+};
+
+
+/** Grade over every shot (Motion Director light rules): a 35 % edge vignette and ~3 % moving film grain. */
+const Grade: React.FC = () => {
+  const frame = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 62% at 50% 45%, rgba(0,0,0,0) 55%, rgba(4,6,14,0.35) 100%)'}} />
+      <svg width={1080} height={1920} style={{position: 'absolute', inset: 0, opacity: 0.05, mixBlendMode: 'overlay'}}>
+        <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={frame % 24} /></filter>
+        <rect width={1080} height={1920} filter="url(#grain)" />
+      </svg>
+    </AbsoluteFill>
+  );
 };
 
 /** The crash itself is never shown: a hard cut to black on "hit", the picture comes back slowly (the one peak of the film). */
@@ -548,6 +563,7 @@ export const Diana: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem
           </Sequence>
         ))}
       </Camera>
+      <Grade />
       <Flash />
       <Blackout />
 

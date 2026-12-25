@@ -139,6 +139,10 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
     `structure.direction` and apply Disney's 12 principles to all drawn props and 3D shots (ease, wind-up, overshoot/settle, lagging
     ropes/cloth, never fully still). **Lighthouse 3D look** is the owner's preferred 3D style: storm/rain, warm lamp vs cold blue,
     glowing screens, POV hands, handheld drift, bloom + particles, faceless figures, captions with one highlighted keyword.
+  - `motion-director` (owner request 25 Dec 2026, third-party skill by Pawan Joshi @b.w.pawan, text-only) — its rules are restated as
+    "Motion numbers" in `skills/animation-director/CHRONOS.md` (easing curves, 30–80 ms stagger, exits faster than entrances, soft tinted
+    shadows, bloom on the brightest ~5 %, vignette + 2–4 % grain, camera never locked, parallax, a one-line shot plan per beat). Use them
+    in every new video together with the direction sheet. First user: Diana (clip push-in/drift + `Grade` vignette/grain).
   - `VoiceStudio` — local TTS/transcription server (`http://localhost:3900`); needs the owner's PC (Remote Control) or a running backend.
     ElevenLabs stays the narrator voice; use VoiceStudio for word-level transcription/caption timing when it is reachable.
 
