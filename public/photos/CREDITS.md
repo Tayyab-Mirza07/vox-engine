@@ -124,3 +124,8 @@ All real images are public domain; credits shown on screen. Each is used as an "
   (`scripts/elvis3d/shots.cpp`), labelled "3D ILLUSTRATION". The concert ticket is drawn in code (generic, no real ticket design).
 - No photos of Ginger Alden or Lisa Marie Presley; the men arrested at the cemetery are not named. CTA still: our own Diana cover
   (`videos/diana-thumbnail.png`).
+
+## Hindi horror short #1 — "कुएँ वाली आवाज़" (`public/kuan/`, FICTION, separate horror channel)
+- Original fictional story. All pictures are AI illustrations (ElevenLabs gpt-image-2.5-sunburst) of fictional characters and
+  places: `ai/` well, dadi, raju, door, down, ghost; animated with `scripts/alive.py` (`3d/a-*.mp4`). No real person or place.
+- Voice: ElevenLabs library voice "Shardul K - Deep Horror Storyteller". Sound effects: earshot `ku-*`; drone bed made in ffmpeg.

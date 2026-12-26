@@ -584,6 +584,13 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
   earthworks); 16 segments with 12-frame cross-fades; music = Isdal+Flannan+Fitz library tracks cross-faded; thumbnail `AquiryThumb` (16:9).
+- `Kuan` — **Hindi horror short #1 (FICTION, owner request 26 Dec 2026, for a NEW Hindi horror channel, never Chronos)**: "कुएँ वाली
+  आवाज़" (a boy hears his mother's voice from the village well at 3 AM, then her voice from inside the house too; the well says "it isn't
+  me"; jump scare = hard cut to the face in the well; loop question "who was in the house?"); `src/kuan/{script.json,Video.tsx}`
+  (`Kuan`, cover `KuanThumb`), `public/kuan/{vo,ai,3d,music.mp3}`. Style after the owner's @aakhriframe_ village reel (style only, own
+  story): 6 AI stills (stylised 3D look) as alive clips, Hindi captions in Mukta 800, title in Rozha One, "काल्पनिक कहानी · FICTION" tag;
+  voice "Shardul K - Deep Horror Storyteller" (`Aano0MRpH01ekWzUtv60`, eleven_v4, Hindi); earshot `ku-*` + `ku-sting`; ffmpeg drone
+  bed that cuts out ~1.3 s before the scare; 0:59; ~1,500 ElevenLabs credits. `build-timings.mjs` now splits sentences on "।" and "…".
 - **Hindi horror-mystery channel (planned, owner 25 Dec 2026):** plan in `docs/horror-channel-plan.md` (true haunted places, legend vs records,
   lighthouse 3D + painted plates, Hindi ElevenLabs narrator). Not before 3–4 weeks of daily Chronos Shorts; then 3 test Shorts (Bhangarh,
   Kuldhara, Dumas) and keep it only if one reaches ≥65% stayed to watch or 1K+ views.

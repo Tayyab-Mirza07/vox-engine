@@ -28,7 +28,7 @@ const silences = (file) => {
 const weight = (w) => {
   const bare = w.replace(/[.,?!:;]+$/, '');
   const say = spoken[bare] ?? bare;
-  return say.replace(/[^a-z0-9]/gi, '').length + 1.5;
+  return say.replace(/[^\p{L}\p{N}]/gu, '').length + 1.5;
 };
 const sum = (words) => words.reduce((a, w) => a + weight(w), 0);
 
@@ -90,7 +90,7 @@ const lines = script.lines.map((text, i) => {
   // Single-letter initials ("Arthur M. Anderson") do not end a sentence.
   const sentenceTexts = text
     .replace(/\b([A-Z])\.(?= [A-Z])/g, '$1\u2024')
-    .match(/[^.?!]+[.?!]+/g)
+    .match(/[^.?!।…]+[.?!।…]+/g)
     .map((s) => s.trim().replace(/\u2024/g, '.'));
   const sentenceWords = sentenceTexts.map((s) => s.split(/\s+/));
   // Estimate where each sentence ends if speech were evenly paced, then snap to pauses.
