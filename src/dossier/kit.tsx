@@ -411,7 +411,7 @@ export const CaptionBar: React.FC<{lines: Line[]; top?: number; keys?: number[]}
           const spoken = t >= w.end;
           return (
             keys && keys.some((k) => Math.abs(k - w.start) < 0.005) && (active || spoken) ? (
-              <span key={i} style={{color: '#fff', background: RED, borderRadius: 10, padding: '0 10px', margin: '0 -6px', display: 'inline-block', transform: `scale(${active ? 1.1 : 1.04}) rotate(-1.5deg)`}}>{w.w}</span>
+              <span key={i} style={{color: '#fff', background: RED, borderRadius: 10, padding: '0 10px', margin: '0 -1px', display: 'inline-block', transform: `scale(${active ? 1.1 : 1.04}) rotate(-1.5deg)`}}>{w.w}</span>
             ) : (
               <span key={i} style={{color: active ? HI : PAPER, opacity: active || spoken ? 1 : 0.5, display: 'inline-block', transform: `scale(${active ? 1.06 : 1})`}}>{w.w}</span>
             )
