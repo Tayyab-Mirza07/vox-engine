@@ -563,6 +563,23 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   with flowers + candles; `render.sh`, 540×960 → 1080×1920) + 5 EMPTY AI plates and the CC BY-SA 2.0 John Mathew Smith photo as alive
   clips. No photos of Dodi, Henri Paul, Rees-Jones (alive) or the sons; paparazzi not named. Earshot `di-*` effects (shutters,
   motorbike, engine, car doors, jet, glass, heart, gong); Kemper music re-used (trimmed); 2:56; cover `CoverDiana` (hero 1997 photo).
+- `Elvis` — FINAL HOURS #17: Elvis Presley's last day (hook "One day before a sold-out show, Elvis Presley was found dead in his own
+  home." on the 1957 PD publicity photo + poster "ONE DAY / BEFORE THE SHOW." → master loop "the fans already holding tickets did
+  something nobody expected" → Aug 1977 Graceland, 42 → tired, pills, "the King is finished" → tour starts tomorrow, Portland, Maine,
+  sold out → sore tooth, late-evening dentist → home after midnight with Ginger Alden, Lisa Marie (9) visiting → quiz "what was he
+  doing at 4 AM? A TV B racquetball C recording" → B, with cousin Billy → piano in the same building, last song "Blue Eyes Crying in
+  the Rain" → dawn, a book, "Okay, I won't." → PEAK: ~2 PM she finds him (hard cut to black, nothing shown) → 3:30 PM Baptist
+  Memorial, 42 → official cause heart, drugs debated → the plane to Maine never left, Carter "deprives our country of a part of
+  itself" → crowds, buried next to his mother → 29 Aug three men arrested near the grave, charged only with trespassing → Oct 1977
+  moved to the Graceland garden → payoff: many Maine fans never asked for their $15 back and still keep the tickets → CTA Diana
+  FINAL HOURS #16); `src/elvis/Video.tsx` (Diana template + drawn `Ticket` card with stamps), `public/elvis/{vo,photos,ai,3d,cta,music.mp3}`.
+  Lighthouse 3D from `scripts/elvis3d/shots.cpp` (look.h; A generic columned mansion at night with fireflies, B grand piano under a
+  swaying lamp with dust, D night garden with a fountain + candles; `render.sh`) + 5 EMPTY AI plates and 2 PD photos (1957 MGM
+  publicity, 1970 Nixon meeting by Ollie Atkins) as alive clips (`--tone none`). Ginger Alden and Lisa Marie never pictured; the
+  arrested men not named; no AI likeness. Earshot `el-*` effects (ball bounces, siren, phone, crowd, ticket rip, page, fountain,
+  engine, car door); Fitzgerald music re-used (atempo 0.953); 1.2 s pause after the quiz (apad on line 8); 2:52; cover `CoverElvis`
+  (hero 1957 photo, stamp "AUG 16, 1977"). Commons search API and LOC were both down/429 this session: the two photos came straight
+  from `upload.wikimedia.org/.../thumb/<h0>/<h01>/<name>/1280px-<name>` (md5 of the file name gives the hash path).
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

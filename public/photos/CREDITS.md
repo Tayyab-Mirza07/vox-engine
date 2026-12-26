@@ -108,3 +108,19 @@ All real images are public domain; credits shown on screen. Each is used as an "
 - 3D shots `3d/A–D.mp4` (hotel back door + unbadged car, river road, the underpass pillars — no car, no crash —, palace gates with
   flowers and candles) are our own code renders (`scripts/diana3d/shots.cpp`), labelled "3D ILLUSTRATION".
 - No photos of Dodi Fayed, Henri Paul, Trevor Rees-Jones or the princes. CTA still: our own JFK cover (`videos/jfk-thumbnail.png`).
+
+## Elvis Presley 1977 — FINAL HOURS #17 (`public/elvis/`)
+- `photos/e1957.jpg` (frame 1, cover, alive clip `3d/a-1957.mp4`): Elvis Presley in a publicity photo for *Jailhouse Rock*
+  (MGM, 1957), public domain (published without a copyright notice), via Wikimedia Commons
+  (File:Elvis_Presley_promoting_Jailhouse_Rock.jpg). Credit shown on screen and on the cover.
+- `photos/nixon1970.jpg` (alive clip `3d/a-nixon.mp4`): Elvis Presley meets President Richard Nixon in the Oval Office,
+  21 Dec 1970, photo by Ollie Atkins, White House Photo Office (National Archives), public domain (US federal work), via
+  Wikimedia Commons (File:Elvis-nixon.jpg).
+- AI illustrations (ElevenLabs gpt-image-2.5-sunburst, labelled "AI ILLUSTRATION · EMPTY SCENE"): `ai/` court (empty racquetball
+  court, racquets on the floor), hall (empty upstairs hallway, a book on a chair), hospital (empty corridor), gates (closed iron
+  gates with flowers and candles), arena (empty concert arena, one spotlight). All EMPTY plates: no people, no likeness of Elvis.
+- 3D shots `3d/A.mp4`, `B.mp4`, `D.mp4` (a generic white-columned mansion at night — not Graceland's exact facade —, a grand piano
+  under one hanging lamp, a night garden with a fountain and candles — no graves —) are our own code renders
+  (`scripts/elvis3d/shots.cpp`), labelled "3D ILLUSTRATION". The concert ticket is drawn in code (generic, no real ticket design).
+- No photos of Ginger Alden or Lisa Marie Presley; the men arrested at the cemetery are not named. CTA still: our own Diana cover
+  (`videos/diana-thumbnail.png`).

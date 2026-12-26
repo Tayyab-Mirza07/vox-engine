@@ -1,0 +1,2880 @@
+{
+ "total": 171.975,
+ "lines": [
+  {
+   "index": 0,
+   "file": "elvis/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.303,
+   "sentences": [
+    {
+     "text": "One day before a sold-out show, Elvis Presley was found dead in his own home.",
+     "start": 0.42,
+     "end": 5.28,
+     "words": [
+      {
+       "w": "One",
+       "start": 0.42,
+       "end": 0.713
+      },
+      {
+       "w": "day",
+       "start": 0.713,
+       "end": 1.006
+      },
+      {
+       "w": "before",
+       "start": 1.006,
+       "end": 1.495
+      },
+      {
+       "w": "a",
+       "start": 1.495,
+       "end": 1.658
+      },
+      {
+       "w": "sold-out",
+       "start": 1.658,
+       "end": 2.212
+      },
+      {
+       "w": "show,",
+       "start": 2.212,
+       "end": 2.57
+      },
+      {
+       "w": "Elvis",
+       "start": 2.779,
+       "end": 3.107
+      },
+      {
+       "w": "Presley",
+       "start": 3.107,
+       "end": 3.537
+      },
+      {
+       "w": "was",
+       "start": 3.537,
+       "end": 3.764
+      },
+      {
+       "w": "found",
+       "start": 3.764,
+       "end": 4.093
+      },
+      {
+       "w": "dead",
+       "start": 4.093,
+       "end": 4.371
+      },
+      {
+       "w": "in",
+       "start": 4.371,
+       "end": 4.547
+      },
+      {
+       "w": "his",
+       "start": 4.547,
+       "end": 4.775
+      },
+      {
+       "w": "own",
+       "start": 4.775,
+       "end": 5.002
+      },
+      {
+       "w": "home.",
+       "start": 5.002,
+       "end": 5.28
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "elvis/vo/line1.mp3",
+   "start": 5.693,
+   "dur": 7.131,
+   "sentences": [
+    {
+     "text": "And the fans already holding tickets to that show did something nobody expected.",
+     "start": 5.693,
+     "end": 10.223,
+     "words": [
+      {
+       "w": "And",
+       "start": 5.693,
+       "end": 5.929
+      },
+      {
+       "w": "the",
+       "start": 5.929,
+       "end": 6.164
+      },
+      {
+       "w": "fans",
+       "start": 6.164,
+       "end": 6.452
+      },
+      {
+       "w": "already",
+       "start": 6.452,
+       "end": 6.897
+      },
+      {
+       "w": "holding",
+       "start": 6.897,
+       "end": 7.342
+      },
+      {
+       "w": "tickets",
+       "start": 7.342,
+       "end": 7.788
+      },
+      {
+       "w": "to",
+       "start": 7.788,
+       "end": 7.971
+      },
+      {
+       "w": "that",
+       "start": 7.971,
+       "end": 8.259
+      },
+      {
+       "w": "show",
+       "start": 8.259,
+       "end": 8.547
+      },
+      {
+       "w": "did",
+       "start": 8.547,
+       "end": 8.783
+      },
+      {
+       "w": "something",
+       "start": 8.783,
+       "end": 9.332
+      },
+      {
+       "w": "nobody",
+       "start": 9.332,
+       "end": 9.725
+      },
+      {
+       "w": "expected.",
+       "start": 9.725,
+       "end": 10.223
+      }
+     ]
+    },
+    {
+     "text": "To see why, go back to his last night.",
+     "start": 10.437,
+     "end": 12.579,
+     "words": [
+      {
+       "w": "To",
+       "start": 10.437,
+       "end": 10.649
+      },
+      {
+       "w": "see",
+       "start": 10.649,
+       "end": 10.922
+      },
+      {
+       "w": "why,",
+       "start": 10.922,
+       "end": 11.195
+      },
+      {
+       "w": "go",
+       "start": 11.427,
+       "end": 11.566
+      },
+      {
+       "w": "back",
+       "start": 11.566,
+       "end": 11.784
+      },
+      {
+       "w": "to",
+       "start": 11.784,
+       "end": 11.923
+      },
+      {
+       "w": "his",
+       "start": 11.923,
+       "end": 12.102
+      },
+      {
+       "w": "last",
+       "start": 12.102,
+       "end": 12.321
+      },
+      {
+       "w": "night.",
+       "start": 12.321,
+       "end": 12.579
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "elvis/vo/line2.mp3",
+   "start": 12.964,
+   "dur": 10.606,
+   "sentences": [
+    {
+     "text": "August 1977.",
+     "start": 12.964,
+     "end": 13.53,
+     "words": [
+      {
+       "w": "August",
+       "start": 12.964,
+       "end": 13.291
+      },
+      {
+       "w": "1977.",
+       "start": 13.291,
+       "end": 13.53
+      }
+     ]
+    },
+    {
+     "text": "Graceland, his mansion in Memphis, in the American South.",
+     "start": 13.728,
+     "end": 18.545,
+     "words": [
+      {
+       "w": "Graceland,",
+       "start": 13.728,
+       "end": 14.979
+      },
+      {
+       "w": "his",
+       "start": 15.193,
+       "end": 15.302
+      },
+      {
+       "w": "mansion",
+       "start": 15.302,
+       "end": 15.507
+      },
+      {
+       "w": "in",
+       "start": 15.507,
+       "end": 15.592
+      },
+      {
+       "w": "Memphis,",
+       "start": 15.592,
+       "end": 15.797
+      },
+      {
+       "w": "in",
+       "start": 16.096,
+       "end": 16.453
+      },
+      {
+       "w": "the",
+       "start": 16.453,
+       "end": 16.912
+      },
+      {
+       "w": "American",
+       "start": 16.912,
+       "end": 17.882
+      },
+      {
+       "w": "South.",
+       "start": 17.882,
+       "end": 18.545
+      }
+     ]
+    },
+    {
+     "text": "Elvis is forty-two, and he has sold more records than almost anyone alive.",
+     "start": 18.747,
+     "end": 23.57,
+     "words": [
+      {
+       "w": "Elvis",
+       "start": 18.747,
+       "end": 19.194
+      },
+      {
+       "w": "is",
+       "start": 19.194,
+       "end": 19.434
+      },
+      {
+       "w": "forty-two,",
+       "start": 19.434,
+       "end": 20.088
+      },
+      {
+       "w": "and",
+       "start": 20.378,
+       "end": 20.622
+      },
+      {
+       "w": "he",
+       "start": 20.622,
+       "end": 20.811
+      },
+      {
+       "w": "has",
+       "start": 20.811,
+       "end": 21.055
+      },
+      {
+       "w": "sold",
+       "start": 21.055,
+       "end": 21.352
+      },
+      {
+       "w": "more",
+       "start": 21.352,
+       "end": 21.65
+      },
+      {
+       "w": "records",
+       "start": 21.65,
+       "end": 22.109
+      },
+      {
+       "w": "than",
+       "start": 22.109,
+       "end": 22.407
+      },
+      {
+       "w": "almost",
+       "start": 22.407,
+       "end": 22.813
+      },
+      {
+       "w": "anyone",
+       "start": 22.813,
+       "end": 23.218
+      },
+      {
+       "w": "alive.",
+       "start": 23.218,
+       "end": 23.57
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "elvis/vo/line3.mp3",
+   "start": 23.71,
+   "dur": 8.411,
+   "sentences": [
+    {
+     "text": "But he is tired and unwell.",
+     "start": 23.71,
+     "end": 25.848,
+     "words": [
+      {
+       "w": "But",
+       "start": 23.71,
+       "end": 24.031
+      },
+      {
+       "w": "he",
+       "start": 24.031,
+       "end": 24.28
+      },
+      {
+       "w": "is",
+       "start": 24.28,
+       "end": 24.53
+      },
+      {
+       "w": "tired",
+       "start": 24.53,
+       "end": 24.993
+      },
+      {
+       "w": "and",
+       "start": 24.993,
+       "end": 25.314
+      },
+      {
+       "w": "unwell.",
+       "start": 25.314,
+       "end": 25.848
+      }
+     ]
+    },
+    {
+     "text": "He has gained weight, his doctors prescribe him pills, and some critics say the King is finished.",
+     "start": 26.047,
+     "end": 31.924,
+     "words": [
+      {
+       "w": "He",
+       "start": 26.047,
+       "end": 26.201
+      },
+      {
+       "w": "has",
+       "start": 26.201,
+       "end": 26.399
+      },
+      {
+       "w": "gained",
+       "start": 26.399,
+       "end": 26.729
+      },
+      {
+       "w": "weight,",
+       "start": 26.729,
+       "end": 27.059
+      },
+      {
+       "w": "his",
+       "start": 27.353,
+       "end": 27.581
+      },
+      {
+       "w": "doctors",
+       "start": 27.581,
+       "end": 28.011
+      },
+      {
+       "w": "prescribe",
+       "start": 28.011,
+       "end": 28.543
+      },
+      {
+       "w": "him",
+       "start": 28.543,
+       "end": 28.77
+      },
+      {
+       "w": "pills,",
+       "start": 28.77,
+       "end": 29.099
+      },
+      {
+       "w": "and",
+       "start": 29.327,
+       "end": 29.581
+      },
+      {
+       "w": "some",
+       "start": 29.581,
+       "end": 29.892
+      },
+      {
+       "w": "critics",
+       "start": 29.892,
+       "end": 30.372
+      },
+      {
+       "w": "say",
+       "start": 30.372,
+       "end": 30.626
+      },
+      {
+       "w": "the",
+       "start": 30.626,
+       "end": 30.88
+      },
+      {
+       "w": "King",
+       "start": 30.88,
+       "end": 31.19
+      },
+      {
+       "w": "is",
+       "start": 31.19,
+       "end": 31.388
+      },
+      {
+       "w": "finished.",
+       "start": 31.388,
+       "end": 31.924
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "elvis/vo/line4.mp3",
+   "start": 32.261,
+   "dur": 5.825,
+   "sentences": [
+    {
+     "text": "Still, a new tour starts tomorrow.",
+     "start": 32.261,
+     "end": 34.604,
+     "words": [
+      {
+       "w": "Still,",
+       "start": 32.261,
+       "end": 32.761
+      },
+      {
+       "w": "a",
+       "start": 33.037,
+       "end": 33.17
+      },
+      {
+       "w": "new",
+       "start": 33.17,
+       "end": 33.409
+      },
+      {
+       "w": "tour",
+       "start": 33.409,
+       "end": 33.701
+      },
+      {
+       "w": "starts",
+       "start": 33.701,
+       "end": 34.1
+      },
+      {
+       "w": "tomorrow.",
+       "start": 34.1,
+       "end": 34.604
+      }
+     ]
+    },
+    {
+     "text": "The first two shows, in Portland, Maine, are sold out.",
+     "start": 34.836,
+     "end": 37.893,
+     "words": [
+      {
+       "w": "The",
+       "start": 34.836,
+       "end": 35.082
+      },
+      {
+       "w": "first",
+       "start": 35.082,
+       "end": 35.437
+      },
+      {
+       "w": "two",
+       "start": 35.437,
+       "end": 35.682
+      },
+      {
+       "w": "shows,",
+       "start": 35.682,
+       "end": 36.037
+      },
+      {
+       "w": "in",
+       "start": 36.037,
+       "end": 36.228
+      },
+      {
+       "w": "Portland,",
+       "start": 36.228,
+       "end": 36.747
+      },
+      {
+       "w": "Maine,",
+       "start": 36.747,
+       "end": 37.102
+      },
+      {
+       "w": "are",
+       "start": 37.102,
+       "end": 37.347
+      },
+      {
+       "w": "sold",
+       "start": 37.347,
+       "end": 37.647
+      },
+      {
+       "w": "out.",
+       "start": 37.647,
+       "end": 37.893
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "elvis/vo/line5.mp3",
+   "start": 38.227,
+   "dur": 6.426,
+   "sentences": [
+    {
+     "text": "Tonight he has one problem: a sore tooth.",
+     "start": 38.227,
+     "end": 41.31,
+     "words": [
+      {
+       "w": "Tonight",
+       "start": 38.227,
+       "end": 38.777
+      },
+      {
+       "w": "he",
+       "start": 38.777,
+       "end": 39.003
+      },
+      {
+       "w": "has",
+       "start": 39.003,
+       "end": 39.295
+      },
+      {
+       "w": "one",
+       "start": 39.295,
+       "end": 39.586
+      },
+      {
+       "w": "problem:",
+       "start": 39.586,
+       "end": 40.136
+      },
+      {
+       "w": "a",
+       "start": 40.345,
+       "end": 40.511
+      },
+      {
+       "w": "sore",
+       "start": 40.511,
+       "end": 40.877
+      },
+      {
+       "w": "tooth.",
+       "start": 40.877,
+       "end": 41.31
+      }
+     ]
+    },
+    {
+     "text": "So late in the evening, he drives to his dentist.",
+     "start": 41.538,
+     "end": 44.423,
+     "words": [
+      {
+       "w": "So",
+       "start": 41.538,
+       "end": 41.728
+      },
+      {
+       "w": "late",
+       "start": 41.728,
+       "end": 42.027
+      },
+      {
+       "w": "in",
+       "start": 42.027,
+       "end": 42.217
+      },
+      {
+       "w": "the",
+       "start": 42.217,
+       "end": 42.462
+      },
+      {
+       "w": "evening,",
+       "start": 42.462,
+       "end": 42.924
+      },
+      {
+       "w": "he",
+       "start": 43.123,
+       "end": 43.289
+      },
+      {
+       "w": "drives",
+       "start": 43.289,
+       "end": 43.643
+      },
+      {
+       "w": "to",
+       "start": 43.643,
+       "end": 43.809
+      },
+      {
+       "w": "his",
+       "start": 43.809,
+       "end": 44.021
+      },
+      {
+       "w": "dentist.",
+       "start": 44.021,
+       "end": 44.423
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "elvis/vo/line6.mp3",
+   "start": 44.793,
+   "dur": 7.262,
+   "sentences": [
+    {
+     "text": "He gets home after midnight with his fiancée, Ginger Alden.",
+     "start": 44.793,
+     "end": 48.301,
+     "words": [
+      {
+       "w": "He",
+       "start": 44.793,
+       "end": 44.991
+      },
+      {
+       "w": "gets",
+       "start": 44.991,
+       "end": 45.302
+      },
+      {
+       "w": "home",
+       "start": 45.302,
+       "end": 45.613
+      },
+      {
+       "w": "after",
+       "start": 45.613,
+       "end": 45.981
+      },
+      {
+       "w": "midnight",
+       "start": 45.981,
+       "end": 46.519
+      },
+      {
+       "w": "with",
+       "start": 46.519,
+       "end": 46.83
+      },
+      {
+       "w": "his",
+       "start": 46.83,
+       "end": 47.084
+      },
+      {
+       "w": "fiancée,",
+       "start": 47.084,
+       "end": 47.509
+      },
+      {
+       "w": "Ginger",
+       "start": 47.509,
+       "end": 47.933
+      },
+      {
+       "w": "Alden.",
+       "start": 47.933,
+       "end": 48.301
+      }
+     ]
+    },
+    {
+     "text": "His daughter, Lisa Marie, nine years old, is visiting.",
+     "start": 48.522,
+     "end": 51.815,
+     "words": [
+      {
+       "w": "His",
+       "start": 48.522,
+       "end": 48.789
+      },
+      {
+       "w": "daughter,",
+       "start": 48.789,
+       "end": 49.352
+      },
+      {
+       "w": "Lisa",
+       "start": 49.352,
+       "end": 49.646
+      },
+      {
+       "w": "Marie,",
+       "start": 49.646,
+       "end": 49.994
+      },
+      {
+       "w": "nine",
+       "start": 50.167,
+       "end": 50.424
+      },
+      {
+       "w": "years",
+       "start": 50.424,
+       "end": 50.728
+      },
+      {
+       "w": "old,",
+       "start": 50.728,
+       "end": 50.938
+      },
+      {
+       "w": "is",
+       "start": 51.186,
+       "end": 51.355
+      },
+      {
+       "w": "visiting.",
+       "start": 51.355,
+       "end": 51.815
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "elvis/vo/line7.mp3",
+   "start": 52.195,
+   "dur": 4.545,
+   "sentences": [
+    {
+     "text": "But Elvis doesn't go to bed.",
+     "start": 52.195,
+     "end": 54.112,
+     "words": [
+      {
+       "w": "But",
+       "start": 52.195,
+       "end": 52.482
+      },
+      {
+       "w": "Elvis",
+       "start": 52.482,
+       "end": 52.898
+      },
+      {
+       "w": "doesn't",
+       "start": 52.898,
+       "end": 53.377
+      },
+      {
+       "w": "go",
+       "start": 53.377,
+       "end": 53.601
+      },
+      {
+       "w": "to",
+       "start": 53.601,
+       "end": 53.824
+      },
+      {
+       "w": "bed.",
+       "start": 53.824,
+       "end": 54.112
+      }
+     ]
+    },
+    {
+     "text": "Guess what he was doing at four in the morning.",
+     "start": 54.318,
+     "end": 56.519,
+     "words": [
+      {
+       "w": "Guess",
+       "start": 54.318,
+       "end": 54.593
+      },
+      {
+       "w": "what",
+       "start": 54.593,
+       "end": 54.826
+      },
+      {
+       "w": "he",
+       "start": 54.826,
+       "end": 54.974
+      },
+      {
+       "w": "was",
+       "start": 54.974,
+       "end": 55.164
+      },
+      {
+       "w": "doing",
+       "start": 55.164,
+       "end": 55.44
+      },
+      {
+       "w": "at",
+       "start": 55.44,
+       "end": 55.588
+      },
+      {
+       "w": "four",
+       "start": 55.588,
+       "end": 55.82
+      },
+      {
+       "w": "in",
+       "start": 55.82,
+       "end": 55.968
+      },
+      {
+       "w": "the",
+       "start": 55.968,
+       "end": 56.159
+      },
+      {
+       "w": "morning.",
+       "start": 56.159,
+       "end": 56.519
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "elvis/vo/line8.mp3",
+   "start": 56.88,
+   "dur": 8.229,
+   "sentences": [
+    {
+     "text": "A, watching TV.",
+     "start": 56.88,
+     "end": 58.489,
+     "words": [
+      {
+       "w": "A,",
+       "start": 56.88,
+       "end": 57.302
+      },
+      {
+       "w": "watching",
+       "start": 57.533,
+       "end": 58.232
+      },
+      {
+       "w": "TV.",
+       "start": 58.232,
+       "end": 58.489
+      }
+     ]
+    },
+    {
+     "text": "B, playing racquetball.",
+     "start": 58.715,
+     "end": 60.322,
+     "words": [
+      {
+       "w": "B,",
+       "start": 58.715,
+       "end": 59.132
+      },
+      {
+       "w": "playing",
+       "start": 59.361,
+       "end": 59.75
+      },
+      {
+       "w": "racquetball.",
+       "start": 59.75,
+       "end": 60.322
+      }
+     ]
+    },
+    {
+     "text": "C, recording a new song.",
+     "start": 60.521,
+     "end": 62.492,
+     "words": [
+      {
+       "w": "C,",
+       "start": 60.521,
+       "end": 60.988
+      },
+      {
+       "w": "recording",
+       "start": 61.215,
+       "end": 61.798
+      },
+      {
+       "w": "a",
+       "start": 61.798,
+       "end": 61.937
+      },
+      {
+       "w": "new",
+       "start": 61.937,
+       "end": 62.186
+      },
+      {
+       "w": "song.",
+       "start": 62.186,
+       "end": 62.492
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 62.726,
+     "end": 63.667,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 62.726,
+       "end": 63.098
+      },
+      {
+       "w": "your",
+       "start": 63.098,
+       "end": 63.338
+      },
+      {
+       "w": "answer.",
+       "start": 63.338,
+       "end": 63.667
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "elvis/vo/line9.mp3",
+   "start": 65.249,
+   "dur": 6.452,
+   "sentences": [
+    {
+     "text": "It's B. Just after four, he wakes his cousin Billy and plays racquetball in the court behind the house.",
+     "start": 65.249,
+     "end": 71.456,
+     "words": [
+      {
+       "w": "It's",
+       "start": 65.249,
+       "end": 65.375
+      },
+      {
+       "w": "B.",
+       "start": 65.375,
+       "end": 65.445
+      },
+      {
+       "w": "Just",
+       "start": 65.445,
+       "end": 65.599
+      },
+      {
+       "w": "after",
+       "start": 65.599,
+       "end": 65.781
+      },
+      {
+       "w": "four,",
+       "start": 65.781,
+       "end": 65.935
+      },
+      {
+       "w": "he",
+       "start": 66.151,
+       "end": 66.37
+      },
+      {
+       "w": "wakes",
+       "start": 66.37,
+       "end": 66.775
+      },
+      {
+       "w": "his",
+       "start": 66.775,
+       "end": 67.056
+      },
+      {
+       "w": "cousin",
+       "start": 67.056,
+       "end": 67.524
+      },
+      {
+       "w": "Billy",
+       "start": 67.524,
+       "end": 67.93
+      },
+      {
+       "w": "and",
+       "start": 67.93,
+       "end": 68.211
+      },
+      {
+       "w": "plays",
+       "start": 68.211,
+       "end": 68.617
+      },
+      {
+       "w": "racquetball",
+       "start": 68.617,
+       "end": 69.397
+      },
+      {
+       "w": "in",
+       "start": 69.397,
+       "end": 69.615
+      },
+      {
+       "w": "the",
+       "start": 69.615,
+       "end": 69.896
+      },
+      {
+       "w": "court",
+       "start": 69.896,
+       "end": 70.302
+      },
+      {
+       "w": "behind",
+       "start": 70.302,
+       "end": 70.77
+      },
+      {
+       "w": "the",
+       "start": 70.77,
+       "end": 71.051
+      },
+      {
+       "w": "house.",
+       "start": 71.051,
+       "end": 71.456
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "elvis/vo/line10.mp3",
+   "start": 71.841,
+   "dur": 4.389,
+   "sentences": [
+    {
+     "text": "Then he sits down at the piano in the same building, and he sings.",
+     "start": 71.841,
+     "end": 75.994,
+     "words": [
+      {
+       "w": "Then",
+       "start": 71.841,
+       "end": 72.137
+      },
+      {
+       "w": "he",
+       "start": 72.137,
+       "end": 72.325
+      },
+      {
+       "w": "sits",
+       "start": 72.325,
+       "end": 72.621
+      },
+      {
+       "w": "down",
+       "start": 72.621,
+       "end": 72.916
+      },
+      {
+       "w": "at",
+       "start": 72.916,
+       "end": 73.105
+      },
+      {
+       "w": "the",
+       "start": 73.105,
+       "end": 73.347
+      },
+      {
+       "w": "piano",
+       "start": 73.347,
+       "end": 73.696
+      },
+      {
+       "w": "in",
+       "start": 73.696,
+       "end": 73.884
+      },
+      {
+       "w": "the",
+       "start": 73.884,
+       "end": 74.126
+      },
+      {
+       "w": "same",
+       "start": 74.126,
+       "end": 74.422
+      },
+      {
+       "w": "building,",
+       "start": 74.422,
+       "end": 74.933
+      },
+      {
+       "w": "and",
+       "start": 75.143,
+       "end": 75.407
+      },
+      {
+       "w": "he",
+       "start": 75.407,
+       "end": 75.612
+      },
+      {
+       "w": "sings.",
+       "start": 75.612,
+       "end": 75.994
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "elvis/vo/line11.mp3",
+   "start": 76.37,
+   "dur": 7.158,
+   "sentences": [
+    {
+     "text": "His cousin remembered the last song: Blue Eyes Crying in the Rain.",
+     "start": 76.37,
+     "end": 80.108,
+     "words": [
+      {
+       "w": "His",
+       "start": 76.37,
+       "end": 76.59
+      },
+      {
+       "w": "cousin",
+       "start": 76.59,
+       "end": 76.958
+      },
+      {
+       "w": "remembered",
+       "start": 76.958,
+       "end": 77.522
+      },
+      {
+       "w": "the",
+       "start": 77.522,
+       "end": 77.743
+      },
+      {
+       "w": "last",
+       "start": 77.743,
+       "end": 78.013
+      },
+      {
+       "w": "song:",
+       "start": 78.013,
+       "end": 78.283
+      },
+      {
+       "w": "Blue",
+       "start": 78.496,
+       "end": 78.773
+      },
+      {
+       "w": "Eyes",
+       "start": 78.773,
+       "end": 79.05
+      },
+      {
+       "w": "Crying",
+       "start": 79.05,
+       "end": 79.428
+      },
+      {
+       "w": "in",
+       "start": 79.428,
+       "end": 79.604
+      },
+      {
+       "w": "the",
+       "start": 79.604,
+       "end": 79.831
+      },
+      {
+       "w": "Rain.",
+       "start": 79.831,
+       "end": 80.108
+      }
+     ]
+    },
+    {
+     "text": "A sad country ballad, not even one of his own hits.",
+     "start": 80.323,
+     "end": 83.298,
+     "words": [
+      {
+       "w": "A",
+       "start": 80.323,
+       "end": 80.469
+      },
+      {
+       "w": "sad",
+       "start": 80.469,
+       "end": 80.732
+      },
+      {
+       "w": "country",
+       "start": 80.732,
+       "end": 81.229
+      },
+      {
+       "w": "ballad,",
+       "start": 81.229,
+       "end": 81.668
+      },
+      {
+       "w": "not",
+       "start": 81.859,
+       "end": 82.058
+      },
+      {
+       "w": "even",
+       "start": 82.058,
+       "end": 82.302
+      },
+      {
+       "w": "one",
+       "start": 82.302,
+       "end": 82.501
+      },
+      {
+       "w": "of",
+       "start": 82.501,
+       "end": 82.656
+      },
+      {
+       "w": "his",
+       "start": 82.656,
+       "end": 82.855
+      },
+      {
+       "w": "own",
+       "start": 82.855,
+       "end": 83.054
+      },
+      {
+       "w": "hits.",
+       "start": 83.054,
+       "end": 83.298
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "elvis/vo/line12.mp3",
+   "start": 83.667,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "At dawn he goes to bed, but he can't sleep.",
+     "start": 83.667,
+     "end": 86.538,
+     "words": [
+      {
+       "w": "At",
+       "start": 83.667,
+       "end": 83.879
+      },
+      {
+       "w": "dawn",
+       "start": 83.879,
+       "end": 84.213
+      },
+      {
+       "w": "he",
+       "start": 84.213,
+       "end": 84.425
+      },
+      {
+       "w": "goes",
+       "start": 84.425,
+       "end": 84.758
+      },
+      {
+       "w": "to",
+       "start": 84.758,
+       "end": 84.971
+      },
+      {
+       "w": "bed,",
+       "start": 84.971,
+       "end": 85.243
+      },
+      {
+       "w": "but",
+       "start": 85.465,
+       "end": 85.706
+      },
+      {
+       "w": "he",
+       "start": 85.706,
+       "end": 85.894
+      },
+      {
+       "w": "can't",
+       "start": 85.894,
+       "end": 86.189
+      },
+      {
+       "w": "sleep.",
+       "start": 86.189,
+       "end": 86.538
+      }
+     ]
+    },
+    {
+     "text": "Later that morning he picks up a book and says he is going to the bathroom to read.",
+     "start": 86.761,
+     "end": 90.95,
+     "words": [
+      {
+       "w": "Later",
+       "start": 86.761,
+       "end": 87.057
+      },
+      {
+       "w": "that",
+       "start": 87.057,
+       "end": 87.308
+      },
+      {
+       "w": "morning",
+       "start": 87.308,
+       "end": 87.695
+      },
+      {
+       "w": "he",
+       "start": 87.695,
+       "end": 87.854
+      },
+      {
+       "w": "picks",
+       "start": 87.854,
+       "end": 88.15
+      },
+      {
+       "w": "up",
+       "start": 88.15,
+       "end": 88.309
+      },
+      {
+       "w": "a",
+       "start": 88.309,
+       "end": 88.423
+      },
+      {
+       "w": "book",
+       "start": 88.423,
+       "end": 88.674
+      },
+      {
+       "w": "and",
+       "start": 88.674,
+       "end": 88.878
+      },
+      {
+       "w": "says",
+       "start": 88.878,
+       "end": 89.129
+      },
+      {
+       "w": "he",
+       "start": 89.129,
+       "end": 89.288
+      },
+      {
+       "w": "is",
+       "start": 89.288,
+       "end": 89.448
+      },
+      {
+       "w": "going",
+       "start": 89.448,
+       "end": 89.744
+      },
+      {
+       "w": "to",
+       "start": 89.744,
+       "end": 89.903
+      },
+      {
+       "w": "the",
+       "start": 89.903,
+       "end": 90.108
+      },
+      {
+       "w": "bathroom",
+       "start": 90.108,
+       "end": 90.54
+      },
+      {
+       "w": "to",
+       "start": 90.54,
+       "end": 90.7
+      },
+      {
+       "w": "read.",
+       "start": 90.7,
+       "end": 90.95
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "elvis/vo/line13.mp3",
+   "start": 91.304,
+   "dur": 7.131,
+   "sentences": [
+    {
+     "text": "Ginger tells him not to fall asleep.",
+     "start": 91.304,
+     "end": 93.478,
+     "words": [
+      {
+       "w": "Ginger",
+       "start": 91.304,
+       "end": 91.717
+      },
+      {
+       "w": "tells",
+       "start": 91.717,
+       "end": 92.075
+      },
+      {
+       "w": "him",
+       "start": 92.075,
+       "end": 92.322
+      },
+      {
+       "w": "not",
+       "start": 92.322,
+       "end": 92.57
+      },
+      {
+       "w": "to",
+       "start": 92.57,
+       "end": 92.763
+      },
+      {
+       "w": "fall",
+       "start": 92.763,
+       "end": 93.065
+      },
+      {
+       "w": "asleep.",
+       "start": 93.065,
+       "end": 93.478
+      }
+     ]
+    },
+    {
+     "text": "He says, okay, I won't.",
+     "start": 93.648,
+     "end": 95.422,
+     "words": [
+      {
+       "w": "He",
+       "start": 93.648,
+       "end": 93.834
+      },
+      {
+       "w": "says,",
+       "start": 93.834,
+       "end": 94.127
+      },
+      {
+       "w": "okay,",
+       "start": 94.34,
+       "end": 94.774
+      },
+      {
+       "w": "I",
+       "start": 95.007,
+       "end": 95.137
+      },
+      {
+       "w": "won't.",
+       "start": 95.137,
+       "end": 95.422
+      }
+     ]
+    },
+    {
+     "text": "They are the last words anyone hears from him.",
+     "start": 95.634,
+     "end": 98.15,
+     "words": [
+      {
+       "w": "They",
+       "start": 95.634,
+       "end": 95.908
+      },
+      {
+       "w": "are",
+       "start": 95.908,
+       "end": 96.132
+      },
+      {
+       "w": "the",
+       "start": 96.132,
+       "end": 96.357
+      },
+      {
+       "w": "last",
+       "start": 96.357,
+       "end": 96.631
+      },
+      {
+       "w": "words",
+       "start": 96.631,
+       "end": 96.955
+      },
+      {
+       "w": "anyone",
+       "start": 96.955,
+       "end": 97.328
+      },
+      {
+       "w": "hears",
+       "start": 97.328,
+       "end": 97.652
+      },
+      {
+       "w": "from",
+       "start": 97.652,
+       "end": 97.926
+      },
+      {
+       "w": "him.",
+       "start": 97.926,
+       "end": 98.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "elvis/vo/line14.mp3",
+   "start": 98.576,
+   "dur": 5.695,
+   "sentences": [
+    {
+     "text": "She sleeps until early afternoon.",
+     "start": 98.576,
+     "end": 100.601,
+     "words": [
+      {
+       "w": "She",
+       "start": 98.576,
+       "end": 98.832
+      },
+      {
+       "w": "sleeps",
+       "start": 98.832,
+       "end": 99.26
+      },
+      {
+       "w": "until",
+       "start": 99.26,
+       "end": 99.631
+      },
+      {
+       "w": "early",
+       "start": 99.631,
+       "end": 100.002
+      },
+      {
+       "w": "afternoon.",
+       "start": 100.002,
+       "end": 100.601
+      }
+     ]
+    },
+    {
+     "text": "Around two, she finds him on the floor, not breathing.",
+     "start": 100.818,
+     "end": 104.27,
+     "words": [
+      {
+       "w": "Around",
+       "start": 100.818,
+       "end": 101.354
+      },
+      {
+       "w": "two,",
+       "start": 101.354,
+       "end": 101.676
+      },
+      {
+       "w": "she",
+       "start": 101.855,
+       "end": 102.047
+      },
+      {
+       "w": "finds",
+       "start": 102.047,
+       "end": 102.325
+      },
+      {
+       "w": "him",
+       "start": 102.325,
+       "end": 102.517
+      },
+      {
+       "w": "on",
+       "start": 102.517,
+       "end": 102.666
+      },
+      {
+       "w": "the",
+       "start": 102.666,
+       "end": 102.859
+      },
+      {
+       "w": "floor,",
+       "start": 102.859,
+       "end": 103.136
+      },
+      {
+       "w": "not",
+       "start": 103.338,
+       "end": 103.618
+      },
+      {
+       "w": "breathing.",
+       "start": 103.618,
+       "end": 104.27
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "elvis/vo/line15.mp3",
+   "start": 104.41,
+   "dur": 7.811,
+   "sentences": [
+    {
+     "text": "Paramedics rush him to Baptist Memorial Hospital.",
+     "start": 104.41,
+     "end": 107.228,
+     "words": [
+      {
+       "w": "Paramedics",
+       "start": 104.41,
+       "end": 105.028
+      },
+      {
+       "w": "rush",
+       "start": 105.028,
+       "end": 105.323
+      },
+      {
+       "w": "him",
+       "start": 105.323,
+       "end": 105.564
+      },
+      {
+       "w": "to",
+       "start": 105.564,
+       "end": 105.752
+      },
+      {
+       "w": "Baptist",
+       "start": 105.752,
+       "end": 106.208
+      },
+      {
+       "w": "Memorial",
+       "start": 106.208,
+       "end": 106.718
+      },
+      {
+       "w": "Hospital.",
+       "start": 106.718,
+       "end": 107.228
+      }
+     ]
+    },
+    {
+     "text": "At 3:30 PM, Elvis Presley is pronounced dead.",
+     "start": 107.456,
+     "end": 110.8,
+     "words": [
+      {
+       "w": "At",
+       "start": 107.456,
+       "end": 107.679
+      },
+      {
+       "w": "3:30",
+       "start": 107.679,
+       "end": 108.476
+      },
+      {
+       "w": "PM,",
+       "start": 108.476,
+       "end": 108.699
+      },
+      {
+       "w": "Elvis",
+       "start": 108.935,
+       "end": 109.277
+      },
+      {
+       "w": "Presley",
+       "start": 109.277,
+       "end": 109.723
+      },
+      {
+       "w": "is",
+       "start": 109.723,
+       "end": 109.907
+      },
+      {
+       "w": "pronounced",
+       "start": 109.907,
+       "end": 110.511
+      },
+      {
+       "w": "dead.",
+       "start": 110.511,
+       "end": 110.8
+      }
+     ]
+    },
+    {
+     "text": "He was forty-two.",
+     "start": 111.019,
+     "end": 111.965,
+     "words": [
+      {
+       "w": "He",
+       "start": 111.019,
+       "end": 111.208
+      },
+      {
+       "w": "was",
+       "start": 111.208,
+       "end": 111.451
+      },
+      {
+       "w": "forty-two.",
+       "start": 111.451,
+       "end": 111.965
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "elvis/vo/line16.mp3",
+   "start": 112.361,
+   "dur": 8.281,
+   "sentences": [
+    {
+     "text": "The official cause was his heart.",
+     "start": 112.361,
+     "end": 114.186,
+     "words": [
+      {
+       "w": "The",
+       "start": 112.361,
+       "end": 112.589
+      },
+      {
+       "w": "official",
+       "start": 112.589,
+       "end": 113.071
+      },
+      {
+       "w": "cause",
+       "start": 113.071,
+       "end": 113.401
+      },
+      {
+       "w": "was",
+       "start": 113.401,
+       "end": 113.629
+      },
+      {
+       "w": "his",
+       "start": 113.629,
+       "end": 113.857
+      },
+      {
+       "w": "heart.",
+       "start": 113.857,
+       "end": 114.186
+      }
+     ]
+    },
+    {
+     "text": "Later tests found many prescription drugs in his body, and doctors still argue how much they mattered.",
+     "start": 114.423,
+     "end": 120.424,
+     "words": [
+      {
+       "w": "Later",
+       "start": 114.423,
+       "end": 114.781
+      },
+      {
+       "w": "tests",
+       "start": 114.781,
+       "end": 115.139
+      },
+      {
+       "w": "found",
+       "start": 115.139,
+       "end": 115.497
+      },
+      {
+       "w": "many",
+       "start": 115.497,
+       "end": 115.799
+      },
+      {
+       "w": "prescription",
+       "start": 115.799,
+       "end": 116.543
+      },
+      {
+       "w": "drugs",
+       "start": 116.543,
+       "end": 116.9
+      },
+      {
+       "w": "in",
+       "start": 116.9,
+       "end": 117.093
+      },
+      {
+       "w": "his",
+       "start": 117.093,
+       "end": 117.341
+      },
+      {
+       "w": "body,",
+       "start": 117.341,
+       "end": 117.644
+      },
+      {
+       "w": "and",
+       "start": 117.916,
+       "end": 118.137
+      },
+      {
+       "w": "doctors",
+       "start": 118.137,
+       "end": 118.555
+      },
+      {
+       "w": "still",
+       "start": 118.555,
+       "end": 118.875
+      },
+      {
+       "w": "argue",
+       "start": 118.875,
+       "end": 119.194
+      },
+      {
+       "w": "how",
+       "start": 119.194,
+       "end": 119.416
+      },
+      {
+       "w": "much",
+       "start": 119.416,
+       "end": 119.686
+      },
+      {
+       "w": "they",
+       "start": 119.686,
+       "end": 119.957
+      },
+      {
+       "w": "mattered.",
+       "start": 119.957,
+       "end": 120.424
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "elvis/vo/line17.mp3",
+   "start": 120.782,
+   "dur": 9.482,
+   "sentences": [
+    {
+     "text": "That night, his plane was meant to fly him to Maine.",
+     "start": 120.782,
+     "end": 124.405,
+     "words": [
+      {
+       "w": "That",
+       "start": 120.782,
+       "end": 121.052
+      },
+      {
+       "w": "night,",
+       "start": 121.052,
+       "end": 121.372
+      },
+      {
+       "w": "his",
+       "start": 121.574,
+       "end": 121.86
+      },
+      {
+       "w": "plane",
+       "start": 121.86,
+       "end": 122.274
+      },
+      {
+       "w": "was",
+       "start": 122.274,
+       "end": 122.56
+      },
+      {
+       "w": "meant",
+       "start": 122.56,
+       "end": 122.973
+      },
+      {
+       "w": "to",
+       "start": 122.973,
+       "end": 123.196
+      },
+      {
+       "w": "fly",
+       "start": 123.196,
+       "end": 123.482
+      },
+      {
+       "w": "him",
+       "start": 123.482,
+       "end": 123.769
+      },
+      {
+       "w": "to",
+       "start": 123.769,
+       "end": 123.991
+      },
+      {
+       "w": "Maine.",
+       "start": 123.991,
+       "end": 124.405
+      }
+     ]
+    },
+    {
+     "text": "Instead, the news flew around the world.",
+     "start": 124.689,
+     "end": 126.505,
+     "words": [
+      {
+       "w": "Instead,",
+       "start": 124.689,
+       "end": 125.052
+      },
+      {
+       "w": "the",
+       "start": 125.052,
+       "end": 125.245
+      },
+      {
+       "w": "news",
+       "start": 125.245,
+       "end": 125.48
+      },
+      {
+       "w": "flew",
+       "start": 125.48,
+       "end": 125.715
+      },
+      {
+       "w": "around",
+       "start": 125.715,
+       "end": 126.035
+      },
+      {
+       "w": "the",
+       "start": 126.035,
+       "end": 126.227
+      },
+      {
+       "w": "world.",
+       "start": 126.227,
+       "end": 126.505
+      }
+     ]
+    },
+    {
+     "text": "President Carter said America had lost a part of itself.",
+     "start": 126.722,
+     "end": 130.066,
+     "words": [
+      {
+       "w": "President",
+       "start": 126.722,
+       "end": 127.297
+      },
+      {
+       "w": "Carter",
+       "start": 127.297,
+       "end": 127.709
+      },
+      {
+       "w": "said",
+       "start": 127.709,
+       "end": 128.01
+      },
+      {
+       "w": "America",
+       "start": 128.01,
+       "end": 128.476
+      },
+      {
+       "w": "had",
+       "start": 128.476,
+       "end": 128.723
+      },
+      {
+       "w": "lost",
+       "start": 128.723,
+       "end": 129.024
+      },
+      {
+       "w": "a",
+       "start": 129.024,
+       "end": 129.161
+      },
+      {
+       "w": "part",
+       "start": 129.161,
+       "end": 129.463
+      },
+      {
+       "w": "of",
+       "start": 129.463,
+       "end": 129.655
+      },
+      {
+       "w": "itself.",
+       "start": 129.655,
+       "end": 130.066
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "elvis/vo/line18.mp3",
+   "start": 130.404,
+   "dur": 6.922,
+   "sentences": [
+    {
+     "text": "Tens of thousands of fans crowded outside Graceland.",
+     "start": 130.404,
+     "end": 133.621,
+     "words": [
+      {
+       "w": "Tens",
+       "start": 130.404,
+       "end": 130.72
+      },
+      {
+       "w": "of",
+       "start": 130.72,
+       "end": 130.921
+      },
+      {
+       "w": "thousands",
+       "start": 130.921,
+       "end": 131.524
+      },
+      {
+       "w": "of",
+       "start": 131.524,
+       "end": 131.725
+      },
+      {
+       "w": "fans",
+       "start": 131.725,
+       "end": 132.041
+      },
+      {
+       "w": "crowded",
+       "start": 132.041,
+       "end": 132.53
+      },
+      {
+       "w": "outside",
+       "start": 132.53,
+       "end": 133.018
+      },
+      {
+       "w": "Graceland.",
+       "start": 133.018,
+       "end": 133.621
+      }
+     ]
+    },
+    {
+     "text": "Elvis was buried in a Memphis cemetery, next to his mother.",
+     "start": 133.836,
+     "end": 137.112,
+     "words": [
+      {
+       "w": "Elvis",
+       "start": 133.836,
+       "end": 134.178
+      },
+      {
+       "w": "was",
+       "start": 134.178,
+       "end": 134.415
+      },
+      {
+       "w": "buried",
+       "start": 134.415,
+       "end": 134.811
+      },
+      {
+       "w": "in",
+       "start": 134.811,
+       "end": 134.995
+      },
+      {
+       "w": "a",
+       "start": 134.995,
+       "end": 135.127
+      },
+      {
+       "w": "Memphis",
+       "start": 135.127,
+       "end": 135.575
+      },
+      {
+       "w": "cemetery,",
+       "start": 135.575,
+       "end": 136.076
+      },
+      {
+       "w": "next",
+       "start": 136.309,
+       "end": 136.519
+      },
+      {
+       "w": "to",
+       "start": 136.519,
+       "end": 136.653
+      },
+      {
+       "w": "his",
+       "start": 136.653,
+       "end": 136.826
+      },
+      {
+       "w": "mother.",
+       "start": 136.826,
+       "end": 137.112
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "elvis/vo/line19.mp3",
+   "start": 137.467,
+   "dur": 9.9,
+   "sentences": [
+    {
+     "text": "Two weeks later, police arrested three men near his grave.",
+     "start": 137.467,
+     "end": 141.177,
+     "words": [
+      {
+       "w": "Two",
+       "start": 137.467,
+       "end": 137.71
+      },
+      {
+       "w": "weeks",
+       "start": 137.71,
+       "end": 138.061
+      },
+      {
+       "w": "later,",
+       "start": 138.061,
+       "end": 138.412
+      },
+      {
+       "w": "police",
+       "start": 138.679,
+       "end": 139.1
+      },
+      {
+       "w": "arrested",
+       "start": 139.1,
+       "end": 139.634
+      },
+      {
+       "w": "three",
+       "start": 139.634,
+       "end": 139.998
+      },
+      {
+       "w": "men",
+       "start": 139.998,
+       "end": 140.251
+      },
+      {
+       "w": "near",
+       "start": 140.251,
+       "end": 140.56
+      },
+      {
+       "w": "his",
+       "start": 140.56,
+       "end": 140.812
+      },
+      {
+       "w": "grave.",
+       "start": 140.812,
+       "end": 141.177
+      }
+     ]
+    },
+    {
+     "text": "Officials said the plan was to steal his body.",
+     "start": 141.397,
+     "end": 144.071,
+     "words": [
+      {
+       "w": "Officials",
+       "start": 141.397,
+       "end": 141.953
+      },
+      {
+       "w": "said",
+       "start": 141.953,
+       "end": 142.244
+      },
+      {
+       "w": "the",
+       "start": 142.244,
+       "end": 142.482
+      },
+      {
+       "w": "plan",
+       "start": 142.482,
+       "end": 142.774
+      },
+      {
+       "w": "was",
+       "start": 142.774,
+       "end": 143.012
+      },
+      {
+       "w": "to",
+       "start": 143.012,
+       "end": 143.197
+      },
+      {
+       "w": "steal",
+       "start": 143.197,
+       "end": 143.541
+      },
+      {
+       "w": "his",
+       "start": 143.541,
+       "end": 143.78
+      },
+      {
+       "w": "body.",
+       "start": 143.78,
+       "end": 144.071
+      }
+     ]
+    },
+    {
+     "text": "In the end, they were charged only with trespassing.",
+     "start": 144.271,
+     "end": 147.111,
+     "words": [
+      {
+       "w": "In",
+       "start": 144.271,
+       "end": 144.433
+      },
+      {
+       "w": "the",
+       "start": 144.433,
+       "end": 144.642
+      },
+      {
+       "w": "end,",
+       "start": 144.642,
+       "end": 144.851
+      },
+      {
+       "w": "they",
+       "start": 145.079,
+       "end": 145.339
+      },
+      {
+       "w": "were",
+       "start": 145.339,
+       "end": 145.599
+      },
+      {
+       "w": "charged",
+       "start": 145.599,
+       "end": 146.001
+      },
+      {
+       "w": "only",
+       "start": 146.001,
+       "end": 146.261
+      },
+      {
+       "w": "with",
+       "start": 146.261,
+       "end": 146.521
+      },
+      {
+       "w": "trespassing.",
+       "start": 146.521,
+       "end": 147.111
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "elvis/vo/line20.mp3",
+   "start": 147.507,
+   "dur": 6.766,
+   "sentences": [
+    {
+     "text": "So his father moved him home.",
+     "start": 147.507,
+     "end": 149.268,
+     "words": [
+      {
+       "w": "So",
+       "start": 147.507,
+       "end": 147.7
+      },
+      {
+       "w": "his",
+       "start": 147.7,
+       "end": 147.947
+      },
+      {
+       "w": "father",
+       "start": 147.947,
+       "end": 148.36
+      },
+      {
+       "w": "moved",
+       "start": 148.36,
+       "end": 148.718
+      },
+      {
+       "w": "him",
+       "start": 148.718,
+       "end": 148.965
+      },
+      {
+       "w": "home.",
+       "start": 148.965,
+       "end": 149.268
+      }
+     ]
+    },
+    {
+     "text": "Since October 1977, Elvis has lain in the garden at Graceland.",
+     "start": 149.494,
+     "end": 154.067,
+     "words": [
+      {
+       "w": "Since",
+       "start": 149.494,
+       "end": 150.161
+      },
+      {
+       "w": "October",
+       "start": 150.161,
+       "end": 151.034
+      },
+      {
+       "w": "1977,",
+       "start": 151.034,
+       "end": 151.598
+      },
+      {
+       "w": "Elvis",
+       "start": 151.825,
+       "end": 152.142
+      },
+      {
+       "w": "has",
+       "start": 152.142,
+       "end": 152.361
+      },
+      {
+       "w": "lain",
+       "start": 152.361,
+       "end": 152.629
+      },
+      {
+       "w": "in",
+       "start": 152.629,
+       "end": 152.8
+      },
+      {
+       "w": "the",
+       "start": 152.8,
+       "end": 153.019
+      },
+      {
+       "w": "garden",
+       "start": 153.019,
+       "end": 153.384
+      },
+      {
+       "w": "at",
+       "start": 153.384,
+       "end": 153.555
+      },
+      {
+       "w": "Graceland.",
+       "start": 153.555,
+       "end": 154.067
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "elvis/vo/line21.mp3",
+   "start": 154.413,
+   "dur": 8.96,
+   "sentences": [
+    {
+     "text": "And remember those fans in Maine?",
+     "start": 154.413,
+     "end": 156.085,
+     "words": [
+      {
+       "w": "And",
+       "start": 154.413,
+       "end": 154.622
+      },
+      {
+       "w": "remember",
+       "start": 154.622,
+       "end": 155.063
+      },
+      {
+       "w": "those",
+       "start": 155.063,
+       "end": 155.365
+      },
+      {
+       "w": "fans",
+       "start": 155.365,
+       "end": 155.621
+      },
+      {
+       "w": "in",
+       "start": 155.621,
+       "end": 155.783
+      },
+      {
+       "w": "Maine?",
+       "start": 155.783,
+       "end": 156.085
+      }
+     ]
+    },
+    {
+     "text": "Many never asked for their fifteen dollars back.",
+     "start": 156.317,
+     "end": 158.826,
+     "words": [
+      {
+       "w": "Many",
+       "start": 156.317,
+       "end": 156.582
+      },
+      {
+       "w": "never",
+       "start": 156.582,
+       "end": 156.896
+      },
+      {
+       "w": "asked",
+       "start": 156.896,
+       "end": 157.209
+      },
+      {
+       "w": "for",
+       "start": 157.209,
+       "end": 157.427
+      },
+      {
+       "w": "their",
+       "start": 157.427,
+       "end": 157.74
+      },
+      {
+       "w": "fifteen",
+       "start": 157.74,
+       "end": 158.15
+      },
+      {
+       "w": "dollars",
+       "start": 158.15,
+       "end": 158.56
+      },
+      {
+       "w": "back.",
+       "start": 158.56,
+       "end": 158.826
+      }
+     ]
+    },
+    {
+     "text": "Some still keep the tickets, decades later, for a show that never happened.",
+     "start": 159.043,
+     "end": 163.131,
+     "words": [
+      {
+       "w": "Some",
+       "start": 159.043,
+       "end": 159.311
+      },
+      {
+       "w": "still",
+       "start": 159.311,
+       "end": 159.629
+      },
+      {
+       "w": "keep",
+       "start": 159.629,
+       "end": 159.897
+      },
+      {
+       "w": "the",
+       "start": 159.897,
+       "end": 160.117
+      },
+      {
+       "w": "tickets,",
+       "start": 160.117,
+       "end": 160.532
+      },
+      {
+       "w": "decades",
+       "start": 160.755,
+       "end": 161.193
+      },
+      {
+       "w": "later,",
+       "start": 161.193,
+       "end": 161.528
+      },
+      {
+       "w": "for",
+       "start": 161.721,
+       "end": 161.908
+      },
+      {
+       "w": "a",
+       "start": 161.908,
+       "end": 162.011
+      },
+      {
+       "w": "show",
+       "start": 162.011,
+       "end": 162.239
+      },
+      {
+       "w": "that",
+       "start": 162.239,
+       "end": 162.468
+      },
+      {
+       "w": "never",
+       "start": 162.468,
+       "end": 162.737
+      },
+      {
+       "w": "happened.",
+       "start": 162.737,
+       "end": 163.131
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "file": "elvis/vo/line22.mp3",
+   "start": 163.513,
+   "dur": 7.262,
+   "sentences": [
+    {
+     "text": "Princess Diana's final night ended just as suddenly.",
+     "start": 163.513,
+     "end": 166.702,
+     "words": [
+      {
+       "w": "Princess",
+       "start": 163.513,
+       "end": 164.064
+      },
+      {
+       "w": "Diana's",
+       "start": 164.064,
+       "end": 164.499
+      },
+      {
+       "w": "final",
+       "start": 164.499,
+       "end": 164.876
+      },
+      {
+       "w": "night",
+       "start": 164.876,
+       "end": 165.253
+      },
+      {
+       "w": "ended",
+       "start": 165.253,
+       "end": 165.63
+      },
+      {
+       "w": "just",
+       "start": 165.63,
+       "end": 165.949
+      },
+      {
+       "w": "as",
+       "start": 165.949,
+       "end": 166.151
+      },
+      {
+       "w": "suddenly.",
+       "start": 166.151,
+       "end": 166.702
+      }
+     ]
+    },
+    {
+     "text": "Watch it next.",
+     "start": 166.937,
+     "end": 167.681,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 166.937,
+       "end": 167.249
+      },
+      {
+       "w": "it",
+       "start": 167.249,
+       "end": 167.417
+      },
+      {
+       "w": "next.",
+       "start": 167.417,
+       "end": 167.681
+      }
+     ]
+    },
+    {
+     "text": "Follow.",
+     "start": 167.921,
+     "end": 168.426,
+     "words": [
+      {
+       "w": "Follow.",
+       "start": 167.921,
+       "end": 168.426
+      }
+     ]
+    },
+    {
+     "text": "Every story here is true.",
+     "start": 168.656,
+     "end": 170.484,
+     "words": [
+      {
+       "w": "Every",
+       "start": 168.656,
+       "end": 169.088
+      },
+      {
+       "w": "story",
+       "start": 169.088,
+       "end": 169.52
+      },
+      {
+       "w": "here",
+       "start": 169.52,
+       "end": 169.886
+      },
+      {
+       "w": "is",
+       "start": 169.886,
+       "end": 170.119
+      },
+      {
+       "w": "true.",
+       "start": 170.119,
+       "end": 170.484
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
