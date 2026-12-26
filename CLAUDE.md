@@ -498,6 +498,7 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   vs usual, 98.5% from Reels, 98.8% non-followers; 653 three-second views (~43%), 122 one-minute views (~8%): the curve loses most
   viewers in the first 2–3 s; 21 reactions, 7 comments, 6 shares, 8 follows; audience 65+ 40%, 55–64 25%, 45–54 17%; US 38%, UK 11%, AU 8%.
   Followers since the JFK + Hitler uploads (owner, 25 Dec 2026): Facebook profile ~25, Instagram ~30.
+  Facebook page, last 7 days (owner screenshot, 26 Dec 2026): 4,572 views (+231%), 71 engagement (+446%), 23 follows (+1K%), 35 followers.
 - `Stalin` — FINAL HOURS #14: Stalin's last days (28 Feb – 5 Mar 1953: hook "Stalin lay dying on the floor for hours, his own
   guards too scared to open the door" on the real Yalta photo + poster "NOBODY OPENED / THE DOOR." → master loop "did his own men
   let him die?" → dinner at the country house with his four closest men until ~4 AM → "go to bed, I won't need you" (a guard's
