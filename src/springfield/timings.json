@@ -1,0 +1,1989 @@
+{
+ "total": 120.413,
+ "lines": [
+  {
+   "index": 0,
+   "file": "springfield/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 9.038,
+   "sentences": [
+    {
+     "text": "Three women went to sleep in the same house.",
+     "start": 0.25,
+     "end": 2.64,
+     "words": [
+      {
+       "w": "Three",
+       "start": 0.25,
+       "end": 0.57
+      },
+      {
+       "w": "women",
+       "start": 0.57,
+       "end": 0.89
+      },
+      {
+       "w": "went",
+       "start": 0.89,
+       "end": 1.161
+      },
+      {
+       "w": "to",
+       "start": 1.161,
+       "end": 1.334
+      },
+      {
+       "w": "sleep",
+       "start": 1.334,
+       "end": 1.654
+      },
+      {
+       "w": "in",
+       "start": 1.654,
+       "end": 1.827
+      },
+      {
+       "w": "the",
+       "start": 1.827,
+       "end": 2.048
+      },
+      {
+       "w": "same",
+       "start": 2.048,
+       "end": 2.319
+      },
+      {
+       "w": "house.",
+       "start": 2.319,
+       "end": 2.64
+      }
+     ]
+    },
+    {
+     "text": "By morning, all three were gone.",
+     "start": 2.918,
+     "end": 5.076,
+     "words": [
+      {
+       "w": "By",
+       "start": 2.918,
+       "end": 3.14
+      },
+      {
+       "w": "morning,",
+       "start": 3.14,
+       "end": 3.679
+      },
+      {
+       "w": "all",
+       "start": 3.679,
+       "end": 3.965
+      },
+      {
+       "w": "three",
+       "start": 3.965,
+       "end": 4.378
+      },
+      {
+       "w": "were",
+       "start": 4.378,
+       "end": 4.727
+      },
+      {
+       "w": "gone.",
+       "start": 4.727,
+       "end": 5.076
+      }
+     ]
+    },
+    {
+     "text": "Their purses were still inside.",
+     "start": 5.426,
+     "end": 7.155,
+     "words": [
+      {
+       "w": "Their",
+       "start": 5.426,
+       "end": 5.762
+      },
+      {
+       "w": "purses",
+       "start": 5.762,
+       "end": 6.149
+      },
+      {
+       "w": "were",
+       "start": 6.149,
+       "end": 6.433
+      },
+      {
+       "w": "still",
+       "start": 6.433,
+       "end": 6.768
+      },
+      {
+       "w": "inside.",
+       "start": 6.768,
+       "end": 7.155
+      }
+     ]
+    },
+    {
+     "text": "Their cars were still in the driveway.",
+     "start": 7.385,
+     "end": 9.288,
+     "words": [
+      {
+       "w": "Their",
+       "start": 7.385,
+       "end": 7.683
+      },
+      {
+       "w": "cars",
+       "start": 7.683,
+       "end": 7.935
+      },
+      {
+       "w": "were",
+       "start": 7.935,
+       "end": 8.188
+      },
+      {
+       "w": "still",
+       "start": 8.188,
+       "end": 8.486
+      },
+      {
+       "w": "in",
+       "start": 8.486,
+       "end": 8.646
+      },
+      {
+       "w": "the",
+       "start": 8.646,
+       "end": 8.853
+      },
+      {
+       "w": "driveway.",
+       "start": 8.853,
+       "end": 9.288
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "springfield/vo/line1.mp3",
+   "start": 9.588,
+   "dur": 2.508,
+   "sentences": [
+    {
+     "text": "This is the case of the Springfield Three.",
+     "start": 9.588,
+     "end": 12.096,
+     "words": [
+      {
+       "w": "This",
+       "start": 9.588,
+       "end": 9.888
+      },
+      {
+       "w": "is",
+       "start": 9.888,
+       "end": 10.079
+      },
+      {
+       "w": "the",
+       "start": 10.079,
+       "end": 10.324
+      },
+      {
+       "w": "case",
+       "start": 10.324,
+       "end": 10.624
+      },
+      {
+       "w": "of",
+       "start": 10.624,
+       "end": 10.815
+      },
+      {
+       "w": "the",
+       "start": 10.815,
+       "end": 11.06
+      },
+      {
+       "w": "Springfield",
+       "start": 11.06,
+       "end": 11.742
+      },
+      {
+       "w": "Three.",
+       "start": 11.742,
+       "end": 12.096
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "springfield/vo/line2.mp3",
+   "start": 12.396,
+   "dur": 7.915,
+   "sentences": [
+    {
+     "text": "June 6th, 1992.",
+     "start": 12.396,
+     "end": 14.456,
+     "words": [
+      {
+       "w": "June",
+       "start": 12.396,
+       "end": 12.836
+      },
+      {
+       "w": "6th,",
+       "start": 12.836,
+       "end": 13.196
+      },
+      {
+       "w": "1992.",
+       "start": 13.349,
+       "end": 14.456
+      }
+     ]
+    },
+    {
+     "text": "Springfield, Missouri.",
+     "start": 14.873,
+     "end": 16.03,
+     "words": [
+      {
+       "w": "Springfield,",
+       "start": 14.873,
+       "end": 15.53
+      },
+      {
+       "w": "Missouri.",
+       "start": 15.53,
+       "end": 16.03
+      }
+     ]
+    },
+    {
+     "text": "Two best friends graduate from high school.",
+     "start": 16.653,
+     "end": 18.795,
+     "words": [
+      {
+       "w": "Two",
+       "start": 16.653,
+       "end": 16.86
+      },
+      {
+       "w": "best",
+       "start": 16.86,
+       "end": 17.113
+      },
+      {
+       "w": "friends",
+       "start": 17.113,
+       "end": 17.505
+      },
+      {
+       "w": "graduate",
+       "start": 17.505,
+       "end": 17.943
+      },
+      {
+       "w": "from",
+       "start": 17.943,
+       "end": 18.196
+      },
+      {
+       "w": "high",
+       "start": 18.196,
+       "end": 18.449
+      },
+      {
+       "w": "school.",
+       "start": 18.449,
+       "end": 18.795
+      }
+     ]
+    },
+    {
+     "text": "They're eighteen.",
+     "start": 19.251,
+     "end": 20.089,
+     "words": [
+      {
+       "w": "They're",
+       "start": 19.251,
+       "end": 19.62
+      },
+      {
+       "w": "eighteen.",
+       "start": 19.62,
+       "end": 20.089
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "springfield/vo/line3.mp3",
+   "start": 20.611,
+   "dur": 5.904,
+   "sentences": [
+    {
+     "text": "They spend the night going from party to party.",
+     "start": 20.611,
+     "end": 22.938,
+     "words": [
+      {
+       "w": "They",
+       "start": 20.611,
+       "end": 20.86
+      },
+      {
+       "w": "spend",
+       "start": 20.86,
+       "end": 21.153
+      },
+      {
+       "w": "the",
+       "start": 21.153,
+       "end": 21.357
+      },
+      {
+       "w": "night",
+       "start": 21.357,
+       "end": 21.65
+      },
+      {
+       "w": "going",
+       "start": 21.65,
+       "end": 21.944
+      },
+      {
+       "w": "from",
+       "start": 21.944,
+       "end": 22.192
+      },
+      {
+       "w": "party",
+       "start": 22.192,
+       "end": 22.486
+      },
+      {
+       "w": "to",
+       "start": 22.486,
+       "end": 22.644
+      },
+      {
+       "w": "party.",
+       "start": 22.644,
+       "end": 22.938
+      }
+     ]
+    },
+    {
+     "text": "The plan for tomorrow?",
+     "start": 23.407,
+     "end": 24.308,
+     "words": [
+      {
+       "w": "The",
+       "start": 23.407,
+       "end": 23.576
+      },
+      {
+       "w": "plan",
+       "start": 23.576,
+       "end": 23.782
+      },
+      {
+       "w": "for",
+       "start": 23.782,
+       "end": 23.951
+      },
+      {
+       "w": "tomorrow?",
+       "start": 23.951,
+       "end": 24.308
+      }
+     ]
+    },
+    {
+     "text": "A water park, with friends.",
+     "start": 24.668,
+     "end": 26.27,
+     "words": [
+      {
+       "w": "A",
+       "start": 24.668,
+       "end": 24.794
+      },
+      {
+       "w": "water",
+       "start": 24.794,
+       "end": 25.122
+      },
+      {
+       "w": "park,",
+       "start": 25.122,
+       "end": 25.399
+      },
+      {
+       "w": "with",
+       "start": 25.651,
+       "end": 25.894
+      },
+      {
+       "w": "friends.",
+       "start": 25.894,
+       "end": 26.27
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "springfield/vo/line4.mp3",
+   "start": 26.815,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "Around 2:00 a.",
+     "start": 26.815,
+     "end": 27.658,
+     "words": [
+      {
+       "w": "Around",
+       "start": 26.815,
+       "end": 27.251
+      },
+      {
+       "w": "2:00",
+       "start": 27.251,
+       "end": 27.513
+      },
+      {
+       "w": "a.",
+       "start": 27.513,
+       "end": 27.658
+      }
+     ]
+    },
+    {
+     "text": "m.",
+     "start": 27.658,
+     "end": 27.884,
+     "words": [
+      {
+       "w": "m.",
+       "start": 27.658,
+       "end": 27.884
+      }
+     ]
+    },
+    {
+     "text": ", they leave the last party, and drive to one girl's house.",
+     "start": 28.053,
+     "end": 31.11,
+     "words": [
+      {
+       "w": ",",
+       "start": 28.053,
+       "end": 28.127
+      },
+      {
+       "w": "they",
+       "start": 28.127,
+       "end": 28.398
+      },
+      {
+       "w": "leave",
+       "start": 28.398,
+       "end": 28.719
+      },
+      {
+       "w": "the",
+       "start": 28.719,
+       "end": 28.941
+      },
+      {
+       "w": "last",
+       "start": 28.941,
+       "end": 29.212
+      },
+      {
+       "w": "party,",
+       "start": 29.212,
+       "end": 29.532
+      },
+      {
+       "w": "and",
+       "start": 29.532,
+       "end": 29.754
+      },
+      {
+       "w": "drive",
+       "start": 29.754,
+       "end": 30.075
+      },
+      {
+       "w": "to",
+       "start": 30.075,
+       "end": 30.247
+      },
+      {
+       "w": "one",
+       "start": 30.247,
+       "end": 30.469
+      },
+      {
+       "w": "girl's",
+       "start": 30.469,
+       "end": 30.789
+      },
+      {
+       "w": "house.",
+       "start": 30.789,
+       "end": 31.11
+      }
+     ]
+    },
+    {
+     "text": "Her mother is home.",
+     "start": 31.61,
+     "end": 32.437,
+     "words": [
+      {
+       "w": "Her",
+       "start": 31.61,
+       "end": 31.787
+      },
+      {
+       "w": "mother",
+       "start": 31.787,
+       "end": 32.082
+      },
+      {
+       "w": "is",
+       "start": 32.082,
+       "end": 32.22
+      },
+      {
+       "w": "home.",
+       "start": 32.22,
+       "end": 32.437
+      }
+     ]
+    },
+    {
+     "text": "All three go to bed.",
+     "start": 33.03,
+     "end": 34.312,
+     "words": [
+      {
+       "w": "All",
+       "start": 33.03,
+       "end": 33.287
+      },
+      {
+       "w": "three",
+       "start": 33.287,
+       "end": 33.657
+      },
+      {
+       "w": "go",
+       "start": 33.657,
+       "end": 33.856
+      },
+      {
+       "w": "to",
+       "start": 33.856,
+       "end": 34.056
+      },
+      {
+       "w": "bed.",
+       "start": 34.056,
+       "end": 34.312
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "springfield/vo/line5.mp3",
+   "start": 34.612,
+   "dur": 6.583,
+   "sentences": [
+    {
+     "text": "The next morning, friends come to pick them up.",
+     "start": 34.612,
+     "end": 37.061,
+     "words": [
+      {
+       "w": "The",
+       "start": 34.612,
+       "end": 34.815
+      },
+      {
+       "w": "next",
+       "start": 34.815,
+       "end": 35.062
+      },
+      {
+       "w": "morning,",
+       "start": 35.062,
+       "end": 35.445
+      },
+      {
+       "w": "friends",
+       "start": 35.71,
+       "end": 36.069
+      },
+      {
+       "w": "come",
+       "start": 36.069,
+       "end": 36.301
+      },
+      {
+       "w": "to",
+       "start": 36.301,
+       "end": 36.449
+      },
+      {
+       "w": "pick",
+       "start": 36.449,
+       "end": 36.681
+      },
+      {
+       "w": "them",
+       "start": 36.681,
+       "end": 36.913
+      },
+      {
+       "w": "up.",
+       "start": 36.913,
+       "end": 37.061
+      }
+     ]
+    },
+    {
+     "text": "The front door is unlocked.",
+     "start": 37.61,
+     "end": 39.194,
+     "words": [
+      {
+       "w": "The",
+       "start": 37.61,
+       "end": 37.852
+      },
+      {
+       "w": "front",
+       "start": 37.852,
+       "end": 38.201
+      },
+      {
+       "w": "door",
+       "start": 38.201,
+       "end": 38.496
+      },
+      {
+       "w": "is",
+       "start": 38.496,
+       "end": 38.684
+      },
+      {
+       "w": "unlocked.",
+       "start": 38.684,
+       "end": 39.194
+      }
+     ]
+    },
+    {
+     "text": "Nobody answers.",
+     "start": 39.718,
+     "end": 41.195,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 39.718,
+       "end": 40.41
+      },
+      {
+       "w": "answers.",
+       "start": 40.41,
+       "end": 41.195
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "springfield/vo/line6.mp3",
+   "start": 41.495,
+   "dur": 7.993,
+   "sentences": [
+    {
+     "text": "Inside, three purses sit side by side.",
+     "start": 41.495,
+     "end": 44.358,
+     "words": [
+      {
+       "w": "Inside,",
+       "start": 41.495,
+       "end": 42.103
+      },
+      {
+       "w": "three",
+       "start": 42.306,
+       "end": 42.71
+      },
+      {
+       "w": "purses",
+       "start": 42.71,
+       "end": 43.177
+      },
+      {
+       "w": "sit",
+       "start": 43.177,
+       "end": 43.457
+      },
+      {
+       "w": "side",
+       "start": 43.457,
+       "end": 43.799
+      },
+      {
+       "w": "by",
+       "start": 43.799,
+       "end": 44.016
+      },
+      {
+       "w": "side.",
+       "start": 44.016,
+       "end": 44.358
+      }
+     ]
+    },
+    {
+     "text": "Money, keys, cigarettes.",
+     "start": 44.833,
+     "end": 46.915,
+     "words": [
+      {
+       "w": "Money,",
+       "start": 44.833,
+       "end": 45.247
+      },
+      {
+       "w": "keys,",
+       "start": 45.505,
+       "end": 46.046
+      },
+      {
+       "w": "cigarettes.",
+       "start": 46.247,
+       "end": 46.915
+      }
+     ]
+    },
+    {
+     "text": "The family dog is still in the house.",
+     "start": 47.413,
+     "end": 49.488,
+     "words": [
+      {
+       "w": "The",
+       "start": 47.413,
+       "end": 47.641
+      },
+      {
+       "w": "family",
+       "start": 47.641,
+       "end": 48.021
+      },
+      {
+       "w": "dog",
+       "start": 48.021,
+       "end": 48.248
+      },
+      {
+       "w": "is",
+       "start": 48.248,
+       "end": 48.426
+      },
+      {
+       "w": "still",
+       "start": 48.426,
+       "end": 48.754
+      },
+      {
+       "w": "in",
+       "start": 48.754,
+       "end": 48.932
+      },
+      {
+       "w": "the",
+       "start": 48.932,
+       "end": 49.159
+      },
+      {
+       "w": "house.",
+       "start": 49.159,
+       "end": 49.488
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "springfield/vo/line7.mp3",
+   "start": 49.788,
+   "dur": 6.165,
+   "sentences": [
+    {
+     "text": "Only one thing is wrong.",
+     "start": 49.788,
+     "end": 51.356,
+     "words": [
+      {
+       "w": "Only",
+       "start": 49.788,
+       "end": 50.114
+      },
+      {
+       "w": "one",
+       "start": 50.114,
+       "end": 50.38
+      },
+      {
+       "w": "thing",
+       "start": 50.38,
+       "end": 50.764
+      },
+      {
+       "w": "is",
+       "start": 50.764,
+       "end": 50.971
+      },
+      {
+       "w": "wrong.",
+       "start": 50.971,
+       "end": 51.356
+      }
+     ]
+    },
+    {
+     "text": "The glass globe of the porch light is shattered.",
+     "start": 51.841,
+     "end": 54.219,
+     "words": [
+      {
+       "w": "The",
+       "start": 51.841,
+       "end": 52.045
+      },
+      {
+       "w": "glass",
+       "start": 52.045,
+       "end": 52.339
+      },
+      {
+       "w": "globe",
+       "start": 52.339,
+       "end": 52.634
+      },
+      {
+       "w": "of",
+       "start": 52.634,
+       "end": 52.792
+      },
+      {
+       "w": "the",
+       "start": 52.792,
+       "end": 52.996
+      },
+      {
+       "w": "porch",
+       "start": 52.996,
+       "end": 53.291
+      },
+      {
+       "w": "light",
+       "start": 53.291,
+       "end": 53.585
+      },
+      {
+       "w": "is",
+       "start": 53.585,
+       "end": 53.744
+      },
+      {
+       "w": "shattered.",
+       "start": 53.744,
+       "end": 54.219
+      }
+     ]
+    },
+    {
+     "text": "A friend sweeps it up.",
+     "start": 54.734,
+     "end": 55.953,
+     "words": [
+      {
+       "w": "A",
+       "start": 54.734,
+       "end": 54.859
+      },
+      {
+       "w": "friend",
+       "start": 54.859,
+       "end": 55.232
+      },
+      {
+       "w": "sweeps",
+       "start": 55.232,
+       "end": 55.605
+      },
+      {
+       "w": "it",
+       "start": 55.605,
+       "end": 55.779
+      },
+      {
+       "w": "up.",
+       "start": 55.779,
+       "end": 55.953
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "springfield/vo/line8.mp3",
+   "start": 56.253,
+   "dur": 2.456,
+   "sentences": [
+    {
+     "text": "And that's when the mistakes begin.",
+     "start": 56.464,
+     "end": 58.709,
+     "words": [
+      {
+       "w": "And",
+       "start": 56.464,
+       "end": 56.737
+      },
+      {
+       "w": "that's",
+       "start": 56.737,
+       "end": 57.131
+      },
+      {
+       "w": "when",
+       "start": 57.131,
+       "end": 57.465
+      },
+      {
+       "w": "the",
+       "start": 57.465,
+       "end": 57.738
+      },
+      {
+       "w": "mistakes",
+       "start": 57.738,
+       "end": 58.314
+      },
+      {
+       "w": "begin.",
+       "start": 58.314,
+       "end": 58.709
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "springfield/vo/line9.mp3",
+   "start": 59.009,
+   "dur": 8.15,
+   "sentences": [
+    {
+     "text": "Before police take it seriously, people walk through the house.",
+     "start": 59.009,
+     "end": 62.446,
+     "words": [
+      {
+       "w": "Before",
+       "start": 59.009,
+       "end": 59.409
+      },
+      {
+       "w": "police",
+       "start": 59.409,
+       "end": 59.81
+      },
+      {
+       "w": "take",
+       "start": 59.81,
+       "end": 60.103
+      },
+      {
+       "w": "it",
+       "start": 60.103,
+       "end": 60.29
+      },
+      {
+       "w": "seriously,",
+       "start": 60.29,
+       "end": 60.851
+      },
+      {
+       "w": "people",
+       "start": 61.051,
+       "end": 61.373
+      },
+      {
+       "w": "walk",
+       "start": 61.373,
+       "end": 61.609
+      },
+      {
+       "w": "through",
+       "start": 61.609,
+       "end": 61.974
+      },
+      {
+       "w": "the",
+       "start": 61.974,
+       "end": 62.167
+      },
+      {
+       "w": "house.",
+       "start": 62.167,
+       "end": 62.446
+      }
+     ]
+    },
+    {
+     "text": "Ten.",
+     "start": 63.025,
+     "end": 63.372,
+     "words": [
+      {
+       "w": "Ten.",
+       "start": 63.025,
+       "end": 63.372
+      }
+     ]
+    },
+    {
+     "text": "Maybe twenty.",
+     "start": 63.847,
+     "end": 64.534,
+     "words": [
+      {
+       "w": "Maybe",
+       "start": 63.847,
+       "end": 64.166
+      },
+      {
+       "w": "twenty.",
+       "start": 64.166,
+       "end": 64.534
+      }
+     ]
+    },
+    {
+     "text": "Whatever was there, gets lost.",
+     "start": 65.058,
+     "end": 67.159,
+     "words": [
+      {
+       "w": "Whatever",
+       "start": 65.058,
+       "end": 65.48
+      },
+      {
+       "w": "was",
+       "start": 65.48,
+       "end": 65.68
+      },
+      {
+       "w": "there,",
+       "start": 65.68,
+       "end": 65.969
+      },
+      {
+       "w": "gets",
+       "start": 66.209,
+       "end": 66.684
+      },
+      {
+       "w": "lost.",
+       "start": 66.684,
+       "end": 67.159
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "springfield/vo/line10.mp3",
+   "start": 67.459,
+   "dur": 4.336,
+   "sentences": [
+    {
+     "text": "A strange message on the answering machine?",
+     "start": 67.459,
+     "end": 69.455,
+     "words": [
+      {
+       "w": "A",
+       "start": 67.459,
+       "end": 67.566
+      },
+      {
+       "w": "strange",
+       "start": 67.566,
+       "end": 67.931
+      },
+      {
+       "w": "message",
+       "start": 67.931,
+       "end": 68.296
+      },
+      {
+       "w": "on",
+       "start": 68.296,
+       "end": 68.446
+      },
+      {
+       "w": "the",
+       "start": 68.446,
+       "end": 68.639
+      },
+      {
+       "w": "answering",
+       "start": 68.639,
+       "end": 69.09
+      },
+      {
+       "w": "machine?",
+       "start": 69.09,
+       "end": 69.455
+      }
+     ]
+    },
+    {
+     "text": "Erased, by accident.",
+     "start": 70.033,
+     "end": 71.795,
+     "words": [
+      {
+       "w": "Erased,",
+       "start": 70.033,
+       "end": 70.607
+      },
+      {
+       "w": "by",
+       "start": 71.057,
+       "end": 71.256
+      },
+      {
+       "w": "accident.",
+       "start": 71.256,
+       "end": 71.795
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "springfield/vo/line11.mp3",
+   "start": 72.095,
+   "dur": 8.359,
+   "sentences": [
+    {
+     "text": "No forced entry.",
+     "start": 72.095,
+     "end": 73.181,
+     "words": [
+      {
+       "w": "No",
+       "start": 72.095,
+       "end": 72.313
+      },
+      {
+       "w": "forced",
+       "start": 72.313,
+       "end": 72.778
+      },
+      {
+       "w": "entry.",
+       "start": 72.778,
+       "end": 73.181
+      }
+     ]
+    },
+    {
+     "text": "No struggle.",
+     "start": 73.462,
+     "end": 74.248,
+     "words": [
+      {
+       "w": "No",
+       "start": 73.462,
+       "end": 73.674
+      },
+      {
+       "w": "struggle.",
+       "start": 73.674,
+       "end": 74.248
+      }
+     ]
+    },
+    {
+     "text": "No blood.",
+     "start": 74.629,
+     "end": 75.321,
+     "words": [
+      {
+       "w": "No",
+       "start": 74.629,
+       "end": 74.871
+      },
+      {
+       "w": "blood.",
+       "start": 74.871,
+       "end": 75.321
+      }
+     ]
+    },
+    {
+     "text": "Three adults, gone in the middle of the night, from a house full of their things.",
+     "start": 75.822,
+     "end": 80.454,
+     "words": [
+      {
+       "w": "Three",
+       "start": 75.822,
+       "end": 76.221
+      },
+      {
+       "w": "adults,",
+       "start": 76.221,
+       "end": 76.681
+      },
+      {
+       "w": "gone",
+       "start": 76.938,
+       "end": 77.162
+      },
+      {
+       "w": "in",
+       "start": 77.162,
+       "end": 77.304
+      },
+      {
+       "w": "the",
+       "start": 77.304,
+       "end": 77.487
+      },
+      {
+       "w": "middle",
+       "start": 77.487,
+       "end": 77.792
+      },
+      {
+       "w": "of",
+       "start": 77.792,
+       "end": 77.935
+      },
+      {
+       "w": "the",
+       "start": 77.935,
+       "end": 78.118
+      },
+      {
+       "w": "night,",
+       "start": 78.118,
+       "end": 78.382
+      },
+      {
+       "w": "from",
+       "start": 78.666,
+       "end": 78.929
+      },
+      {
+       "w": "a",
+       "start": 78.929,
+       "end": 79.048
+      },
+      {
+       "w": "house",
+       "start": 79.048,
+       "end": 79.358
+      },
+      {
+       "w": "full",
+       "start": 79.358,
+       "end": 79.62
+      },
+      {
+       "w": "of",
+       "start": 79.62,
+       "end": 79.787
+      },
+      {
+       "w": "their",
+       "start": 79.787,
+       "end": 80.097
+      },
+      {
+       "w": "things.",
+       "start": 80.097,
+       "end": 80.454
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "springfield/vo/line12.mp3",
+   "start": 80.754,
+   "dur": 7.21,
+   "sentences": [
+    {
+     "text": "Police chase hundreds of tips.",
+     "start": 80.754,
+     "end": 82.559,
+     "words": [
+      {
+       "w": "Police",
+       "start": 80.754,
+       "end": 81.171
+      },
+      {
+       "w": "chase",
+       "start": 81.171,
+       "end": 81.532
+      },
+      {
+       "w": "hundreds",
+       "start": 81.532,
+       "end": 82.06
+      },
+      {
+       "w": "of",
+       "start": 82.06,
+       "end": 82.254
+      },
+      {
+       "w": "tips.",
+       "start": 82.254,
+       "end": 82.559
+      }
+     ]
+    },
+    {
+     "text": "A convicted kidnapper later claims he knows they're dead.",
+     "start": 83.016,
+     "end": 86.348,
+     "words": [
+      {
+       "w": "A",
+       "start": 83.016,
+       "end": 83.154
+      },
+      {
+       "w": "convicted",
+       "start": 83.154,
+       "end": 83.732
+      },
+      {
+       "w": "kidnapper",
+       "start": 83.732,
+       "end": 84.31
+      },
+      {
+       "w": "later",
+       "start": 84.31,
+       "end": 84.668
+      },
+      {
+       "w": "claims",
+       "start": 84.668,
+       "end": 85.081
+      },
+      {
+       "w": "he",
+       "start": 85.081,
+       "end": 85.274
+      },
+      {
+       "w": "knows",
+       "start": 85.274,
+       "end": 85.632
+      },
+      {
+       "w": "they're",
+       "start": 85.632,
+       "end": 86.045
+      },
+      {
+       "w": "dead.",
+       "start": 86.045,
+       "end": 86.348
+      }
+     ]
+    },
+    {
+     "text": "He's never charged.",
+     "start": 86.893,
+     "end": 87.964,
+     "words": [
+      {
+       "w": "He's",
+       "start": 86.893,
+       "end": 87.14
+      },
+      {
+       "w": "never",
+       "start": 87.14,
+       "end": 87.497
+      },
+      {
+       "w": "charged.",
+       "start": 87.497,
+       "end": 87.964
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "springfield/vo/line13.mp3",
+   "start": 88.264,
+   "dur": 8.829,
+   "sentences": [
+    {
+     "text": "Then in 2007, a radar scan of a hospital parking garage, built a year after they vanished, shows three shapes under the concrete.",
+     "start": 88.264,
+     "end": 97.094,
+     "words": [
+      {
+       "w": "Then",
+       "start": 88.264,
+       "end": 88.628
+      },
+      {
+       "w": "in",
+       "start": 88.628,
+       "end": 88.86
+      },
+      {
+       "w": "2007,",
+       "start": 88.86,
+       "end": 90.018
+      },
+      {
+       "w": "a",
+       "start": 90.319,
+       "end": 90.455
+      },
+      {
+       "w": "radar",
+       "start": 90.455,
+       "end": 90.809
+      },
+      {
+       "w": "scan",
+       "start": 90.809,
+       "end": 91.108
+      },
+      {
+       "w": "of",
+       "start": 91.108,
+       "end": 91.299
+      },
+      {
+       "w": "a",
+       "start": 91.299,
+       "end": 91.435
+      },
+      {
+       "w": "hospital",
+       "start": 91.435,
+       "end": 91.952
+      },
+      {
+       "w": "parking",
+       "start": 91.952,
+       "end": 92.415
+      },
+      {
+       "w": "garage,",
+       "start": 92.415,
+       "end": 92.823
+      },
+      {
+       "w": "built",
+       "start": 92.975,
+       "end": 93.288
+      },
+      {
+       "w": "a",
+       "start": 93.288,
+       "end": 93.408
+      },
+      {
+       "w": "year",
+       "start": 93.408,
+       "end": 93.673
+      },
+      {
+       "w": "after",
+       "start": 93.673,
+       "end": 93.985
+      },
+      {
+       "w": "they",
+       "start": 93.985,
+       "end": 94.25
+      },
+      {
+       "w": "vanished,",
+       "start": 94.25,
+       "end": 94.707
+      },
+      {
+       "w": "shows",
+       "start": 94.984,
+       "end": 95.319
+      },
+      {
+       "w": "three",
+       "start": 95.319,
+       "end": 95.653
+      },
+      {
+       "w": "shapes",
+       "start": 95.653,
+       "end": 96.039
+      },
+      {
+       "w": "under",
+       "start": 96.039,
+       "end": 96.373
+      },
+      {
+       "w": "the",
+       "start": 96.373,
+       "end": 96.605
+      },
+      {
+       "w": "concrete.",
+       "start": 96.605,
+       "end": 97.094
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "springfield/vo/line14.mp3",
+   "start": 97.394,
+   "dur": 1.985,
+   "sentences": [
+    {
+     "text": "No bodies were ever found.",
+     "start": 97.394,
+     "end": 99.379,
+     "words": [
+      {
+       "w": "No",
+       "start": 97.394,
+       "end": 97.637
+      },
+      {
+       "w": "bodies",
+       "start": 97.637,
+       "end": 98.16
+      },
+      {
+       "w": "were",
+       "start": 98.16,
+       "end": 98.543
+      },
+      {
+       "w": "ever",
+       "start": 98.543,
+       "end": 98.926
+      },
+      {
+       "w": "found.",
+       "start": 98.926,
+       "end": 99.379
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "springfield/vo/line15.mp3",
+   "start": 99.679,
+   "dur": 7.889,
+   "sentences": [
+    {
+     "text": "Thirty four years later, the FBI is still asking for tips.",
+     "start": 99.679,
+     "end": 103.748,
+     "words": [
+      {
+       "w": "Thirty",
+       "start": 99.679,
+       "end": 100.074
+      },
+      {
+       "w": "four",
+       "start": 100.074,
+       "end": 100.363
+      },
+      {
+       "w": "years",
+       "start": 100.363,
+       "end": 100.706
+      },
+      {
+       "w": "later,",
+       "start": 100.706,
+       "end": 101.048
+      },
+      {
+       "w": "the",
+       "start": 101.336,
+       "end": 101.633
+      },
+      {
+       "w": "FBI",
+       "start": 101.633,
+       "end": 101.93
+      },
+      {
+       "w": "is",
+       "start": 101.93,
+       "end": 102.162
+      },
+      {
+       "w": "still",
+       "start": 102.162,
+       "end": 102.591
+      },
+      {
+       "w": "asking",
+       "start": 102.591,
+       "end": 103.087
+      },
+      {
+       "w": "for",
+       "start": 103.087,
+       "end": 103.384
+      },
+      {
+       "w": "tips.",
+       "start": 103.384,
+       "end": 103.748
+      }
+     ]
+    },
+    {
+     "text": "The house is still there.",
+     "start": 104.202,
+     "end": 105.575,
+     "words": [
+      {
+       "w": "The",
+       "start": 104.202,
+       "end": 104.427
+      },
+      {
+       "w": "house",
+       "start": 104.427,
+       "end": 104.752
+      },
+      {
+       "w": "is",
+       "start": 104.752,
+       "end": 104.926
+      },
+      {
+       "w": "still",
+       "start": 104.926,
+       "end": 105.251
+      },
+      {
+       "w": "there.",
+       "start": 105.251,
+       "end": 105.575
+      }
+     ]
+    },
+    {
+     "text": "The three women are not.",
+     "start": 106.133,
+     "end": 107.568,
+     "words": [
+      {
+       "w": "The",
+       "start": 106.133,
+       "end": 106.376
+      },
+      {
+       "w": "three",
+       "start": 106.376,
+       "end": 106.729
+      },
+      {
+       "w": "women",
+       "start": 106.729,
+       "end": 107.081
+      },
+      {
+       "w": "are",
+       "start": 107.081,
+       "end": 107.324
+      },
+      {
+       "w": "not.",
+       "start": 107.324,
+       "end": 107.568
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "springfield/vo/line16.mp3",
+   "start": 107.868,
+   "dur": 10.945,
+   "sentences": [
+    {
+     "text": "What happened after that porch light broke?",
+     "start": 107.868,
+     "end": 109.771,
+     "words": [
+      {
+       "w": "What",
+       "start": 107.868,
+       "end": 108.093
+      },
+      {
+       "w": "happened",
+       "start": 108.093,
+       "end": 108.482
+      },
+      {
+       "w": "after",
+       "start": 108.482,
+       "end": 108.748
+      },
+      {
+       "w": "that",
+       "start": 108.748,
+       "end": 108.973
+      },
+      {
+       "w": "porch",
+       "start": 108.973,
+       "end": 109.239
+      },
+      {
+       "w": "light",
+       "start": 109.239,
+       "end": 109.505
+      },
+      {
+       "w": "broke?",
+       "start": 109.505,
+       "end": 109.771
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 110.199,
+     "end": 111.141,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 110.199,
+       "end": 110.394
+      },
+      {
+       "w": "me",
+       "start": 110.394,
+       "end": 110.519
+      },
+      {
+       "w": "in",
+       "start": 110.519,
+       "end": 110.643
+      },
+      {
+       "w": "the",
+       "start": 110.643,
+       "end": 110.803
+      },
+      {
+       "w": "comments.",
+       "start": 110.803,
+       "end": 111.141
+      }
+     ]
+    },
+    {
+     "text": "Then watch the Yuba County Five, where five men vanished on one night.",
+     "start": 111.494,
+     "end": 116.161,
+     "words": [
+      {
+       "w": "Then",
+       "start": 111.494,
+       "end": 111.838
+      },
+      {
+       "w": "watch",
+       "start": 111.838,
+       "end": 112.245
+      },
+      {
+       "w": "the",
+       "start": 112.245,
+       "end": 112.527
+      },
+      {
+       "w": "Yuba",
+       "start": 112.527,
+       "end": 112.872
+      },
+      {
+       "w": "County",
+       "start": 112.872,
+       "end": 113.341
+      },
+      {
+       "w": "Five,",
+       "start": 113.341,
+       "end": 113.686
+      },
+      {
+       "w": "where",
+       "start": 113.86,
+       "end": 114.229
+      },
+      {
+       "w": "five",
+       "start": 114.229,
+       "end": 114.542
+      },
+      {
+       "w": "men",
+       "start": 114.542,
+       "end": 114.798
+      },
+      {
+       "w": "vanished",
+       "start": 114.798,
+       "end": 115.337
+      },
+      {
+       "w": "on",
+       "start": 115.337,
+       "end": 115.536
+      },
+      {
+       "w": "one",
+       "start": 115.536,
+       "end": 115.792
+      },
+      {
+       "w": "night.",
+       "start": 115.792,
+       "end": 116.161
+      }
+     ]
+    },
+    {
+     "text": "And follow for a new mystery every day.",
+     "start": 116.52,
+     "end": 118.813,
+     "words": [
+      {
+       "w": "And",
+       "start": 116.52,
+       "end": 116.76
+      },
+      {
+       "w": "follow",
+       "start": 116.76,
+       "end": 117.16
+      },
+      {
+       "w": "for",
+       "start": 117.16,
+       "end": 117.4
+      },
+      {
+       "w": "a",
+       "start": 117.4,
+       "end": 117.533
+      },
+      {
+       "w": "new",
+       "start": 117.533,
+       "end": 117.773
+      },
+      {
+       "w": "mystery",
+       "start": 117.773,
+       "end": 118.227
+      },
+      {
+       "w": "every",
+       "start": 118.227,
+       "end": 118.573
+      },
+      {
+       "w": "day.",
+       "start": 118.573,
+       "end": 118.813
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

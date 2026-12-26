@@ -1,0 +1,2532 @@
+{
+ "total": 177.124,
+ "lines": [
+  {
+   "index": 0,
+   "file": "pearlharbor/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 10.475,
+   "sentences": [
+    {
+     "text": "Sunday, December 7th, 1941.",
+     "start": 0.25,
+     "end": 1.958,
+     "words": [
+      {
+       "w": "Sunday,",
+       "start": 0.25,
+       "end": 0.663
+      },
+      {
+       "w": "December",
+       "start": 0.663,
+       "end": 1.186
+      },
+      {
+       "w": "7th,",
+       "start": 1.186,
+       "end": 1.655
+      },
+      {
+       "w": "1941.",
+       "start": 1.655,
+       "end": 1.958
+      }
+     ]
+    },
+    {
+     "text": "In under two hours, more than 2,400 Americans are killed, and the US Navy's battleships lie burning in the mud.",
+     "start": 2.159,
+     "end": 10.427,
+     "words": [
+      {
+       "w": "In",
+       "start": 2.159,
+       "end": 2.34
+      },
+      {
+       "w": "under",
+       "start": 2.34,
+       "end": 2.677
+      },
+      {
+       "w": "two",
+       "start": 2.677,
+       "end": 2.91
+      },
+      {
+       "w": "hours,",
+       "start": 2.91,
+       "end": 3.246
+      },
+      {
+       "w": "more",
+       "start": 3.448,
+       "end": 3.86
+      },
+      {
+       "w": "than",
+       "start": 3.86,
+       "end": 4.273
+      },
+      {
+       "w": "2,400",
+       "start": 4.273,
+       "end": 5.66
+      },
+      {
+       "w": "Americans",
+       "start": 5.66,
+       "end": 6.448
+      },
+      {
+       "w": "are",
+       "start": 6.448,
+       "end": 6.785
+      },
+      {
+       "w": "killed,",
+       "start": 6.785,
+       "end": 7.348
+      },
+      {
+       "w": "and",
+       "start": 7.614,
+       "end": 7.836
+      },
+      {
+       "w": "the",
+       "start": 7.836,
+       "end": 8.058
+      },
+      {
+       "w": "US",
+       "start": 8.058,
+       "end": 8.231
+      },
+      {
+       "w": "Navy's",
+       "start": 8.231,
+       "end": 8.552
+      },
+      {
+       "w": "battleships",
+       "start": 8.552,
+       "end": 9.169
+      },
+      {
+       "w": "lie",
+       "start": 9.169,
+       "end": 9.391
+      },
+      {
+       "w": "burning",
+       "start": 9.391,
+       "end": 9.81
+      },
+      {
+       "w": "in",
+       "start": 9.81,
+       "end": 9.983
+      },
+      {
+       "w": "the",
+       "start": 9.983,
+       "end": 10.205
+      },
+      {
+       "w": "mud.",
+       "start": 10.205,
+       "end": 10.427
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "pearlharbor/vo/line1.mp3",
+   "start": 10.845,
+   "dur": 9.822,
+   "sentences": [
+    {
+     "text": "These are the final hours of Pearl Harbor.",
+     "start": 10.845,
+     "end": 13.331,
+     "words": [
+      {
+       "w": "These",
+       "start": 10.845,
+       "end": 11.196
+      },
+      {
+       "w": "are",
+       "start": 11.196,
+       "end": 11.44
+      },
+      {
+       "w": "the",
+       "start": 11.44,
+       "end": 11.683
+      },
+      {
+       "w": "final",
+       "start": 11.683,
+       "end": 12.034
+      },
+      {
+       "w": "hours",
+       "start": 12.034,
+       "end": 12.386
+      },
+      {
+       "w": "of",
+       "start": 12.386,
+       "end": 12.575
+      },
+      {
+       "w": "Pearl",
+       "start": 12.575,
+       "end": 12.926
+      },
+      {
+       "w": "Harbor.",
+       "start": 12.926,
+       "end": 13.331
+      }
+     ]
+    },
+    {
+     "text": "How did Japan's fleet cross the Pacific unseen?",
+     "start": 13.576,
+     "end": 16.554,
+     "words": [
+      {
+       "w": "How",
+       "start": 13.576,
+       "end": 13.844
+      },
+      {
+       "w": "did",
+       "start": 13.844,
+       "end": 14.112
+      },
+      {
+       "w": "Japan's",
+       "start": 14.112,
+       "end": 14.559
+      },
+      {
+       "w": "fleet",
+       "start": 14.559,
+       "end": 14.946
+      },
+      {
+       "w": "cross",
+       "start": 14.946,
+       "end": 15.333
+      },
+      {
+       "w": "the",
+       "start": 15.333,
+       "end": 15.601
+      },
+      {
+       "w": "Pacific",
+       "start": 15.601,
+       "end": 16.108
+      },
+      {
+       "w": "unseen?",
+       "start": 16.108,
+       "end": 16.554
+      }
+     ]
+    },
+    {
+     "text": "And why was its greatest victory also its biggest mistake?",
+     "start": 16.801,
+     "end": 20.667,
+     "words": [
+      {
+       "w": "And",
+       "start": 16.801,
+       "end": 17.077
+      },
+      {
+       "w": "why",
+       "start": 17.077,
+       "end": 17.353
+      },
+      {
+       "w": "was",
+       "start": 17.353,
+       "end": 17.629
+      },
+      {
+       "w": "its",
+       "start": 17.629,
+       "end": 17.905
+      },
+      {
+       "w": "greatest",
+       "start": 17.905,
+       "end": 18.488
+      },
+      {
+       "w": "victory",
+       "start": 18.488,
+       "end": 19.01
+      },
+      {
+       "w": "also",
+       "start": 19.01,
+       "end": 19.348
+      },
+      {
+       "w": "its",
+       "start": 19.348,
+       "end": 19.624
+      },
+      {
+       "w": "biggest",
+       "start": 19.624,
+       "end": 20.145
+      },
+      {
+       "w": "mistake?",
+       "start": 20.145,
+       "end": 20.667
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "pearlharbor/vo/line2.mp3",
+   "start": 20.787,
+   "dur": 9.979,
+   "sentences": [
+    {
+     "text": "Pearl Harbor is America's Navy base in Hawaii.",
+     "start": 20.787,
+     "end": 23.733,
+     "words": [
+      {
+       "w": "Pearl",
+       "start": 20.787,
+       "end": 21.178
+      },
+      {
+       "w": "Harbor",
+       "start": 21.178,
+       "end": 21.629
+      },
+      {
+       "w": "is",
+       "start": 21.629,
+       "end": 21.839
+      },
+      {
+       "w": "America's",
+       "start": 21.839,
+       "end": 22.41
+      },
+      {
+       "w": "Navy",
+       "start": 22.41,
+       "end": 22.741
+      },
+      {
+       "w": "base",
+       "start": 22.741,
+       "end": 23.072
+      },
+      {
+       "w": "in",
+       "start": 23.072,
+       "end": 23.282
+      },
+      {
+       "w": "Hawaii.",
+       "start": 23.282,
+       "end": 23.733
+      }
+     ]
+    },
+    {
+     "text": "On November 26th, six Japanese aircraft carriers left northern Japan, with their radios silent.",
+     "start": 24.005,
+     "end": 30.589,
+     "words": [
+      {
+       "w": "On",
+       "start": 24.005,
+       "end": 24.257
+      },
+      {
+       "w": "November",
+       "start": 24.257,
+       "end": 24.939
+      },
+      {
+       "w": "26th,",
+       "start": 24.939,
+       "end": 25.333
+      },
+      {
+       "w": "six",
+       "start": 25.533,
+       "end": 25.807
+      },
+      {
+       "w": "Japanese",
+       "start": 25.807,
+       "end": 26.385
+      },
+      {
+       "w": "aircraft",
+       "start": 26.385,
+       "end": 26.963
+      },
+      {
+       "w": "carriers",
+       "start": 26.963,
+       "end": 27.542
+      },
+      {
+       "w": "left",
+       "start": 27.542,
+       "end": 27.877
+      },
+      {
+       "w": "northern",
+       "start": 27.877,
+       "end": 28.455
+      },
+      {
+       "w": "Japan,",
+       "start": 28.455,
+       "end": 28.851
+      },
+      {
+       "w": "with",
+       "start": 29.122,
+       "end": 29.421
+      },
+      {
+       "w": "their",
+       "start": 29.421,
+       "end": 29.774
+      },
+      {
+       "w": "radios",
+       "start": 29.774,
+       "end": 30.181
+      },
+      {
+       "w": "silent.",
+       "start": 30.181,
+       "end": 30.589
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "pearlharbor/vo/line3.mp3",
+   "start": 30.886,
+   "dur": 6.713,
+   "sentences": [
+    {
+     "text": "For eleven days, nobody saw them.",
+     "start": 30.886,
+     "end": 33.539,
+     "words": [
+      {
+       "w": "For",
+       "start": 30.886,
+       "end": 31.227
+      },
+      {
+       "w": "eleven",
+       "start": 31.227,
+       "end": 31.796
+      },
+      {
+       "w": "days,",
+       "start": 31.796,
+       "end": 32.213
+      },
+      {
+       "w": "nobody",
+       "start": 32.213,
+       "end": 32.781
+      },
+      {
+       "w": "saw",
+       "start": 32.781,
+       "end": 33.122
+      },
+      {
+       "w": "them.",
+       "start": 33.122,
+       "end": 33.539
+      }
+     ]
+    },
+    {
+     "text": "Then, that Sunday morning, America got two warnings.",
+     "start": 33.77,
+     "end": 37.374,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 33.77,
+       "end": 34.178
+      },
+      {
+       "w": "that",
+       "start": 34.329,
+       "end": 34.587
+      },
+      {
+       "w": "Sunday",
+       "start": 34.587,
+       "end": 34.938
+      },
+      {
+       "w": "morning,",
+       "start": 34.938,
+       "end": 35.336
+      },
+      {
+       "w": "America",
+       "start": 35.62,
+       "end": 36.172
+      },
+      {
+       "w": "got",
+       "start": 36.172,
+       "end": 36.464
+      },
+      {
+       "w": "two",
+       "start": 36.464,
+       "end": 36.757
+      },
+      {
+       "w": "warnings.",
+       "start": 36.757,
+       "end": 37.374
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "pearlharbor/vo/line4.mp3",
+   "start": 37.719,
+   "dur": 11.389,
+   "sentences": [
+    {
+     "text": "At 6:45 AM, the destroyer USS Ward sinks a small submarine at the harbor entrance.",
+     "start": 37.719,
+     "end": 44.601,
+     "words": [
+      {
+       "w": "At",
+       "start": 37.719,
+       "end": 38.031
+      },
+      {
+       "w": "6:45",
+       "start": 38.031,
+       "end": 39.231
+      },
+      {
+       "w": "AM,",
+       "start": 39.231,
+       "end": 39.72
+      },
+      {
+       "w": "the",
+       "start": 39.994,
+       "end": 40.267
+      },
+      {
+       "w": "destroyer",
+       "start": 40.267,
+       "end": 40.903
+      },
+      {
+       "w": "USS",
+       "start": 40.903,
+       "end": 41.176
+      },
+      {
+       "w": "Ward",
+       "start": 41.176,
+       "end": 41.509
+      },
+      {
+       "w": "sinks",
+       "start": 41.509,
+       "end": 41.903
+      },
+      {
+       "w": "a",
+       "start": 41.903,
+       "end": 42.055
+      },
+      {
+       "w": "small",
+       "start": 42.055,
+       "end": 42.449
+      },
+      {
+       "w": "submarine",
+       "start": 42.449,
+       "end": 43.085
+      },
+      {
+       "w": "at",
+       "start": 43.085,
+       "end": 43.297
+      },
+      {
+       "w": "the",
+       "start": 43.297,
+       "end": 43.57
+      },
+      {
+       "w": "harbor",
+       "start": 43.57,
+       "end": 44.025
+      },
+      {
+       "w": "entrance.",
+       "start": 44.025,
+       "end": 44.601
+      }
+     ]
+    },
+    {
+     "text": "The first American shots of the war.",
+     "start": 44.872,
+     "end": 46.933,
+     "words": [
+      {
+       "w": "The",
+       "start": 44.872,
+       "end": 45.107
+      },
+      {
+       "w": "first",
+       "start": 45.107,
+       "end": 45.446
+      },
+      {
+       "w": "American",
+       "start": 45.446,
+       "end": 45.942
+      },
+      {
+       "w": "shots",
+       "start": 45.942,
+       "end": 46.281
+      },
+      {
+       "w": "of",
+       "start": 46.281,
+       "end": 46.464
+      },
+      {
+       "w": "the",
+       "start": 46.464,
+       "end": 46.699
+      },
+      {
+       "w": "war.",
+       "start": 46.699,
+       "end": 46.933
+      }
+     ]
+    },
+    {
+     "text": "But the report moves slowly.",
+     "start": 47.187,
+     "end": 48.852,
+     "words": [
+      {
+       "w": "But",
+       "start": 47.187,
+       "end": 47.433
+      },
+      {
+       "w": "the",
+       "start": 47.433,
+       "end": 47.679
+      },
+      {
+       "w": "report",
+       "start": 47.679,
+       "end": 48.088
+      },
+      {
+       "w": "moves",
+       "start": 48.088,
+       "end": 48.443
+      },
+      {
+       "w": "slowly.",
+       "start": 48.443,
+       "end": 48.852
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "pearlharbor/vo/line5.mp3",
+   "start": 49.229,
+   "dur": 7.68,
+   "sentences": [
+    {
+     "text": "At 7:02, a radar station sees more than fifty planes, 132 miles north, and coming closer.",
+     "start": 49.229,
+     "end": 56.678,
+     "words": [
+      {
+       "w": "At",
+       "start": 49.229,
+       "end": 49.712
+      },
+      {
+       "w": "7:02,",
+       "start": 49.712,
+       "end": 50.334
+      },
+      {
+       "w": "a",
+       "start": 50.606,
+       "end": 50.748
+      },
+      {
+       "w": "radar",
+       "start": 50.748,
+       "end": 51.117
+      },
+      {
+       "w": "station",
+       "start": 51.117,
+       "end": 51.6
+      },
+      {
+       "w": "sees",
+       "start": 51.6,
+       "end": 51.912
+      },
+      {
+       "w": "more",
+       "start": 51.912,
+       "end": 52.224
+      },
+      {
+       "w": "than",
+       "start": 52.224,
+       "end": 52.536
+      },
+      {
+       "w": "fifty",
+       "start": 52.536,
+       "end": 52.905
+      },
+      {
+       "w": "planes,",
+       "start": 52.905,
+       "end": 53.331
+      },
+      {
+       "w": "132",
+       "start": 53.53,
+       "end": 54.722
+      },
+      {
+       "w": "miles",
+       "start": 54.722,
+       "end": 55.051
+      },
+      {
+       "w": "north,",
+       "start": 55.051,
+       "end": 55.381
+      },
+      {
+       "w": "and",
+       "start": 55.381,
+       "end": 55.68
+      },
+      {
+       "w": "coming",
+       "start": 55.68,
+       "end": 56.179
+      },
+      {
+       "w": "closer.",
+       "start": 56.179,
+       "end": 56.678
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "pearlharbor/vo/line6.mp3",
+   "start": 57.029,
+   "dur": 7.027,
+   "sentences": [
+    {
+     "text": "The officer on duty says: don't worry about it.",
+     "start": 57.029,
+     "end": 59.751,
+     "words": [
+      {
+       "w": "The",
+       "start": 57.029,
+       "end": 57.303
+      },
+      {
+       "w": "officer",
+       "start": 57.303,
+       "end": 57.822
+      },
+      {
+       "w": "on",
+       "start": 57.822,
+       "end": 58.036
+      },
+      {
+       "w": "duty",
+       "start": 58.036,
+       "end": 58.371
+      },
+      {
+       "w": "says:",
+       "start": 58.371,
+       "end": 58.707
+      },
+      {
+       "w": "don't",
+       "start": 58.983,
+       "end": 59.175
+      },
+      {
+       "w": "worry",
+       "start": 59.175,
+       "end": 59.402
+      },
+      {
+       "w": "about",
+       "start": 59.402,
+       "end": 59.629
+      },
+      {
+       "w": "it.",
+       "start": 59.629,
+       "end": 59.751
+      }
+     ]
+    },
+    {
+     "text": "He thinks they are American bombers, due from California.",
+     "start": 60.002,
+     "end": 62.937,
+     "words": [
+      {
+       "w": "He",
+       "start": 60.002,
+       "end": 60.172
+      },
+      {
+       "w": "thinks",
+       "start": 60.172,
+       "end": 60.535
+      },
+      {
+       "w": "they",
+       "start": 60.535,
+       "end": 60.802
+      },
+      {
+       "w": "are",
+       "start": 60.802,
+       "end": 61.021
+      },
+      {
+       "w": "American",
+       "start": 61.021,
+       "end": 61.481
+      },
+      {
+       "w": "bombers,",
+       "start": 61.481,
+       "end": 61.894
+      },
+      {
+       "w": "due",
+       "start": 61.894,
+       "end": 62.112
+      },
+      {
+       "w": "from",
+       "start": 62.112,
+       "end": 62.379
+      },
+      {
+       "w": "California.",
+       "start": 62.379,
+       "end": 62.937
+      }
+     ]
+    },
+    {
+     "text": "He's wrong.",
+     "start": 63.204,
+     "end": 63.797,
+     "words": [
+      {
+       "w": "He's",
+       "start": 63.204,
+       "end": 63.447
+      },
+      {
+       "w": "wrong.",
+       "start": 63.447,
+       "end": 63.797
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "pearlharbor/vo/line7.mp3",
+   "start": 64.176,
+   "dur": 9.378,
+   "sentences": [
+    {
+     "text": "At 7:55, 183 planes arrive.",
+     "start": 64.176,
+     "end": 67.879,
+     "words": [
+      {
+       "w": "At",
+       "start": 64.176,
+       "end": 64.443
+      },
+      {
+       "w": "7:55,",
+       "start": 64.443,
+       "end": 64.787
+      },
+      {
+       "w": "183",
+       "start": 64.787,
+       "end": 66.733
+      },
+      {
+       "w": "planes",
+       "start": 66.733,
+       "end": 67.306
+      },
+      {
+       "w": "arrive.",
+       "start": 67.306,
+       "end": 67.879
+      }
+     ]
+    },
+    {
+     "text": "Their leader radios three words: Tora, Tora, Tora.",
+     "start": 68.141,
+     "end": 71.821,
+     "words": [
+      {
+       "w": "Their",
+       "start": 68.141,
+       "end": 68.481
+      },
+      {
+       "w": "leader",
+       "start": 68.481,
+       "end": 68.874
+      },
+      {
+       "w": "radios",
+       "start": 68.874,
+       "end": 69.267
+      },
+      {
+       "w": "three",
+       "start": 69.267,
+       "end": 69.607
+      },
+      {
+       "w": "words:",
+       "start": 69.607,
+       "end": 69.947
+      },
+      {
+       "w": "Tora,",
+       "start": 70.241,
+       "end": 71.027
+      },
+      {
+       "w": "Tora,",
+       "start": 71.027,
+       "end": 71.424
+      },
+      {
+       "w": "Tora.",
+       "start": 71.424,
+       "end": 71.821
+      }
+     ]
+    },
+    {
+     "text": "Surprise achieved.",
+     "start": 72.09,
+     "end": 73.345,
+     "words": [
+      {
+       "w": "Surprise",
+       "start": 72.09,
+       "end": 72.717
+      },
+      {
+       "w": "achieved.",
+       "start": 72.717,
+       "end": 73.345
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "pearlharbor/vo/line8.mp3",
+   "start": 73.674,
+   "dur": 4.833,
+   "sentences": [
+    {
+     "text": "On Battleship Row, sailors are eating breakfast, or getting ready for church.",
+     "start": 73.674,
+     "end": 78.272,
+     "words": [
+      {
+       "w": "On",
+       "start": 73.674,
+       "end": 73.886
+      },
+      {
+       "w": "Battleship",
+       "start": 73.886,
+       "end": 74.582
+      },
+      {
+       "w": "Row,",
+       "start": 74.582,
+       "end": 74.854
+      },
+      {
+       "w": "sailors",
+       "start": 75.066,
+       "end": 75.498
+      },
+      {
+       "w": "are",
+       "start": 75.498,
+       "end": 75.727
+      },
+      {
+       "w": "eating",
+       "start": 75.727,
+       "end": 76.109
+      },
+      {
+       "w": "breakfast,",
+       "start": 76.109,
+       "end": 76.643
+      },
+      {
+       "w": "or",
+       "start": 76.808,
+       "end": 76.976
+      },
+      {
+       "w": "getting",
+       "start": 76.976,
+       "end": 77.384
+      },
+      {
+       "w": "ready",
+       "start": 77.384,
+       "end": 77.696
+      },
+      {
+       "w": "for",
+       "start": 77.696,
+       "end": 77.912
+      },
+      {
+       "w": "church.",
+       "start": 77.912,
+       "end": 78.272
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "pearlharbor/vo/line9.mp3",
+   "start": 78.626,
+   "dur": 11.651,
+   "sentences": [
+    {
+     "text": "Around 8:10, a bomb punches through the USS Arizona and sets off her ammunition.",
+     "start": 78.626,
+     "end": 84.46,
+     "words": [
+      {
+       "w": "Around",
+       "start": 78.626,
+       "end": 79.388
+      },
+      {
+       "w": "8:10,",
+       "start": 79.388,
+       "end": 79.845
+      },
+      {
+       "w": "a",
+       "start": 80.107,
+       "end": 80.256
+      },
+      {
+       "w": "bomb",
+       "start": 80.256,
+       "end": 80.584
+      },
+      {
+       "w": "punches",
+       "start": 80.584,
+       "end": 81.091
+      },
+      {
+       "w": "through",
+       "start": 81.091,
+       "end": 81.598
+      },
+      {
+       "w": "the",
+       "start": 81.598,
+       "end": 81.866
+      },
+      {
+       "w": "USS",
+       "start": 81.866,
+       "end": 82.135
+      },
+      {
+       "w": "Arizona",
+       "start": 82.135,
+       "end": 82.642
+      },
+      {
+       "w": "and",
+       "start": 82.642,
+       "end": 82.91
+      },
+      {
+       "w": "sets",
+       "start": 82.91,
+       "end": 83.238
+      },
+      {
+       "w": "off",
+       "start": 83.238,
+       "end": 83.506
+      },
+      {
+       "w": "her",
+       "start": 83.506,
+       "end": 83.774
+      },
+      {
+       "w": "ammunition.",
+       "start": 83.774,
+       "end": 84.46
+      }
+     ]
+    },
+    {
+     "text": "1,177 men die aboard her, nearly half of all the dead that day.",
+     "start": 84.676,
+     "end": 90.023,
+     "words": [
+      {
+       "w": "1,177",
+       "start": 84.676,
+       "end": 86.391
+      },
+      {
+       "w": "men",
+       "start": 86.391,
+       "end": 86.652
+      },
+      {
+       "w": "die",
+       "start": 86.652,
+       "end": 86.914
+      },
+      {
+       "w": "aboard",
+       "start": 86.914,
+       "end": 87.35
+      },
+      {
+       "w": "her,",
+       "start": 87.35,
+       "end": 87.611
+      },
+      {
+       "w": "nearly",
+       "start": 87.876,
+       "end": 88.268
+      },
+      {
+       "w": "half",
+       "start": 88.268,
+       "end": 88.557
+      },
+      {
+       "w": "of",
+       "start": 88.557,
+       "end": 88.74
+      },
+      {
+       "w": "all",
+       "start": 88.74,
+       "end": 88.976
+      },
+      {
+       "w": "the",
+       "start": 88.976,
+       "end": 89.211
+      },
+      {
+       "w": "dead",
+       "start": 89.211,
+       "end": 89.5
+      },
+      {
+       "w": "that",
+       "start": 89.5,
+       "end": 89.788
+      },
+      {
+       "w": "day.",
+       "start": 89.788,
+       "end": 90.023
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "pearlharbor/vo/line10.mp3",
+   "start": 90.397,
+   "dur": 9.247,
+   "sentences": [
+    {
+     "text": "The USS Oklahoma rolls over, trapping hundreds inside.",
+     "start": 90.397,
+     "end": 94.531,
+     "words": [
+      {
+       "w": "The",
+       "start": 90.397,
+       "end": 90.743
+      },
+      {
+       "w": "USS",
+       "start": 90.743,
+       "end": 91.089
+      },
+      {
+       "w": "Oklahoma",
+       "start": 91.089,
+       "end": 91.82
+      },
+      {
+       "w": "rolls",
+       "start": 91.82,
+       "end": 92.321
+      },
+      {
+       "w": "over,",
+       "start": 92.321,
+       "end": 92.744
+      },
+      {
+       "w": "trapping",
+       "start": 92.949,
+       "end": 93.516
+      },
+      {
+       "w": "hundreds",
+       "start": 93.516,
+       "end": 94.083
+      },
+      {
+       "w": "inside.",
+       "start": 94.083,
+       "end": 94.531
+      }
+     ]
+    },
+    {
+     "text": "Rescuers cut through her hull for days, and pull out 32 men alive.",
+     "start": 94.8,
+     "end": 99.446,
+     "words": [
+      {
+       "w": "Rescuers",
+       "start": 94.8,
+       "end": 95.306
+      },
+      {
+       "w": "cut",
+       "start": 95.306,
+       "end": 95.545
+      },
+      {
+       "w": "through",
+       "start": 95.545,
+       "end": 95.997
+      },
+      {
+       "w": "her",
+       "start": 95.997,
+       "end": 96.236
+      },
+      {
+       "w": "hull",
+       "start": 96.236,
+       "end": 96.529
+      },
+      {
+       "w": "for",
+       "start": 96.529,
+       "end": 96.768
+      },
+      {
+       "w": "days,",
+       "start": 96.768,
+       "end": 97.061
+      },
+      {
+       "w": "and",
+       "start": 97.242,
+       "end": 97.517
+      },
+      {
+       "w": "pull",
+       "start": 97.517,
+       "end": 97.854
+      },
+      {
+       "w": "out",
+       "start": 97.854,
+       "end": 98.129
+      },
+      {
+       "w": "32",
+       "start": 98.129,
+       "end": 98.772
+      },
+      {
+       "w": "men",
+       "start": 98.772,
+       "end": 99.048
+      },
+      {
+       "w": "alive.",
+       "start": 99.048,
+       "end": 99.446
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "pearlharbor/vo/line11.mp3",
+   "start": 99.764,
+   "dur": 7.419,
+   "sentences": [
+    {
+     "text": "At 8:54, a second wave: 171 more planes.",
+     "start": 99.764,
+     "end": 104.826,
+     "words": [
+      {
+       "w": "At",
+       "start": 99.764,
+       "end": 100.297
+      },
+      {
+       "w": "8:54,",
+       "start": 100.297,
+       "end": 100.983
+      },
+      {
+       "w": "a",
+       "start": 101.195,
+       "end": 101.343
+      },
+      {
+       "w": "second",
+       "start": 101.343,
+       "end": 101.788
+      },
+      {
+       "w": "wave:",
+       "start": 101.788,
+       "end": 102.114
+      },
+      {
+       "w": "171",
+       "start": 102.365,
+       "end": 103.973
+      },
+      {
+       "w": "more",
+       "start": 103.973,
+       "end": 104.334
+      },
+      {
+       "w": "planes.",
+       "start": 104.334,
+       "end": 104.826
+      }
+     ]
+    },
+    {
+     "text": "Before 10 AM, it's over.",
+     "start": 105.096,
+     "end": 106.985,
+     "words": [
+      {
+       "w": "Before",
+       "start": 105.096,
+       "end": 105.556
+      },
+      {
+       "w": "10",
+       "start": 105.556,
+       "end": 105.832
+      },
+      {
+       "w": "AM,",
+       "start": 105.832,
+       "end": 106.169
+      },
+      {
+       "w": "it's",
+       "start": 106.389,
+       "end": 106.657
+      },
+      {
+       "w": "over.",
+       "start": 106.657,
+       "end": 106.985
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "pearlharbor/vo/line12.mp3",
+   "start": 107.303,
+   "dur": 13.453,
+   "sentences": [
+    {
+     "text": "2,403 Americans killed.",
+     "start": 107.303,
+     "end": 110.27,
+     "words": [
+      {
+       "w": "2,403",
+       "start": 107.303,
+       "end": 109.191
+      },
+      {
+       "w": "Americans",
+       "start": 109.191,
+       "end": 109.82
+      },
+      {
+       "w": "killed.",
+       "start": 109.82,
+       "end": 110.27
+      }
+     ]
+    },
+    {
+     "text": "19 ships sunk or damaged.",
+     "start": 110.546,
+     "end": 112.862,
+     "words": [
+      {
+       "w": "19",
+       "start": 110.546,
+       "end": 111.203
+      },
+      {
+       "w": "ships",
+       "start": 111.203,
+       "end": 111.652
+      },
+      {
+       "w": "sunk",
+       "start": 111.652,
+       "end": 112.032
+      },
+      {
+       "w": "or",
+       "start": 112.032,
+       "end": 112.274
+      },
+      {
+       "w": "damaged.",
+       "start": 112.274,
+       "end": 112.862
+      }
+     ]
+    },
+    {
+     "text": "188 planes destroyed.",
+     "start": 113.132,
+     "end": 115.54,
+     "words": [
+      {
+       "w": "188",
+       "start": 113.132,
+       "end": 114.544
+      },
+      {
+       "w": "planes",
+       "start": 114.544,
+       "end": 114.959
+      },
+      {
+       "w": "destroyed.",
+       "start": 114.959,
+       "end": 115.54
+      }
+     ]
+    },
+    {
+     "text": "Japan loses 29.",
+     "start": 115.793,
+     "end": 117.439,
+     "words": [
+      {
+       "w": "Japan",
+       "start": 115.793,
+       "end": 116.441
+      },
+      {
+       "w": "loses",
+       "start": 116.441,
+       "end": 117.09
+      },
+      {
+       "w": "29.",
+       "start": 117.09,
+       "end": 117.439
+      }
+     ]
+    },
+    {
+     "text": "And in Washington, a message had come too late.",
+     "start": 117.694,
+     "end": 120.496,
+     "words": [
+      {
+       "w": "And",
+       "start": 117.694,
+       "end": 117.904
+      },
+      {
+       "w": "in",
+       "start": 117.904,
+       "end": 118.068
+      },
+      {
+       "w": "Washington,",
+       "start": 118.068,
+       "end": 118.606
+      },
+      {
+       "w": "a",
+       "start": 118.864,
+       "end": 118.996
+      },
+      {
+       "w": "message",
+       "start": 118.996,
+       "end": 119.443
+      },
+      {
+       "w": "had",
+       "start": 119.443,
+       "end": 119.68
+      },
+      {
+       "w": "come",
+       "start": 119.68,
+       "end": 119.969
+      },
+      {
+       "w": "too",
+       "start": 119.969,
+       "end": 120.206
+      },
+      {
+       "w": "late.",
+       "start": 120.206,
+       "end": 120.496
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "pearlharbor/vo/line13.mp3",
+   "start": 120.876,
+   "dur": 9.535,
+   "sentences": [
+    {
+     "text": "Japan's final message, meant to come before the attack, arrived almost an hour after the bombs.",
+     "start": 120.876,
+     "end": 126.981,
+     "words": [
+      {
+       "w": "Japan's",
+       "start": 120.876,
+       "end": 121.405
+      },
+      {
+       "w": "final",
+       "start": 121.405,
+       "end": 121.864
+      },
+      {
+       "w": "message,",
+       "start": 121.864,
+       "end": 122.464
+      },
+      {
+       "w": "meant",
+       "start": 122.665,
+       "end": 122.966
+      },
+      {
+       "w": "to",
+       "start": 122.966,
+       "end": 123.128
+      },
+      {
+       "w": "come",
+       "start": 123.128,
+       "end": 123.383
+      },
+      {
+       "w": "before",
+       "start": 123.383,
+       "end": 123.731
+      },
+      {
+       "w": "the",
+       "start": 123.731,
+       "end": 123.939
+      },
+      {
+       "w": "attack,",
+       "start": 123.939,
+       "end": 124.287
+      },
+      {
+       "w": "arrived",
+       "start": 124.543,
+       "end": 125.03
+      },
+      {
+       "w": "almost",
+       "start": 125.03,
+       "end": 125.461
+      },
+      {
+       "w": "an",
+       "start": 125.461,
+       "end": 125.661
+      },
+      {
+       "w": "hour",
+       "start": 125.661,
+       "end": 125.977
+      },
+      {
+       "w": "after",
+       "start": 125.977,
+       "end": 126.35
+      },
+      {
+       "w": "the",
+       "start": 126.35,
+       "end": 126.608
+      },
+      {
+       "w": "bombs.",
+       "start": 126.608,
+       "end": 126.981
+      }
+     ]
+    },
+    {
+     "text": "And American codebreakers had read it hours earlier.",
+     "start": 127.252,
+     "end": 130.178,
+     "words": [
+      {
+       "w": "And",
+       "start": 127.252,
+       "end": 127.487
+      },
+      {
+       "w": "American",
+       "start": 127.487,
+       "end": 127.984
+      },
+      {
+       "w": "codebreakers",
+       "start": 127.984,
+       "end": 128.689
+      },
+      {
+       "w": "had",
+       "start": 128.689,
+       "end": 128.924
+      },
+      {
+       "w": "read",
+       "start": 128.924,
+       "end": 129.212
+      },
+      {
+       "w": "it",
+       "start": 129.212,
+       "end": 129.395
+      },
+      {
+       "w": "hours",
+       "start": 129.395,
+       "end": 129.734
+      },
+      {
+       "w": "earlier.",
+       "start": 129.734,
+       "end": 130.178
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "pearlharbor/vo/line14.mp3",
+   "start": 130.531,
+   "dur": 8.673,
+   "sentences": [
+    {
+     "text": "The next day, Roosevelt calls December 7th a date which will live in infamy.",
+     "start": 130.531,
+     "end": 135.845,
+     "words": [
+      {
+       "w": "The",
+       "start": 130.531,
+       "end": 130.772
+      },
+      {
+       "w": "next",
+       "start": 130.772,
+       "end": 131.067
+      },
+      {
+       "w": "day,",
+       "start": 131.067,
+       "end": 131.309
+      },
+      {
+       "w": "Roosevelt",
+       "start": 131.603,
+       "end": 132.226
+      },
+      {
+       "w": "calls",
+       "start": 132.226,
+       "end": 132.612
+      },
+      {
+       "w": "December",
+       "start": 132.612,
+       "end": 133.175
+      },
+      {
+       "w": "7th",
+       "start": 133.175,
+       "end": 133.68
+      },
+      {
+       "w": "a",
+       "start": 133.68,
+       "end": 133.828
+      },
+      {
+       "w": "date",
+       "start": 133.828,
+       "end": 134.154
+      },
+      {
+       "w": "which",
+       "start": 134.154,
+       "end": 134.54
+      },
+      {
+       "w": "will",
+       "start": 134.54,
+       "end": 134.866
+      },
+      {
+       "w": "live",
+       "start": 134.866,
+       "end": 135.192
+      },
+      {
+       "w": "in",
+       "start": 135.192,
+       "end": 135.4
+      },
+      {
+       "w": "infamy.",
+       "start": 135.4,
+       "end": 135.845
+      }
+     ]
+    },
+    {
+     "text": "But Japan has already made its biggest mistake.",
+     "start": 136.105,
+     "end": 139.005,
+     "words": [
+      {
+       "w": "But",
+       "start": 136.105,
+       "end": 136.361
+      },
+      {
+       "w": "Japan",
+       "start": 136.361,
+       "end": 136.731
+      },
+      {
+       "w": "has",
+       "start": 136.731,
+       "end": 136.987
+      },
+      {
+       "w": "already",
+       "start": 136.987,
+       "end": 137.47
+      },
+      {
+       "w": "made",
+       "start": 137.47,
+       "end": 137.783
+      },
+      {
+       "w": "its",
+       "start": 137.783,
+       "end": 138.039
+      },
+      {
+       "w": "biggest",
+       "start": 138.039,
+       "end": 138.522
+      },
+      {
+       "w": "mistake.",
+       "start": 138.522,
+       "end": 139.005
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "pearlharbor/vo/line15.mp3",
+   "start": 139.323,
+   "dur": 11.285,
+   "sentences": [
+    {
+     "text": "America's aircraft carriers were not in the harbor.",
+     "start": 139.323,
+     "end": 142.133,
+     "words": [
+      {
+       "w": "America's",
+       "start": 139.323,
+       "end": 139.818
+      },
+      {
+       "w": "aircraft",
+       "start": 139.818,
+       "end": 140.312
+      },
+      {
+       "w": "carriers",
+       "start": 140.312,
+       "end": 140.806
+      },
+      {
+       "w": "were",
+       "start": 140.806,
+       "end": 141.092
+      },
+      {
+       "w": "not",
+       "start": 141.092,
+       "end": 141.326
+      },
+      {
+       "w": "in",
+       "start": 141.326,
+       "end": 141.508
+      },
+      {
+       "w": "the",
+       "start": 141.508,
+       "end": 141.742
+      },
+      {
+       "w": "harbor.",
+       "start": 141.742,
+       "end": 142.133
+      }
+     ]
+    },
+    {
+     "text": "All three were away.",
+     "start": 142.395,
+     "end": 143.679,
+     "words": [
+      {
+       "w": "All",
+       "start": 142.395,
+       "end": 142.658
+      },
+      {
+       "w": "three",
+       "start": 142.658,
+       "end": 143.037
+      },
+      {
+       "w": "were",
+       "start": 143.037,
+       "end": 143.358
+      },
+      {
+       "w": "away.",
+       "start": 143.358,
+       "end": 143.679
+      }
+     ]
+    },
+    {
+     "text": "And Japan never hit the giant fuel tanks or the repair yards.",
+     "start": 143.971,
+     "end": 147.594,
+     "words": [
+      {
+       "w": "And",
+       "start": 143.971,
+       "end": 144.214
+      },
+      {
+       "w": "Japan",
+       "start": 144.214,
+       "end": 144.566
+      },
+      {
+       "w": "never",
+       "start": 144.566,
+       "end": 144.917
+      },
+      {
+       "w": "hit",
+       "start": 144.917,
+       "end": 145.161
+      },
+      {
+       "w": "the",
+       "start": 145.161,
+       "end": 145.404
+      },
+      {
+       "w": "giant",
+       "start": 145.404,
+       "end": 145.755
+      },
+      {
+       "w": "fuel",
+       "start": 145.755,
+       "end": 146.053
+      },
+      {
+       "w": "tanks",
+       "start": 146.053,
+       "end": 146.404
+      },
+      {
+       "w": "or",
+       "start": 146.404,
+       "end": 146.593
+      },
+      {
+       "w": "the",
+       "start": 146.593,
+       "end": 146.837
+      },
+      {
+       "w": "repair",
+       "start": 146.837,
+       "end": 147.242
+      },
+      {
+       "w": "yards.",
+       "start": 147.242,
+       "end": 147.594
+      }
+     ]
+    },
+    {
+     "text": "Six of the eight battleships would fight again.",
+     "start": 147.867,
+     "end": 150.318,
+     "words": [
+      {
+       "w": "Six",
+       "start": 147.867,
+       "end": 148.084
+      },
+      {
+       "w": "of",
+       "start": 148.084,
+       "end": 148.252
+      },
+      {
+       "w": "the",
+       "start": 148.252,
+       "end": 148.468
+      },
+      {
+       "w": "eight",
+       "start": 148.468,
+       "end": 148.78
+      },
+      {
+       "w": "battleships",
+       "start": 148.78,
+       "end": 149.381
+      },
+      {
+       "w": "would",
+       "start": 149.381,
+       "end": 149.693
+      },
+      {
+       "w": "fight",
+       "start": 149.693,
+       "end": 150.006
+      },
+      {
+       "w": "again.",
+       "start": 150.006,
+       "end": 150.318
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "pearlharbor/vo/line16.mp3",
+   "start": 150.728,
+   "dur": 7.523,
+   "sentences": [
+    {
+     "text": "Six months later, at Midway, American planes sank four Japanese carriers.",
+     "start": 150.728,
+     "end": 155.723,
+     "words": [
+      {
+       "w": "Six",
+       "start": 150.728,
+       "end": 151.022
+      },
+      {
+       "w": "months",
+       "start": 151.022,
+       "end": 151.512
+      },
+      {
+       "w": "later,",
+       "start": 151.512,
+       "end": 151.936
+      },
+      {
+       "w": "at",
+       "start": 151.936,
+       "end": 152.145
+      },
+      {
+       "w": "Midway,",
+       "start": 152.145,
+       "end": 152.592
+      },
+      {
+       "w": "American",
+       "start": 152.862,
+       "end": 153.44
+      },
+      {
+       "w": "planes",
+       "start": 153.44,
+       "end": 153.897
+      },
+      {
+       "w": "sank",
+       "start": 153.897,
+       "end": 154.231
+      },
+      {
+       "w": "four",
+       "start": 154.231,
+       "end": 154.566
+      },
+      {
+       "w": "Japanese",
+       "start": 154.566,
+       "end": 155.145
+      },
+      {
+       "w": "carriers.",
+       "start": 155.145,
+       "end": 155.723
+      }
+     ]
+    },
+    {
+     "text": "All four had attacked Pearl Harbor.",
+     "start": 155.997,
+     "end": 158.252,
+     "words": [
+      {
+       "w": "All",
+       "start": 155.997,
+       "end": 156.264
+      },
+      {
+       "w": "four",
+       "start": 156.264,
+       "end": 156.591
+      },
+      {
+       "w": "had",
+       "start": 156.591,
+       "end": 156.857
+      },
+      {
+       "w": "attacked",
+       "start": 156.857,
+       "end": 157.421
+      },
+      {
+       "w": "Pearl",
+       "start": 157.421,
+       "end": 157.807
+      },
+      {
+       "w": "Harbor.",
+       "start": 157.807,
+       "end": 158.252
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "pearlharbor/vo/line17.mp3",
+   "start": 158.372,
+   "dur": 7.811,
+   "sentences": [
+    {
+     "text": "And the Arizona?",
+     "start": 158.372,
+     "end": 159.372,
+     "words": [
+      {
+       "w": "And",
+       "start": 158.372,
+       "end": 158.629
+      },
+      {
+       "w": "the",
+       "start": 158.629,
+       "end": 158.886
+      },
+      {
+       "w": "Arizona?",
+       "start": 158.886,
+       "end": 159.372
+      }
+     ]
+    },
+    {
+     "text": "She's still on the harbor floor.",
+     "start": 159.372,
+     "end": 161.186,
+     "words": [
+      {
+       "w": "She's",
+       "start": 159.372,
+       "end": 159.665
+      },
+      {
+       "w": "still",
+       "start": 159.665,
+       "end": 160.012
+      },
+      {
+       "w": "on",
+       "start": 160.012,
+       "end": 160.199
+      },
+      {
+       "w": "the",
+       "start": 160.199,
+       "end": 160.439
+      },
+      {
+       "w": "harbor",
+       "start": 160.439,
+       "end": 160.839
+      },
+      {
+       "w": "floor.",
+       "start": 160.839,
+       "end": 161.186
+      }
+     ]
+    },
+    {
+     "text": "Drops of oil still rise from her every day.",
+     "start": 161.384,
+     "end": 163.844,
+     "words": [
+      {
+       "w": "Drops",
+       "start": 161.384,
+       "end": 161.72
+      },
+      {
+       "w": "of",
+       "start": 161.72,
+       "end": 161.902
+      },
+      {
+       "w": "oil",
+       "start": 161.902,
+       "end": 162.135
+      },
+      {
+       "w": "still",
+       "start": 162.135,
+       "end": 162.472
+      },
+      {
+       "w": "rise",
+       "start": 162.472,
+       "end": 162.756
+      },
+      {
+       "w": "from",
+       "start": 162.756,
+       "end": 163.041
+      },
+      {
+       "w": "her",
+       "start": 163.041,
+       "end": 163.274
+      },
+      {
+       "w": "every",
+       "start": 163.274,
+       "end": 163.611
+      },
+      {
+       "w": "day.",
+       "start": 163.611,
+       "end": 163.844
+      }
+     ]
+    },
+    {
+     "text": "People call them her black tears.",
+     "start": 164.096,
+     "end": 165.961,
+     "words": [
+      {
+       "w": "People",
+       "start": 164.096,
+       "end": 164.485
+      },
+      {
+       "w": "call",
+       "start": 164.485,
+       "end": 164.769
+      },
+      {
+       "w": "them",
+       "start": 164.769,
+       "end": 165.054
+      },
+      {
+       "w": "her",
+       "start": 165.054,
+       "end": 165.287
+      },
+      {
+       "w": "black",
+       "start": 165.287,
+       "end": 165.624
+      },
+      {
+       "w": "tears.",
+       "start": 165.624,
+       "end": 165.961
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "pearlharbor/vo/line18.mp3",
+   "start": 166.302,
+   "dur": 9.822,
+   "sentences": [
+    {
+     "text": "Could Pearl Harbor have been stopped?",
+     "start": 166.302,
+     "end": 168.073,
+     "words": [
+      {
+       "w": "Could",
+       "start": 166.302,
+       "end": 166.59
+      },
+      {
+       "w": "Pearl",
+       "start": 166.59,
+       "end": 166.878
+      },
+      {
+       "w": "Harbor",
+       "start": 166.878,
+       "end": 167.21
+      },
+      {
+       "w": "have",
+       "start": 167.21,
+       "end": 167.453
+      },
+      {
+       "w": "been",
+       "start": 167.453,
+       "end": 167.697
+      },
+      {
+       "w": "stopped?",
+       "start": 167.697,
+       "end": 168.073
+      }
+     ]
+    },
+    {
+     "text": "Tell me below.",
+     "start": 168.353,
+     "end": 168.977,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 168.353,
+       "end": 168.574
+      },
+      {
+       "w": "me",
+       "start": 168.574,
+       "end": 168.715
+      },
+      {
+       "w": "below.",
+       "start": 168.715,
+       "end": 168.977
+      }
+     ]
+    },
+    {
+     "text": "This war began here, and ended over Hiroshima.",
+     "start": 169.256,
+     "end": 172.469,
+     "words": [
+      {
+       "w": "This",
+       "start": 169.256,
+       "end": 169.615
+      },
+      {
+       "w": "war",
+       "start": 169.615,
+       "end": 169.908
+      },
+      {
+       "w": "began",
+       "start": 169.908,
+       "end": 170.331
+      },
+      {
+       "w": "here,",
+       "start": 170.331,
+       "end": 170.689
+      },
+      {
+       "w": "and",
+       "start": 170.917,
+       "end": 171.176
+      },
+      {
+       "w": "ended",
+       "start": 171.176,
+       "end": 171.55
+      },
+      {
+       "w": "over",
+       "start": 171.55,
+       "end": 171.866
+      },
+      {
+       "w": "Hiroshima.",
+       "start": 171.866,
+       "end": 172.469
+      }
+     ]
+    },
+    {
+     "text": "Watch its final hours next.",
+     "start": 172.752,
+     "end": 174.547,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 172.752,
+       "end": 173.148
+      },
+      {
+       "w": "its",
+       "start": 173.148,
+       "end": 173.422
+      },
+      {
+       "w": "final",
+       "start": 173.422,
+       "end": 173.817
+      },
+      {
+       "w": "hours",
+       "start": 173.817,
+       "end": 174.213
+      },
+      {
+       "w": "next.",
+       "start": 174.213,
+       "end": 174.547
+      }
+     ]
+    },
+    {
+     "text": "And follow for more.",
+     "start": 174.82,
+     "end": 175.89,
+     "words": [
+      {
+       "w": "And",
+       "start": 174.82,
+       "end": 175.039
+      },
+      {
+       "w": "follow",
+       "start": 175.039,
+       "end": 175.403
+      },
+      {
+       "w": "for",
+       "start": 175.403,
+       "end": 175.622
+      },
+      {
+       "w": "more.",
+       "start": 175.622,
+       "end": 175.89
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

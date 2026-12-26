@@ -1,0 +1,40 @@
+{
+  "title": "He Escaped Through a Hole in His Shower Floor",
+  "series": "ESCAPED #6",
+  "style": "ESCAPED cartoon beat-synced style; PD photos where available; no gore",
+  "voice": {"provider": "elevenlabs", "voice_id": "uFIXVu9mmnDZ7dTKCBTX", "model": "eleven_v4"},
+  "gap": 0.7,
+  "tail": 1.6,
+  "spoken": {"2015": "twenty fifteen", "2016": "twenty sixteen", "11th": "eleventh", "8th": "eighth"},
+  "lines": [
+    "He vanished from Mexico's most secure prison. Through a hole in his shower floor.",
+    "July 11th, 2015. Altiplano prison. Inside one cell sat Joaquín Guzmán. El Chapo. The most wanted drug lord in the world.",
+    "He had escaped a Mexican prison once before. And now, he feared one thing above all. Being sent to America.",
+    "Outside, his family and his men started digging. A tunnel, aimed straight at his cell.",
+    "For days, the camera in his cell picked up loud hammering. The guards did nothing.",
+    "That night, El Chapo walked toward the shower. The one corner the camera couldn't see. He crouched down. And he was gone.",
+    "Under the shower was a hole, about twenty inches wide. A ladder dropped more than thirty feet down.",
+    "And then, a tunnel. Almost a mile long. With lights. Fresh air pumped in. And rails.",
+    "On those rails waited a motorcycle, rigged to pull a cart. El Chapo rode out of prison.",
+    "The tunnel came up inside a half built house in a field. And he disappeared.",
+    "Mexico was humiliated. Prison officials were charged. And the hunt was on.",
+    "But in the end, El Chapo's biggest weakness wasn't a guard. It was his ego.",
+    "On the run, he wanted a movie made about his life. He reached out to an actress. He even met Sean Penn.",
+    "Officials said those contacts helped lead them to him.",
+    "January 8th, 2016. Los Mochis. Marines stormed his hideout. He escaped again, through the sewers.",
+    "He climbed out, stole a car, and was caught on the highway.",
+    "A year later, he got exactly what he feared. He was sent to the United States.",
+    "Today, the man who escaped through a mile long tunnel is serving life, in a supermax prison in Colorado. With no way out.",
+    "Genius, or inside job? Tell me in the comments. Then watch ESCAPED number five, the killer who lost thirty pounds to fit through a ceiling. And follow for more escapes."
+  ],
+  "structure": {
+    "hook": "line 0: vanished from Mexico's most secure prison through a hole in his shower floor (cold open)",
+    "5W1H": "who (Joaquín 'El Chapo' Guzmán, his family and men, Mexican marines, Sean Penn), what (tunnel escape; recapture), when (11 Jul 2015; 8 Jan 2016; 2017 extradition), where (Altiplano; Los Mochis; ADX Florence, Colorado), how (shower-floor hole, 30+ ft shaft, ~1.5 km lit/ventilated tunnel with motorcycle on rails), why (fear of US extradition)",
+    "rehooks": ["line 4: hammering the guards ignored", "line 11: his biggest weakness was his ego", "line 16: he got exactly what he feared"],
+    "tension": "lines 3-9",
+    "release": "line 15: caught on the highway",
+    "payoff": "lines 16-17: extradited to the US, life in a Colorado supermax",
+    "cta": "line 18: comment question + ESCAPED #5 Bundy Short (thumbnail) + follow line"
+  },
+  "notes": "Owner's source doc 'Sources El Chapo' (Google Doc) + verified news: NYT 13 Jul 2015 tunnel escape; Guardian 14 Oct 2015 'guards ignored loud hammering' + CCTV hammering video; CNN 24 Jan 2019 trial testimony (wife and sons helped coordinate); Guardian 25 Aug 2015 escape spurred by extradition fears; CBS/NPR/CSM/PBS 2015 (shower hole ~50 cm, ~10 m shaft, ~1.5 km tunnel with lights, ventilation, motorcycle on rails, ended in a half-built house); BBC 2015 prison officials charged; CBS/ABC/Reuters Jan 2016 (Los Mochis raid 8 Jan 2016, fled via storm drains, caught in stolen car on highway; Mexican officials said biopic contacts/Sean Penn meeting helped locate him — official claim); DOJ Jan 2017 extradition; Reuters Jul 2019 life term at ADX Florence. First escape (2001, Puente Grande) mentioned only as 'escaped once before'. No gore."
+}

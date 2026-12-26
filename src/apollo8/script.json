@@ -1,0 +1,136 @@
+{
+ "title": "They Spent Christmas Eve Behind the Moon. One Engine Had to Bring Them Home.",
+ "gap": 0.1,
+ "tail": 1.0,
+ "lines": [
+  "On Christmas Eve, three men flew behind the Moon. If one engine failed, they would never come home.",
+  "No rescue ship. No backup engine. And behind the Moon, no radio at all. So would that one engine bring them home?",
+  "December 1968. Frank Borman, Jim Lovell and Bill Anders were about to become the first people ever to leave Earth and fly to the Moon.",
+  "But they were not supposed to go yet. Their landing craft was not ready. So why did NASA send them early?",
+  "Because the Soviets had just flown a spacecraft around the Moon and back, with two tortoises on board. The race was close. So NASA changed the plan.",
+  "On December 21st, the giant Saturn V rocket carried people for the first time. Three days later, they reached the Moon and slipped behind it. Radio silence.",
+  "Behind the Moon, the engine fired, and they were in orbit. The first humans to see the far side with their own eyes. Grey, scarred and empty.",
+  "Then, on the fourth orbit, they saw something no one had planned to photograph.",
+  "The Earth, rising over the Moon. Bill Anders grabbed a camera. That picture, Earthrise, became one of the most famous photographs ever taken.",
+  "That night, Christmas Eve, they went live on TV. Hundreds of millions of people were watching. The crew read from the Book of Genesis, and wished God's blessing on all of you on the good Earth.",
+  "But to get home, that one engine had to fire again. Behind the Moon. In silence. Mission Control could only wait.",
+  "So here is your guess. When they came back around, what did Lovell say first? A, we're coming home. B, there is a Santa Claus. C, Merry Christmas, Houston. Comment your answer.",
+  "The answer is B. It was now Christmas morning in Houston. Lovell said: please be informed, there is a Santa Claus. The engine had fired. They were coming home.",
+  "On December 27th, they splashed down in the Pacific. One telegram, from a stranger, said: thank you, Apollo 8. You saved 1968.",
+  "Anders later said: we came all this way to explore the Moon, and the most important thing is that we discovered the Earth.",
+  "Sixteen months later, Lovell flew to the Moon again. This time, there was an explosion. Follow, every story here is true, and watch what happened on Apollo 13."
+ ],
+ "tts": [
+  "[serious] On Christmas Eve, three men flew behind the Moon. If one engine failed... they would never come home.",
+  "No rescue ship. No backup engine. And behind the Moon, no radio at all. [curious] So would that one engine bring them home?",
+  "December, nineteen sixty-eight. Frank Borman, Jim Lovell and Bill Anders were about to become the first people ever to leave Earth and fly to the Moon.",
+  "But they were not supposed to go yet. Their landing craft was not ready. [curious] So why did NASA send them early?",
+  "Because the Soviets had just flown a spacecraft around the Moon and back... with two tortoises on board. The race was close. So NASA changed the plan.",
+  "On December twenty-first, the giant Saturn Five rocket carried people for the first time. Three days later, they reached the Moon and slipped behind it. [pause] Radio silence.",
+  "Behind the Moon, the engine fired, and they were in orbit. The first humans to see the far side with their own eyes. [softly] Grey, scarred and empty.",
+  "Then, on the fourth orbit, they saw something no one had planned to photograph.",
+  "[awe] The Earth... rising over the Moon. Bill Anders grabbed a camera. That picture, Earthrise, became one of the most famous photographs ever taken.",
+  "That night, Christmas Eve, they went live on TV. Hundreds of millions of people were watching. The crew read from the Book of Genesis... [softly] and wished God's blessing on all of you on the good Earth.",
+  "[serious] But to get home, that one engine had to fire again. Behind the Moon. In silence. Mission Control could only wait.",
+  "So here is your guess. When they came back around, what did Lovell say first? A... we're coming home. B... there is a Santa Claus. C... Merry Christmas, Houston. Comment your answer.",
+  "The answer is B. It was now Christmas morning in Houston. Lovell said: [warmly] please be informed, there is a Santa Claus. The engine had fired. They were coming home.",
+  "On December twenty-seventh, they splashed down in the Pacific. One telegram, from a stranger, said: thank you, Apollo Eight. You saved nineteen sixty-eight.",
+  "Anders later said: [softly] we came all this way to explore the Moon... and the most important thing is that we discovered the Earth.",
+  "Sixteen months later, Lovell flew to the Moon again. [serious] This time, there was an explosion. Follow, every story here is true, and watch what happened on Apollo Thirteen."
+ ],
+ "spoken": {
+  "1968": "nineteen sixty eight",
+  "21st": "twenty first",
+  "27th": "twenty seventh",
+  "8": "eight",
+  "13": "thirteen",
+  "V": "five"
+ },
+ "structure": {
+  "series": "SURVIVED #4 · APOLLO 8 (post 24 Dec)",
+  "oneLiner": "On Christmas Eve 1968, three men flew behind the Moon, and only one engine could bring them home.",
+  "hook": "On Christmas Eve, three men flew behind the Moon. If one engine failed, they would never come home.",
+  "hookCheck": {
+   "simple": "one idea: behind the Moon with one engine, 18 everyday words, no name or date first",
+   "stakes": "three lives, no rescue possible",
+   "subject": "'Christmas Eve' + 'Moon' in the first 2 s; frame 1 = the real Earthrise photo (3D parallax) + ONE ENGINE",
+   "curiosityGap": "would the engine fire behind the Moon? (closes at line 12)"
+  },
+  "bigQuestion": "So would that one engine bring them home?",
+  "masterLoop": {
+   "opens": 1,
+   "question": "Would the one engine bring them home?",
+   "closes": 12
+  },
+  "loops": [
+   {
+    "opens": 3,
+    "question": "Why did NASA send them early?",
+    "closes": 4
+   },
+   {
+    "opens": 5,
+    "question": "What happens behind the Moon, in radio silence?",
+    "closes": 6
+   },
+   {
+    "opens": 7,
+    "question": "What did they see that no one planned to photograph?",
+    "closes": 8
+   },
+   {
+    "opens": 10,
+    "question": "Will the engine fire again?",
+    "closes": 12
+   },
+   {
+    "opens": 11,
+    "question": "Quiz: Lovell's first words",
+    "closes": 12
+   },
+   {
+    "opens": 15,
+    "question": "What happened on Apollo 13?",
+    "closes": "next Short (Apollo 13)"
+   }
+  ],
+  "quiz": {
+   "line": 11,
+   "question": "When they came back around, what did Lovell say first?",
+   "options": [
+    "We're coming home",
+    "There is a Santa Claus",
+    "Merry Christmas, Houston"
+   ],
+   "answer": "B"
+  },
+  "pinnedComment": "🧩 Quiz: how many times did Apollo 8 circle the Moon? A) once B) 10 times C) 100 times. Answer before the end 👇",
+  "rehooks": [
+   3,
+   7,
+   10,
+   11
+  ],
+  "payoff": "Line 12 (the engine fired: 'there is a Santa Claus') and line 14 (we discovered the Earth).",
+  "cta": "Apollo 13 SURVIVED #2 (Lovell again, 16 months later).",
+  "fiveW1H": {
+   "who": "Borman, Lovell, Anders",
+   "what": "first crewed flight to the Moon, 10 lunar orbits",
+   "when": "21-27 Dec 1968",
+   "where": "Cape Kennedy -> lunar orbit -> Pacific",
+   "why": "lander late + Soviet Zond 5 (tortoises) race",
+   "how": "Saturn V + one SPS engine burned behind the Moon"
+  },
+  "factNotes": [
+   "Launch 21 Dec 1968, first crewed Saturn V; lunar orbit 24 Dec; 10 orbits; splashdown 27 Dec Pacific (NASA).",
+   "LOI and TEI burns both behind the Moon, out of contact; TEI 89:19:16 GET, Christmas Day in Houston; Lovell: 'Please be informed, there is a Santa Claus' (Apollo 8 Flight Journal).",
+   "Single SPS engine: if TEI failed they could not leave lunar orbit.",
+   "Zond 5 (Sept 1968) carried two tortoises around the Moon and back; LM delays led NASA to change Apollo 8 to a lunar mission (Aug 1968).",
+   "Earthrise taken by Anders on the 4th orbit, 24 Dec; not on the photo plan.",
+   "Christmas Eve broadcast: audience estimates range from half a billion to a billion; script says 'hundreds of millions' (safe). Genesis 1:1-10; Borman: 'God bless all of you, all of you on the good Earth.'",
+   "Telegram 'Thank you Apollo 8. You saved 1968': sender never named; wording varies (NASA: 'Thank you for saving 1968').",
+   "Anders quote: 'We came all this way to explore the Moon, and the most important thing is that we discovered the Earth.'",
+   "Lovell commanded Apollo 13 (Apr 1970), 16 months later; d. 7 Aug 2025 aged 97, last of the crew (Borman d. 2023, Anders d. 2024)."
+  ]
+ }
+}

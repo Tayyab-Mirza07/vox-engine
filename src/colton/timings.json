@@ -1,0 +1,2135 @@
+{
+ "total": 132.509,
+ "lines": [
+  {
+   "index": 0,
+   "file": "colton/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 7.158,
+   "sentences": [
+    {
+     "text": "A teenager who had never taken a single flying lesson broke into a hangar, stole a plane, and took off.",
+     "start": 0.25,
+     "end": 7.218,
+     "words": [
+      {
+       "w": "A",
+       "start": 0.25,
+       "end": 0.352
+      },
+      {
+       "w": "teenager",
+       "start": 0.352,
+       "end": 0.741
+      },
+      {
+       "w": "who",
+       "start": 0.741,
+       "end": 0.925
+      },
+      {
+       "w": "had",
+       "start": 0.925,
+       "end": 1.109
+      },
+      {
+       "w": "never",
+       "start": 1.109,
+       "end": 1.374
+      },
+      {
+       "w": "taken",
+       "start": 1.374,
+       "end": 1.64
+      },
+      {
+       "w": "a",
+       "start": 1.64,
+       "end": 1.742
+      },
+      {
+       "w": "single",
+       "start": 1.742,
+       "end": 2.049
+      },
+      {
+       "w": "flying",
+       "start": 2.049,
+       "end": 2.355
+      },
+      {
+       "w": "lesson",
+       "start": 2.355,
+       "end": 2.662
+      },
+      {
+       "w": "broke",
+       "start": 2.662,
+       "end": 2.928
+      },
+      {
+       "w": "into",
+       "start": 2.928,
+       "end": 3.153
+      },
+      {
+       "w": "a",
+       "start": 3.153,
+       "end": 3.255
+      },
+      {
+       "w": "hangar,",
+       "start": 3.255,
+       "end": 3.561
+      },
+      {
+       "w": "stole",
+       "start": 3.82,
+       "end": 4.301
+      },
+      {
+       "w": "a",
+       "start": 4.301,
+       "end": 4.486
+      },
+      {
+       "w": "plane,",
+       "start": 4.486,
+       "end": 4.967
+      },
+      {
+       "w": "and",
+       "start": 5.137,
+       "end": 5.783
+      },
+      {
+       "w": "took",
+       "start": 5.783,
+       "end": 6.572
+      },
+      {
+       "w": "off.",
+       "start": 6.572,
+       "end": 7.218
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "colton/vo/line1.mp3",
+   "start": 7.508,
+   "dur": 8.934,
+   "sentences": [
+    {
+     "text": "No licence.",
+     "start": 7.508,
+     "end": 8.53,
+     "words": [
+      {
+       "w": "No",
+       "start": 7.508,
+       "end": 7.806
+      },
+      {
+       "w": "licence.",
+       "start": 7.806,
+       "end": 8.53
+      }
+     ]
+    },
+    {
+     "text": "No teacher.",
+     "start": 8.753,
+     "end": 9.435,
+     "words": [
+      {
+       "w": "No",
+       "start": 8.753,
+       "end": 8.952
+      },
+      {
+       "w": "teacher.",
+       "start": 8.952,
+       "end": 9.435
+      }
+     ]
+    },
+    {
+     "text": "Just a seventeen-year-old runaway, alone at the controls.",
+     "start": 9.662,
+     "end": 13.206,
+     "words": [
+      {
+       "w": "Just",
+       "start": 9.662,
+       "end": 9.971
+      },
+      {
+       "w": "a",
+       "start": 9.971,
+       "end": 10.112
+      },
+      {
+       "w": "seventeen-year-old",
+       "start": 10.112,
+       "end": 11.096
+      },
+      {
+       "w": "runaway,",
+       "start": 11.096,
+       "end": 11.574
+      },
+      {
+       "w": "alone",
+       "start": 11.852,
+       "end": 12.218
+      },
+      {
+       "w": "at",
+       "start": 12.218,
+       "end": 12.416
+      },
+      {
+       "w": "the",
+       "start": 12.416,
+       "end": 12.67
+      },
+      {
+       "w": "controls.",
+       "start": 12.67,
+       "end": 13.206
+      }
+     ]
+    },
+    {
+     "text": "So how do you fly a plane you have never flown?",
+     "start": 13.427,
+     "end": 16.203,
+     "words": [
+      {
+       "w": "So",
+       "start": 13.427,
+       "end": 13.612
+      },
+      {
+       "w": "how",
+       "start": 13.612,
+       "end": 13.85
+      },
+      {
+       "w": "do",
+       "start": 13.85,
+       "end": 14.035
+      },
+      {
+       "w": "you",
+       "start": 14.035,
+       "end": 14.273
+      },
+      {
+       "w": "fly",
+       "start": 14.273,
+       "end": 14.511
+      },
+      {
+       "w": "a",
+       "start": 14.511,
+       "end": 14.643
+      },
+      {
+       "w": "plane",
+       "start": 14.643,
+       "end": 14.987
+      },
+      {
+       "w": "you",
+       "start": 14.987,
+       "end": 15.225
+      },
+      {
+       "w": "have",
+       "start": 15.225,
+       "end": 15.516
+      },
+      {
+       "w": "never",
+       "start": 15.516,
+       "end": 15.86
+      },
+      {
+       "w": "flown?",
+       "start": 15.86,
+       "end": 16.203
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "colton/vo/line2.mp3",
+   "start": 16.541,
+   "dur": 7.549,
+   "sentences": [
+    {
+     "text": "His name was Colton Harris-Moore.",
+     "start": 16.541,
+     "end": 18.638,
+     "words": [
+      {
+       "w": "His",
+       "start": 16.541,
+       "end": 16.815
+      },
+      {
+       "w": "name",
+       "start": 16.815,
+       "end": 17.149
+      },
+      {
+       "w": "was",
+       "start": 17.149,
+       "end": 17.423
+      },
+      {
+       "w": "Colton",
+       "start": 17.423,
+       "end": 17.879
+      },
+      {
+       "w": "Harris-Moore.",
+       "start": 17.879,
+       "end": 18.638
+      }
+     ]
+    },
+    {
+     "text": "He grew up on Camano Island, north of Seattle, in a small home at the edge of the woods.",
+     "start": 18.87,
+     "end": 23.829,
+     "words": [
+      {
+       "w": "He",
+       "start": 18.87,
+       "end": 19.052
+      },
+      {
+       "w": "grew",
+       "start": 19.052,
+       "end": 19.338
+      },
+      {
+       "w": "up",
+       "start": 19.338,
+       "end": 19.519
+      },
+      {
+       "w": "on",
+       "start": 19.519,
+       "end": 19.701
+      },
+      {
+       "w": "Camano",
+       "start": 19.701,
+       "end": 20.091
+      },
+      {
+       "w": "Island,",
+       "start": 20.091,
+       "end": 20.48
+      },
+      {
+       "w": "north",
+       "start": 20.48,
+       "end": 20.852
+      },
+      {
+       "w": "of",
+       "start": 20.852,
+       "end": 21.053
+      },
+      {
+       "w": "Seattle,",
+       "start": 21.053,
+       "end": 21.539
+      },
+      {
+       "w": "in",
+       "start": 21.756,
+       "end": 21.913
+      },
+      {
+       "w": "a",
+       "start": 21.913,
+       "end": 22.026
+      },
+      {
+       "w": "small",
+       "start": 22.026,
+       "end": 22.319
+      },
+      {
+       "w": "home",
+       "start": 22.319,
+       "end": 22.567
+      },
+      {
+       "w": "at",
+       "start": 22.567,
+       "end": 22.725
+      },
+      {
+       "w": "the",
+       "start": 22.725,
+       "end": 22.928
+      },
+      {
+       "w": "edge",
+       "start": 22.928,
+       "end": 23.176
+      },
+      {
+       "w": "of",
+       "start": 23.176,
+       "end": 23.333
+      },
+      {
+       "w": "the",
+       "start": 23.333,
+       "end": 23.536
+      },
+      {
+       "w": "woods.",
+       "start": 23.536,
+       "end": 23.829
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "colton/vo/line3.mp3",
+   "start": 24.191,
+   "dur": 8.803,
+   "sentences": [
+    {
+     "text": "Neighbours said he was often left alone.",
+     "start": 24.371,
+     "end": 26.528,
+     "words": [
+      {
+       "w": "Neighbours",
+       "start": 24.371,
+       "end": 24.941
+      },
+      {
+       "w": "said",
+       "start": 24.941,
+       "end": 25.214
+      },
+      {
+       "w": "he",
+       "start": 25.214,
+       "end": 25.387
+      },
+      {
+       "w": "was",
+       "start": 25.387,
+       "end": 25.611
+      },
+      {
+       "w": "often",
+       "start": 25.611,
+       "end": 25.933
+      },
+      {
+       "w": "left",
+       "start": 25.933,
+       "end": 26.206
+      },
+      {
+       "w": "alone.",
+       "start": 26.206,
+       "end": 26.528
+      }
+     ]
+    },
+    {
+     "text": "By ten, police say, he was breaking into houses.",
+     "start": 26.752,
+     "end": 29.773,
+     "words": [
+      {
+       "w": "By",
+       "start": 26.752,
+       "end": 26.961
+      },
+      {
+       "w": "ten,",
+       "start": 26.961,
+       "end": 27.23
+      },
+      {
+       "w": "police",
+       "start": 27.23,
+       "end": 27.809
+      },
+      {
+       "w": "say,",
+       "start": 27.809,
+       "end": 28.156
+      },
+      {
+       "w": "he",
+       "start": 28.373,
+       "end": 28.534
+      },
+      {
+       "w": "was",
+       "start": 28.534,
+       "end": 28.74
+      },
+      {
+       "w": "breaking",
+       "start": 28.74,
+       "end": 29.176
+      },
+      {
+       "w": "into",
+       "start": 29.176,
+       "end": 29.429
+      },
+      {
+       "w": "houses.",
+       "start": 29.429,
+       "end": 29.773
+      }
+     ]
+    },
+    {
+     "text": "By twelve, he had his first felony conviction.",
+     "start": 29.973,
+     "end": 32.768,
+     "words": [
+      {
+       "w": "By",
+       "start": 29.973,
+       "end": 30.198
+      },
+      {
+       "w": "twelve,",
+       "start": 30.198,
+       "end": 30.68
+      },
+      {
+       "w": "he",
+       "start": 30.937,
+       "end": 31.106
+      },
+      {
+       "w": "had",
+       "start": 31.106,
+       "end": 31.323
+      },
+      {
+       "w": "his",
+       "start": 31.323,
+       "end": 31.539
+      },
+      {
+       "w": "first",
+       "start": 31.539,
+       "end": 31.852
+      },
+      {
+       "w": "felony",
+       "start": 31.852,
+       "end": 32.214
+      },
+      {
+       "w": "conviction.",
+       "start": 32.214,
+       "end": 32.768
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "colton/vo/line4.mp3",
+   "start": 33.094,
+   "dur": 8.176,
+   "sentences": [
+    {
+     "text": "In April 2008, while serving three years for burglary, he walked out of a group home near Seattle and vanished into the trees.",
+     "start": 33.094,
+     "end": 41.037,
+     "words": [
+      {
+       "w": "In",
+       "start": 33.094,
+       "end": 33.421
+      },
+      {
+       "w": "April",
+       "start": 33.421,
+       "end": 34.03
+      },
+      {
+       "w": "2008,",
+       "start": 34.03,
+       "end": 34.544
+      },
+      {
+       "w": "while",
+       "start": 34.765,
+       "end": 35.072
+      },
+      {
+       "w": "serving",
+       "start": 35.072,
+       "end": 35.473
+      },
+      {
+       "w": "three",
+       "start": 35.473,
+       "end": 35.78
+      },
+      {
+       "w": "years",
+       "start": 35.78,
+       "end": 36.087
+      },
+      {
+       "w": "for",
+       "start": 36.087,
+       "end": 36.299
+      },
+      {
+       "w": "burglary,",
+       "start": 36.299,
+       "end": 36.747
+      },
+      {
+       "w": "he",
+       "start": 36.986,
+       "end": 37.168
+      },
+      {
+       "w": "walked",
+       "start": 37.168,
+       "end": 37.558
+      },
+      {
+       "w": "out",
+       "start": 37.558,
+       "end": 37.791
+      },
+      {
+       "w": "of",
+       "start": 37.791,
+       "end": 37.973
+      },
+      {
+       "w": "a",
+       "start": 37.973,
+       "end": 38.103
+      },
+      {
+       "w": "group",
+       "start": 38.103,
+       "end": 38.441
+      },
+      {
+       "w": "home",
+       "start": 38.441,
+       "end": 38.726
+      },
+      {
+       "w": "near",
+       "start": 38.726,
+       "end": 39.012
+      },
+      {
+       "w": "Seattle",
+       "start": 39.012,
+       "end": 39.453
+      },
+      {
+       "w": "and",
+       "start": 39.453,
+       "end": 39.687
+      },
+      {
+       "w": "vanished",
+       "start": 39.687,
+       "end": 40.18
+      },
+      {
+       "w": "into",
+       "start": 40.18,
+       "end": 40.466
+      },
+      {
+       "w": "the",
+       "start": 40.466,
+       "end": 40.699
+      },
+      {
+       "w": "trees.",
+       "start": 40.699,
+       "end": 41.037
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "colton/vo/line5.mp3",
+   "start": 41.37,
+   "dur": 8.49,
+   "sentences": [
+    {
+     "text": "For months he lived in the forest.",
+     "start": 41.37,
+     "end": 43.417,
+     "words": [
+      {
+       "w": "For",
+       "start": 41.37,
+       "end": 41.616
+      },
+      {
+       "w": "months",
+       "start": 41.616,
+       "end": 42.025
+      },
+      {
+       "w": "he",
+       "start": 42.025,
+       "end": 42.216
+      },
+      {
+       "w": "lived",
+       "start": 42.216,
+       "end": 42.571
+      },
+      {
+       "w": "in",
+       "start": 42.571,
+       "end": 42.762
+      },
+      {
+       "w": "the",
+       "start": 42.762,
+       "end": 43.008
+      },
+      {
+       "w": "forest.",
+       "start": 43.008,
+       "end": 43.417
+      }
+     ]
+    },
+    {
+     "text": "Hidden camps.",
+     "start": 43.645,
+     "end": 44.506,
+     "words": [
+      {
+       "w": "Hidden",
+       "start": 43.645,
+       "end": 44.106
+      },
+      {
+       "w": "camps.",
+       "start": 44.106,
+       "end": 44.506
+      }
+     ]
+    },
+    {
+     "text": "Break-ins at empty holiday homes for food.",
+     "start": 44.723,
+     "end": 47.315,
+     "words": [
+      {
+       "w": "Break-ins",
+       "start": 44.723,
+       "end": 45.276
+      },
+      {
+       "w": "at",
+       "start": 45.276,
+       "end": 45.48
+      },
+      {
+       "w": "empty",
+       "start": 45.48,
+       "end": 45.859
+      },
+      {
+       "w": "holiday",
+       "start": 45.859,
+       "end": 46.354
+      },
+      {
+       "w": "homes",
+       "start": 46.354,
+       "end": 46.732
+      },
+      {
+       "w": "for",
+       "start": 46.732,
+       "end": 46.995
+      },
+      {
+       "w": "food.",
+       "start": 46.995,
+       "end": 47.315
+      }
+     ]
+    },
+    {
+     "text": "Locals started calling him a ghost.",
+     "start": 47.516,
+     "end": 49.593,
+     "words": [
+      {
+       "w": "Locals",
+       "start": 47.516,
+       "end": 47.926
+      },
+      {
+       "w": "started",
+       "start": 47.926,
+       "end": 48.39
+      },
+      {
+       "w": "calling",
+       "start": 48.39,
+       "end": 48.855
+      },
+      {
+       "w": "him",
+       "start": 48.855,
+       "end": 49.101
+      },
+      {
+       "w": "a",
+       "start": 49.101,
+       "end": 49.237
+      },
+      {
+       "w": "ghost.",
+       "start": 49.237,
+       "end": 49.593
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "colton/vo/line6.mp3",
+   "start": 49.96,
+   "dur": 8.856,
+   "sentences": [
+    {
+     "text": "Then, one November night, he reached Orcas Island, in the San Juan Islands.",
+     "start": 49.96,
+     "end": 54.729,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 49.96,
+       "end": 50.44
+      },
+      {
+       "w": "one",
+       "start": 50.681,
+       "end": 50.903
+      },
+      {
+       "w": "November",
+       "start": 50.903,
+       "end": 51.372
+      },
+      {
+       "w": "night,",
+       "start": 51.372,
+       "end": 51.693
+      },
+      {
+       "w": "he",
+       "start": 51.904,
+       "end": 52.093
+      },
+      {
+       "w": "reached",
+       "start": 52.093,
+       "end": 52.552
+      },
+      {
+       "w": "Orcas",
+       "start": 52.552,
+       "end": 52.902
+      },
+      {
+       "w": "Island,",
+       "start": 52.902,
+       "end": 53.307
+      },
+      {
+       "w": "in",
+       "start": 53.482,
+       "end": 53.647
+      },
+      {
+       "w": "the",
+       "start": 53.647,
+       "end": 53.858
+      },
+      {
+       "w": "San",
+       "start": 53.858,
+       "end": 54.07
+      },
+      {
+       "w": "Juan",
+       "start": 54.07,
+       "end": 54.329
+      },
+      {
+       "w": "Islands.",
+       "start": 54.329,
+       "end": 54.729
+      }
+     ]
+    },
+    {
+     "text": "Inside a hangar sat a Cessna, and no one was guarding it.",
+     "start": 54.93,
+     "end": 58.597,
+     "words": [
+      {
+       "w": "Inside",
+       "start": 54.93,
+       "end": 55.377
+      },
+      {
+       "w": "a",
+       "start": 55.377,
+       "end": 55.526
+      },
+      {
+       "w": "hangar",
+       "start": 55.526,
+       "end": 55.973
+      },
+      {
+       "w": "sat",
+       "start": 55.973,
+       "end": 56.242
+      },
+      {
+       "w": "a",
+       "start": 56.242,
+       "end": 56.391
+      },
+      {
+       "w": "Cessna,",
+       "start": 56.391,
+       "end": 56.838
+      },
+      {
+       "w": "and",
+       "start": 57.068,
+       "end": 57.298
+      },
+      {
+       "w": "no",
+       "start": 57.298,
+       "end": 57.476
+      },
+      {
+       "w": "one",
+       "start": 57.476,
+       "end": 57.705
+      },
+      {
+       "w": "was",
+       "start": 57.705,
+       "end": 57.934
+      },
+      {
+       "w": "guarding",
+       "start": 57.934,
+       "end": 58.418
+      },
+      {
+       "w": "it.",
+       "start": 58.418,
+       "end": 58.597
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "colton/vo/line7.mp3",
+   "start": 58.916,
+   "dur": 14.132,
+   "sentences": [
+    {
+     "text": "So here is your guess.",
+     "start": 58.916,
+     "end": 60.487,
+     "words": [
+      {
+       "w": "So",
+       "start": 58.916,
+       "end": 59.14
+      },
+      {
+       "w": "here",
+       "start": 59.14,
+       "end": 59.493
+      },
+      {
+       "w": "is",
+       "start": 59.493,
+       "end": 59.717
+      },
+      {
+       "w": "your",
+       "start": 59.717,
+       "end": 60.07
+      },
+      {
+       "w": "guess.",
+       "start": 60.07,
+       "end": 60.487
+      }
+     ]
+    },
+    {
+     "text": "How did a boy with no lessons learn to fly?",
+     "start": 60.709,
+     "end": 64.098,
+     "words": [
+      {
+       "w": "How",
+       "start": 60.709,
+       "end": 61.026
+      },
+      {
+       "w": "did",
+       "start": 61.026,
+       "end": 61.344
+      },
+      {
+       "w": "a",
+       "start": 61.344,
+       "end": 61.521
+      },
+      {
+       "w": "boy",
+       "start": 61.521,
+       "end": 61.838
+      },
+      {
+       "w": "with",
+       "start": 61.838,
+       "end": 62.227
+      },
+      {
+       "w": "no",
+       "start": 62.227,
+       "end": 62.474
+      },
+      {
+       "w": "lessons",
+       "start": 62.474,
+       "end": 63.074
+      },
+      {
+       "w": "learn",
+       "start": 63.074,
+       "end": 63.533
+      },
+      {
+       "w": "to",
+       "start": 63.533,
+       "end": 63.78
+      },
+      {
+       "w": "fly?",
+       "start": 63.78,
+       "end": 64.098
+      }
+     ]
+    },
+    {
+     "text": "A, a pilot friend.",
+     "start": 64.32,
+     "end": 65.819,
+     "words": [
+      {
+       "w": "A,",
+       "start": 64.32,
+       "end": 65.199
+      },
+      {
+       "w": "a",
+       "start": 65.41,
+       "end": 65.472
+      },
+      {
+       "w": "pilot",
+       "start": 65.472,
+       "end": 65.633
+      },
+      {
+       "w": "friend.",
+       "start": 65.633,
+       "end": 65.819
+      }
+     ]
+    },
+    {
+     "text": "B, a flight-simulator game and manuals.",
+     "start": 66.041,
+     "end": 69.723,
+     "words": [
+      {
+       "w": "B,",
+       "start": 66.041,
+       "end": 68.13
+      },
+      {
+       "w": "a",
+       "start": 68.338,
+       "end": 68.43
+      },
+      {
+       "w": "flight-simulator",
+       "start": 68.43,
+       "end": 69.039
+      },
+      {
+       "w": "game",
+       "start": 69.039,
+       "end": 69.242
+      },
+      {
+       "w": "and",
+       "start": 69.242,
+       "end": 69.409
+      },
+      {
+       "w": "manuals.",
+       "start": 69.409,
+       "end": 69.723
+      }
+     ]
+    },
+    {
+     "text": "C, air cadets.",
+     "start": 69.921,
+     "end": 70.787,
+     "words": [
+      {
+       "w": "C,",
+       "start": 69.921,
+       "end": 70.07
+      },
+      {
+       "w": "air",
+       "start": 70.07,
+       "end": 70.339
+      },
+      {
+       "w": "cadets.",
+       "start": 70.339,
+       "end": 70.787
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 72.997,
+     "end": 73.048,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 72.997,
+       "end": 73.017
+      },
+      {
+       "w": "your",
+       "start": 73.017,
+       "end": 73.03
+      },
+      {
+       "w": "answer.",
+       "start": 73.03,
+       "end": 73.048
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "colton/vo/line8.mp3",
+   "start": 73.148,
+   "dur": 11.05,
+   "sentences": [
+    {
+     "text": "The answer is B. Investigators believe he taught himself from aircraft manuals, a how-to-fly DVD and flight-simulator games.",
+     "start": 73.148,
+     "end": 81.459,
+     "words": [
+      {
+       "w": "The",
+       "start": 73.148,
+       "end": 73.218
+      },
+      {
+       "w": "answer",
+       "start": 73.218,
+       "end": 73.335
+      },
+      {
+       "w": "is",
+       "start": 73.335,
+       "end": 73.39
+      },
+      {
+       "w": "B.",
+       "start": 73.39,
+       "end": 73.429
+      },
+      {
+       "w": "Investigators",
+       "start": 73.429,
+       "end": 73.656
+      },
+      {
+       "w": "believe",
+       "start": 73.656,
+       "end": 73.789
+      },
+      {
+       "w": "he",
+       "start": 73.789,
+       "end": 73.843
+      },
+      {
+       "w": "taught",
+       "start": 73.843,
+       "end": 73.96
+      },
+      {
+       "w": "himself",
+       "start": 73.96,
+       "end": 74.093
+      },
+      {
+       "w": "from",
+       "start": 74.093,
+       "end": 74.179
+      },
+      {
+       "w": "aircraft",
+       "start": 74.179,
+       "end": 74.328
+      },
+      {
+       "w": "manuals,",
+       "start": 74.328,
+       "end": 74.46
+      },
+      {
+       "w": "a",
+       "start": 74.692,
+       "end": 75.076
+      },
+      {
+       "w": "how-to-fly",
+       "start": 75.076,
+       "end": 76.537
+      },
+      {
+       "w": "DVD",
+       "start": 76.537,
+       "end": 77.229
+      },
+      {
+       "w": "and",
+       "start": 77.229,
+       "end": 77.921
+      },
+      {
+       "w": "flight-simulator",
+       "start": 77.921,
+       "end": 80.459
+      },
+      {
+       "w": "games.",
+       "start": 80.459,
+       "end": 81.459
+      }
+     ]
+    },
+    {
+     "text": "No one has ever proved exactly how.",
+     "start": 81.673,
+     "end": 83.888,
+     "words": [
+      {
+       "w": "No",
+       "start": 81.673,
+       "end": 81.875
+      },
+      {
+       "w": "one",
+       "start": 81.875,
+       "end": 82.134
+      },
+      {
+       "w": "has",
+       "start": 82.134,
+       "end": 82.392
+      },
+      {
+       "w": "ever",
+       "start": 82.392,
+       "end": 82.709
+      },
+      {
+       "w": "proved",
+       "start": 82.709,
+       "end": 83.14
+      },
+      {
+       "w": "exactly",
+       "start": 83.14,
+       "end": 83.629
+      },
+      {
+       "w": "how.",
+       "start": 83.629,
+       "end": 83.888
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "colton/vo/line9.mp3",
+   "start": 84.298,
+   "dur": 10.867,
+   "sentences": [
+    {
+     "text": "On the twelfth of November 2008, the stolen Cessna came down on the Yakama reservation, about two hundred miles away.",
+     "start": 84.298,
+     "end": 91.627,
+     "words": [
+      {
+       "w": "On",
+       "start": 84.298,
+       "end": 84.522
+      },
+      {
+       "w": "the",
+       "start": 84.522,
+       "end": 84.81
+      },
+      {
+       "w": "twelfth",
+       "start": 84.81,
+       "end": 85.354
+      },
+      {
+       "w": "of",
+       "start": 85.354,
+       "end": 85.578
+      },
+      {
+       "w": "November",
+       "start": 85.578,
+       "end": 86.186
+      },
+      {
+       "w": "2008,",
+       "start": 86.186,
+       "end": 86.538
+      },
+      {
+       "w": "the",
+       "start": 86.769,
+       "end": 87.003
+      },
+      {
+       "w": "stolen",
+       "start": 87.003,
+       "end": 87.393
+      },
+      {
+       "w": "Cessna",
+       "start": 87.393,
+       "end": 87.784
+      },
+      {
+       "w": "came",
+       "start": 87.784,
+       "end": 88.07
+      },
+      {
+       "w": "down",
+       "start": 88.07,
+       "end": 88.356
+      },
+      {
+       "w": "on",
+       "start": 88.356,
+       "end": 88.538
+      },
+      {
+       "w": "the",
+       "start": 88.538,
+       "end": 88.773
+      },
+      {
+       "w": "Yakama",
+       "start": 88.773,
+       "end": 89.163
+      },
+      {
+       "w": "reservation,",
+       "start": 89.163,
+       "end": 89.814
+      },
+      {
+       "w": "about",
+       "start": 90.009,
+       "end": 90.343
+      },
+      {
+       "w": "two",
+       "start": 90.343,
+       "end": 90.574
+      },
+      {
+       "w": "hundred",
+       "start": 90.574,
+       "end": 91.011
+      },
+      {
+       "w": "miles",
+       "start": 91.011,
+       "end": 91.344
+      },
+      {
+       "w": "away.",
+       "start": 91.344,
+       "end": 91.627
+      }
+     ]
+    },
+    {
+     "text": "Police rushed to the wreck.",
+     "start": 91.878,
+     "end": 93.376,
+     "words": [
+      {
+       "w": "Police",
+       "start": 91.878,
+       "end": 92.259
+      },
+      {
+       "w": "rushed",
+       "start": 92.259,
+       "end": 92.639
+      },
+      {
+       "w": "to",
+       "start": 92.639,
+       "end": 92.817
+      },
+      {
+       "w": "the",
+       "start": 92.817,
+       "end": 93.046
+      },
+      {
+       "w": "wreck.",
+       "start": 93.046,
+       "end": 93.376
+      }
+     ]
+    },
+    {
+     "text": "The cockpit was empty.",
+     "start": 93.588,
+     "end": 94.85,
+     "words": [
+      {
+       "w": "The",
+       "start": 93.588,
+       "end": 93.825
+      },
+      {
+       "w": "cockpit",
+       "start": 93.825,
+       "end": 94.272
+      },
+      {
+       "w": "was",
+       "start": 94.272,
+       "end": 94.509
+      },
+      {
+       "w": "empty.",
+       "start": 94.509,
+       "end": 94.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "colton/vo/line10.mp3",
+   "start": 95.265,
+   "dur": 6.87,
+   "sentences": [
+    {
+     "text": "The pilot was gone.",
+     "start": 95.265,
+     "end": 96.467,
+     "words": [
+      {
+       "w": "The",
+       "start": 95.265,
+       "end": 95.522
+      },
+      {
+       "w": "pilot",
+       "start": 95.522,
+       "end": 95.895
+      },
+      {
+       "w": "was",
+       "start": 95.895,
+       "end": 96.152
+      },
+      {
+       "w": "gone.",
+       "start": 96.152,
+       "end": 96.467
+      }
+     ]
+    },
+    {
+     "text": "No body.",
+     "start": 96.684,
+     "end": 97.358,
+     "words": [
+      {
+       "w": "No",
+       "start": 96.684,
+       "end": 96.946
+      },
+      {
+       "w": "body.",
+       "start": 96.946,
+       "end": 97.358
+      }
+     ]
+    },
+    {
+     "text": "No one in the plane.",
+     "start": 97.572,
+     "end": 98.643,
+     "words": [
+      {
+       "w": "No",
+       "start": 97.572,
+       "end": 97.739
+      },
+      {
+       "w": "one",
+       "start": 97.739,
+       "end": 97.953
+      },
+      {
+       "w": "in",
+       "start": 97.953,
+       "end": 98.119
+      },
+      {
+       "w": "the",
+       "start": 98.119,
+       "end": 98.333
+      },
+      {
+       "w": "plane.",
+       "start": 98.333,
+       "end": 98.643
+      }
+     ]
+    },
+    {
+     "text": "And every clue pointed to the same seventeen-year-old.",
+     "start": 98.858,
+     "end": 102.135,
+     "words": [
+      {
+       "w": "And",
+       "start": 98.858,
+       "end": 99.121
+      },
+      {
+       "w": "every",
+       "start": 99.121,
+       "end": 99.501
+      },
+      {
+       "w": "clue",
+       "start": 99.501,
+       "end": 99.823
+      },
+      {
+       "w": "pointed",
+       "start": 99.823,
+       "end": 100.321
+      },
+      {
+       "w": "to",
+       "start": 100.321,
+       "end": 100.526
+      },
+      {
+       "w": "the",
+       "start": 100.526,
+       "end": 100.789
+      },
+      {
+       "w": "same",
+       "start": 100.789,
+       "end": 101.111
+      },
+      {
+       "w": "seventeen-year-old.",
+       "start": 101.111,
+       "end": 102.135
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "colton/vo/line11.mp3",
+   "start": 102.235,
+   "dur": 11.102,
+   "sentences": [
+    {
+     "text": "Soon the papers gave him a name: the Barefoot Bandit, because, they said, he did some break-ins with no shoes.",
+     "start": 102.235,
+     "end": 109.375,
+     "words": [
+      {
+       "w": "Soon",
+       "start": 102.235,
+       "end": 102.554
+      },
+      {
+       "w": "the",
+       "start": 102.554,
+       "end": 102.815
+      },
+      {
+       "w": "papers",
+       "start": 102.815,
+       "end": 103.249
+      },
+      {
+       "w": "gave",
+       "start": 103.249,
+       "end": 103.568
+      },
+      {
+       "w": "him",
+       "start": 103.568,
+       "end": 103.829
+      },
+      {
+       "w": "a",
+       "start": 103.829,
+       "end": 103.974
+      },
+      {
+       "w": "name:",
+       "start": 103.974,
+       "end": 104.293
+      },
+      {
+       "w": "the",
+       "start": 104.491,
+       "end": 104.658
+      },
+      {
+       "w": "Barefoot",
+       "start": 104.658,
+       "end": 105.009
+      },
+      {
+       "w": "Bandit,",
+       "start": 105.009,
+       "end": 105.286
+      },
+      {
+       "w": "because,",
+       "start": 105.458,
+       "end": 105.913
+      },
+      {
+       "w": "they",
+       "start": 106.132,
+       "end": 106.67
+      },
+      {
+       "w": "said,",
+       "start": 106.67,
+       "end": 107.208
+      },
+      {
+       "w": "he",
+       "start": 107.437,
+       "end": 107.613
+      },
+      {
+       "w": "did",
+       "start": 107.613,
+       "end": 107.84
+      },
+      {
+       "w": "some",
+       "start": 107.84,
+       "end": 108.117
+      },
+      {
+       "w": "break-ins",
+       "start": 108.117,
+       "end": 108.595
+      },
+      {
+       "w": "with",
+       "start": 108.595,
+       "end": 108.871
+      },
+      {
+       "w": "no",
+       "start": 108.871,
+       "end": 109.047
+      },
+      {
+       "w": "shoes.",
+       "start": 109.047,
+       "end": 109.375
+      }
+     ]
+    },
+    {
+     "text": "Yet back home, police said, he was never barefoot at all.",
+     "start": 109.584,
+     "end": 113.047,
+     "words": [
+      {
+       "w": "Yet",
+       "start": 109.584,
+       "end": 109.842
+      },
+      {
+       "w": "back",
+       "start": 109.842,
+       "end": 110.157
+      },
+      {
+       "w": "home,",
+       "start": 110.157,
+       "end": 110.471
+      },
+      {
+       "w": "police",
+       "start": 110.471,
+       "end": 110.979
+      },
+      {
+       "w": "said,",
+       "start": 110.979,
+       "end": 111.351
+      },
+      {
+       "w": "he",
+       "start": 111.622,
+       "end": 111.778
+      },
+      {
+       "w": "was",
+       "start": 111.778,
+       "end": 111.978
+      },
+      {
+       "w": "never",
+       "start": 111.978,
+       "end": 112.268
+      },
+      {
+       "w": "barefoot",
+       "start": 112.268,
+       "end": 112.691
+      },
+      {
+       "w": "at",
+       "start": 112.691,
+       "end": 112.847
+      },
+      {
+       "w": "all.",
+       "start": 112.847,
+       "end": 113.047
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "colton/vo/line12.mp3",
+   "start": 113.437,
+   "dur": 9.77,
+   "sentences": [
+    {
+     "text": "He had crashed his first plane and vanished.",
+     "start": 113.437,
+     "end": 116.343,
+     "words": [
+      {
+       "w": "He",
+       "start": 113.437,
+       "end": 113.649
+      },
+      {
+       "w": "had",
+       "start": 113.649,
+       "end": 113.921
+      },
+      {
+       "w": "crashed",
+       "start": 113.921,
+       "end": 114.436
+      },
+      {
+       "w": "his",
+       "start": 114.436,
+       "end": 114.708
+      },
+      {
+       "w": "first",
+       "start": 114.708,
+       "end": 115.102
+      },
+      {
+       "w": "plane",
+       "start": 115.102,
+       "end": 115.495
+      },
+      {
+       "w": "and",
+       "start": 115.495,
+       "end": 115.768
+      },
+      {
+       "w": "vanished.",
+       "start": 115.768,
+       "end": 116.343
+      }
+     ]
+    },
+    {
+     "text": "But he was not done.",
+     "start": 116.569,
+     "end": 117.758,
+     "words": [
+      {
+       "w": "But",
+       "start": 116.569,
+       "end": 116.807
+      },
+      {
+       "w": "he",
+       "start": 116.807,
+       "end": 116.992
+      },
+      {
+       "w": "was",
+       "start": 116.992,
+       "end": 117.23
+      },
+      {
+       "w": "not",
+       "start": 117.23,
+       "end": 117.468
+      },
+      {
+       "w": "done.",
+       "start": 117.468,
+       "end": 117.758
+      }
+     ]
+    },
+    {
+     "text": "He would steal at least four more, and next time, he would leave the police a message.",
+     "start": 117.986,
+     "end": 123.001,
+     "words": [
+      {
+       "w": "He",
+       "start": 117.986,
+       "end": 118.169
+      },
+      {
+       "w": "would",
+       "start": 118.169,
+       "end": 118.508
+      },
+      {
+       "w": "steal",
+       "start": 118.508,
+       "end": 118.846
+      },
+      {
+       "w": "at",
+       "start": 118.846,
+       "end": 119.029
+      },
+      {
+       "w": "least",
+       "start": 119.029,
+       "end": 119.368
+      },
+      {
+       "w": "four",
+       "start": 119.368,
+       "end": 119.654
+      },
+      {
+       "w": "more,",
+       "start": 119.654,
+       "end": 119.941
+      },
+      {
+       "w": "and",
+       "start": 120.161,
+       "end": 120.388
+      },
+      {
+       "w": "next",
+       "start": 120.388,
+       "end": 120.665
+      },
+      {
+       "w": "time,",
+       "start": 120.665,
+       "end": 120.941
+      },
+      {
+       "w": "he",
+       "start": 121.158,
+       "end": 121.322
+      },
+      {
+       "w": "would",
+       "start": 121.322,
+       "end": 121.625
+      },
+      {
+       "w": "leave",
+       "start": 121.625,
+       "end": 121.928
+      },
+      {
+       "w": "the",
+       "start": 121.928,
+       "end": 122.138
+      },
+      {
+       "w": "police",
+       "start": 122.138,
+       "end": 122.488
+      },
+      {
+       "w": "a",
+       "start": 122.488,
+       "end": 122.605
+      },
+      {
+       "w": "message.",
+       "start": 122.605,
+       "end": 123.001
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "colton/vo/line13.mp3",
+   "start": 123.307,
+   "dur": 8.202,
+   "sentences": [
+    {
+     "text": "Part two is coming, so follow, every story here is true.",
+     "start": 123.307,
+     "end": 127.246,
+     "words": [
+      {
+       "w": "Part",
+       "start": 123.307,
+       "end": 123.595
+      },
+      {
+       "w": "two",
+       "start": 123.595,
+       "end": 123.831
+      },
+      {
+       "w": "is",
+       "start": 123.831,
+       "end": 124.015
+      },
+      {
+       "w": "coming,",
+       "start": 124.015,
+       "end": 124.408
+      },
+      {
+       "w": "so",
+       "start": 124.626,
+       "end": 124.838
+      },
+      {
+       "w": "follow,",
+       "start": 124.838,
+       "end": 125.291
+      },
+      {
+       "w": "every",
+       "start": 125.513,
+       "end": 125.923
+      },
+      {
+       "w": "story",
+       "start": 125.923,
+       "end": 126.333
+      },
+      {
+       "w": "here",
+       "start": 126.333,
+       "end": 126.679
+      },
+      {
+       "w": "is",
+       "start": 126.679,
+       "end": 126.9
+      },
+      {
+       "w": "true.",
+       "start": 126.9,
+       "end": 127.246
+      }
+     ]
+    },
+    {
+     "text": "And while you wait, watch the Alcatraz escape that was never solved.",
+     "start": 127.471,
+     "end": 131.286,
+     "words": [
+      {
+       "w": "And",
+       "start": 127.471,
+       "end": 127.641
+      },
+      {
+       "w": "while",
+       "start": 127.641,
+       "end": 127.887
+      },
+      {
+       "w": "you",
+       "start": 127.887,
+       "end": 128.057
+      },
+      {
+       "w": "wait,",
+       "start": 128.057,
+       "end": 128.265
+      },
+      {
+       "w": "watch",
+       "start": 128.487,
+       "end": 128.837
+      },
+      {
+       "w": "the",
+       "start": 128.837,
+       "end": 129.079
+      },
+      {
+       "w": "Alcatraz",
+       "start": 129.079,
+       "end": 129.591
+      },
+      {
+       "w": "escape",
+       "start": 129.591,
+       "end": 129.995
+      },
+      {
+       "w": "that",
+       "start": 129.995,
+       "end": 130.291
+      },
+      {
+       "w": "was",
+       "start": 130.291,
+       "end": 130.533
+      },
+      {
+       "w": "never",
+       "start": 130.533,
+       "end": 130.883
+      },
+      {
+       "w": "solved.",
+       "start": 130.883,
+       "end": 131.286
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

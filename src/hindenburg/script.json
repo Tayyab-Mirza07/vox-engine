@@ -1,0 +1,72 @@
+{
+  "title": "The Hindenburg — Final Hours",
+  "gap": 0.25,
+  "tail": 1.4,
+  "lines": [
+    "Seven twenty-five in the evening. A giant airship, longer than three jumbo jets, is about to land in New Jersey. In about thirty seconds, it burns down to a skeleton, in front of the cameras.",
+    "These are the Hindenburg's final hours.",
+    "May 1937. The Hindenburg is the largest aircraft ever to fly. Eight hundred feet long, almost as long as the Titanic. A luxury hotel in the sky.",
+    "Cabins, a dining room, a lounge with huge windows, even a smoking room. On a ship held up by seven million cubic feet of hydrogen.",
+    "Hydrogen burns. The safer gas, helium, came from the United States, and America would not sell it to Germany.",
+    "On May 3rd, the Hindenburg leaves Frankfurt, Germany, for Lakehurst, New Jersey, on the US East Coast. Ninety-seven people are aboard.",
+    "Headwinds slow it down. It was due on the morning of May 6th. That afternoon, it drifts over Manhattan, past the Empire State Building.",
+    "But over Lakehurst, thunderstorms roll in. The airship circles for hours, waiting. Remember those storms.",
+    "Just after 7 PM, the weather clears. The Hindenburg comes in fast, with a sharp turn. At 7:21, the landing ropes drop to the men on the ground.",
+    "Four minutes later, people below see a small flame near the tail.",
+    "In seconds, the hydrogen erupts. The tail drops. The whole ship falls, burning, to the ground in about half a minute.",
+    "A radio reporter is recording the landing. His voice breaks. It's burst into flames! Oh, the humanity!",
+    "And yet, of the ninety-seven people aboard, sixty-two survive. Thirty-six people die, one of them on the ground.",
+    "So what lit the fire? For years, many believed it was sabotage. A bomb. But both the American and German investigations found no proof.",
+    "In 1997, a former NASA engineer blamed the paint on its skin, saying it burned like rocket fuel. Most experts disagree.",
+    "The most accepted answer: that sharp turn may have snapped a wire and torn a gas cell. Hydrogen leaked out near the tail.",
+    "And the storm had charged the air with static electricity. When the wet ropes touched the ground, a spark jumped. The storms lit the match.",
+    "Half a minute ended the age of the giant passenger airships. The last survivor was eight years old that night. He lived until 2019.",
+    "Would you have boarded the Hindenburg? Tell me in the comments. Then watch Amelia Earhart's final hours, from the same year, 1937. And follow for a new mystery every day."
+  ],
+  "tts": [
+    "[intense] Seven twenty-five in the evening. A giant airship, longer than three jumbo jets, is about to land in New Jersey. [dramatic pause] In about thirty seconds, it burns down to a skeleton, in front of the cameras.",
+    "These are the Hindenburg's final hours.",
+    "May nineteen thirty-seven. The Hindenburg is the largest aircraft ever to fly. Eight hundred feet long, almost as long as the Titanic. A luxury hotel in the sky.",
+    "Cabins, a dining room, a lounge with huge windows, even a smoking room. [pause] On a ship held up by seven million cubic feet of hydrogen.",
+    "Hydrogen burns. The safer gas, helium, came from the United States, and America would not sell it to Germany.",
+    "On May third, the Hindenburg leaves Frankfurt, Germany, for Lakehurst, New Jersey, on the U S East Coast. Ninety-seven people are aboard.",
+    "Headwinds slow it down. It was due on the morning of May sixth. That afternoon, it drifts over Manhattan, past the Empire State Building.",
+    "[ominous] But over Lakehurst, thunderstorms roll in. The airship circles for hours, waiting. [softly] Remember those storms.",
+    "Just after seven P M, the weather clears. The Hindenburg comes in fast, with a sharp turn. At seven twenty-one, the landing ropes drop to the men on the ground.",
+    "[tense] Four minutes later, people below see a small flame near the tail.",
+    "[urgent] In seconds, the hydrogen erupts. The tail drops. The whole ship falls, burning, to the ground in about half a minute.",
+    "A radio reporter is recording the landing. His voice breaks. [emotional] It's burst into flames! Oh, the humanity!",
+    "[softly] And yet, of the ninety-seven people aboard, sixty-two survive. Thirty-six people die, one of them on the ground.",
+    "So what lit the fire? For years, many believed it was sabotage. A bomb. But both the American and German investigations found no proof.",
+    "In nineteen ninety-seven, a former NASA engineer blamed the paint on its skin, saying it burned like rocket fuel. Most experts disagree.",
+    "The most accepted answer: that sharp turn may have snapped a wire and torn a gas cell. Hydrogen leaked out near the tail.",
+    "And the storm had charged the air with static electricity. When the wet ropes touched the ground, a spark jumped. [dramatic pause] The storms lit the match.",
+    "Half a minute ended the age of the giant passenger airships. [softly] The last survivor was eight years old that night. He lived until twenty nineteen.",
+    "Would you have boarded the Hindenburg? Tell me in the comments. Then watch Amelia Earhart's final hours, from the same year, nineteen thirty-seven. And follow for a new mystery every day."
+  ],
+  "spoken": {
+    "1937": "nineteen thirty-seven",
+    "1997": "nineteen ninety-seven",
+    "2019": "twenty nineteen",
+    "May 3rd": "May third",
+    "May 6th": "May sixth",
+    "7:21": "seven twenty-one",
+    "PM": "pee em",
+    "7": "seven",
+    "US": "you ess"
+  },
+  "structure": {
+    "hook": "7:25 PM, airship longer than three jumbo jets burns to a skeleton in ~30 s, on camera (line 0)",
+    "rehooks": [
+      "line 7: storms — 'remember those storms'",
+      "line 12: 62 of 97 survive",
+      "line 13: so what lit the fire?"
+    ],
+    "tension": "late arrival, storms, sharp turn, ropes down 7:21 → flame 7:25",
+    "release": "Morrison's 'Oh, the humanity', survivors",
+    "payoff": "the storms lit the match (static spark + leaking hydrogen); sabotage and paint theories weighed",
+    "cta": "comment + Amelia Earhart Final Hours (same year) + follow",
+    "5W1H": "who: 97 aboard; what: airship fire; when: 6 May 1937, 7:25 PM; where: Lakehurst NJ; why/how: hydrogen leak + static spark"
+  },
+  "notes": "Sources: Wikipedia 'Hindenburg disaster' (7:21 lines, 7:25 fire, 36 dead: 13 pax, 22 crew, 1 ground; 97 aboard), worldhistory.org, History.com, Smithsonian 2019 (Werner Doehner, last survivor, 8 in 1937, d. 2019). Duration of fire given as 32–37 s in sources → 'about half a minute'. No victims or survivors named; no burning people shown; no swastika fins shown (photos cropped/drawn airship without markings)."
+}

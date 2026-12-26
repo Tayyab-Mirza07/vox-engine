@@ -1,0 +1,117 @@
+{
+  "title": "He Survived the Titanic Drunk. Science Says That's Not Why.",
+  "gap": 0.1,
+  "tail": 1.0,
+  "spoken": {
+    "11:40": "eleven forty",
+    "14": "fourteenth",
+    "1912": "nineteen twelve",
+    "10": "ten",
+    "2:15": "two fifteen",
+    "28": "twenty-eight",
+    "1956": "nineteen fifty-six",
+    "78": "seventy-eight",
+    "1997": "nineteen ninety-seven",
+    "160": "hundred and sixty"
+  },
+  "lines": [
+    "When the Titanic went down, one man rode the stern into the sea like an elevator. And he had been drinking.",
+    "The water was below freezing. Most people in it died within minutes. He said he stayed in it for two hours. So was it the alcohol that saved him?",
+    "His name was Charles Joughin, the ship's chief baker, from near Liverpool, England. At 11:40 PM on 14 April 1912, the Titanic hit an iceberg.",
+    "His first move wasn't to save himself. He sent his bakers up with bread for the lifeboats. Then he went to his cabin, and poured himself a drink. Why would the man in charge of a lifeboat do that?",
+    "Because he was in charge of one. Lifeboat number 10. On the deck, he helped put women and children into it. Some were afraid, so the crew threw them in. Then he could have climbed in himself. He didn't.",
+    "The boat already had seamen to row it. So he stayed on the sinking ship, and went back down for another drink.",
+    "Then he did something strange. He threw dozens of deck chairs overboard. Something to hold on to, for the people who would soon be in the water. But what about him?",
+    "Around 2:15 in the morning, he heard a crash. The ship lurched. He climbed to the very back, and held on to the railing.",
+    "The stern rose into the air, then slid down. Joughin held on and rode it down. He said he stepped off into the sea, and his head barely went under.",
+    "Now he was in the Atlantic, at 28 degrees Fahrenheit. He told the inquiry he was just paddling and treading water. For hours. How?",
+    "Near dawn, he found an overturned lifeboat, with men standing on its keel. There was no room. A cook he knew reached down and held his hand, while his body stayed in the water.",
+    "Then another lifeboat came, and took him in. On the rescue ship Carpathia, his feet were badly swollen. But he was alive.",
+    "So, remember that drink? The legend says a bottle of whisky kept him warm. Science says the opposite. Alcohol makes your body lose heat faster.",
+    "So what saved him? He was a big, strong man. He kept moving. His head stayed above water. And at the inquiry, he admitted to only half a glass of liqueur.",
+    "Joughin went back to sea, and lived until 1956, in New Jersey. He was 78. And in the 1997 film, the man on the stern with a flask, next to Jack and Rose? That's him.",
+    "The Titanic's last 160 minutes are in my Final Hours Short. Watch it next, and follow for a new mystery every day."
+  ],
+  "tts": [
+    "[serious] When the Titanic went down, one man rode the stern into the sea... like an elevator. And he had been drinking.",
+    "The water was below freezing. Most people in it died within minutes. He said he stayed in it for two hours. [curious] So was it the alcohol that saved him?",
+    "His name was Charles Joughin, the ship's chief baker, from near Liverpool, England. At eleven forty P.M., on the fourteenth of April, nineteen twelve... the Titanic hit an iceberg.",
+    "His first move wasn't to save himself. He sent his bakers up with bread for the lifeboats. Then he went to his cabin... and poured himself a drink. [curious] Why would the man in charge of a lifeboat do that?",
+    "Because he was in charge of one. Lifeboat number ten. On the deck, he helped put women and children into it. Some were afraid... so the crew threw them in. Then he could have climbed in himself. [pause] He didn't.",
+    "The boat already had seamen to row it. So he stayed on the sinking ship... and went back down for another drink.",
+    "Then he did something strange. He threw dozens of deck chairs overboard. Something to hold on to, for the people who would soon be in the water. [curious] But what about him?",
+    "Around two fifteen in the morning, he heard a crash. The ship lurched. He climbed to the very back... and held on to the railing.",
+    "[intense] The stern rose into the air, then slid down. Joughin held on, and rode it down. He said he stepped off into the sea... and his head barely went under.",
+    "Now he was in the Atlantic, at twenty-eight degrees Fahrenheit. He told the inquiry he was just paddling, and treading water. For hours. [curious] How?",
+    "Near dawn, he found an overturned lifeboat, with men standing on its keel. There was no room. A cook he knew reached down, and held his hand... while his body stayed in the water.",
+    "Then another lifeboat came... and took him in. On the rescue ship Carpathia, his feet were badly swollen. [softly] But he was alive.",
+    "So... remember that drink? The legend says a bottle of whisky kept him warm. Science says the opposite. Alcohol makes your body lose heat faster.",
+    "So what saved him? He was a big, strong man. He kept moving. His head stayed above the water. And at the inquiry, he admitted to only half a glass of liqueur.",
+    "Joughin went back to sea, and lived until nineteen fifty-six, in New Jersey. He was seventy-eight. And in the nineteen ninety-seven film... the man on the stern with a flask, next to Jack and Rose? [softly] That's him.",
+    "The Titanic's last hundred and sixty minutes are in my Final Hours Short. Watch it next, and follow for a new mystery every day."
+  ],
+  "structure": {
+    "hook": "Cold open on the stern ride + drinking (line 0), no date",
+    "bigQuestion": "Was it the alcohol that saved him? (line 1)",
+    "masterLoop": {
+      "opens": 1,
+      "question": "Was it the alcohol that saved him?",
+      "closes": 13
+    },
+    "loops": [
+      {
+        "opens": 3,
+        "question": "Why would the man in charge of a lifeboat drink?",
+        "closes": 4
+      },
+      {
+        "opens": 4,
+        "question": "Why didn't he get in?",
+        "closes": 5
+      },
+      {
+        "opens": 6,
+        "question": "What about him?",
+        "closes": 8
+      },
+      {
+        "opens": 9,
+        "question": "How did he survive hours in freezing water?",
+        "closes": 13
+      },
+      {
+        "opens": 10,
+        "question": "No room on the boat — then what?",
+        "closes": 11
+      },
+      {
+        "opens": 12,
+        "question": "If not the drink, what saved him?",
+        "closes": 13
+      },
+      {
+        "opens": 15,
+        "question": "CTA: the Titanic's last 160 minutes (FINAL HOURS #2)",
+        "closes": null
+      }
+    ],
+    "rehooks": [
+      6,
+      7,
+      12
+    ],
+    "payoff": 13,
+    "twist": [
+      12,
+      14
+    ],
+    "cta": 15,
+    "factNotes": [
+      "British Wreck Commissioner's Inquiry day 6: 'a drop of liqueur', under questioning about half a tumbler; threw deck chairs through the large ports; paddling and treading water ~2 h",
+      "Lifeboat 10 assigned; boat already manned by seamen, so he stayed (no 'bad example' quote used — unverified)",
+      "Collapsible B: cook Isaac Maynard held his hand; later taken into another lifeboat (sources: 12/14 differ, not named)",
+      "Walter Lord's 'bottle of whiskey' = legend; alcohol vasodilation increases heat loss",
+      "SS Oregon 1942 claim NOT verified -> not used; d. 9 Dec 1956 Paterson NJ aged 78; played by Liam Tuohy in Titanic (1997)"
+    ]
+  }
+}

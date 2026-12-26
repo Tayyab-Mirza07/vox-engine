@@ -1,0 +1,63 @@
+{
+  "title": "USS Cyclops",
+  "lines": [
+    "Three hundred six people. A Navy ship almost two football fields long. No distress call. No wreckage. Not one body. It simply vanished.",
+    "This is the USS Cyclops, the biggest loss of life in US Navy history outside of combat.",
+    "February 1918. World War One. The Cyclops leaves Brazil with almost eleven thousand tons of manganese ore, a heavy metal used to make steel.",
+    "And she's carrying more than she was built to carry safely.",
+    "Worse, one of her two engines is cracked. She's crossing the ocean on just one.",
+    "Her captain is German-born, while America is at war with Germany. His crew calls him harsh and unpredictable.",
+    "Then, an unplanned stop in Barbados. On March 4th, the Cyclops sails for Baltimore. Nine days away.",
+    "March 13th. She never arrives.",
+    "No SOS. No lifeboats. No wreckage. No bodies. Three hundred six people, gone.",
+    "The Navy searches the coast for weeks. Nothing. President Woodrow Wilson said only God and the sea know what happened to that great ship.",
+    "So what did happen? The first theories pointed at the captain.",
+    "Did he hand the ship to the enemy? After the war, investigators checked the German records. No submarine claimed her. No sign of a capture.",
+    "Then, in 1941, two of her sister ships vanished in the same waters, weeks apart. Both full of heavy ore. Neither one called for help.",
+    "Three ships, the same design, the same kind of cargo, all gone without a word.",
+    "Many experts now think the ship itself was the answer. Too much weight, one engine, maybe a storm. She could have broken apart and sunk in minutes, too fast to send a call.",
+    "That's how the Cyclops became part of the Bermuda Triangle legend. More than a hundred years later, her wreck has never been found.",
+    "Storm, sabotage, or something else? Tell me in the comments. Then watch the Lost Colony of Roanoke, one hundred fifteen people and one word. And follow for a new mystery every day."
+  ],
+  "tts": [
+    "[intense] Three hundred six people. A Navy ship almost two football fields long. No distress call. No wreckage. Not one body. [dramatic pause] It simply vanished.",
+    "This is the U S S Cyclops... the biggest loss of life in US Navy history outside of combat.",
+    "February, nineteen eighteen. World War One. The Cyclops leaves Brazil with almost eleven thousand tons of manganese ore, a heavy metal used to make steel.",
+    "[ominous] And she's carrying more than she was built to carry safely.",
+    "Worse... one of her two engines is cracked. She's crossing the ocean on just one.",
+    "Her captain is German-born, while America is at war with Germany. His crew calls him harsh... and unpredictable.",
+    "Then, an unplanned stop in Barbados. On March fourth, the Cyclops sails for Baltimore. Nine days away.",
+    "[slow] March thirteenth. [pause] She never arrives.",
+    "No S O S. No lifeboats. No wreckage. No bodies. [softly] Three hundred six people... gone.",
+    "The Navy searches the coast for weeks. Nothing. President Woodrow Wilson said, only God and the sea know what happened to that great ship.",
+    "[curious] So what did happen? The first theories pointed at the captain.",
+    "Did he hand the ship to the enemy? After the war, investigators checked the German records. No submarine claimed her. No sign of a capture.",
+    "[suspenseful] Then, in nineteen forty-one, two of her sister ships vanished in the same waters, weeks apart. Both full of heavy ore. Neither one called for help.",
+    "Three ships. The same design. The same kind of cargo. [whispers] All gone without a word.",
+    "Many experts now think the ship itself was the answer. Too much weight, one engine, maybe a storm. She could have broken apart and sunk in minutes... too fast to send a call.",
+    "That's how the Cyclops became part of the Bermuda Triangle legend. More than a hundred years later... her wreck has never been found.",
+    "Storm, sabotage, or something else? Tell me in the comments. Then watch the Lost Colony of Roanoke, one hundred fifteen people and one word. And follow for a new mystery every day."
+  ],
+  "gap": 0.2,
+  "tail": 1.4,
+  "spoken": {
+    "1918": "nineteen eighteen",
+    "1941": "nineteen forty-one",
+    "March 4th": "March fourth",
+    "March 13th": "March thirteenth",
+    "SOS": "S O S"
+  },
+  "structure": {
+    "hook": "306 people, no SOS, no wreckage (line 0)",
+    "rehooks": [
+      "line 10: so what did happen?",
+      "line 12: 1941 sister ships"
+    ],
+    "tension": "overload, cracked engine, German-born captain, unplanned stop",
+    "release": "structural-failure explanation (line 14)",
+    "payoff": "legend vs truth: Bermuda Triangle myth, wreck never found",
+    "cta": "comment + Roanoke + follow",
+    "5W1H": "who: 306 aboard USS Cyclops; what: vanished; when: Mar 1918; where: Barbados→Baltimore; why/how: overload+engine+structure theories"
+  },
+  "notes": "Sources: NHHC (history.navy.mil USS Cyclops mystery 1918), Naval Historical Foundation navyhistory.org 2013, USNI Naval History Aug 2020, History.com. 10,800 tons manganese, starboard engine cracked cylinder, German records checked after war; sister ships Proteus (Nov 1941) and Nereus (Dec 1941) lost from St Thomas with bauxite. Captain and crew never named or shown; faceless figures."
+}

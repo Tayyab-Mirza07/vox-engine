@@ -1,0 +1,2448 @@
+{
+ "total": 149.876,
+ "lines": [
+  {
+   "index": 0,
+   "file": "scott/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 7.889,
+   "sentences": [
+    {
+     "text": "One prisoner swam off Alcatraz and reached the shore alive.",
+     "start": 0.25,
+     "end": 4.263,
+     "words": [
+      {
+       "w": "One",
+       "start": 0.25,
+       "end": 0.532
+      },
+      {
+       "w": "prisoner",
+       "start": 0.532,
+       "end": 1.128
+      },
+      {
+       "w": "swam",
+       "start": 1.128,
+       "end": 1.473
+      },
+      {
+       "w": "off",
+       "start": 1.473,
+       "end": 1.755
+      },
+      {
+       "w": "Alcatraz",
+       "start": 1.755,
+       "end": 2.351
+      },
+      {
+       "w": "and",
+       "start": 2.351,
+       "end": 2.633
+      },
+      {
+       "w": "reached",
+       "start": 2.633,
+       "end": 3.166
+      },
+      {
+       "w": "the",
+       "start": 3.166,
+       "end": 3.448
+      },
+      {
+       "w": "shore",
+       "start": 3.448,
+       "end": 3.856
+      },
+      {
+       "w": "alive.",
+       "start": 3.856,
+       "end": 4.263
+      }
+     ]
+    },
+    {
+     "text": "Teenagers found him, half frozen, under the Golden Gate Bridge.",
+     "start": 4.468,
+     "end": 8.139,
+     "words": [
+      {
+       "w": "Teenagers",
+       "start": 4.468,
+       "end": 5.052
+      },
+      {
+       "w": "found",
+       "start": 5.052,
+       "end": 5.414
+      },
+      {
+       "w": "him,",
+       "start": 5.414,
+       "end": 5.664
+      },
+      {
+       "w": "half",
+       "start": 5.664,
+       "end": 5.97
+      },
+      {
+       "w": "frozen,",
+       "start": 5.97,
+       "end": 6.387
+      },
+      {
+       "w": "under",
+       "start": 6.387,
+       "end": 6.749
+      },
+      {
+       "w": "the",
+       "start": 6.749,
+       "end": 6.999
+      },
+      {
+       "w": "Golden",
+       "start": 6.999,
+       "end": 7.416
+      },
+      {
+       "w": "Gate",
+       "start": 7.416,
+       "end": 7.722
+      },
+      {
+       "w": "Bridge.",
+       "start": 7.722,
+       "end": 8.139
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "scott/vo/line1.mp3",
+   "start": 8.239,
+   "dur": 8.49,
+   "sentences": [
+    {
+     "text": "So why do the records say he never escaped?",
+     "start": 8.239,
+     "end": 11.09,
+     "words": [
+      {
+       "w": "So",
+       "start": 8.239,
+       "end": 8.449
+      },
+      {
+       "w": "why",
+       "start": 8.449,
+       "end": 8.719
+      },
+      {
+       "w": "do",
+       "start": 8.719,
+       "end": 8.929
+      },
+      {
+       "w": "the",
+       "start": 8.929,
+       "end": 9.199
+      },
+      {
+       "w": "records",
+       "start": 9.199,
+       "end": 9.709
+      },
+      {
+       "w": "say",
+       "start": 9.709,
+       "end": 9.98
+      },
+      {
+       "w": "he",
+       "start": 9.98,
+       "end": 10.19
+      },
+      {
+       "w": "never",
+       "start": 10.19,
+       "end": 10.58
+      },
+      {
+       "w": "escaped?",
+       "start": 10.58,
+       "end": 11.09
+      }
+     ]
+    },
+    {
+     "text": "His name was John Paul Scott.",
+     "start": 11.317,
+     "end": 14.528,
+     "words": [
+      {
+       "w": "His",
+       "start": 11.317,
+       "end": 11.769
+      },
+      {
+       "w": "name",
+       "start": 11.769,
+       "end": 12.321
+      },
+      {
+       "w": "was",
+       "start": 12.321,
+       "end": 12.772
+      },
+      {
+       "w": "John",
+       "start": 12.772,
+       "end": 13.324
+      },
+      {
+       "w": "Paul",
+       "start": 13.324,
+       "end": 13.876
+      },
+      {
+       "w": "Scott.",
+       "start": 13.876,
+       "end": 14.528
+      }
+     ]
+    },
+    {
+     "text": "San Francisco, December 1962.",
+     "start": 14.814,
+     "end": 16.44,
+     "words": [
+      {
+       "w": "San",
+       "start": 14.814,
+       "end": 15.058
+      },
+      {
+       "w": "Francisco,",
+       "start": 15.058,
+       "end": 15.627
+      },
+      {
+       "w": "December",
+       "start": 15.627,
+       "end": 16.142
+      },
+      {
+       "w": "1962.",
+       "start": 16.142,
+       "end": 16.44
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "scott/vo/line2.mp3",
+   "start": 16.829,
+   "dur": 14.106,
+   "sentences": [
+    {
+     "text": "Six months earlier, three men had vanished from Alcatraz on a raft.",
+     "start": 16.829,
+     "end": 21.265,
+     "words": [
+      {
+       "w": "Six",
+       "start": 16.829,
+       "end": 17.099
+      },
+      {
+       "w": "months",
+       "start": 17.099,
+       "end": 17.55
+      },
+      {
+       "w": "earlier,",
+       "start": 17.55,
+       "end": 18.061
+      },
+      {
+       "w": "three",
+       "start": 18.309,
+       "end": 18.682
+      },
+      {
+       "w": "men",
+       "start": 18.682,
+       "end": 18.94
+      },
+      {
+       "w": "had",
+       "start": 18.94,
+       "end": 19.199
+      },
+      {
+       "w": "vanished",
+       "start": 19.199,
+       "end": 19.744
+      },
+      {
+       "w": "from",
+       "start": 19.744,
+       "end": 20.06
+      },
+      {
+       "w": "Alcatraz",
+       "start": 20.06,
+       "end": 20.605
+      },
+      {
+       "w": "on",
+       "start": 20.605,
+       "end": 20.806
+      },
+      {
+       "w": "a",
+       "start": 20.806,
+       "end": 20.949
+      },
+      {
+       "w": "raft.",
+       "start": 20.949,
+       "end": 21.265
+      }
+     ]
+    },
+    {
+     "text": "Scott, a bank robber, worked in the prison kitchen.",
+     "start": 21.463,
+     "end": 24.457,
+     "words": [
+      {
+       "w": "Scott,",
+       "start": 21.463,
+       "end": 21.942
+      },
+      {
+       "w": "a",
+       "start": 22.198,
+       "end": 22.326
+      },
+      {
+       "w": "bank",
+       "start": 22.326,
+       "end": 22.607
+      },
+      {
+       "w": "robber,",
+       "start": 22.607,
+       "end": 22.991
+      },
+      {
+       "w": "worked",
+       "start": 23.169,
+       "end": 23.475
+      },
+      {
+       "w": "in",
+       "start": 23.475,
+       "end": 23.618
+      },
+      {
+       "w": "the",
+       "start": 23.618,
+       "end": 23.802
+      },
+      {
+       "w": "prison",
+       "start": 23.802,
+       "end": 24.109
+      },
+      {
+       "w": "kitchen.",
+       "start": 24.109,
+       "end": 24.457
+      }
+     ]
+    },
+    {
+     "text": "And in the kitchen basement, there was a window with bars.",
+     "start": 24.681,
+     "end": 27.8,
+     "words": [
+      {
+       "w": "And",
+       "start": 24.681,
+       "end": 24.875
+      },
+      {
+       "w": "in",
+       "start": 24.875,
+       "end": 25.026
+      },
+      {
+       "w": "the",
+       "start": 25.026,
+       "end": 25.221
+      },
+      {
+       "w": "kitchen",
+       "start": 25.221,
+       "end": 25.588
+      },
+      {
+       "w": "basement,",
+       "start": 25.588,
+       "end": 25.998
+      },
+      {
+       "w": "there",
+       "start": 26.215,
+       "end": 26.537
+      },
+      {
+       "w": "was",
+       "start": 26.537,
+       "end": 26.76
+      },
+      {
+       "w": "a",
+       "start": 26.76,
+       "end": 26.883
+      },
+      {
+       "w": "window",
+       "start": 26.883,
+       "end": 27.255
+      },
+      {
+       "w": "with",
+       "start": 27.255,
+       "end": 27.527
+      },
+      {
+       "w": "bars.",
+       "start": 27.527,
+       "end": 27.8
+      }
+     ]
+    },
+    {
+     "text": "So how do you cut steel with kitchen tools?",
+     "start": 28.039,
+     "end": 30.935,
+     "words": [
+      {
+       "w": "So",
+       "start": 28.039,
+       "end": 28.253
+      },
+      {
+       "w": "how",
+       "start": 28.253,
+       "end": 28.527
+      },
+      {
+       "w": "do",
+       "start": 28.527,
+       "end": 28.74
+      },
+      {
+       "w": "you",
+       "start": 28.74,
+       "end": 29.015
+      },
+      {
+       "w": "cut",
+       "start": 29.015,
+       "end": 29.289
+      },
+      {
+       "w": "steel",
+       "start": 29.289,
+       "end": 29.685
+      },
+      {
+       "w": "with",
+       "start": 29.685,
+       "end": 30.021
+      },
+      {
+       "w": "kitchen",
+       "start": 30.021,
+       "end": 30.539
+      },
+      {
+       "w": "tools?",
+       "start": 30.539,
+       "end": 30.935
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "scott/vo/line3.mp3",
+   "start": 31.035,
+   "dur": 8.464,
+   "sentences": [
+    {
+     "text": "With string.",
+     "start": 31.035,
+     "end": 31.844,
+     "words": [
+      {
+       "w": "With",
+       "start": 31.035,
+       "end": 31.377
+      },
+      {
+       "w": "string.",
+       "start": 31.377,
+       "end": 31.844
+      }
+     ]
+    },
+    {
+     "text": "Bit by bit, he rubbed kitchen string, coated in cleaning powder, across the bars like a saw, until they gave way.",
+     "start": 32.072,
+     "end": 39.214,
+     "words": [
+      {
+       "w": "Bit",
+       "start": 32.072,
+       "end": 32.363
+      },
+      {
+       "w": "by",
+       "start": 32.363,
+       "end": 32.59
+      },
+      {
+       "w": "bit,",
+       "start": 32.59,
+       "end": 32.881
+      },
+      {
+       "w": "he",
+       "start": 33.16,
+       "end": 33.334
+      },
+      {
+       "w": "rubbed",
+       "start": 33.334,
+       "end": 33.707
+      },
+      {
+       "w": "kitchen",
+       "start": 33.707,
+       "end": 34.13
+      },
+      {
+       "w": "string,",
+       "start": 34.13,
+       "end": 34.503
+      },
+      {
+       "w": "coated",
+       "start": 34.674,
+       "end": 34.998
+      },
+      {
+       "w": "in",
+       "start": 34.998,
+       "end": 35.149
+      },
+      {
+       "w": "cleaning",
+       "start": 35.149,
+       "end": 35.56
+      },
+      {
+       "w": "powder,",
+       "start": 35.56,
+       "end": 35.884
+      },
+      {
+       "w": "across",
+       "start": 36.123,
+       "end": 36.559
+      },
+      {
+       "w": "the",
+       "start": 36.559,
+       "end": 36.82
+      },
+      {
+       "w": "bars",
+       "start": 36.82,
+       "end": 37.139
+      },
+      {
+       "w": "like",
+       "start": 37.139,
+       "end": 37.458
+      },
+      {
+       "w": "a",
+       "start": 37.458,
+       "end": 37.603
+      },
+      {
+       "w": "saw,",
+       "start": 37.603,
+       "end": 37.865
+      },
+      {
+       "w": "until",
+       "start": 38.073,
+       "end": 38.41
+      },
+      {
+       "w": "they",
+       "start": 38.41,
+       "end": 38.695
+      },
+      {
+       "w": "gave",
+       "start": 38.695,
+       "end": 38.981
+      },
+      {
+       "w": "way.",
+       "start": 38.981,
+       "end": 39.214
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "scott/vo/line4.mp3",
+   "start": 39.599,
+   "dur": 12.539,
+   "sentences": [
+    {
+     "text": "On December 16th, after dinner, Scott and another prisoner, Darl Parker, slipped out through that window.",
+     "start": 39.599,
+     "end": 46.101,
+     "words": [
+      {
+       "w": "On",
+       "start": 39.599,
+       "end": 39.857
+      },
+      {
+       "w": "December",
+       "start": 39.857,
+       "end": 40.56
+      },
+      {
+       "w": "16th,",
+       "start": 40.56,
+       "end": 40.967
+      },
+      {
+       "w": "after",
+       "start": 41.145,
+       "end": 41.475
+      },
+      {
+       "w": "dinner,",
+       "start": 41.475,
+       "end": 41.856
+      },
+      {
+       "w": "Scott",
+       "start": 42.083,
+       "end": 42.415
+      },
+      {
+       "w": "and",
+       "start": 42.415,
+       "end": 42.644
+      },
+      {
+       "w": "another",
+       "start": 42.644,
+       "end": 43.078
+      },
+      {
+       "w": "prisoner,",
+       "start": 43.078,
+       "end": 43.564
+      },
+      {
+       "w": "Darl",
+       "start": 43.745,
+       "end": 43.871
+      },
+      {
+       "w": "Parker,",
+       "start": 43.871,
+       "end": 44.043
+      },
+      {
+       "w": "slipped",
+       "start": 44.043,
+       "end": 44.55
+      },
+      {
+       "w": "out",
+       "start": 44.55,
+       "end": 44.819
+      },
+      {
+       "w": "through",
+       "start": 44.819,
+       "end": 45.326
+      },
+      {
+       "w": "that",
+       "start": 45.326,
+       "end": 45.654
+      },
+      {
+       "w": "window.",
+       "start": 45.654,
+       "end": 46.101
+      }
+     ]
+    },
+    {
+     "text": "But the bay was the real wall.",
+     "start": 46.342,
+     "end": 48.111,
+     "words": [
+      {
+       "w": "But",
+       "start": 46.342,
+       "end": 46.579
+      },
+      {
+       "w": "the",
+       "start": 46.579,
+       "end": 46.817
+      },
+      {
+       "w": "bay",
+       "start": 46.817,
+       "end": 47.054
+      },
+      {
+       "w": "was",
+       "start": 47.054,
+       "end": 47.292
+      },
+      {
+       "w": "the",
+       "start": 47.292,
+       "end": 47.53
+      },
+      {
+       "w": "real",
+       "start": 47.53,
+       "end": 47.82
+      },
+      {
+       "w": "wall.",
+       "start": 47.82,
+       "end": 48.111
+      }
+     ]
+    },
+    {
+     "text": "Cold water, about 50 degrees, and strong currents.",
+     "start": 48.354,
+     "end": 51.903,
+     "words": [
+      {
+       "w": "Cold",
+       "start": 48.354,
+       "end": 48.73
+      },
+      {
+       "w": "water,",
+       "start": 48.73,
+       "end": 49.173
+      },
+      {
+       "w": "about",
+       "start": 49.173,
+       "end": 49.637
+      },
+      {
+       "w": "50",
+       "start": 49.637,
+       "end": 49.887
+      },
+      {
+       "w": "degrees,",
+       "start": 49.887,
+       "end": 50.493
+      },
+      {
+       "w": "and",
+       "start": 50.692,
+       "end": 50.946
+      },
+      {
+       "w": "strong",
+       "start": 50.946,
+       "end": 51.368
+      },
+      {
+       "w": "currents.",
+       "start": 51.368,
+       "end": 51.903
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "scott/vo/line5.mp3",
+   "start": 52.237,
+   "dur": 13.192,
+   "sentences": [
+    {
+     "text": "They had no boat.",
+     "start": 52.237,
+     "end": 53.502,
+     "words": [
+      {
+       "w": "They",
+       "start": 52.237,
+       "end": 52.604
+      },
+      {
+       "w": "had",
+       "start": 52.604,
+       "end": 52.903
+      },
+      {
+       "w": "no",
+       "start": 52.903,
+       "end": 53.136
+      },
+      {
+       "w": "boat.",
+       "start": 53.136,
+       "end": 53.502
+      }
+     ]
+    },
+    {
+     "text": "So, your guess: what did they use to float?",
+     "start": 53.726,
+     "end": 56.602,
+     "words": [
+      {
+       "w": "So,",
+       "start": 53.726,
+       "end": 54.254
+      },
+      {
+       "w": "your",
+       "start": 54.46,
+       "end": 54.757
+      },
+      {
+       "w": "guess:",
+       "start": 54.757,
+       "end": 55.108
+      },
+      {
+       "w": "what",
+       "start": 55.34,
+       "end": 55.572
+      },
+      {
+       "w": "did",
+       "start": 55.572,
+       "end": 55.761
+      },
+      {
+       "w": "they",
+       "start": 55.761,
+       "end": 55.992
+      },
+      {
+       "w": "use",
+       "start": 55.992,
+       "end": 56.182
+      },
+      {
+       "w": "to",
+       "start": 56.182,
+       "end": 56.329
+      },
+      {
+       "w": "float?",
+       "start": 56.329,
+       "end": 56.602
+      }
+     ]
+    },
+    {
+     "text": "A, a raincoat raft.",
+     "start": 56.837,
+     "end": 58.523,
+     "words": [
+      {
+       "w": "A,",
+       "start": 56.837,
+       "end": 57.178
+      },
+      {
+       "w": "a",
+       "start": 57.416,
+       "end": 57.574
+      },
+      {
+       "w": "raincoat",
+       "start": 57.574,
+       "end": 58.175
+      },
+      {
+       "w": "raft.",
+       "start": 58.175,
+       "end": 58.523
+      }
+     ]
+    },
+    {
+     "text": "B, rubber gloves.",
+     "start": 58.759,
+     "end": 60.239,
+     "words": [
+      {
+       "w": "B,",
+       "start": 58.759,
+       "end": 59.146
+      },
+      {
+       "w": "rubber",
+       "start": 59.352,
+       "end": 59.796
+      },
+      {
+       "w": "gloves.",
+       "start": 59.796,
+       "end": 60.239
+      }
+     ]
+    },
+    {
+     "text": "C, a wooden door.",
+     "start": 60.451,
+     "end": 62.037,
+     "words": [
+      {
+       "w": "C,",
+       "start": 60.451,
+       "end": 60.92
+      },
+      {
+       "w": "a",
+       "start": 61.133,
+       "end": 61.279
+      },
+      {
+       "w": "wooden",
+       "start": 61.279,
+       "end": 61.716
+      },
+      {
+       "w": "door.",
+       "start": 61.716,
+       "end": 62.037
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 62.259,
+     "end": 63.176,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 62.259,
+       "end": 62.622
+      },
+      {
+       "w": "your",
+       "start": 62.622,
+       "end": 62.856
+      },
+      {
+       "w": "answer.",
+       "start": 62.856,
+       "end": 63.176
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "scott/vo/line6.mp3",
+   "start": 65.529,
+   "dur": 7.236,
+   "sentences": [
+    {
+     "text": "The answer is B. They blew up rubber gloves from the kitchen, and stuffed them into their shirt sleeves, like water wings.",
+     "start": 65.529,
+     "end": 72.549,
+     "words": [
+      {
+       "w": "The",
+       "start": 65.529,
+       "end": 65.623
+      },
+      {
+       "w": "answer",
+       "start": 65.623,
+       "end": 65.778
+      },
+      {
+       "w": "is",
+       "start": 65.778,
+       "end": 65.851
+      },
+      {
+       "w": "B.",
+       "start": 65.851,
+       "end": 65.903
+      },
+      {
+       "w": "They",
+       "start": 65.903,
+       "end": 66.017
+      },
+      {
+       "w": "blew",
+       "start": 66.017,
+       "end": 66.132
+      },
+      {
+       "w": "up",
+       "start": 66.132,
+       "end": 66.204
+      },
+      {
+       "w": "rubber",
+       "start": 66.204,
+       "end": 66.36
+      },
+      {
+       "w": "gloves",
+       "start": 66.36,
+       "end": 66.516
+      },
+      {
+       "w": "from",
+       "start": 66.516,
+       "end": 66.63
+      },
+      {
+       "w": "the",
+       "start": 66.63,
+       "end": 66.723
+      },
+      {
+       "w": "kitchen,",
+       "start": 66.723,
+       "end": 66.9
+      },
+      {
+       "w": "and",
+       "start": 67.148,
+       "end": 67.552
+      },
+      {
+       "w": "stuffed",
+       "start": 67.552,
+       "end": 68.316
+      },
+      {
+       "w": "them",
+       "start": 68.316,
+       "end": 68.81
+      },
+      {
+       "w": "into",
+       "start": 68.81,
+       "end": 69.304
+      },
+      {
+       "w": "their",
+       "start": 69.304,
+       "end": 69.887
+      },
+      {
+       "w": "shirt",
+       "start": 69.887,
+       "end": 70.471
+      },
+      {
+       "w": "sleeves,",
+       "start": 70.471,
+       "end": 71.234
+      },
+      {
+       "w": "like",
+       "start": 71.464,
+       "end": 71.786
+      },
+      {
+       "w": "water",
+       "start": 71.786,
+       "end": 72.168
+      },
+      {
+       "w": "wings.",
+       "start": 72.168,
+       "end": 72.549
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "scott/vo/line7.mp3",
+   "start": 72.865,
+   "dur": 11.05,
+   "sentences": [
+    {
+     "text": "Parker had hurt his foot.",
+     "start": 72.865,
+     "end": 74.282,
+     "words": [
+      {
+       "w": "Parker",
+       "start": 72.865,
+       "end": 73.251
+      },
+      {
+       "w": "had",
+       "start": 73.251,
+       "end": 73.483
+      },
+      {
+       "w": "hurt",
+       "start": 73.483,
+       "end": 73.767
+      },
+      {
+       "w": "his",
+       "start": 73.767,
+       "end": 73.998
+      },
+      {
+       "w": "foot.",
+       "start": 73.998,
+       "end": 74.282
+      }
+     ]
+    },
+    {
+     "text": "He made it only to a small rock about a hundred yards away, called Little Alcatraz, and guards found him there.",
+     "start": 74.494,
+     "end": 80.632,
+     "words": [
+      {
+       "w": "He",
+       "start": 74.494,
+       "end": 74.665
+      },
+      {
+       "w": "made",
+       "start": 74.665,
+       "end": 74.933
+      },
+      {
+       "w": "it",
+       "start": 74.933,
+       "end": 75.104
+      },
+      {
+       "w": "only",
+       "start": 75.104,
+       "end": 75.373
+      },
+      {
+       "w": "to",
+       "start": 75.373,
+       "end": 75.543
+      },
+      {
+       "w": "a",
+       "start": 75.543,
+       "end": 75.665
+      },
+      {
+       "w": "small",
+       "start": 75.665,
+       "end": 75.983
+      },
+      {
+       "w": "rock",
+       "start": 75.983,
+       "end": 76.251
+      },
+      {
+       "w": "about",
+       "start": 76.251,
+       "end": 76.568
+      },
+      {
+       "w": "a",
+       "start": 76.568,
+       "end": 76.69
+      },
+      {
+       "w": "hundred",
+       "start": 76.69,
+       "end": 77.105
+      },
+      {
+       "w": "yards",
+       "start": 77.105,
+       "end": 77.422
+      },
+      {
+       "w": "away,",
+       "start": 77.422,
+       "end": 77.69
+      },
+      {
+       "w": "called",
+       "start": 77.844,
+       "end": 78.255
+      },
+      {
+       "w": "Little",
+       "start": 78.255,
+       "end": 78.667
+      },
+      {
+       "w": "Alcatraz,",
+       "start": 78.667,
+       "end": 79.188
+      },
+      {
+       "w": "and",
+       "start": 79.476,
+       "end": 79.653
+      },
+      {
+       "w": "guards",
+       "start": 79.653,
+       "end": 79.946
+      },
+      {
+       "w": "found",
+       "start": 79.946,
+       "end": 80.201
+      },
+      {
+       "w": "him",
+       "start": 80.201,
+       "end": 80.377
+      },
+      {
+       "w": "there.",
+       "start": 80.377,
+       "end": 80.632
+      }
+     ]
+    },
+    {
+     "text": "But Scott kept swimming.",
+     "start": 80.842,
+     "end": 82.255,
+     "words": [
+      {
+       "w": "But",
+       "start": 80.842,
+       "end": 81.086
+      },
+      {
+       "w": "Scott",
+       "start": 81.086,
+       "end": 81.44
+      },
+      {
+       "w": "kept",
+       "start": 81.44,
+       "end": 81.739
+      },
+      {
+       "w": "swimming.",
+       "start": 81.739,
+       "end": 82.255
+      }
+     ]
+    },
+    {
+     "text": "Where would the water take him?",
+     "start": 82.474,
+     "end": 83.711,
+     "words": [
+      {
+       "w": "Where",
+       "start": 82.474,
+       "end": 82.711
+      },
+      {
+       "w": "would",
+       "start": 82.711,
+       "end": 82.947
+      },
+      {
+       "w": "the",
+       "start": 82.947,
+       "end": 83.111
+      },
+      {
+       "w": "water",
+       "start": 83.111,
+       "end": 83.347
+      },
+      {
+       "w": "take",
+       "start": 83.347,
+       "end": 83.547
+      },
+      {
+       "w": "him?",
+       "start": 83.547,
+       "end": 83.711
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "scott/vo/line8.mp3",
+   "start": 84.015,
+   "dur": 8.255,
+   "sentences": [
+    {
+     "text": "The current pulled him west, toward the Golden Gate, where the bay meets the Pacific Ocean.",
+     "start": 84.015,
+     "end": 88.908,
+     "words": [
+      {
+       "w": "The",
+       "start": 84.015,
+       "end": 84.242
+      },
+      {
+       "w": "current",
+       "start": 84.242,
+       "end": 84.671
+      },
+      {
+       "w": "pulled",
+       "start": 84.671,
+       "end": 85.049
+      },
+      {
+       "w": "him",
+       "start": 85.049,
+       "end": 85.276
+      },
+      {
+       "w": "west,",
+       "start": 85.276,
+       "end": 85.554
+      },
+      {
+       "w": "toward",
+       "start": 85.554,
+       "end": 85.955
+      },
+      {
+       "w": "the",
+       "start": 85.955,
+       "end": 86.196
+      },
+      {
+       "w": "Golden",
+       "start": 86.196,
+       "end": 86.597
+      },
+      {
+       "w": "Gate,",
+       "start": 86.597,
+       "end": 86.892
+      },
+      {
+       "w": "where",
+       "start": 87.116,
+       "end": 87.397
+      },
+      {
+       "w": "the",
+       "start": 87.397,
+       "end": 87.591
+      },
+      {
+       "w": "bay",
+       "start": 87.591,
+       "end": 87.786
+      },
+      {
+       "w": "meets",
+       "start": 87.786,
+       "end": 88.066
+      },
+      {
+       "w": "the",
+       "start": 88.066,
+       "end": 88.261
+      },
+      {
+       "w": "Pacific",
+       "start": 88.261,
+       "end": 88.628
+      },
+      {
+       "w": "Ocean.",
+       "start": 88.628,
+       "end": 88.908
+      }
+     ]
+    },
+    {
+     "text": "About three miles of cold, black water.",
+     "start": 89.117,
+     "end": 92.045,
+     "words": [
+      {
+       "w": "About",
+       "start": 89.117,
+       "end": 89.576
+      },
+      {
+       "w": "three",
+       "start": 89.576,
+       "end": 90.035
+      },
+      {
+       "w": "miles",
+       "start": 90.035,
+       "end": 90.493
+      },
+      {
+       "w": "of",
+       "start": 90.493,
+       "end": 90.74
+      },
+      {
+       "w": "cold,",
+       "start": 90.74,
+       "end": 91.128
+      },
+      {
+       "w": "black",
+       "start": 91.128,
+       "end": 91.587
+      },
+      {
+       "w": "water.",
+       "start": 91.587,
+       "end": 92.045
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "scott/vo/line9.mp3",
+   "start": 92.37,
+   "dur": 10.318,
+   "sentences": [
+    {
+     "text": "That evening, teenagers near Fort Point, an old fort right under the Golden Gate Bridge, found a man on the rocks.",
+     "start": 92.37,
+     "end": 99.16,
+     "words": [
+      {
+       "w": "That",
+       "start": 92.37,
+       "end": 92.651
+      },
+      {
+       "w": "evening,",
+       "start": 92.651,
+       "end": 93.087
+      },
+      {
+       "w": "teenagers",
+       "start": 93.311,
+       "end": 93.875
+      },
+      {
+       "w": "near",
+       "start": 93.875,
+       "end": 94.17
+      },
+      {
+       "w": "Fort",
+       "start": 94.17,
+       "end": 94.466
+      },
+      {
+       "w": "Point,",
+       "start": 94.466,
+       "end": 94.815
+      },
+      {
+       "w": "an",
+       "start": 95.099,
+       "end": 95.263
+      },
+      {
+       "w": "old",
+       "start": 95.263,
+       "end": 95.474
+      },
+      {
+       "w": "fort",
+       "start": 95.474,
+       "end": 95.733
+      },
+      {
+       "w": "right",
+       "start": 95.733,
+       "end": 96.038
+      },
+      {
+       "w": "under",
+       "start": 96.038,
+       "end": 96.343
+      },
+      {
+       "w": "the",
+       "start": 96.343,
+       "end": 96.554
+      },
+      {
+       "w": "Golden",
+       "start": 96.554,
+       "end": 96.906
+      },
+      {
+       "w": "Gate",
+       "start": 96.906,
+       "end": 97.164
+      },
+      {
+       "w": "Bridge,",
+       "start": 97.164,
+       "end": 97.516
+      },
+      {
+       "w": "found",
+       "start": 97.753,
+       "end": 98.079
+      },
+      {
+       "w": "a",
+       "start": 98.079,
+       "end": 98.205
+      },
+      {
+       "w": "man",
+       "start": 98.205,
+       "end": 98.431
+      },
+      {
+       "w": "on",
+       "start": 98.431,
+       "end": 98.607
+      },
+      {
+       "w": "the",
+       "start": 98.607,
+       "end": 98.833
+      },
+      {
+       "w": "rocks.",
+       "start": 98.833,
+       "end": 99.16
+      }
+     ]
+    },
+    {
+     "text": "He was unconscious, freezing, and close to death.",
+     "start": 99.385,
+     "end": 102.688,
+     "words": [
+      {
+       "w": "He",
+       "start": 99.385,
+       "end": 99.567
+      },
+      {
+       "w": "was",
+       "start": 99.567,
+       "end": 99.802
+      },
+      {
+       "w": "unconscious,",
+       "start": 99.802,
+       "end": 100.453
+      },
+      {
+       "w": "freezing,",
+       "start": 100.67,
+       "end": 101.276
+      },
+      {
+       "w": "and",
+       "start": 101.507,
+       "end": 101.76
+      },
+      {
+       "w": "close",
+       "start": 101.76,
+       "end": 102.126
+      },
+      {
+       "w": "to",
+       "start": 102.126,
+       "end": 102.322
+      },
+      {
+       "w": "death.",
+       "start": 102.322,
+       "end": 102.688
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "scott/vo/line10.mp3",
+   "start": 102.788,
+   "dur": 8.255,
+   "sentences": [
+    {
+     "text": "Soldiers took him to an army hospital at the Presidio.",
+     "start": 102.788,
+     "end": 105.692,
+     "words": [
+      {
+       "w": "Soldiers",
+       "start": 102.788,
+       "end": 103.256
+      },
+      {
+       "w": "took",
+       "start": 103.256,
+       "end": 103.526
+      },
+      {
+       "w": "him",
+       "start": 103.526,
+       "end": 103.748
+      },
+      {
+       "w": "to",
+       "start": 103.748,
+       "end": 103.92
+      },
+      {
+       "w": "an",
+       "start": 103.92,
+       "end": 104.092
+      },
+      {
+       "w": "army",
+       "start": 104.092,
+       "end": 104.363
+      },
+      {
+       "w": "hospital",
+       "start": 104.363,
+       "end": 104.831
+      },
+      {
+       "w": "at",
+       "start": 104.831,
+       "end": 105.003
+      },
+      {
+       "w": "the",
+       "start": 105.003,
+       "end": 105.224
+      },
+      {
+       "w": "Presidio.",
+       "start": 105.224,
+       "end": 105.692
+      }
+     ]
+    },
+    {
+     "text": "Then they looked at his clothes.",
+     "start": 105.903,
+     "end": 107.57,
+     "words": [
+      {
+       "w": "Then",
+       "start": 105.903,
+       "end": 106.165
+      },
+      {
+       "w": "they",
+       "start": 106.165,
+       "end": 106.427
+      },
+      {
+       "w": "looked",
+       "start": 106.427,
+       "end": 106.784
+      },
+      {
+       "w": "at",
+       "start": 106.784,
+       "end": 106.951
+      },
+      {
+       "w": "his",
+       "start": 106.951,
+       "end": 107.165
+      },
+      {
+       "w": "clothes.",
+       "start": 107.165,
+       "end": 107.57
+      }
+     ]
+    },
+    {
+     "text": "Prison clothes.",
+     "start": 107.759,
+     "end": 108.712,
+     "words": [
+      {
+       "w": "Prison",
+       "start": 107.759,
+       "end": 108.206
+      },
+      {
+       "w": "clothes.",
+       "start": 108.206,
+       "end": 108.712
+      }
+     ]
+    },
+    {
+     "text": "He was the man from Alcatraz.",
+     "start": 108.911,
+     "end": 110.779,
+     "words": [
+      {
+       "w": "He",
+       "start": 108.911,
+       "end": 109.115
+      },
+      {
+       "w": "was",
+       "start": 109.115,
+       "end": 109.378
+      },
+      {
+       "w": "the",
+       "start": 109.378,
+       "end": 109.641
+      },
+      {
+       "w": "man",
+       "start": 109.641,
+       "end": 109.903
+      },
+      {
+       "w": "from",
+       "start": 109.903,
+       "end": 110.224
+      },
+      {
+       "w": "Alcatraz.",
+       "start": 110.224,
+       "end": 110.779
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "scott/vo/line11.mp3",
+   "start": 111.143,
+   "dur": 8.542,
+   "sentences": [
+    {
+     "text": "So did he escape?",
+     "start": 111.143,
+     "end": 112.473,
+     "words": [
+      {
+       "w": "So",
+       "start": 111.143,
+       "end": 111.388
+      },
+      {
+       "w": "did",
+       "start": 111.388,
+       "end": 111.703
+      },
+      {
+       "w": "he",
+       "start": 111.703,
+       "end": 111.948
+      },
+      {
+       "w": "escape?",
+       "start": 111.948,
+       "end": 112.473
+      }
+     ]
+    },
+    {
+     "text": "Remember the question from the start?",
+     "start": 112.703,
+     "end": 114.201,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 112.703,
+       "end": 113.059
+      },
+      {
+       "w": "the",
+       "start": 113.059,
+       "end": 113.227
+      },
+      {
+       "w": "question",
+       "start": 113.227,
+       "end": 113.583
+      },
+      {
+       "w": "from",
+       "start": 113.583,
+       "end": 113.789
+      },
+      {
+       "w": "the",
+       "start": 113.789,
+       "end": 113.957
+      },
+      {
+       "w": "start?",
+       "start": 113.957,
+       "end": 114.201
+      }
+     ]
+    },
+    {
+     "text": "Scott reached the shore, but he never got away.",
+     "start": 114.432,
+     "end": 117.171,
+     "words": [
+      {
+       "w": "Scott",
+       "start": 114.432,
+       "end": 114.77
+      },
+      {
+       "w": "reached",
+       "start": 114.77,
+       "end": 115.213
+      },
+      {
+       "w": "the",
+       "start": 115.213,
+       "end": 115.447
+      },
+      {
+       "w": "shore,",
+       "start": 115.447,
+       "end": 115.786
+      },
+      {
+       "w": "but",
+       "start": 116.015,
+       "end": 116.227
+      },
+      {
+       "w": "he",
+       "start": 116.227,
+       "end": 116.392
+      },
+      {
+       "w": "never",
+       "start": 116.392,
+       "end": 116.699
+      },
+      {
+       "w": "got",
+       "start": 116.699,
+       "end": 116.911
+      },
+      {
+       "w": "away.",
+       "start": 116.911,
+       "end": 117.171
+      }
+     ]
+    },
+    {
+     "text": "Within hours, he was back on the Rock.",
+     "start": 117.41,
+     "end": 119.685,
+     "words": [
+      {
+       "w": "Within",
+       "start": 117.41,
+       "end": 117.826
+      },
+      {
+       "w": "hours,",
+       "start": 117.826,
+       "end": 118.187
+      },
+      {
+       "w": "he",
+       "start": 118.187,
+       "end": 118.381
+      },
+      {
+       "w": "was",
+       "start": 118.381,
+       "end": 118.631
+      },
+      {
+       "w": "back",
+       "start": 118.631,
+       "end": 118.936
+      },
+      {
+       "w": "on",
+       "start": 118.936,
+       "end": 119.13
+      },
+      {
+       "w": "the",
+       "start": 119.13,
+       "end": 119.38
+      },
+      {
+       "w": "Rock.",
+       "start": 119.38,
+       "end": 119.685
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "scott/vo/line12.mp3",
+   "start": 119.785,
+   "dur": 9.744,
+   "sentences": [
+    {
+     "text": "That is why the records call him recaptured, not escaped.",
+     "start": 119.785,
+     "end": 123.299,
+     "words": [
+      {
+       "w": "That",
+       "start": 119.785,
+       "end": 120.066
+      },
+      {
+       "w": "is",
+       "start": 120.066,
+       "end": 120.245
+      },
+      {
+       "w": "why",
+       "start": 120.245,
+       "end": 120.475
+      },
+      {
+       "w": "the",
+       "start": 120.475,
+       "end": 120.705
+      },
+      {
+       "w": "records",
+       "start": 120.705,
+       "end": 121.139
+      },
+      {
+       "w": "call",
+       "start": 121.139,
+       "end": 121.42
+      },
+      {
+       "w": "him",
+       "start": 121.42,
+       "end": 121.65
+      },
+      {
+       "w": "recaptured,",
+       "start": 121.65,
+       "end": 122.238
+      },
+      {
+       "w": "not",
+       "start": 122.491,
+       "end": 122.77
+      },
+      {
+       "w": "escaped.",
+       "start": 122.77,
+       "end": 123.299
+      }
+     ]
+    },
+    {
+     "text": "But he proved what everyone said was impossible: a man could swim off Alcatraz, and live.",
+     "start": 123.524,
+     "end": 129.528,
+     "words": [
+      {
+       "w": "But",
+       "start": 123.524,
+       "end": 123.755
+      },
+      {
+       "w": "he",
+       "start": 123.755,
+       "end": 123.934
+      },
+      {
+       "w": "proved",
+       "start": 123.934,
+       "end": 124.318
+      },
+      {
+       "w": "what",
+       "start": 124.318,
+       "end": 124.599
+      },
+      {
+       "w": "everyone",
+       "start": 124.599,
+       "end": 125.085
+      },
+      {
+       "w": "said",
+       "start": 125.085,
+       "end": 125.367
+      },
+      {
+       "w": "was",
+       "start": 125.367,
+       "end": 125.597
+      },
+      {
+       "w": "impossible:",
+       "start": 125.597,
+       "end": 126.186
+      },
+      {
+       "w": "a",
+       "start": 126.402,
+       "end": 126.56
+      },
+      {
+       "w": "man",
+       "start": 126.56,
+       "end": 126.844
+      },
+      {
+       "w": "could",
+       "start": 126.844,
+       "end": 127.254
+      },
+      {
+       "w": "swim",
+       "start": 127.254,
+       "end": 127.601
+      },
+      {
+       "w": "off",
+       "start": 127.601,
+       "end": 127.885
+      },
+      {
+       "w": "Alcatraz,",
+       "start": 127.885,
+       "end": 128.485
+      },
+      {
+       "w": "and",
+       "start": 128.708,
+       "end": 129.077
+      },
+      {
+       "w": "live.",
+       "start": 129.077,
+       "end": 129.528
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "scott/vo/line13.mp3",
+   "start": 129.628,
+   "dur": 9.247,
+   "sentences": [
+    {
+     "text": "Three months later, in March 1963, Alcatraz closed for good.",
+     "start": 129.628,
+     "end": 134.526,
+     "words": [
+      {
+       "w": "Three",
+       "start": 129.628,
+       "end": 129.955
+      },
+      {
+       "w": "months",
+       "start": 129.955,
+       "end": 130.331
+      },
+      {
+       "w": "later,",
+       "start": 130.331,
+       "end": 130.657
+      },
+      {
+       "w": "in",
+       "start": 130.858,
+       "end": 131.258
+      },
+      {
+       "w": "March",
+       "start": 131.258,
+       "end": 132.002
+      },
+      {
+       "w": "1963,",
+       "start": 132.002,
+       "end": 132.631
+      },
+      {
+       "w": "Alcatraz",
+       "start": 132.864,
+       "end": 133.449
+      },
+      {
+       "w": "closed",
+       "start": 133.449,
+       "end": 133.911
+      },
+      {
+       "w": "for",
+       "start": 133.911,
+       "end": 134.188
+      },
+      {
+       "w": "good.",
+       "start": 134.188,
+       "end": 134.526
+      }
+     ]
+    },
+    {
+     "text": "The old prison cost too much to run, and the escapes did not help.",
+     "start": 134.763,
+     "end": 138.663,
+     "words": [
+      {
+       "w": "The",
+       "start": 134.763,
+       "end": 135.001
+      },
+      {
+       "w": "old",
+       "start": 135.001,
+       "end": 135.239
+      },
+      {
+       "w": "prison",
+       "start": 135.239,
+       "end": 135.636
+      },
+      {
+       "w": "cost",
+       "start": 135.636,
+       "end": 135.927
+      },
+      {
+       "w": "too",
+       "start": 135.927,
+       "end": 136.165
+      },
+      {
+       "w": "much",
+       "start": 136.165,
+       "end": 136.456
+      },
+      {
+       "w": "to",
+       "start": 136.456,
+       "end": 136.641
+      },
+      {
+       "w": "run,",
+       "start": 136.641,
+       "end": 136.879
+      },
+      {
+       "w": "and",
+       "start": 137.095,
+       "end": 137.315
+      },
+      {
+       "w": "the",
+       "start": 137.315,
+       "end": 137.536
+      },
+      {
+       "w": "escapes",
+       "start": 137.536,
+       "end": 137.952
+      },
+      {
+       "w": "did",
+       "start": 137.952,
+       "end": 138.173
+      },
+      {
+       "w": "not",
+       "start": 138.173,
+       "end": 138.393
+      },
+      {
+       "w": "help.",
+       "start": 138.393,
+       "end": 138.663
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "scott/vo/line14.mp3",
+   "start": 138.976,
+   "dur": 9.9,
+   "sentences": [
+    {
+     "text": "Which brings back the three men on the raft.",
+     "start": 138.976,
+     "end": 141.366,
+     "words": [
+      {
+       "w": "Which",
+       "start": 138.976,
+       "end": 139.296
+      },
+      {
+       "w": "brings",
+       "start": 139.296,
+       "end": 139.666
+      },
+      {
+       "w": "back",
+       "start": 139.666,
+       "end": 139.937
+      },
+      {
+       "w": "the",
+       "start": 139.937,
+       "end": 140.158
+      },
+      {
+       "w": "three",
+       "start": 140.158,
+       "end": 140.479
+      },
+      {
+       "w": "men",
+       "start": 140.479,
+       "end": 140.7
+      },
+      {
+       "w": "on",
+       "start": 140.7,
+       "end": 140.873
+      },
+      {
+       "w": "the",
+       "start": 140.873,
+       "end": 141.095
+      },
+      {
+       "w": "raft.",
+       "start": 141.095,
+       "end": 141.366
+      }
+     ]
+    },
+    {
+     "text": "If Scott could reach the shore, could they?",
+     "start": 141.581,
+     "end": 143.863,
+     "words": [
+      {
+       "w": "If",
+       "start": 141.581,
+       "end": 141.745
+      },
+      {
+       "w": "Scott",
+       "start": 141.745,
+       "end": 142.051
+      },
+      {
+       "w": "could",
+       "start": 142.051,
+       "end": 142.357
+      },
+      {
+       "w": "reach",
+       "start": 142.357,
+       "end": 142.662
+      },
+      {
+       "w": "the",
+       "start": 142.662,
+       "end": 142.874
+      },
+      {
+       "w": "shore,",
+       "start": 142.874,
+       "end": 143.18
+      },
+      {
+       "w": "could",
+       "start": 143.372,
+       "end": 143.638
+      },
+      {
+       "w": "they?",
+       "start": 143.638,
+       "end": 143.863
+      }
+     ]
+    },
+    {
+     "text": "Watch my Alcatraz Part 2 next, and follow for a new mystery every day.",
+     "start": 144.087,
+     "end": 148.688,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 144.087,
+       "end": 144.515
+      },
+      {
+       "w": "my",
+       "start": 144.515,
+       "end": 144.746
+      },
+      {
+       "w": "Alcatraz",
+       "start": 144.746,
+       "end": 145.372
+      },
+      {
+       "w": "Part",
+       "start": 145.372,
+       "end": 145.734
+      },
+      {
+       "w": "2",
+       "start": 145.734,
+       "end": 145.899
+      },
+      {
+       "w": "next,",
+       "start": 145.899,
+       "end": 146.261
+      },
+      {
+       "w": "and",
+       "start": 146.474,
+       "end": 146.706
+      },
+      {
+       "w": "follow",
+       "start": 146.706,
+       "end": 147.092
+      },
+      {
+       "w": "for",
+       "start": 147.092,
+       "end": 147.323
+      },
+      {
+       "w": "a",
+       "start": 147.323,
+       "end": 147.452
+      },
+      {
+       "w": "new",
+       "start": 147.452,
+       "end": 147.684
+      },
+      {
+       "w": "mystery",
+       "start": 147.684,
+       "end": 148.121
+      },
+      {
+       "w": "every",
+       "start": 148.121,
+       "end": 148.456
+      },
+      {
+       "w": "day.",
+       "start": 148.456,
+       "end": 148.688
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

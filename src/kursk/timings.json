@@ -1,0 +1,2494 @@
+{
+ "total": 163.14,
+ "lines": [
+  {
+   "index": 0,
+   "file": "kursk/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 9.9,
+   "sentences": [
+    {
+     "text": "One hundred eighteen men were on board Russia's most powerful submarine.",
+     "start": 0.25,
+     "end": 4.268,
+     "words": [
+      {
+       "w": "One",
+       "start": 0.25,
+       "end": 0.486
+      },
+      {
+       "w": "hundred",
+       "start": 0.486,
+       "end": 0.933
+      },
+      {
+       "w": "eighteen",
+       "start": 0.933,
+       "end": 1.432
+      },
+      {
+       "w": "men",
+       "start": 1.432,
+       "end": 1.668
+      },
+      {
+       "w": "were",
+       "start": 1.668,
+       "end": 1.957
+      },
+      {
+       "w": "on",
+       "start": 1.957,
+       "end": 2.141
+      },
+      {
+       "w": "board",
+       "start": 2.141,
+       "end": 2.482
+      },
+      {
+       "w": "Russia's",
+       "start": 2.482,
+       "end": 2.928
+      },
+      {
+       "w": "most",
+       "start": 2.928,
+       "end": 3.217
+      },
+      {
+       "w": "powerful",
+       "start": 3.217,
+       "end": 3.716
+      },
+      {
+       "w": "submarine.",
+       "start": 3.716,
+       "end": 4.268
+      }
+     ]
+    },
+    {
+     "text": "Twenty-three of them survived the explosion, and waited in the dark for a rescue that never came.",
+     "start": 4.869,
+     "end": 10.15,
+     "words": [
+      {
+       "w": "Twenty-three",
+       "start": 4.869,
+       "end": 5.438
+      },
+      {
+       "w": "of",
+       "start": 5.438,
+       "end": 5.597
+      },
+      {
+       "w": "them",
+       "start": 5.597,
+       "end": 5.847
+      },
+      {
+       "w": "survived",
+       "start": 5.847,
+       "end": 6.279
+      },
+      {
+       "w": "the",
+       "start": 6.279,
+       "end": 6.484
+      },
+      {
+       "w": "explosion,",
+       "start": 6.484,
+       "end": 6.962
+      },
+      {
+       "w": "and",
+       "start": 7.166,
+       "end": 7.4
+      },
+      {
+       "w": "waited",
+       "start": 7.4,
+       "end": 7.789
+      },
+      {
+       "w": "in",
+       "start": 7.789,
+       "end": 7.971
+      },
+      {
+       "w": "the",
+       "start": 7.971,
+       "end": 8.204
+      },
+      {
+       "w": "dark",
+       "start": 8.204,
+       "end": 8.49
+      },
+      {
+       "w": "for",
+       "start": 8.49,
+       "end": 8.723
+      },
+      {
+       "w": "a",
+       "start": 8.723,
+       "end": 8.853
+      },
+      {
+       "w": "rescue",
+       "start": 8.853,
+       "end": 9.242
+      },
+      {
+       "w": "that",
+       "start": 9.242,
+       "end": 9.528
+      },
+      {
+       "w": "never",
+       "start": 9.528,
+       "end": 9.865
+      },
+      {
+       "w": "came.",
+       "start": 9.865,
+       "end": 10.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "kursk/vo/line1.mp3",
+   "start": 10.5,
+   "dur": 2.534,
+   "sentences": [
+    {
+     "text": "These are the final hours of the Kursk.",
+     "start": 10.5,
+     "end": 13.034,
+     "words": [
+      {
+       "w": "These",
+       "start": 10.5,
+       "end": 10.883
+      },
+      {
+       "w": "are",
+       "start": 10.883,
+       "end": 11.149
+      },
+      {
+       "w": "the",
+       "start": 11.149,
+       "end": 11.414
+      },
+      {
+       "w": "final",
+       "start": 11.414,
+       "end": 11.797
+      },
+      {
+       "w": "hours",
+       "start": 11.797,
+       "end": 12.18
+      },
+      {
+       "w": "of",
+       "start": 12.18,
+       "end": 12.386
+      },
+      {
+       "w": "the",
+       "start": 12.386,
+       "end": 12.651
+      },
+      {
+       "w": "Kursk.",
+       "start": 12.651,
+       "end": 13.034
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "kursk/vo/line2.mp3",
+   "start": 13.384,
+   "dur": 13.244,
+   "sentences": [
+    {
+     "text": "August 12th, 2000.",
+     "start": 13.384,
+     "end": 15.119,
+     "words": [
+      {
+       "w": "August",
+       "start": 13.384,
+       "end": 13.869
+      },
+      {
+       "w": "12th,",
+       "start": 13.869,
+       "end": 14.224
+      },
+      {
+       "w": "2000.",
+       "start": 14.45,
+       "end": 15.119
+      }
+     ]
+    },
+    {
+     "text": "The Barents Sea, inside the Arctic Circle.",
+     "start": 15.59,
+     "end": 18.145,
+     "words": [
+      {
+       "w": "The",
+       "start": 15.59,
+       "end": 15.838
+      },
+      {
+       "w": "Barents",
+       "start": 15.838,
+       "end": 16.305
+      },
+      {
+       "w": "Sea,",
+       "start": 16.305,
+       "end": 16.553
+      },
+      {
+       "w": "inside",
+       "start": 16.796,
+       "end": 17.171
+      },
+      {
+       "w": "the",
+       "start": 17.171,
+       "end": 17.396
+      },
+      {
+       "w": "Arctic",
+       "start": 17.396,
+       "end": 17.77
+      },
+      {
+       "w": "Circle.",
+       "start": 17.77,
+       "end": 18.145
+      }
+     ]
+    },
+    {
+     "text": "The Kursk, a nuclear-powered giant longer than a football field and a half, joins the biggest Russian naval exercise in years.",
+     "start": 18.667,
+     "end": 26.628,
+     "words": [
+      {
+       "w": "The",
+       "start": 18.667,
+       "end": 18.948
+      },
+      {
+       "w": "Kursk,",
+       "start": 18.948,
+       "end": 19.355
+      },
+      {
+       "w": "a",
+       "start": 19.584,
+       "end": 19.713
+      },
+      {
+       "w": "nuclear-powered",
+       "start": 19.713,
+       "end": 20.515
+      },
+      {
+       "w": "giant",
+       "start": 20.515,
+       "end": 20.851
+      },
+      {
+       "w": "longer",
+       "start": 20.851,
+       "end": 21.24
+      },
+      {
+       "w": "than",
+       "start": 21.24,
+       "end": 21.524
+      },
+      {
+       "w": "a",
+       "start": 21.524,
+       "end": 21.654
+      },
+      {
+       "w": "football",
+       "start": 21.654,
+       "end": 22.145
+      },
+      {
+       "w": "field",
+       "start": 22.145,
+       "end": 22.482
+      },
+      {
+       "w": "and",
+       "start": 22.482,
+       "end": 22.715
+      },
+      {
+       "w": "a",
+       "start": 22.715,
+       "end": 22.844
+      },
+      {
+       "w": "half,",
+       "start": 22.844,
+       "end": 23.129
+      },
+      {
+       "w": "joins",
+       "start": 23.413,
+       "end": 23.8
+      },
+      {
+       "w": "the",
+       "start": 23.8,
+       "end": 24.068
+      },
+      {
+       "w": "biggest",
+       "start": 24.068,
+       "end": 24.574
+      },
+      {
+       "w": "Russian",
+       "start": 24.574,
+       "end": 25.08
+      },
+      {
+       "w": "naval",
+       "start": 25.08,
+       "end": 25.467
+      },
+      {
+       "w": "exercise",
+       "start": 25.467,
+       "end": 26.033
+      },
+      {
+       "w": "in",
+       "start": 26.033,
+       "end": 26.241
+      },
+      {
+       "w": "years.",
+       "start": 26.241,
+       "end": 26.628
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "kursk/vo/line3.mp3",
+   "start": 26.978,
+   "dur": 2.508,
+   "sentences": [
+    {
+     "text": "Her sailors believed she was unsinkable.",
+     "start": 26.978,
+     "end": 29.486,
+     "words": [
+      {
+       "w": "Her",
+       "start": 26.978,
+       "end": 27.241
+      },
+      {
+       "w": "sailors",
+       "start": 27.241,
+       "end": 27.737
+      },
+      {
+       "w": "believed",
+       "start": 27.737,
+       "end": 28.291
+      },
+      {
+       "w": "she",
+       "start": 28.291,
+       "end": 28.553
+      },
+      {
+       "w": "was",
+       "start": 28.553,
+       "end": 28.815
+      },
+      {
+       "w": "unsinkable.",
+       "start": 28.815,
+       "end": 29.486
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "kursk/vo/line4.mp3",
+   "start": 29.836,
+   "dur": 9.221,
+   "sentences": [
+    {
+     "text": "11:28 in the morning.",
+     "start": 29.836,
+     "end": 31.448,
+     "words": [
+      {
+       "w": "11:28",
+       "start": 29.836,
+       "end": 30.688
+      },
+      {
+       "w": "in",
+       "start": 30.688,
+       "end": 30.849
+      },
+      {
+       "w": "the",
+       "start": 30.849,
+       "end": 31.056
+      },
+      {
+       "w": "morning.",
+       "start": 31.056,
+       "end": 31.448
+      }
+     ]
+    },
+    {
+     "text": "In the torpedo room, a practice torpedo starts leaking its fuel, a volatile peroxide.",
+     "start": 32.04,
+     "end": 37.553,
+     "words": [
+      {
+       "w": "In",
+       "start": 32.04,
+       "end": 32.219
+      },
+      {
+       "w": "the",
+       "start": 32.219,
+       "end": 32.449
+      },
+      {
+       "w": "torpedo",
+       "start": 32.449,
+       "end": 32.884
+      },
+      {
+       "w": "room,",
+       "start": 32.884,
+       "end": 33.165
+      },
+      {
+       "w": "a",
+       "start": 33.393,
+       "end": 33.525
+      },
+      {
+       "w": "practice",
+       "start": 33.525,
+       "end": 34.028
+      },
+      {
+       "w": "torpedo",
+       "start": 34.028,
+       "end": 34.478
+      },
+      {
+       "w": "starts",
+       "start": 34.478,
+       "end": 34.875
+      },
+      {
+       "w": "leaking",
+       "start": 34.875,
+       "end": 35.326
+      },
+      {
+       "w": "its",
+       "start": 35.326,
+       "end": 35.564
+      },
+      {
+       "w": "fuel,",
+       "start": 35.564,
+       "end": 35.855
+      },
+      {
+       "w": "a",
+       "start": 36.152,
+       "end": 36.315
+      },
+      {
+       "w": "volatile",
+       "start": 36.315,
+       "end": 36.934
+      },
+      {
+       "w": "peroxide.",
+       "start": 36.934,
+       "end": 37.553
+      }
+     ]
+    },
+    {
+     "text": "It explodes.",
+     "start": 37.931,
+     "end": 39.057,
+     "words": [
+      {
+       "w": "It",
+       "start": 37.931,
+       "end": 38.234
+      },
+      {
+       "w": "explodes.",
+       "start": 38.234,
+       "end": 39.057
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "kursk/vo/line5.mp3",
+   "start": 39.407,
+   "dur": 10.083,
+   "sentences": [
+    {
+     "text": "Two minutes and fifteen seconds later, the fire sets off the warheads around it.",
+     "start": 39.407,
+     "end": 43.802,
+     "words": [
+      {
+       "w": "Two",
+       "start": 39.407,
+       "end": 39.631
+      },
+      {
+       "w": "minutes",
+       "start": 39.631,
+       "end": 40.054
+      },
+      {
+       "w": "and",
+       "start": 40.054,
+       "end": 40.279
+      },
+      {
+       "w": "fifteen",
+       "start": 40.279,
+       "end": 40.702
+      },
+      {
+       "w": "seconds",
+       "start": 40.702,
+       "end": 41.125
+      },
+      {
+       "w": "later,",
+       "start": 41.125,
+       "end": 41.448
+      },
+      {
+       "w": "the",
+       "start": 41.641,
+       "end": 41.858
+      },
+      {
+       "w": "fire",
+       "start": 41.858,
+       "end": 42.122
+      },
+      {
+       "w": "sets",
+       "start": 42.122,
+       "end": 42.386
+      },
+      {
+       "w": "off",
+       "start": 42.386,
+       "end": 42.602
+      },
+      {
+       "w": "the",
+       "start": 42.602,
+       "end": 42.818
+      },
+      {
+       "w": "warheads",
+       "start": 42.818,
+       "end": 43.274
+      },
+      {
+       "w": "around",
+       "start": 43.274,
+       "end": 43.634
+      },
+      {
+       "w": "it.",
+       "start": 43.634,
+       "end": 43.802
+      }
+     ]
+    },
+    {
+     "text": "The second blast is so strong, seismographs in Norway record it like an earthquake.",
+     "start": 44.277,
+     "end": 49.491,
+     "words": [
+      {
+       "w": "The",
+       "start": 44.277,
+       "end": 44.551
+      },
+      {
+       "w": "second",
+       "start": 44.551,
+       "end": 45.008
+      },
+      {
+       "w": "blast",
+       "start": 45.008,
+       "end": 45.404
+      },
+      {
+       "w": "is",
+       "start": 45.404,
+       "end": 45.617
+      },
+      {
+       "w": "so",
+       "start": 45.617,
+       "end": 45.831
+      },
+      {
+       "w": "strong,",
+       "start": 45.831,
+       "end": 46.288
+      },
+      {
+       "w": "seismographs",
+       "start": 46.493,
+       "end": 47.215
+      },
+      {
+       "w": "in",
+       "start": 47.215,
+       "end": 47.403
+      },
+      {
+       "w": "Norway",
+       "start": 47.403,
+       "end": 47.804
+      },
+      {
+       "w": "record",
+       "start": 47.804,
+       "end": 48.206
+      },
+      {
+       "w": "it",
+       "start": 48.206,
+       "end": 48.393
+      },
+      {
+       "w": "like",
+       "start": 48.393,
+       "end": 48.688
+      },
+      {
+       "w": "an",
+       "start": 48.688,
+       "end": 48.875
+      },
+      {
+       "w": "earthquake.",
+       "start": 48.875,
+       "end": 49.491
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "kursk/vo/line6.mp3",
+   "start": 49.841,
+   "dur": 4.127,
+   "sentences": [
+    {
+     "text": "The Kursk slams into the seabed, a hundred and eight meters down.",
+     "start": 49.841,
+     "end": 53.968,
+     "words": [
+      {
+       "w": "The",
+       "start": 49.841,
+       "end": 50.107
+      },
+      {
+       "w": "Kursk",
+       "start": 50.107,
+       "end": 50.492
+      },
+      {
+       "w": "slams",
+       "start": 50.492,
+       "end": 50.877
+      },
+      {
+       "w": "into",
+       "start": 50.877,
+       "end": 51.203
+      },
+      {
+       "w": "the",
+       "start": 51.203,
+       "end": 51.47
+      },
+      {
+       "w": "seabed,",
+       "start": 51.47,
+       "end": 51.914
+      },
+      {
+       "w": "a",
+       "start": 52.088,
+       "end": 52.223
+      },
+      {
+       "w": "hundred",
+       "start": 52.223,
+       "end": 52.679
+      },
+      {
+       "w": "and",
+       "start": 52.679,
+       "end": 52.921
+      },
+      {
+       "w": "eight",
+       "start": 52.921,
+       "end": 53.27
+      },
+      {
+       "w": "meters",
+       "start": 53.27,
+       "end": 53.673
+      },
+      {
+       "w": "down.",
+       "start": 53.673,
+       "end": 53.968
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "kursk/vo/line7.mp3",
+   "start": 54.318,
+   "dur": 7.68,
+   "sentences": [
+    {
+     "text": "In the front of the boat, nobody survives.",
+     "start": 54.318,
+     "end": 56.897,
+     "words": [
+      {
+       "w": "In",
+       "start": 54.318,
+       "end": 54.449
+      },
+      {
+       "w": "the",
+       "start": 54.449,
+       "end": 54.617
+      },
+      {
+       "w": "front",
+       "start": 54.617,
+       "end": 54.86
+      },
+      {
+       "w": "of",
+       "start": 54.86,
+       "end": 54.991
+      },
+      {
+       "w": "the",
+       "start": 54.991,
+       "end": 55.159
+      },
+      {
+       "w": "boat,",
+       "start": 55.159,
+       "end": 55.365
+      },
+      {
+       "w": "nobody",
+       "start": 55.684,
+       "end": 56.219
+      },
+      {
+       "w": "survives.",
+       "start": 56.219,
+       "end": 56.897
+      }
+     ]
+    },
+    {
+     "text": "But at the back, in compartment nine, twenty-three men are still alive.",
+     "start": 57.387,
+     "end": 61.998,
+     "words": [
+      {
+       "w": "But",
+       "start": 57.387,
+       "end": 57.585
+      },
+      {
+       "w": "at",
+       "start": 57.585,
+       "end": 57.74
+      },
+      {
+       "w": "the",
+       "start": 57.74,
+       "end": 57.938
+      },
+      {
+       "w": "back,",
+       "start": 57.938,
+       "end": 58.181
+      },
+      {
+       "w": "in",
+       "start": 58.4,
+       "end": 58.586
+      },
+      {
+       "w": "compartment",
+       "start": 58.586,
+       "end": 59.25
+      },
+      {
+       "w": "nine,",
+       "start": 59.25,
+       "end": 59.543
+      },
+      {
+       "w": "twenty-three",
+       "start": 59.967,
+       "end": 60.703
+      },
+      {
+       "w": "men",
+       "start": 60.703,
+       "end": 60.968
+      },
+      {
+       "w": "are",
+       "start": 60.968,
+       "end": 61.233
+      },
+      {
+       "w": "still",
+       "start": 61.233,
+       "end": 61.615
+      },
+      {
+       "w": "alive.",
+       "start": 61.615,
+       "end": 61.998
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "kursk/vo/line8.mp3",
+   "start": 62.348,
+   "dur": 11.05,
+   "sentences": [
+    {
+     "text": "A young officer pulls out a notebook and starts writing.",
+     "start": 62.348,
+     "end": 65.34,
+     "words": [
+      {
+       "w": "A",
+       "start": 62.348,
+       "end": 62.471
+      },
+      {
+       "w": "young",
+       "start": 62.471,
+       "end": 62.789
+      },
+      {
+       "w": "officer",
+       "start": 62.789,
+       "end": 63.206
+      },
+      {
+       "w": "pulls",
+       "start": 63.206,
+       "end": 63.525
+      },
+      {
+       "w": "out",
+       "start": 63.525,
+       "end": 63.746
+      },
+      {
+       "w": "a",
+       "start": 63.746,
+       "end": 63.868
+      },
+      {
+       "w": "notebook",
+       "start": 63.868,
+       "end": 64.334
+      },
+      {
+       "w": "and",
+       "start": 64.334,
+       "end": 64.555
+      },
+      {
+       "w": "starts",
+       "start": 64.555,
+       "end": 64.923
+      },
+      {
+       "w": "writing.",
+       "start": 64.923,
+       "end": 65.34
+      }
+     ]
+    },
+    {
+     "text": "Thirteen fifteen.",
+     "start": 65.709,
+     "end": 67.063,
+     "words": [
+      {
+       "w": "Thirteen",
+       "start": 65.709,
+       "end": 66.424
+      },
+      {
+       "w": "fifteen.",
+       "start": 66.424,
+       "end": 67.063
+      }
+     ]
+    },
+    {
+     "text": "Everyone from sections six, seven and eight has moved to nine.",
+     "start": 67.575,
+     "end": 71.459,
+     "words": [
+      {
+       "w": "Everyone",
+       "start": 67.575,
+       "end": 68.13
+      },
+      {
+       "w": "from",
+       "start": 68.13,
+       "end": 68.451
+      },
+      {
+       "w": "sections",
+       "start": 68.451,
+       "end": 69.006
+      },
+      {
+       "w": "six,",
+       "start": 69.006,
+       "end": 69.269
+      },
+      {
+       "w": "seven",
+       "start": 69.269,
+       "end": 69.649
+      },
+      {
+       "w": "and",
+       "start": 69.649,
+       "end": 69.911
+      },
+      {
+       "w": "eight",
+       "start": 69.911,
+       "end": 70.291
+      },
+      {
+       "w": "has",
+       "start": 70.291,
+       "end": 70.554
+      },
+      {
+       "w": "moved",
+       "start": 70.554,
+       "end": 70.934
+      },
+      {
+       "w": "to",
+       "start": 70.934,
+       "end": 71.138
+      },
+      {
+       "w": "nine.",
+       "start": 71.138,
+       "end": 71.459
+      }
+     ]
+    },
+    {
+     "text": "There are twenty-three of us here.",
+     "start": 71.972,
+     "end": 73.398,
+     "words": [
+      {
+       "w": "There",
+       "start": 71.972,
+       "end": 72.23
+      },
+      {
+       "w": "are",
+       "start": 72.23,
+       "end": 72.408
+      },
+      {
+       "w": "twenty-three",
+       "start": 72.408,
+       "end": 72.903
+      },
+      {
+       "w": "of",
+       "start": 72.903,
+       "end": 73.041
+      },
+      {
+       "w": "us",
+       "start": 73.041,
+       "end": 73.18
+      },
+      {
+       "w": "here.",
+       "start": 73.18,
+       "end": 73.398
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "kursk/vo/line9.mp3",
+   "start": 73.748,
+   "dur": 2.926,
+   "sentences": [
+    {
+     "text": "And on the surface?",
+     "start": 73.748,
+     "end": 74.887,
+     "words": [
+      {
+       "w": "And",
+       "start": 73.748,
+       "end": 73.992
+      },
+      {
+       "w": "on",
+       "start": 73.992,
+       "end": 74.182
+      },
+      {
+       "w": "the",
+       "start": 74.182,
+       "end": 74.426
+      },
+      {
+       "w": "surface?",
+       "start": 74.426,
+       "end": 74.887
+      }
+     ]
+    },
+    {
+     "text": "Nobody had noticed yet.",
+     "start": 75.353,
+     "end": 76.673,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 75.353,
+       "end": 75.749
+      },
+      {
+       "w": "had",
+       "start": 75.749,
+       "end": 75.987
+      },
+      {
+       "w": "noticed",
+       "start": 75.987,
+       "end": 76.436
+      },
+      {
+       "w": "yet.",
+       "start": 76.436,
+       "end": 76.673
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "kursk/vo/line10.mp3",
+   "start": 77.023,
+   "dur": 7.837,
+   "sentences": [
+    {
+     "text": "The Kursk missed its scheduled radio check.",
+     "start": 77.023,
+     "end": 79.437,
+     "words": [
+      {
+       "w": "The",
+       "start": 77.023,
+       "end": 77.257
+      },
+      {
+       "w": "Kursk",
+       "start": 77.257,
+       "end": 77.594
+      },
+      {
+       "w": "missed",
+       "start": 77.594,
+       "end": 77.984
+      },
+      {
+       "w": "its",
+       "start": 77.984,
+       "end": 78.217
+      },
+      {
+       "w": "scheduled",
+       "start": 78.217,
+       "end": 78.762
+      },
+      {
+       "w": "radio",
+       "start": 78.762,
+       "end": 79.099
+      },
+      {
+       "w": "check.",
+       "start": 79.099,
+       "end": 79.437
+      }
+     ]
+    },
+    {
+     "text": "It took the navy hours to raise the alarm, and the wreck wasn't found until the next morning.",
+     "start": 79.902,
+     "end": 84.86,
+     "words": [
+      {
+       "w": "It",
+       "start": 79.902,
+       "end": 80.076
+      },
+      {
+       "w": "took",
+       "start": 80.076,
+       "end": 80.351
+      },
+      {
+       "w": "the",
+       "start": 80.351,
+       "end": 80.576
+      },
+      {
+       "w": "navy",
+       "start": 80.576,
+       "end": 80.851
+      },
+      {
+       "w": "hours",
+       "start": 80.851,
+       "end": 81.175
+      },
+      {
+       "w": "to",
+       "start": 81.175,
+       "end": 81.35
+      },
+      {
+       "w": "raise",
+       "start": 81.35,
+       "end": 81.675
+      },
+      {
+       "w": "the",
+       "start": 81.675,
+       "end": 81.899
+      },
+      {
+       "w": "alarm,",
+       "start": 81.899,
+       "end": 82.224
+      },
+      {
+       "w": "and",
+       "start": 82.457,
+       "end": 82.66
+      },
+      {
+       "w": "the",
+       "start": 82.66,
+       "end": 82.862
+      },
+      {
+       "w": "wreck",
+       "start": 82.862,
+       "end": 83.154
+      },
+      {
+       "w": "wasn't",
+       "start": 83.154,
+       "end": 83.446
+      },
+      {
+       "w": "found",
+       "start": 83.446,
+       "end": 83.737
+      },
+      {
+       "w": "until",
+       "start": 83.737,
+       "end": 84.029
+      },
+      {
+       "w": "the",
+       "start": 84.029,
+       "end": 84.231
+      },
+      {
+       "w": "next",
+       "start": 84.231,
+       "end": 84.478
+      },
+      {
+       "w": "morning.",
+       "start": 84.478,
+       "end": 84.86
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "kursk/vo/line11.mp3",
+   "start": 85.21,
+   "dur": 6.243,
+   "sentences": [
+    {
+     "text": "Russia's rescue submarines were old.",
+     "start": 85.21,
+     "end": 87.402,
+     "words": [
+      {
+       "w": "Russia's",
+       "start": 85.21,
+       "end": 85.707
+      },
+      {
+       "w": "rescue",
+       "start": 85.707,
+       "end": 86.145
+      },
+      {
+       "w": "submarines",
+       "start": 86.145,
+       "end": 86.818
+      },
+      {
+       "w": "were",
+       "start": 86.818,
+       "end": 87.139
+      },
+      {
+       "w": "old.",
+       "start": 87.139,
+       "end": 87.402
+      }
+     ]
+    },
+    {
+     "text": "Again and again, they failed to lock onto the escape hatch.",
+     "start": 87.909,
+     "end": 91.453,
+     "words": [
+      {
+       "w": "Again",
+       "start": 87.909,
+       "end": 88.272
+      },
+      {
+       "w": "and",
+       "start": 88.272,
+       "end": 88.523
+      },
+      {
+       "w": "again,",
+       "start": 88.523,
+       "end": 88.886
+      },
+      {
+       "w": "they",
+       "start": 88.886,
+       "end": 89.193
+      },
+      {
+       "w": "failed",
+       "start": 89.193,
+       "end": 89.612
+      },
+      {
+       "w": "to",
+       "start": 89.612,
+       "end": 89.807
+      },
+      {
+       "w": "lock",
+       "start": 89.807,
+       "end": 90.114
+      },
+      {
+       "w": "onto",
+       "start": 90.114,
+       "end": 90.421
+      },
+      {
+       "w": "the",
+       "start": 90.421,
+       "end": 90.672
+      },
+      {
+       "w": "escape",
+       "start": 90.672,
+       "end": 91.091
+      },
+      {
+       "w": "hatch.",
+       "start": 91.091,
+       "end": 91.453
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "kursk/vo/line12.mp3",
+   "start": 91.803,
+   "dur": 4.676,
+   "sentences": [
+    {
+     "text": "Britain and Norway offered help.",
+     "start": 91.803,
+     "end": 93.766,
+     "words": [
+      {
+       "w": "Britain",
+       "start": 91.803,
+       "end": 92.287
+      },
+      {
+       "w": "and",
+       "start": 92.287,
+       "end": 92.543
+      },
+      {
+       "w": "Norway",
+       "start": 92.543,
+       "end": 92.969
+      },
+      {
+       "w": "offered",
+       "start": 92.969,
+       "end": 93.453
+      },
+      {
+       "w": "help.",
+       "start": 93.453,
+       "end": 93.766
+      }
+     ]
+    },
+    {
+     "text": "For days, Russia said no.",
+     "start": 94.307,
+     "end": 96.479,
+     "words": [
+      {
+       "w": "For",
+       "start": 94.307,
+       "end": 94.664
+      },
+      {
+       "w": "days,",
+       "start": 94.664,
+       "end": 95.102
+      },
+      {
+       "w": "Russia",
+       "start": 95.291,
+       "end": 95.831
+      },
+      {
+       "w": "said",
+       "start": 95.831,
+       "end": 96.227
+      },
+      {
+       "w": "no.",
+       "start": 96.227,
+       "end": 96.479
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "kursk/vo/line13.mp3",
+   "start": 96.829,
+   "dur": 4.754,
+   "sentences": [
+    {
+     "text": "President Putin stayed on vacation.",
+     "start": 96.829,
+     "end": 98.898,
+     "words": [
+      {
+       "w": "President",
+       "start": 96.829,
+       "end": 97.409
+      },
+      {
+       "w": "Putin",
+       "start": 97.409,
+       "end": 97.767
+      },
+      {
+       "w": "stayed",
+       "start": 97.767,
+       "end": 98.181
+      },
+      {
+       "w": "on",
+       "start": 98.181,
+       "end": 98.374
+      },
+      {
+       "w": "vacation.",
+       "start": 98.374,
+       "end": 98.898
+      }
+     ]
+    },
+    {
+     "text": "Families found out from the TV news.",
+     "start": 99.44,
+     "end": 101.584,
+     "words": [
+      {
+       "w": "Families",
+       "start": 99.44,
+       "end": 99.956
+      },
+      {
+       "w": "found",
+       "start": 99.956,
+       "end": 100.308
+      },
+      {
+       "w": "out",
+       "start": 100.308,
+       "end": 100.553
+      },
+      {
+       "w": "from",
+       "start": 100.553,
+       "end": 100.851
+      },
+      {
+       "w": "the",
+       "start": 100.851,
+       "end": 101.095
+      },
+      {
+       "w": "TV",
+       "start": 101.095,
+       "end": 101.285
+      },
+      {
+       "w": "news.",
+       "start": 101.285,
+       "end": 101.584
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "kursk/vo/line14.mp3",
+   "start": 101.934,
+   "dur": 3.448,
+   "sentences": [
+    {
+     "text": "And inside compartment nine, the air was running out.",
+     "start": 101.934,
+     "end": 105.382,
+     "words": [
+      {
+       "w": "And",
+       "start": 101.934,
+       "end": 102.203
+      },
+      {
+       "w": "inside",
+       "start": 102.203,
+       "end": 102.653
+      },
+      {
+       "w": "compartment",
+       "start": 102.653,
+       "end": 103.402
+      },
+      {
+       "w": "nine,",
+       "start": 103.402,
+       "end": 103.732
+      },
+      {
+       "w": "the",
+       "start": 104.068,
+       "end": 104.291
+      },
+      {
+       "w": "air",
+       "start": 104.291,
+       "end": 104.514
+      },
+      {
+       "w": "was",
+       "start": 104.514,
+       "end": 104.737
+      },
+      {
+       "w": "running",
+       "start": 104.737,
+       "end": 105.159
+      },
+      {
+       "w": "out.",
+       "start": 105.159,
+       "end": 105.382
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "kursk/vo/line15.mp3",
+   "start": 105.732,
+   "dur": 7.131,
+   "sentences": [
+    {
+     "text": "The officer's last lines were written by touch, in total darkness.",
+     "start": 105.732,
+     "end": 109.904,
+     "words": [
+      {
+       "w": "The",
+       "start": 105.732,
+       "end": 105.971
+      },
+      {
+       "w": "officer's",
+       "start": 105.971,
+       "end": 106.477
+      },
+      {
+       "w": "last",
+       "start": 106.477,
+       "end": 106.77
+      },
+      {
+       "w": "lines",
+       "start": 106.77,
+       "end": 107.116
+      },
+      {
+       "w": "were",
+       "start": 107.116,
+       "end": 107.409
+      },
+      {
+       "w": "written",
+       "start": 107.409,
+       "end": 107.862
+      },
+      {
+       "w": "by",
+       "start": 107.862,
+       "end": 108.048
+      },
+      {
+       "w": "touch,",
+       "start": 108.048,
+       "end": 108.394
+      },
+      {
+       "w": "in",
+       "start": 108.693,
+       "end": 108.91
+      },
+      {
+       "w": "total",
+       "start": 108.91,
+       "end": 109.314
+      },
+      {
+       "w": "darkness.",
+       "start": 109.314,
+       "end": 109.904
+      }
+     ]
+    },
+    {
+     "text": "Hello to everyone.",
+     "start": 110.606,
+     "end": 111.562,
+     "words": [
+      {
+       "w": "Hello",
+       "start": 110.606,
+       "end": 110.925
+      },
+      {
+       "w": "to",
+       "start": 110.925,
+       "end": 111.096
+      },
+      {
+       "w": "everyone.",
+       "start": 111.096,
+       "end": 111.562
+      }
+     ]
+    },
+    {
+     "text": "Don't despair.",
+     "start": 112.118,
+     "end": 112.863,
+     "words": [
+      {
+       "w": "Don't",
+       "start": 112.118,
+       "end": 112.411
+      },
+      {
+       "w": "despair.",
+       "start": 112.411,
+       "end": 112.863
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "kursk/vo/line16.mp3",
+   "start": 113.213,
+   "dur": 10.083,
+   "sentences": [
+    {
+     "text": "On August 21st, nine days after the explosion, Norwegian divers finally opened the hatch.",
+     "start": 113.213,
+     "end": 119.488,
+     "words": [
+      {
+       "w": "On",
+       "start": 113.213,
+       "end": 113.492
+      },
+      {
+       "w": "August",
+       "start": 113.492,
+       "end": 114.089
+      },
+      {
+       "w": "21st,",
+       "start": 114.089,
+       "end": 114.527
+      },
+      {
+       "w": "nine",
+       "start": 114.737,
+       "end": 115.052
+      },
+      {
+       "w": "days",
+       "start": 115.052,
+       "end": 115.367
+      },
+      {
+       "w": "after",
+       "start": 115.367,
+       "end": 115.739
+      },
+      {
+       "w": "the",
+       "start": 115.739,
+       "end": 115.997
+      },
+      {
+       "w": "explosion,",
+       "start": 115.997,
+       "end": 116.598
+      },
+      {
+       "w": "Norwegian",
+       "start": 116.933,
+       "end": 117.529
+      },
+      {
+       "w": "divers",
+       "start": 117.529,
+       "end": 117.955
+      },
+      {
+       "w": "finally",
+       "start": 117.955,
+       "end": 118.437
+      },
+      {
+       "w": "opened",
+       "start": 118.437,
+       "end": 118.863
+      },
+      {
+       "w": "the",
+       "start": 118.863,
+       "end": 119.119
+      },
+      {
+       "w": "hatch.",
+       "start": 119.119,
+       "end": 119.488
+      }
+     ]
+    },
+    {
+     "text": "Compartment nine was flooded.",
+     "start": 119.926,
+     "end": 121.6,
+     "words": [
+      {
+       "w": "Compartment",
+       "start": 119.926,
+       "end": 120.601
+      },
+      {
+       "w": "nine",
+       "start": 120.601,
+       "end": 120.898
+      },
+      {
+       "w": "was",
+       "start": 120.898,
+       "end": 121.141
+      },
+      {
+       "w": "flooded.",
+       "start": 121.141,
+       "end": 121.6
+      }
+     ]
+    },
+    {
+     "text": "Nobody was alive.",
+     "start": 122.116,
+     "end": 123.297,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 122.116,
+       "end": 122.594
+      },
+      {
+       "w": "was",
+       "start": 122.594,
+       "end": 122.882
+      },
+      {
+       "w": "alive.",
+       "start": 122.882,
+       "end": 123.297
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "kursk/vo/line17.mp3",
+   "start": 123.647,
+   "dur": 6.87,
+   "sentences": [
+    {
+     "text": "Weeks later, on American TV, Putin was asked what happened to the Kursk.",
+     "start": 123.647,
+     "end": 128.372,
+     "words": [
+      {
+       "w": "Weeks",
+       "start": 123.647,
+       "end": 124.025
+      },
+      {
+       "w": "later,",
+       "start": 124.025,
+       "end": 124.403
+      },
+      {
+       "w": "on",
+       "start": 124.588,
+       "end": 124.837
+      },
+      {
+       "w": "American",
+       "start": 124.837,
+       "end": 125.514
+      },
+      {
+       "w": "TV,",
+       "start": 125.514,
+       "end": 125.764
+      },
+      {
+       "w": "Putin",
+       "start": 126.135,
+       "end": 126.444
+      },
+      {
+       "w": "was",
+       "start": 126.444,
+       "end": 126.658
+      },
+      {
+       "w": "asked",
+       "start": 126.658,
+       "end": 126.968
+      },
+      {
+       "w": "what",
+       "start": 126.968,
+       "end": 127.229
+      },
+      {
+       "w": "happened",
+       "start": 127.229,
+       "end": 127.681
+      },
+      {
+       "w": "to",
+       "start": 127.681,
+       "end": 127.848
+      },
+      {
+       "w": "the",
+       "start": 127.848,
+       "end": 128.062
+      },
+      {
+       "w": "Kursk.",
+       "start": 128.062,
+       "end": 128.372
+      }
+     ]
+    },
+    {
+     "text": "His answer: It sank.",
+     "start": 128.888,
+     "end": 130.517,
+     "words": [
+      {
+       "w": "His",
+       "start": 128.888,
+       "end": 129.09
+      },
+      {
+       "w": "answer:",
+       "start": 129.09,
+       "end": 129.426
+      },
+      {
+       "w": "It",
+       "start": 129.977,
+       "end": 130.187
+      },
+      {
+       "w": "sank.",
+       "start": 130.187,
+       "end": 130.517
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "kursk/vo/line18.mp3",
+   "start": 130.867,
+   "dur": 7.654,
+   "sentences": [
+    {
+     "text": "Officially, one faulty torpedo caused it all.",
+     "start": 130.867,
+     "end": 134.038,
+     "words": [
+      {
+       "w": "Officially,",
+       "start": 130.867,
+       "end": 131.551
+      },
+      {
+       "w": "one",
+       "start": 131.791,
+       "end": 132.072
+      },
+      {
+       "w": "faulty",
+       "start": 132.072,
+       "end": 132.54
+      },
+      {
+       "w": "torpedo",
+       "start": 132.54,
+       "end": 133.07
+      },
+      {
+       "w": "caused",
+       "start": 133.07,
+       "end": 133.538
+      },
+      {
+       "w": "it",
+       "start": 133.538,
+       "end": 133.757
+      },
+      {
+       "w": "all.",
+       "start": 133.757,
+       "end": 134.038
+      }
+     ]
+    },
+    {
+     "text": "But some Russian admirals still blame a collision with a foreign submarine.",
+     "start": 134.561,
+     "end": 138.521,
+     "words": [
+      {
+       "w": "But",
+       "start": 134.561,
+       "end": 134.781
+      },
+      {
+       "w": "some",
+       "start": 134.781,
+       "end": 135.05
+      },
+      {
+       "w": "Russian",
+       "start": 135.05,
+       "end": 135.465
+      },
+      {
+       "w": "admirals",
+       "start": 135.465,
+       "end": 135.93
+      },
+      {
+       "w": "still",
+       "start": 135.93,
+       "end": 136.247
+      },
+      {
+       "w": "blame",
+       "start": 136.247,
+       "end": 136.565
+      },
+      {
+       "w": "a",
+       "start": 136.565,
+       "end": 136.687
+      },
+      {
+       "w": "collision",
+       "start": 136.687,
+       "end": 137.201
+      },
+      {
+       "w": "with",
+       "start": 137.201,
+       "end": 137.47
+      },
+      {
+       "w": "a",
+       "start": 137.47,
+       "end": 137.592
+      },
+      {
+       "w": "foreign",
+       "start": 137.592,
+       "end": 138.007
+      },
+      {
+       "w": "submarine.",
+       "start": 138.007,
+       "end": 138.521
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "kursk/vo/line19.mp3",
+   "start": 138.871,
+   "dur": 7.184,
+   "sentences": [
+    {
+     "text": "In 2001, the Kursk was lifted from the seabed.",
+     "start": 138.871,
+     "end": 142.216,
+     "words": [
+      {
+       "w": "In",
+       "start": 138.871,
+       "end": 139.08
+      },
+      {
+       "w": "2001,",
+       "start": 139.08,
+       "end": 140.01
+      },
+      {
+       "w": "the",
+       "start": 140.207,
+       "end": 140.431
+      },
+      {
+       "w": "Kursk",
+       "start": 140.431,
+       "end": 140.753
+      },
+      {
+       "w": "was",
+       "start": 140.753,
+       "end": 140.976
+      },
+      {
+       "w": "lifted",
+       "start": 140.976,
+       "end": 141.348
+      },
+      {
+       "w": "from",
+       "start": 141.348,
+       "end": 141.621
+      },
+      {
+       "w": "the",
+       "start": 141.621,
+       "end": 141.844
+      },
+      {
+       "w": "seabed.",
+       "start": 141.844,
+       "end": 142.216
+      }
+     ]
+    },
+    {
+     "text": "That's when the officer's note was found, still in his pocket.",
+     "start": 142.717,
+     "end": 146.054,
+     "words": [
+      {
+       "w": "That's",
+       "start": 142.717,
+       "end": 143.019
+      },
+      {
+       "w": "when",
+       "start": 143.019,
+       "end": 143.274
+      },
+      {
+       "w": "the",
+       "start": 143.274,
+       "end": 143.482
+      },
+      {
+       "w": "officer's",
+       "start": 143.482,
+       "end": 143.923
+      },
+      {
+       "w": "note",
+       "start": 143.923,
+       "end": 144.178
+      },
+      {
+       "w": "was",
+       "start": 144.178,
+       "end": 144.386
+      },
+      {
+       "w": "found,",
+       "start": 144.386,
+       "end": 144.688
+      },
+      {
+       "w": "still",
+       "start": 144.923,
+       "end": 145.257
+      },
+      {
+       "w": "in",
+       "start": 145.257,
+       "end": 145.437
+      },
+      {
+       "w": "his",
+       "start": 145.437,
+       "end": 145.669
+      },
+      {
+       "w": "pocket.",
+       "start": 145.669,
+       "end": 146.054
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "kursk/vo/line20.mp3",
+   "start": 146.404,
+   "dur": 7.314,
+   "sentences": [
+    {
+     "text": "One hundred eighteen men.",
+     "start": 146.404,
+     "end": 148.041,
+     "words": [
+      {
+       "w": "One",
+       "start": 146.404,
+       "end": 146.677
+      },
+      {
+       "w": "hundred",
+       "start": 146.677,
+       "end": 147.192
+      },
+      {
+       "w": "eighteen",
+       "start": 147.192,
+       "end": 147.768
+      },
+      {
+       "w": "men.",
+       "start": 147.768,
+       "end": 148.041
+      }
+     ]
+    },
+    {
+     "text": "Twenty-three survived the blast.",
+     "start": 148.615,
+     "end": 150.461,
+     "words": [
+      {
+       "w": "Twenty-three",
+       "start": 148.615,
+       "end": 149.314
+      },
+      {
+       "w": "survived",
+       "start": 149.314,
+       "end": 149.846
+      },
+      {
+       "w": "the",
+       "start": 149.846,
+       "end": 150.097
+      },
+      {
+       "w": "blast.",
+       "start": 150.097,
+       "end": 150.461
+      }
+     ]
+    },
+    {
+     "text": "And help came too late for every one of them.",
+     "start": 151.069,
+     "end": 153.719,
+     "words": [
+      {
+       "w": "And",
+       "start": 151.069,
+       "end": 151.308
+      },
+      {
+       "w": "help",
+       "start": 151.308,
+       "end": 151.599
+      },
+      {
+       "w": "came",
+       "start": 151.599,
+       "end": 151.891
+      },
+      {
+       "w": "too",
+       "start": 151.891,
+       "end": 152.129
+      },
+      {
+       "w": "late",
+       "start": 152.129,
+       "end": 152.42
+      },
+      {
+       "w": "for",
+       "start": 152.42,
+       "end": 152.659
+      },
+      {
+       "w": "every",
+       "start": 152.659,
+       "end": 153.003
+      },
+      {
+       "w": "one",
+       "start": 153.003,
+       "end": 153.242
+      },
+      {
+       "w": "of",
+       "start": 153.242,
+       "end": 153.427
+      },
+      {
+       "w": "them.",
+       "start": 153.427,
+       "end": 153.719
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "kursk/vo/line21.mp3",
+   "start": 154.069,
+   "dur": 7.471,
+   "sentences": [
+    {
+     "text": "Could they have been saved?",
+     "start": 154.069,
+     "end": 155.206,
+     "words": [
+      {
+       "w": "Could",
+       "start": 154.069,
+       "end": 154.319
+      },
+      {
+       "w": "they",
+       "start": 154.319,
+       "end": 154.531
+      },
+      {
+       "w": "have",
+       "start": 154.531,
+       "end": 154.743
+      },
+      {
+       "w": "been",
+       "start": 154.743,
+       "end": 154.955
+      },
+      {
+       "w": "saved?",
+       "start": 154.955,
+       "end": 155.206
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 155.648,
+     "end": 156.683,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 155.648,
+       "end": 155.863
+      },
+      {
+       "w": "me",
+       "start": 155.863,
+       "end": 156
+      },
+      {
+       "w": "in",
+       "start": 156,
+       "end": 156.136
+      },
+      {
+       "w": "the",
+       "start": 156.136,
+       "end": 156.312
+      },
+      {
+       "w": "comments.",
+       "start": 156.312,
+       "end": 156.683
+      }
+     ]
+    },
+    {
+     "text": "Then watch FINAL HOURS number five, Bhopal.",
+     "start": 157.042,
+     "end": 160.184,
+     "words": [
+      {
+       "w": "Then",
+       "start": 157.042,
+       "end": 157.372
+      },
+      {
+       "w": "watch",
+       "start": 157.372,
+       "end": 157.761
+      },
+      {
+       "w": "FINAL",
+       "start": 157.761,
+       "end": 158.151
+      },
+      {
+       "w": "HOURS",
+       "start": 158.151,
+       "end": 158.541
+      },
+      {
+       "w": "number",
+       "start": 158.541,
+       "end": 158.991
+      },
+      {
+       "w": "five,",
+       "start": 158.991,
+       "end": 159.321
+      },
+      {
+       "w": "Bhopal.",
+       "start": 159.594,
+       "end": 160.184
+      }
+     ]
+    },
+    {
+     "text": "And follow for more.",
+     "start": 160.568,
+     "end": 161.54,
+     "words": [
+      {
+       "w": "And",
+       "start": 160.568,
+       "end": 160.767
+      },
+      {
+       "w": "follow",
+       "start": 160.767,
+       "end": 161.098
+      },
+      {
+       "w": "for",
+       "start": 161.098,
+       "end": 161.297
+      },
+      {
+       "w": "more.",
+       "start": 161.297,
+       "end": 161.54
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

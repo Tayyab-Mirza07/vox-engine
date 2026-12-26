@@ -1,0 +1,2426 @@
+{
+ "total": 149.088,
+ "lines": [
+  {
+   "index": 0,
+   "file": "battle/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.851,
+   "sentences": [
+    {
+     "text": "Six prisoners on Alcatraz got guns.",
+     "start": 0.25,
+     "end": 2.9,
+     "words": [
+      {
+       "w": "Six",
+       "start": 0.25,
+       "end": 0.564
+      },
+      {
+       "w": "prisoners",
+       "start": 0.564,
+       "end": 1.296
+      },
+      {
+       "w": "on",
+       "start": 1.296,
+       "end": 1.54
+      },
+      {
+       "w": "Alcatraz",
+       "start": 1.54,
+       "end": 2.202
+      },
+      {
+       "w": "got",
+       "start": 2.202,
+       "end": 2.516
+      },
+      {
+       "w": "guns.",
+       "start": 2.516,
+       "end": 2.9
+      }
+     ]
+    },
+    {
+     "text": "The US Marines had to come and take the prison back.",
+     "start": 3.124,
+     "end": 5.794,
+     "words": [
+      {
+       "w": "The",
+       "start": 3.124,
+       "end": 3.333
+      },
+      {
+       "w": "US",
+       "start": 3.333,
+       "end": 3.496
+      },
+      {
+       "w": "Marines",
+       "start": 3.496,
+       "end": 3.891
+      },
+      {
+       "w": "had",
+       "start": 3.891,
+       "end": 4.1
+      },
+      {
+       "w": "to",
+       "start": 4.1,
+       "end": 4.262
+      },
+      {
+       "w": "come",
+       "start": 4.262,
+       "end": 4.518
+      },
+      {
+       "w": "and",
+       "start": 4.518,
+       "end": 4.726
+      },
+      {
+       "w": "take",
+       "start": 4.726,
+       "end": 4.982
+      },
+      {
+       "w": "the",
+       "start": 4.982,
+       "end": 5.191
+      },
+      {
+       "w": "prison",
+       "start": 5.191,
+       "end": 5.539
+      },
+      {
+       "w": "back.",
+       "start": 5.539,
+       "end": 5.794
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "battle/vo/line1.mp3",
+   "start": 6.201,
+   "dur": 9.091,
+   "sentences": [
+    {
+     "text": "And their whole escape failed because of one small key.",
+     "start": 6.201,
+     "end": 11.133,
+     "words": [
+      {
+       "w": "And",
+       "start": 6.201,
+       "end": 6.571
+      },
+      {
+       "w": "their",
+       "start": 6.571,
+       "end": 7.106
+      },
+      {
+       "w": "whole",
+       "start": 7.106,
+       "end": 7.64
+      },
+      {
+       "w": "escape",
+       "start": 7.64,
+       "end": 8.256
+      },
+      {
+       "w": "failed",
+       "start": 8.256,
+       "end": 8.873
+      },
+      {
+       "w": "because",
+       "start": 8.873,
+       "end": 9.572
+      },
+      {
+       "w": "of",
+       "start": 9.572,
+       "end": 9.859
+      },
+      {
+       "w": "one",
+       "start": 9.859,
+       "end": 10.229
+      },
+      {
+       "w": "small",
+       "start": 10.229,
+       "end": 10.764
+      },
+      {
+       "w": "key.",
+       "start": 10.764,
+       "end": 11.133
+      }
+     ]
+    },
+    {
+     "text": "Alcatraz, May 1946, the toughest prison in America.",
+     "start": 11.43,
+     "end": 15.044,
+     "words": [
+      {
+       "w": "Alcatraz,",
+       "start": 11.43,
+       "end": 12.078
+      },
+      {
+       "w": "May",
+       "start": 12.078,
+       "end": 12.493
+      },
+      {
+       "w": "1946,",
+       "start": 12.493,
+       "end": 13
+      },
+      {
+       "w": "the",
+       "start": 13.229,
+       "end": 13.473
+      },
+      {
+       "w": "toughest",
+       "start": 13.473,
+       "end": 13.988
+      },
+      {
+       "w": "prison",
+       "start": 13.988,
+       "end": 14.394
+      },
+      {
+       "w": "in",
+       "start": 14.394,
+       "end": 14.584
+      },
+      {
+       "w": "America.",
+       "start": 14.584,
+       "end": 15.044
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "battle/vo/line2.mp3",
+   "start": 15.392,
+   "dur": 13.061,
+   "sentences": [
+    {
+     "text": "Bernard Coy, a bank robber, swept the cellhouse floors.",
+     "start": 15.392,
+     "end": 19.248,
+     "words": [
+      {
+       "w": "Bernard",
+       "start": 15.392,
+       "end": 16.014
+      },
+      {
+       "w": "Coy,",
+       "start": 16.014,
+       "end": 16.343
+      },
+      {
+       "w": "a",
+       "start": 16.551,
+       "end": 16.68
+      },
+      {
+       "w": "bank",
+       "start": 16.68,
+       "end": 16.964
+      },
+      {
+       "w": "robber,",
+       "start": 16.964,
+       "end": 17.351
+      },
+      {
+       "w": "swept",
+       "start": 17.509,
+       "end": 17.899
+      },
+      {
+       "w": "the",
+       "start": 17.899,
+       "end": 18.169
+      },
+      {
+       "w": "cellhouse",
+       "start": 18.169,
+       "end": 18.798
+      },
+      {
+       "w": "floors.",
+       "start": 18.798,
+       "end": 19.248
+      }
+     ]
+    },
+    {
+     "text": "And while he swept, he watched the gun gallery, a steel cage where an armed guard looked down on every cell.",
+     "start": 19.457,
+     "end": 25.84,
+     "words": [
+      {
+       "w": "And",
+       "start": 19.457,
+       "end": 19.672
+      },
+      {
+       "w": "while",
+       "start": 19.672,
+       "end": 19.982
+      },
+      {
+       "w": "he",
+       "start": 19.982,
+       "end": 20.15
+      },
+      {
+       "w": "swept,",
+       "start": 20.15,
+       "end": 20.46
+      },
+      {
+       "w": "he",
+       "start": 20.724,
+       "end": 20.884
+      },
+      {
+       "w": "watched",
+       "start": 20.884,
+       "end": 21.274
+      },
+      {
+       "w": "the",
+       "start": 21.274,
+       "end": 21.48
+      },
+      {
+       "w": "gun",
+       "start": 21.48,
+       "end": 21.686
+      },
+      {
+       "w": "gallery,",
+       "start": 21.686,
+       "end": 22.076
+      },
+      {
+       "w": "a",
+       "start": 22.318,
+       "end": 22.451
+      },
+      {
+       "w": "steel",
+       "start": 22.451,
+       "end": 22.798
+      },
+      {
+       "w": "cage",
+       "start": 22.798,
+       "end": 23.091
+      },
+      {
+       "w": "where",
+       "start": 23.091,
+       "end": 23.438
+      },
+      {
+       "w": "an",
+       "start": 23.438,
+       "end": 23.625
+      },
+      {
+       "w": "armed",
+       "start": 23.625,
+       "end": 23.972
+      },
+      {
+       "w": "guard",
+       "start": 23.972,
+       "end": 24.319
+      },
+      {
+       "w": "looked",
+       "start": 24.319,
+       "end": 24.719
+      },
+      {
+       "w": "down",
+       "start": 24.719,
+       "end": 25.013
+      },
+      {
+       "w": "on",
+       "start": 25.013,
+       "end": 25.199
+      },
+      {
+       "w": "every",
+       "start": 25.199,
+       "end": 25.546
+      },
+      {
+       "w": "cell.",
+       "start": 25.546,
+       "end": 25.84
+      }
+     ]
+    },
+    {
+     "text": "So how do you break into a cage?",
+     "start": 26.061,
+     "end": 28.228,
+     "words": [
+      {
+       "w": "So",
+       "start": 26.061,
+       "end": 26.272
+      },
+      {
+       "w": "how",
+       "start": 26.272,
+       "end": 26.543
+      },
+      {
+       "w": "do",
+       "start": 26.543,
+       "end": 26.753
+      },
+      {
+       "w": "you",
+       "start": 26.753,
+       "end": 27.024
+      },
+      {
+       "w": "break",
+       "start": 27.024,
+       "end": 27.415
+      },
+      {
+       "w": "into",
+       "start": 27.415,
+       "end": 27.746
+      },
+      {
+       "w": "a",
+       "start": 27.746,
+       "end": 27.897
+      },
+      {
+       "w": "cage?",
+       "start": 27.897,
+       "end": 28.228
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "battle/vo/line3.mp3",
+   "start": 28.553,
+   "dur": 7.915,
+   "sentences": [
+    {
+     "text": "Coy found the answer in the bars.",
+     "start": 28.553,
+     "end": 30.488,
+     "words": [
+      {
+       "w": "Coy",
+       "start": 28.553,
+       "end": 28.792
+      },
+      {
+       "w": "found",
+       "start": 28.792,
+       "end": 29.136
+      },
+      {
+       "w": "the",
+       "start": 29.136,
+       "end": 29.375
+      },
+      {
+       "w": "answer",
+       "start": 29.375,
+       "end": 29.772
+      },
+      {
+       "w": "in",
+       "start": 29.772,
+       "end": 29.958
+      },
+      {
+       "w": "the",
+       "start": 29.958,
+       "end": 30.196
+      },
+      {
+       "w": "bars.",
+       "start": 30.196,
+       "end": 30.488
+      }
+     ]
+    },
+    {
+     "text": "From scrap parts, he built a homemade bar spreader.",
+     "start": 30.71,
+     "end": 33.648,
+     "words": [
+      {
+       "w": "From",
+       "start": 30.71,
+       "end": 31.006
+      },
+      {
+       "w": "scrap",
+       "start": 31.006,
+       "end": 31.357
+      },
+      {
+       "w": "parts,",
+       "start": 31.357,
+       "end": 31.708
+      },
+      {
+       "w": "he",
+       "start": 31.872,
+       "end": 32.045
+      },
+      {
+       "w": "built",
+       "start": 32.045,
+       "end": 32.366
+      },
+      {
+       "w": "a",
+       "start": 32.366,
+       "end": 32.489
+      },
+      {
+       "w": "homemade",
+       "start": 32.489,
+       "end": 32.958
+      },
+      {
+       "w": "bar",
+       "start": 32.958,
+       "end": 33.18
+      },
+      {
+       "w": "spreader.",
+       "start": 33.18,
+       "end": 33.648
+      }
+     ]
+    },
+    {
+     "text": "Then he stopped eating, and lost weight.",
+     "start": 33.874,
+     "end": 36.224,
+     "words": [
+      {
+       "w": "Then",
+       "start": 33.874,
+       "end": 34.163
+      },
+      {
+       "w": "he",
+       "start": 34.163,
+       "end": 34.348
+      },
+      {
+       "w": "stopped",
+       "start": 34.348,
+       "end": 34.795
+      },
+      {
+       "w": "eating,",
+       "start": 34.795,
+       "end": 35.19
+      },
+      {
+       "w": "and",
+       "start": 35.426,
+       "end": 35.631
+      },
+      {
+       "w": "lost",
+       "start": 35.631,
+       "end": 35.882
+      },
+      {
+       "w": "weight.",
+       "start": 35.882,
+       "end": 36.224
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "battle/vo/line4.mp3",
+   "start": 36.568,
+   "dur": 11.912,
+   "sentences": [
+    {
+     "text": "On May 2nd, he greased his body and forced two bars apart.",
+     "start": 36.568,
+     "end": 40.546,
+     "words": [
+      {
+       "w": "On",
+       "start": 36.568,
+       "end": 36.834
+      },
+      {
+       "w": "May",
+       "start": 36.834,
+       "end": 37.176
+      },
+      {
+       "w": "2nd,",
+       "start": 37.176,
+       "end": 37.518
+      },
+      {
+       "w": "he",
+       "start": 37.765,
+       "end": 37.958
+      },
+      {
+       "w": "greased",
+       "start": 37.958,
+       "end": 38.426
+      },
+      {
+       "w": "his",
+       "start": 38.426,
+       "end": 38.674
+      },
+      {
+       "w": "body",
+       "start": 38.674,
+       "end": 38.977
+      },
+      {
+       "w": "and",
+       "start": 38.977,
+       "end": 39.225
+      },
+      {
+       "w": "forced",
+       "start": 39.225,
+       "end": 39.638
+      },
+      {
+       "w": "two",
+       "start": 39.638,
+       "end": 39.885
+      },
+      {
+       "w": "bars",
+       "start": 39.885,
+       "end": 40.188
+      },
+      {
+       "w": "apart.",
+       "start": 40.188,
+       "end": 40.546
+      }
+     ]
+    },
+    {
+     "text": "He squeezed through, beat the guard, and took a pistol and a rifle.",
+     "start": 40.774,
+     "end": 44.556,
+     "words": [
+      {
+       "w": "He",
+       "start": 40.774,
+       "end": 40.929
+      },
+      {
+       "w": "squeezed",
+       "start": 40.929,
+       "end": 41.348
+      },
+      {
+       "w": "through,",
+       "start": 41.348,
+       "end": 41.724
+      },
+      {
+       "w": "beat",
+       "start": 41.915,
+       "end": 42.198
+      },
+      {
+       "w": "the",
+       "start": 42.198,
+       "end": 42.431
+      },
+      {
+       "w": "guard,",
+       "start": 42.431,
+       "end": 42.766
+      },
+      {
+       "w": "and",
+       "start": 43,
+       "end": 43.209
+      },
+      {
+       "w": "took",
+       "start": 43.209,
+       "end": 43.464
+      },
+      {
+       "w": "a",
+       "start": 43.464,
+       "end": 43.58
+      },
+      {
+       "w": "pistol",
+       "start": 43.58,
+       "end": 43.929
+      },
+      {
+       "w": "and",
+       "start": 43.929,
+       "end": 44.138
+      },
+      {
+       "w": "a",
+       "start": 44.138,
+       "end": 44.254
+      },
+      {
+       "w": "rifle.",
+       "start": 44.254,
+       "end": 44.556
+      }
+     ]
+    },
+    {
+     "text": "Six men now had guns.",
+     "start": 44.785,
+     "end": 46.587,
+     "words": [
+      {
+       "w": "Six",
+       "start": 44.785,
+       "end": 45.13
+      },
+      {
+       "w": "men",
+       "start": 45.13,
+       "end": 45.475
+      },
+      {
+       "w": "now",
+       "start": 45.475,
+       "end": 45.82
+      },
+      {
+       "w": "had",
+       "start": 45.82,
+       "end": 46.165
+      },
+      {
+       "w": "guns.",
+       "start": 46.165,
+       "end": 46.587
+      }
+     ]
+    },
+    {
+     "text": "So why weren't they free?",
+     "start": 46.801,
+     "end": 48.271,
+     "words": [
+      {
+       "w": "So",
+       "start": 46.801,
+       "end": 46.995
+      },
+      {
+       "w": "why",
+       "start": 46.995,
+       "end": 47.245
+      },
+      {
+       "w": "weren't",
+       "start": 47.245,
+       "end": 47.661
+      },
+      {
+       "w": "they",
+       "start": 47.661,
+       "end": 47.966
+      },
+      {
+       "w": "free?",
+       "start": 47.966,
+       "end": 48.271
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "battle/vo/line5.mp3",
+   "start": 48.58,
+   "dur": 6.687,
+   "sentences": [
+    {
+     "text": "Because the door to the yard needed one key: key 107.",
+     "start": 48.58,
+     "end": 52.366,
+     "words": [
+      {
+       "w": "Because",
+       "start": 48.58,
+       "end": 49.002
+      },
+      {
+       "w": "the",
+       "start": 49.002,
+       "end": 49.226
+      },
+      {
+       "w": "door",
+       "start": 49.226,
+       "end": 49.499
+      },
+      {
+       "w": "to",
+       "start": 49.499,
+       "end": 49.673
+      },
+      {
+       "w": "the",
+       "start": 49.673,
+       "end": 49.896
+      },
+      {
+       "w": "yard",
+       "start": 49.896,
+       "end": 50.169
+      },
+      {
+       "w": "needed",
+       "start": 50.169,
+       "end": 50.542
+      },
+      {
+       "w": "one",
+       "start": 50.542,
+       "end": 50.765
+      },
+      {
+       "w": "key:",
+       "start": 50.765,
+       "end": 50.989
+      },
+      {
+       "w": "key",
+       "start": 51.238,
+       "end": 51.802
+      },
+      {
+       "w": "107.",
+       "start": 51.802,
+       "end": 52.366
+      }
+     ]
+    },
+    {
+     "text": "Past that door lay the dock, and a boat.",
+     "start": 52.591,
+     "end": 55.037,
+     "words": [
+      {
+       "w": "Past",
+       "start": 52.591,
+       "end": 52.883
+      },
+      {
+       "w": "that",
+       "start": 52.883,
+       "end": 53.175
+      },
+      {
+       "w": "door",
+       "start": 53.175,
+       "end": 53.468
+      },
+      {
+       "w": "lay",
+       "start": 53.468,
+       "end": 53.707
+      },
+      {
+       "w": "the",
+       "start": 53.707,
+       "end": 53.946
+      },
+      {
+       "w": "dock,",
+       "start": 53.946,
+       "end": 54.238
+      },
+      {
+       "w": "and",
+       "start": 54.44,
+       "end": 54.655
+      },
+      {
+       "w": "a",
+       "start": 54.655,
+       "end": 54.774
+      },
+      {
+       "w": "boat.",
+       "start": 54.774,
+       "end": 55.037
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "battle/vo/line6.mp3",
+   "start": 55.368,
+   "dur": 6.426,
+   "sentences": [
+    {
+     "text": "They locked nine officers in two cells and searched every key ring.",
+     "start": 55.368,
+     "end": 59.559,
+     "words": [
+      {
+       "w": "They",
+       "start": 55.368,
+       "end": 55.683
+      },
+      {
+       "w": "locked",
+       "start": 55.683,
+       "end": 56.114
+      },
+      {
+       "w": "nine",
+       "start": 56.114,
+       "end": 56.43
+      },
+      {
+       "w": "officers",
+       "start": 56.43,
+       "end": 56.975
+      },
+      {
+       "w": "in",
+       "start": 56.975,
+       "end": 57.176
+      },
+      {
+       "w": "two",
+       "start": 57.176,
+       "end": 57.434
+      },
+      {
+       "w": "cells",
+       "start": 57.434,
+       "end": 57.808
+      },
+      {
+       "w": "and",
+       "start": 57.808,
+       "end": 58.066
+      },
+      {
+       "w": "searched",
+       "start": 58.066,
+       "end": 58.611
+      },
+      {
+       "w": "every",
+       "start": 58.611,
+       "end": 58.985
+      },
+      {
+       "w": "key",
+       "start": 58.985,
+       "end": 59.243
+      },
+      {
+       "w": "ring.",
+       "start": 59.243,
+       "end": 59.559
+      }
+     ]
+    },
+    {
+     "text": "Key 107 wasn't there.",
+     "start": 59.785,
+     "end": 61.512,
+     "words": [
+      {
+       "w": "Key",
+       "start": 59.785,
+       "end": 60.138
+      },
+      {
+       "w": "107",
+       "start": 60.138,
+       "end": 60.492
+      },
+      {
+       "w": "wasn't",
+       "start": 60.492,
+       "end": 61.002
+      },
+      {
+       "w": "there.",
+       "start": 61.002,
+       "end": 61.512
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "battle/vo/line7.mp3",
+   "start": 61.894,
+   "dur": 9.038,
+   "sentences": [
+    {
+     "text": "They tried key after key, until the wrong keys jammed the lock.",
+     "start": 61.894,
+     "end": 66.005,
+     "words": [
+      {
+       "w": "They",
+       "start": 61.894,
+       "end": 62.28
+      },
+      {
+       "w": "tried",
+       "start": 62.28,
+       "end": 62.736
+      },
+      {
+       "w": "key",
+       "start": 62.736,
+       "end": 63.052
+      },
+      {
+       "w": "after",
+       "start": 63.052,
+       "end": 63.508
+      },
+      {
+       "w": "key,",
+       "start": 63.508,
+       "end": 63.824
+      },
+      {
+       "w": "until",
+       "start": 64.025,
+       "end": 64.343
+      },
+      {
+       "w": "the",
+       "start": 64.343,
+       "end": 64.563
+      },
+      {
+       "w": "wrong",
+       "start": 64.563,
+       "end": 64.881
+      },
+      {
+       "w": "keys",
+       "start": 64.881,
+       "end": 65.15
+      },
+      {
+       "w": "jammed",
+       "start": 65.15,
+       "end": 65.516
+      },
+      {
+       "w": "the",
+       "start": 65.516,
+       "end": 65.736
+      },
+      {
+       "w": "lock.",
+       "start": 65.736,
+       "end": 66.005
+      }
+     ]
+    },
+    {
+     "text": "Six armed men were now trapped inside their own escape.",
+     "start": 66.22,
+     "end": 69.592,
+     "words": [
+      {
+       "w": "Six",
+       "start": 66.22,
+       "end": 66.473
+      },
+      {
+       "w": "armed",
+       "start": 66.473,
+       "end": 66.838
+      },
+      {
+       "w": "men",
+       "start": 66.838,
+       "end": 67.091
+      },
+      {
+       "w": "were",
+       "start": 67.091,
+       "end": 67.4
+      },
+      {
+       "w": "now",
+       "start": 67.4,
+       "end": 67.653
+      },
+      {
+       "w": "trapped",
+       "start": 67.653,
+       "end": 68.131
+      },
+      {
+       "w": "inside",
+       "start": 68.131,
+       "end": 68.552
+      },
+      {
+       "w": "their",
+       "start": 68.552,
+       "end": 68.918
+      },
+      {
+       "w": "own",
+       "start": 68.918,
+       "end": 69.17
+      },
+      {
+       "w": "escape.",
+       "start": 69.17,
+       "end": 69.592
+      }
+     ]
+    },
+    {
+     "text": "What would they do?",
+     "start": 69.805,
+     "end": 70.696,
+     "words": [
+      {
+       "w": "What",
+       "start": 69.805,
+       "end": 70.038
+      },
+      {
+       "w": "would",
+       "start": 70.038,
+       "end": 70.314
+      },
+      {
+       "w": "they",
+       "start": 70.314,
+       "end": 70.548
+      },
+      {
+       "w": "do?",
+       "start": 70.548,
+       "end": 70.696
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "battle/vo/line8.mp3",
+   "start": 71.032,
+   "dur": 8.568,
+   "sentences": [
+    {
+     "text": "One of them, Joseph Cretzer, opened fire on the cells full of hostages.",
+     "start": 71.032,
+     "end": 75.762,
+     "words": [
+      {
+       "w": "One",
+       "start": 71.032,
+       "end": 71.278
+      },
+      {
+       "w": "of",
+       "start": 71.278,
+       "end": 71.47
+      },
+      {
+       "w": "them,",
+       "start": 71.47,
+       "end": 71.771
+      },
+      {
+       "w": "Joseph",
+       "start": 71.982,
+       "end": 72.452
+      },
+      {
+       "w": "Cretzer,",
+       "start": 72.452,
+       "end": 72.985
+      },
+      {
+       "w": "opened",
+       "start": 73.204,
+       "end": 73.621
+      },
+      {
+       "w": "fire",
+       "start": 73.621,
+       "end": 73.927
+      },
+      {
+       "w": "on",
+       "start": 73.927,
+       "end": 74.122
+      },
+      {
+       "w": "the",
+       "start": 74.122,
+       "end": 74.372
+      },
+      {
+       "w": "cells",
+       "start": 74.372,
+       "end": 74.733
+      },
+      {
+       "w": "full",
+       "start": 74.733,
+       "end": 75.039
+      },
+      {
+       "w": "of",
+       "start": 75.039,
+       "end": 75.234
+      },
+      {
+       "w": "hostages.",
+       "start": 75.234,
+       "end": 75.762
+      }
+     ]
+    },
+    {
+     "text": "Officers were badly wounded.",
+     "start": 75.981,
+     "end": 77.563,
+     "words": [
+      {
+       "w": "Officers",
+       "start": 75.981,
+       "end": 76.482
+      },
+      {
+       "w": "were",
+       "start": 76.482,
+       "end": 76.772
+      },
+      {
+       "w": "badly",
+       "start": 76.772,
+       "end": 77.115
+      },
+      {
+       "w": "wounded.",
+       "start": 77.115,
+       "end": 77.563
+      }
+     ]
+    },
+    {
+     "text": "One of them would not survive.",
+     "start": 77.798,
+     "end": 79.319,
+     "words": [
+      {
+       "w": "One",
+       "start": 77.798,
+       "end": 78.006
+      },
+      {
+       "w": "of",
+       "start": 78.006,
+       "end": 78.167
+      },
+      {
+       "w": "them",
+       "start": 78.167,
+       "end": 78.42
+      },
+      {
+       "w": "would",
+       "start": 78.42,
+       "end": 78.72
+      },
+      {
+       "w": "not",
+       "start": 78.72,
+       "end": 78.927
+      },
+      {
+       "w": "survive.",
+       "start": 78.927,
+       "end": 79.319
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "battle/vo/line9.mp3",
+   "start": 79.7,
+   "dur": 8.673,
+   "sentences": [
+    {
+     "text": "Another officer was killed as guards fought back.",
+     "start": 79.7,
+     "end": 82.544,
+     "words": [
+      {
+       "w": "Another",
+       "start": 79.7,
+       "end": 80.156
+      },
+      {
+       "w": "officer",
+       "start": 80.156,
+       "end": 80.612
+      },
+      {
+       "w": "was",
+       "start": 80.612,
+       "end": 80.854
+      },
+      {
+       "w": "killed",
+       "start": 80.854,
+       "end": 81.256
+      },
+      {
+       "w": "as",
+       "start": 81.256,
+       "end": 81.444
+      },
+      {
+       "w": "guards",
+       "start": 81.444,
+       "end": 81.846
+      },
+      {
+       "w": "fought",
+       "start": 81.846,
+       "end": 82.248
+      },
+      {
+       "w": "back.",
+       "start": 82.248,
+       "end": 82.544
+      }
+     ]
+    },
+    {
+     "text": "Then the Marines arrived.",
+     "start": 82.765,
+     "end": 84.321,
+     "words": [
+      {
+       "w": "Then",
+       "start": 82.765,
+       "end": 83.082
+      },
+      {
+       "w": "the",
+       "start": 83.082,
+       "end": 83.342
+      },
+      {
+       "w": "Marines",
+       "start": 83.342,
+       "end": 83.831
+      },
+      {
+       "w": "arrived.",
+       "start": 83.831,
+       "end": 84.321
+      }
+     ]
+    },
+    {
+     "text": "They drilled holes in the roof, and dropped grenades inside.",
+     "start": 84.559,
+     "end": 88.152,
+     "words": [
+      {
+       "w": "They",
+       "start": 84.559,
+       "end": 84.82
+      },
+      {
+       "w": "drilled",
+       "start": 84.82,
+       "end": 85.225
+      },
+      {
+       "w": "holes",
+       "start": 85.225,
+       "end": 85.534
+      },
+      {
+       "w": "in",
+       "start": 85.534,
+       "end": 85.7
+      },
+      {
+       "w": "the",
+       "start": 85.7,
+       "end": 85.914
+      },
+      {
+       "w": "roof,",
+       "start": 85.914,
+       "end": 86.176
+      },
+      {
+       "w": "and",
+       "start": 86.437,
+       "end": 86.694
+      },
+      {
+       "w": "dropped",
+       "start": 86.694,
+       "end": 87.18
+      },
+      {
+       "w": "grenades",
+       "start": 87.18,
+       "end": 87.723
+      },
+      {
+       "w": "inside.",
+       "start": 87.723,
+       "end": 88.152
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "battle/vo/line10.mp3",
+   "start": 88.473,
+   "dur": 5.956,
+   "sentences": [
+    {
+     "text": "For almost two days, San Francisco watched from the hills, as smoke rose from the Rock.",
+     "start": 88.473,
+     "end": 94.429,
+     "words": [
+      {
+       "w": "For",
+       "start": 88.473,
+       "end": 88.774
+      },
+      {
+       "w": "almost",
+       "start": 88.774,
+       "end": 89.276
+      },
+      {
+       "w": "two",
+       "start": 89.276,
+       "end": 89.578
+      },
+      {
+       "w": "days,",
+       "start": 89.578,
+       "end": 89.946
+      },
+      {
+       "w": "San",
+       "start": 90.185,
+       "end": 90.429
+      },
+      {
+       "w": "Francisco",
+       "start": 90.429,
+       "end": 90.999
+      },
+      {
+       "w": "watched",
+       "start": 90.999,
+       "end": 91.46
+      },
+      {
+       "w": "from",
+       "start": 91.46,
+       "end": 91.759
+      },
+      {
+       "w": "the",
+       "start": 91.759,
+       "end": 92.003
+      },
+      {
+       "w": "hills,",
+       "start": 92.003,
+       "end": 92.355
+      },
+      {
+       "w": "as",
+       "start": 92.515,
+       "end": 92.731
+      },
+      {
+       "w": "smoke",
+       "start": 92.731,
+       "end": 93.132
+      },
+      {
+       "w": "rose",
+       "start": 93.132,
+       "end": 93.472
+      },
+      {
+       "w": "from",
+       "start": 93.472,
+       "end": 93.811
+      },
+      {
+       "w": "the",
+       "start": 93.811,
+       "end": 94.089
+      },
+      {
+       "w": "Rock.",
+       "start": 94.089,
+       "end": 94.429
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "battle/vo/line11.mp3",
+   "start": 94.529,
+   "dur": 14.211,
+   "sentences": [
+    {
+     "text": "So where was key 107?",
+     "start": 94.529,
+     "end": 96.622,
+     "words": [
+      {
+       "w": "So",
+       "start": 94.529,
+       "end": 94.841
+      },
+      {
+       "w": "where",
+       "start": 94.841,
+       "end": 95.42
+      },
+      {
+       "w": "was",
+       "start": 95.42,
+       "end": 95.82
+      },
+      {
+       "w": "key",
+       "start": 95.82,
+       "end": 96.221
+      },
+      {
+       "w": "107?",
+       "start": 96.221,
+       "end": 96.622
+      }
+     ]
+    },
+    {
+     "text": "The officer who carried it hid it before he was locked up.",
+     "start": 96.856,
+     "end": 99.761,
+     "words": [
+      {
+       "w": "The",
+       "start": 96.856,
+       "end": 97.06
+      },
+      {
+       "w": "officer",
+       "start": 97.06,
+       "end": 97.446
+      },
+      {
+       "w": "who",
+       "start": 97.446,
+       "end": 97.65
+      },
+      {
+       "w": "carried",
+       "start": 97.65,
+       "end": 98.036
+      },
+      {
+       "w": "it",
+       "start": 98.036,
+       "end": 98.195
+      },
+      {
+       "w": "hid",
+       "start": 98.195,
+       "end": 98.399
+      },
+      {
+       "w": "it",
+       "start": 98.399,
+       "end": 98.558
+      },
+      {
+       "w": "before",
+       "start": 98.558,
+       "end": 98.898
+      },
+      {
+       "w": "he",
+       "start": 98.898,
+       "end": 99.057
+      },
+      {
+       "w": "was",
+       "start": 99.057,
+       "end": 99.261
+      },
+      {
+       "w": "locked",
+       "start": 99.261,
+       "end": 99.602
+      },
+      {
+       "w": "up.",
+       "start": 99.602,
+       "end": 99.761
+      }
+     ]
+    },
+    {
+     "text": "Your guess: A, he swallowed it.",
+     "start": 99.992,
+     "end": 102.153,
+     "words": [
+      {
+       "w": "Your",
+       "start": 99.992,
+       "end": 100.291
+      },
+      {
+       "w": "guess:",
+       "start": 100.291,
+       "end": 100.644
+      },
+      {
+       "w": "A,",
+       "start": 100.874,
+       "end": 101.183
+      },
+      {
+       "w": "he",
+       "start": 101.431,
+       "end": 101.575
+      },
+      {
+       "w": "swallowed",
+       "start": 101.575,
+       "end": 102.008
+      },
+      {
+       "w": "it.",
+       "start": 102.008,
+       "end": 102.153
+      }
+     ]
+    },
+    {
+     "text": "B, a toilet.",
+     "start": 102.385,
+     "end": 103.604,
+     "words": [
+      {
+       "w": "B,",
+       "start": 102.385,
+       "end": 102.787
+      },
+      {
+       "w": "a",
+       "start": 103.018,
+       "end": 103.165
+      },
+      {
+       "w": "toilet.",
+       "start": 103.165,
+       "end": 103.604
+      }
+     ]
+    },
+    {
+     "text": "C, out a window.",
+     "start": 103.86,
+     "end": 105.177,
+     "words": [
+      {
+       "w": "C,",
+       "start": 103.86,
+       "end": 104.273
+      },
+      {
+       "w": "out",
+       "start": 104.508,
+       "end": 104.715
+      },
+      {
+       "w": "a",
+       "start": 104.715,
+       "end": 104.831
+      },
+      {
+       "w": "window.",
+       "start": 104.831,
+       "end": 105.177
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 105.412,
+     "end": 106.296,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 105.412,
+       "end": 105.761
+      },
+      {
+       "w": "your",
+       "start": 105.761,
+       "end": 105.987
+      },
+      {
+       "w": "answer.",
+       "start": 105.987,
+       "end": 106.296
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "battle/vo/line12.mp3",
+   "start": 108.839,
+   "dur": 8.934,
+   "sentences": [
+    {
+     "text": "The answer is B. He dropped it into his cell toilet.",
+     "start": 108.839,
+     "end": 112.273,
+     "words": [
+      {
+       "w": "The",
+       "start": 108.839,
+       "end": 109.113
+      },
+      {
+       "w": "answer",
+       "start": 109.113,
+       "end": 109.569
+      },
+      {
+       "w": "is",
+       "start": 109.569,
+       "end": 109.781
+      },
+      {
+       "w": "B.",
+       "start": 109.781,
+       "end": 109.933
+      },
+      {
+       "w": "He",
+       "start": 109.933,
+       "end": 110.146
+      },
+      {
+       "w": "dropped",
+       "start": 110.146,
+       "end": 110.662
+      },
+      {
+       "w": "it",
+       "start": 110.662,
+       "end": 110.875
+      },
+      {
+       "w": "into",
+       "start": 110.875,
+       "end": 111.209
+      },
+      {
+       "w": "his",
+       "start": 111.209,
+       "end": 111.483
+      },
+      {
+       "w": "cell",
+       "start": 111.483,
+       "end": 111.817
+      },
+      {
+       "w": "toilet.",
+       "start": 111.817,
+       "end": 112.273
+      }
+     ]
+    },
+    {
+     "text": "Remember the key that wrecked the plan?",
+     "start": 112.503,
+     "end": 115.111,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 112.503,
+       "end": 113.086
+      },
+      {
+       "w": "the",
+       "start": 113.086,
+       "end": 113.362
+      },
+      {
+       "w": "key",
+       "start": 113.362,
+       "end": 113.638
+      },
+      {
+       "w": "that",
+       "start": 113.638,
+       "end": 113.976
+      },
+      {
+       "w": "wrecked",
+       "start": 113.976,
+       "end": 114.497
+      },
+      {
+       "w": "the",
+       "start": 114.497,
+       "end": 114.773
+      },
+      {
+       "w": "plan?",
+       "start": 114.773,
+       "end": 115.111
+      }
+     ]
+    },
+    {
+     "text": "Because of it, six armed men never got out.",
+     "start": 115.407,
+     "end": 117.544,
+     "words": [
+      {
+       "w": "Because",
+       "start": 115.407,
+       "end": 115.798
+      },
+      {
+       "w": "of",
+       "start": 115.798,
+       "end": 115.958
+      },
+      {
+       "w": "it,",
+       "start": 115.958,
+       "end": 116.119
+      },
+      {
+       "w": "six",
+       "start": 116.119,
+       "end": 116.326
+      },
+      {
+       "w": "armed",
+       "start": 116.326,
+       "end": 116.625
+      },
+      {
+       "w": "men",
+       "start": 116.625,
+       "end": 116.832
+      },
+      {
+       "w": "never",
+       "start": 116.832,
+       "end": 117.13
+      },
+      {
+       "w": "got",
+       "start": 117.13,
+       "end": 117.337
+      },
+      {
+       "w": "out.",
+       "start": 117.337,
+       "end": 117.544
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "battle/vo/line13.mp3",
+   "start": 117.873,
+   "dur": 11.781,
+   "sentences": [
+    {
+     "text": "On May 4th, the leaders, Coy, Cretzer and Hubbard, were found dead in a corridor.",
+     "start": 117.873,
+     "end": 123.334,
+     "words": [
+      {
+       "w": "On",
+       "start": 117.873,
+       "end": 118.135
+      },
+      {
+       "w": "May",
+       "start": 118.135,
+       "end": 118.471
+      },
+      {
+       "w": "4th,",
+       "start": 118.471,
+       "end": 118.807
+      },
+      {
+       "w": "the",
+       "start": 119.047,
+       "end": 119.267
+      },
+      {
+       "w": "leaders,",
+       "start": 119.267,
+       "end": 119.683
+      },
+      {
+       "w": "Coy,",
+       "start": 119.945,
+       "end": 120.334
+      },
+      {
+       "w": "Cretzer",
+       "start": 120.498,
+       "end": 120.941
+      },
+      {
+       "w": "and",
+       "start": 120.941,
+       "end": 121.176
+      },
+      {
+       "w": "Hubbard,",
+       "start": 121.176,
+       "end": 121.619
+      },
+      {
+       "w": "were",
+       "start": 121.829,
+       "end": 122.08
+      },
+      {
+       "w": "found",
+       "start": 122.08,
+       "end": 122.376
+      },
+      {
+       "w": "dead",
+       "start": 122.376,
+       "end": 122.627
+      },
+      {
+       "w": "in",
+       "start": 122.627,
+       "end": 122.787
+      },
+      {
+       "w": "a",
+       "start": 122.787,
+       "end": 122.901
+      },
+      {
+       "w": "corridor.",
+       "start": 122.901,
+       "end": 123.334
+      }
+     ]
+    },
+    {
+     "text": "Shockley and Thompson went to the gas chamber in 1948.",
+     "start": 123.566,
+     "end": 126.979,
+     "words": [
+      {
+       "w": "Shockley",
+       "start": 123.566,
+       "end": 124.115
+      },
+      {
+       "w": "and",
+       "start": 124.115,
+       "end": 124.376
+      },
+      {
+       "w": "Thompson",
+       "start": 124.376,
+       "end": 124.925
+      },
+      {
+       "w": "went",
+       "start": 124.925,
+       "end": 125.243
+      },
+      {
+       "w": "to",
+       "start": 125.243,
+       "end": 125.446
+      },
+      {
+       "w": "the",
+       "start": 125.446,
+       "end": 125.706
+      },
+      {
+       "w": "gas",
+       "start": 125.706,
+       "end": 125.966
+      },
+      {
+       "w": "chamber",
+       "start": 125.966,
+       "end": 126.458
+      },
+      {
+       "w": "in",
+       "start": 126.458,
+       "end": 126.66
+      },
+      {
+       "w": "1948.",
+       "start": 126.66,
+       "end": 126.979
+      }
+     ]
+    },
+    {
+     "text": "But the sixth man got a different ending.",
+     "start": 127.19,
+     "end": 129.405,
+     "words": [
+      {
+       "w": "But",
+       "start": 127.19,
+       "end": 127.411
+      },
+      {
+       "w": "the",
+       "start": 127.411,
+       "end": 127.633
+      },
+      {
+       "w": "sixth",
+       "start": 127.633,
+       "end": 127.953
+      },
+      {
+       "w": "man",
+       "start": 127.953,
+       "end": 128.174
+      },
+      {
+       "w": "got",
+       "start": 128.174,
+       "end": 128.396
+      },
+      {
+       "w": "a",
+       "start": 128.396,
+       "end": 128.519
+      },
+      {
+       "w": "different",
+       "start": 128.519,
+       "end": 129.036
+      },
+      {
+       "w": "ending.",
+       "start": 129.036,
+       "end": 129.405
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "battle/vo/line14.mp3",
+   "start": 129.754,
+   "dur": 7.367,
+   "sentences": [
+    {
+     "text": "Clarence Carnes was only 19.",
+     "start": 129.754,
+     "end": 132.119,
+     "words": [
+      {
+       "w": "Clarence",
+       "start": 129.754,
+       "end": 130.491
+      },
+      {
+       "w": "Carnes",
+       "start": 130.491,
+       "end": 131.072
+      },
+      {
+       "w": "was",
+       "start": 131.072,
+       "end": 131.421
+      },
+      {
+       "w": "only",
+       "start": 131.421,
+       "end": 131.848
+      },
+      {
+       "w": "19.",
+       "start": 131.848,
+       "end": 132.119
+      }
+     ]
+    },
+    {
+     "text": "The jury spared him from death, and he was the only one of the six to survive.",
+     "start": 132.337,
+     "end": 136.869,
+     "words": [
+      {
+       "w": "The",
+       "start": 132.337,
+       "end": 132.561
+      },
+      {
+       "w": "jury",
+       "start": 132.561,
+       "end": 132.835
+      },
+      {
+       "w": "spared",
+       "start": 132.835,
+       "end": 133.209
+      },
+      {
+       "w": "him",
+       "start": 133.209,
+       "end": 133.433
+      },
+      {
+       "w": "from",
+       "start": 133.433,
+       "end": 133.707
+      },
+      {
+       "w": "death,",
+       "start": 133.707,
+       "end": 134.03
+      },
+      {
+       "w": "and",
+       "start": 134.237,
+       "end": 134.467
+      },
+      {
+       "w": "he",
+       "start": 134.467,
+       "end": 134.646
+      },
+      {
+       "w": "was",
+       "start": 134.646,
+       "end": 134.876
+      },
+      {
+       "w": "the",
+       "start": 134.876,
+       "end": 135.106
+      },
+      {
+       "w": "only",
+       "start": 135.106,
+       "end": 135.387
+      },
+      {
+       "w": "one",
+       "start": 135.387,
+       "end": 135.617
+      },
+      {
+       "w": "of",
+       "start": 135.617,
+       "end": 135.796
+      },
+      {
+       "w": "the",
+       "start": 135.796,
+       "end": 136.026
+      },
+      {
+       "w": "six",
+       "start": 136.026,
+       "end": 136.256
+      },
+      {
+       "w": "to",
+       "start": 136.256,
+       "end": 136.435
+      },
+      {
+       "w": "survive.",
+       "start": 136.435,
+       "end": 136.869
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "battle/vo/line15.mp3",
+   "start": 137.221,
+   "dur": 10.867,
+   "sentences": [
+    {
+     "text": "Sixteen years later, three men left Alcatraz without firing a shot, and were never found.",
+     "start": 137.221,
+     "end": 143.208,
+     "words": [
+      {
+       "w": "Sixteen",
+       "start": 137.221,
+       "end": 137.731
+      },
+      {
+       "w": "years",
+       "start": 137.731,
+       "end": 138.121
+      },
+      {
+       "w": "later,",
+       "start": 138.121,
+       "end": 138.512
+      },
+      {
+       "w": "three",
+       "start": 138.75,
+       "end": 139.16
+      },
+      {
+       "w": "men",
+       "start": 139.16,
+       "end": 139.443
+      },
+      {
+       "w": "left",
+       "start": 139.443,
+       "end": 139.79
+      },
+      {
+       "w": "Alcatraz",
+       "start": 139.79,
+       "end": 140.389
+      },
+      {
+       "w": "without",
+       "start": 140.389,
+       "end": 140.925
+      },
+      {
+       "w": "firing",
+       "start": 140.925,
+       "end": 141.398
+      },
+      {
+       "w": "a",
+       "start": 141.398,
+       "end": 141.555
+      },
+      {
+       "w": "shot,",
+       "start": 141.555,
+       "end": 141.902
+      },
+      {
+       "w": "and",
+       "start": 142.124,
+       "end": 142.336
+      },
+      {
+       "w": "were",
+       "start": 142.336,
+       "end": 142.596
+      },
+      {
+       "w": "never",
+       "start": 142.596,
+       "end": 142.902
+      },
+      {
+       "w": "found.",
+       "start": 142.902,
+       "end": 143.208
+      }
+     ]
+    },
+    {
+     "text": "Watch my Alcatraz Short next, and follow for a new mystery every day.",
+     "start": 143.423,
+     "end": 147.804,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 143.423,
+       "end": 143.801
+      },
+      {
+       "w": "my",
+       "start": 143.801,
+       "end": 144.005
+      },
+      {
+       "w": "Alcatraz",
+       "start": 144.005,
+       "end": 144.557
+      },
+      {
+       "w": "Short",
+       "start": 144.557,
+       "end": 144.935
+      },
+      {
+       "w": "next,",
+       "start": 144.935,
+       "end": 145.255
+      },
+      {
+       "w": "and",
+       "start": 145.523,
+       "end": 145.762
+      },
+      {
+       "w": "follow",
+       "start": 145.762,
+       "end": 146.16
+      },
+      {
+       "w": "for",
+       "start": 146.16,
+       "end": 146.398
+      },
+      {
+       "w": "a",
+       "start": 146.398,
+       "end": 146.531
+      },
+      {
+       "w": "new",
+       "start": 146.531,
+       "end": 146.769
+      },
+      {
+       "w": "mystery",
+       "start": 146.769,
+       "end": 147.22
+      },
+      {
+       "w": "every",
+       "start": 147.22,
+       "end": 147.565
+      },
+      {
+       "w": "day.",
+       "start": 147.565,
+       "end": 147.804
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

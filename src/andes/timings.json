@@ -1,0 +1,2952 @@
+{
+ "total": 175.337,
+ "lines": [
+  {
+   "index": 0,
+   "file": "andes/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.251,
+   "sentences": [
+    {
+     "text": "A plane crashed high in the Andes.",
+     "start": 0.25,
+     "end": 2.411,
+     "words": [
+      {
+       "w": "A",
+       "start": 0.25,
+       "end": 0.394
+      },
+      {
+       "w": "plane",
+       "start": 0.394,
+       "end": 0.769
+      },
+      {
+       "w": "crashed",
+       "start": 0.769,
+       "end": 1.258
+      },
+      {
+       "w": "high",
+       "start": 1.258,
+       "end": 1.575
+      },
+      {
+       "w": "in",
+       "start": 1.575,
+       "end": 1.777
+      },
+      {
+       "w": "the",
+       "start": 1.777,
+       "end": 2.036
+      },
+      {
+       "w": "Andes.",
+       "start": 2.036,
+       "end": 2.411
+      }
+     ]
+    },
+    {
+     "text": "Within ten days, the world stopped looking.",
+     "start": 2.585,
+     "end": 5.285,
+     "words": [
+      {
+       "w": "Within",
+       "start": 2.585,
+       "end": 3.062
+      },
+      {
+       "w": "ten",
+       "start": 3.062,
+       "end": 3.348
+      },
+      {
+       "w": "days,",
+       "start": 3.348,
+       "end": 3.698
+      },
+      {
+       "w": "the",
+       "start": 3.922,
+       "end": 4.141
+      },
+      {
+       "w": "world",
+       "start": 4.141,
+       "end": 4.458
+      },
+      {
+       "w": "stopped",
+       "start": 4.458,
+       "end": 4.871
+      },
+      {
+       "w": "looking.",
+       "start": 4.871,
+       "end": 5.285
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "andes/vo/line1.mp3",
+   "start": 5.601,
+   "dur": 8.072,
+   "sentences": [
+    {
+     "text": "Seventy-two days later, sixteen people came down alive.",
+     "start": 5.601,
+     "end": 9.533,
+     "words": [
+      {
+       "w": "Seventy-two",
+       "start": 5.601,
+       "end": 6.31
+      },
+      {
+       "w": "days",
+       "start": 6.31,
+       "end": 6.649
+      },
+      {
+       "w": "later,",
+       "start": 6.649,
+       "end": 7.049
+      },
+      {
+       "w": "sixteen",
+       "start": 7.298,
+       "end": 7.865
+      },
+      {
+       "w": "people",
+       "start": 7.865,
+       "end": 8.365
+      },
+      {
+       "w": "came",
+       "start": 8.365,
+       "end": 8.732
+      },
+      {
+       "w": "down",
+       "start": 8.732,
+       "end": 9.099
+      },
+      {
+       "w": "alive.",
+       "start": 9.099,
+       "end": 9.533
+      }
+     ]
+    },
+    {
+     "text": "And their rescue began with a note, tied to a rock.",
+     "start": 9.741,
+     "end": 12.689,
+     "words": [
+      {
+       "w": "And",
+       "start": 9.741,
+       "end": 9.946
+      },
+      {
+       "w": "their",
+       "start": 9.946,
+       "end": 10.243
+      },
+      {
+       "w": "rescue",
+       "start": 10.243,
+       "end": 10.586
+      },
+      {
+       "w": "began",
+       "start": 10.586,
+       "end": 10.883
+      },
+      {
+       "w": "with",
+       "start": 10.883,
+       "end": 11.134
+      },
+      {
+       "w": "a",
+       "start": 11.134,
+       "end": 11.248
+      },
+      {
+       "w": "note,",
+       "start": 11.248,
+       "end": 11.499
+      },
+      {
+       "w": "tied",
+       "start": 11.701,
+       "end": 12.021
+      },
+      {
+       "w": "to",
+       "start": 12.021,
+       "end": 12.224
+      },
+      {
+       "w": "a",
+       "start": 12.224,
+       "end": 12.369
+      },
+      {
+       "w": "rock.",
+       "start": 12.369,
+       "end": 12.689
+      }
+     ]
+    },
+    {
+     "text": "How?",
+     "start": 12.923,
+     "end": 13.411,
+     "words": [
+      {
+       "w": "How?",
+       "start": 12.923,
+       "end": 13.411
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "andes/vo/line2.mp3",
+   "start": 13.772,
+   "dur": 13.035,
+   "sentences": [
+    {
+     "text": "Friday the 13th, October 1972.",
+     "start": 13.772,
+     "end": 15.027,
+     "words": [
+      {
+       "w": "Friday",
+       "start": 13.772,
+       "end": 14.071
+      },
+      {
+       "w": "the",
+       "start": 14.071,
+       "end": 14.25
+      },
+      {
+       "w": "13th,",
+       "start": 14.25,
+       "end": 14.469
+      },
+      {
+       "w": "October",
+       "start": 14.469,
+       "end": 14.808
+      },
+      {
+       "w": "1972.",
+       "start": 14.808,
+       "end": 15.027
+      }
+     ]
+    },
+    {
+     "text": "A Uruguayan Air Force plane carries a young rugby team, their friends and family from Uruguay to Chile, across the Andes.",
+     "start": 15.245,
+     "end": 24.75,
+     "words": [
+      {
+       "w": "A",
+       "start": 15.245,
+       "end": 15.327
+      },
+      {
+       "w": "Uruguayan",
+       "start": 15.327,
+       "end": 15.67
+      },
+      {
+       "w": "Air",
+       "start": 15.67,
+       "end": 15.816
+      },
+      {
+       "w": "Force",
+       "start": 15.816,
+       "end": 16.029
+      },
+      {
+       "w": "plane",
+       "start": 16.029,
+       "end": 16.241
+      },
+      {
+       "w": "carries",
+       "start": 16.241,
+       "end": 16.518
+      },
+      {
+       "w": "a",
+       "start": 16.518,
+       "end": 16.6
+      },
+      {
+       "w": "young",
+       "start": 16.6,
+       "end": 16.812
+      },
+      {
+       "w": "rugby",
+       "start": 16.812,
+       "end": 17.024
+      },
+      {
+       "w": "team,",
+       "start": 17.024,
+       "end": 17.204
+      },
+      {
+       "w": "their",
+       "start": 17.418,
+       "end": 17.827
+      },
+      {
+       "w": "friends",
+       "start": 17.827,
+       "end": 18.362
+      },
+      {
+       "w": "and",
+       "start": 18.362,
+       "end": 18.646
+      },
+      {
+       "w": "family",
+       "start": 18.646,
+       "end": 19.118
+      },
+      {
+       "w": "from",
+       "start": 19.118,
+       "end": 19.464
+      },
+      {
+       "w": "Uruguay",
+       "start": 19.464,
+       "end": 19.999
+      },
+      {
+       "w": "to",
+       "start": 19.999,
+       "end": 20.22
+      },
+      {
+       "w": "Chile,",
+       "start": 20.22,
+       "end": 20.629
+      },
+      {
+       "w": "across",
+       "start": 20.804,
+       "end": 22.404
+      },
+      {
+       "w": "the",
+       "start": 22.404,
+       "end": 23.363
+      },
+      {
+       "w": "Andes.",
+       "start": 23.363,
+       "end": 24.75
+      }
+     ]
+    },
+    {
+     "text": "Forty-five people on board.",
+     "start": 24.975,
+     "end": 26.525,
+     "words": [
+      {
+       "w": "Forty-five",
+       "start": 24.975,
+       "end": 25.556
+      },
+      {
+       "w": "people",
+       "start": 25.556,
+       "end": 25.971
+      },
+      {
+       "w": "on",
+       "start": 25.971,
+       "end": 26.165
+      },
+      {
+       "w": "board.",
+       "start": 26.165,
+       "end": 26.525
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "andes/vo/line3.mp3",
+   "start": 26.908,
+   "dur": 12.696,
+   "sentences": [
+    {
+     "text": "In thick cloud, the co-pilot believes they are already past the mountains.",
+     "start": 26.908,
+     "end": 31.231,
+     "words": [
+      {
+       "w": "In",
+       "start": 26.908,
+       "end": 27.022
+      },
+      {
+       "w": "thick",
+       "start": 27.022,
+       "end": 27.235
+      },
+      {
+       "w": "cloud,",
+       "start": 27.235,
+       "end": 27.447
+      },
+      {
+       "w": "the",
+       "start": 27.606,
+       "end": 27.871
+      },
+      {
+       "w": "co-pilot",
+       "start": 27.871,
+       "end": 28.372
+      },
+      {
+       "w": "believes",
+       "start": 28.372,
+       "end": 28.932
+      },
+      {
+       "w": "they",
+       "start": 28.932,
+       "end": 29.256
+      },
+      {
+       "w": "are",
+       "start": 29.256,
+       "end": 29.521
+      },
+      {
+       "w": "already",
+       "start": 29.521,
+       "end": 30.022
+      },
+      {
+       "w": "past",
+       "start": 30.022,
+       "end": 30.346
+      },
+      {
+       "w": "the",
+       "start": 30.346,
+       "end": 30.612
+      },
+      {
+       "w": "mountains.",
+       "start": 30.612,
+       "end": 31.231
+      }
+     ]
+    },
+    {
+     "text": "They are not.",
+     "start": 31.446,
+     "end": 32.151,
+     "words": [
+      {
+       "w": "They",
+       "start": 31.446,
+       "end": 31.714
+      },
+      {
+       "w": "are",
+       "start": 31.714,
+       "end": 31.932
+      },
+      {
+       "w": "not.",
+       "start": 31.932,
+       "end": 32.151
+      }
+     ]
+    },
+    {
+     "text": "A wing hits a ridge, the tail tears away, and the cabin slides down a glacier, nearly 12,000 feet up.",
+     "start": 32.349,
+     "end": 39.392,
+     "words": [
+      {
+       "w": "A",
+       "start": 32.349,
+       "end": 32.488
+      },
+      {
+       "w": "wing",
+       "start": 32.488,
+       "end": 32.794
+      },
+      {
+       "w": "hits",
+       "start": 32.794,
+       "end": 33.101
+      },
+      {
+       "w": "a",
+       "start": 33.101,
+       "end": 33.24
+      },
+      {
+       "w": "ridge,",
+       "start": 33.24,
+       "end": 33.602
+      },
+      {
+       "w": "the",
+       "start": 33.823,
+       "end": 34.083
+      },
+      {
+       "w": "tail",
+       "start": 34.083,
+       "end": 34.4
+      },
+      {
+       "w": "tears",
+       "start": 34.4,
+       "end": 34.776
+      },
+      {
+       "w": "away,",
+       "start": 34.776,
+       "end": 35.093
+      },
+      {
+       "w": "and",
+       "start": 35.35,
+       "end": 35.572
+      },
+      {
+       "w": "the",
+       "start": 35.572,
+       "end": 35.795
+      },
+      {
+       "w": "cabin",
+       "start": 35.795,
+       "end": 36.117
+      },
+      {
+       "w": "slides",
+       "start": 36.117,
+       "end": 36.488
+      },
+      {
+       "w": "down",
+       "start": 36.488,
+       "end": 36.76
+      },
+      {
+       "w": "a",
+       "start": 36.76,
+       "end": 36.883
+      },
+      {
+       "w": "glacier,",
+       "start": 36.883,
+       "end": 37.304
+      },
+      {
+       "w": "nearly",
+       "start": 37.527,
+       "end": 37.964
+      },
+      {
+       "w": "12,000",
+       "start": 37.964,
+       "end": 38.868
+      },
+      {
+       "w": "feet",
+       "start": 38.868,
+       "end": 39.188
+      },
+      {
+       "w": "up.",
+       "start": 39.188,
+       "end": 39.392
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "andes/vo/line4.mp3",
+   "start": 39.703,
+   "dur": 8.464,
+   "sentences": [
+    {
+     "text": "Thirty-three are still alive that first night.",
+     "start": 39.703,
+     "end": 42.33,
+     "words": [
+      {
+       "w": "Thirty-three",
+       "start": 39.703,
+       "end": 40.38
+      },
+      {
+       "w": "are",
+       "start": 40.38,
+       "end": 40.624
+      },
+      {
+       "w": "still",
+       "start": 40.624,
+       "end": 40.976
+      },
+      {
+       "w": "alive",
+       "start": 40.976,
+       "end": 41.328
+      },
+      {
+       "w": "that",
+       "start": 41.328,
+       "end": 41.626
+      },
+      {
+       "w": "first",
+       "start": 41.626,
+       "end": 41.978
+      },
+      {
+       "w": "night.",
+       "start": 41.978,
+       "end": 42.33
+      }
+     ]
+    },
+    {
+     "text": "No heat.",
+     "start": 42.554,
+     "end": 43.22,
+     "words": [
+      {
+       "w": "No",
+       "start": 42.554,
+       "end": 42.813
+      },
+      {
+       "w": "heat.",
+       "start": 42.813,
+       "end": 43.22
+      }
+     ]
+    },
+    {
+     "text": "No winter clothes.",
+     "start": 43.517,
+     "end": 44.613,
+     "words": [
+      {
+       "w": "No",
+       "start": 43.517,
+       "end": 43.714
+      },
+      {
+       "w": "winter",
+       "start": 43.714,
+       "end": 44.135
+      },
+      {
+       "w": "clothes.",
+       "start": 44.135,
+       "end": 44.613
+      }
+     ]
+    },
+    {
+     "text": "Far below freezing.",
+     "start": 44.854,
+     "end": 46.159,
+     "words": [
+      {
+       "w": "Far",
+       "start": 44.854,
+       "end": 45.14
+      },
+      {
+       "w": "below",
+       "start": 45.14,
+       "end": 45.554
+      },
+      {
+       "w": "freezing.",
+       "start": 45.554,
+       "end": 46.159
+      }
+     ]
+    },
+    {
+     "text": "How do you survive up here?",
+     "start": 46.38,
+     "end": 47.938,
+     "words": [
+      {
+       "w": "How",
+       "start": 46.38,
+       "end": 46.614
+      },
+      {
+       "w": "do",
+       "start": 46.614,
+       "end": 46.796
+      },
+      {
+       "w": "you",
+       "start": 46.796,
+       "end": 47.029
+      },
+      {
+       "w": "survive",
+       "start": 47.029,
+       "end": 47.471
+      },
+      {
+       "w": "up",
+       "start": 47.471,
+       "end": 47.652
+      },
+      {
+       "w": "here?",
+       "start": 47.652,
+       "end": 47.938
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "andes/vo/line5.mp3",
+   "start": 48.267,
+   "dur": 17.006,
+   "sentences": [
+    {
+     "text": "They tear the covers off the seats for blankets.",
+     "start": 48.267,
+     "end": 50.866,
+     "words": [
+      {
+       "w": "They",
+       "start": 48.267,
+       "end": 48.539
+      },
+      {
+       "w": "tear",
+       "start": 48.539,
+       "end": 48.811
+      },
+      {
+       "w": "the",
+       "start": 48.811,
+       "end": 49.034
+      },
+      {
+       "w": "covers",
+       "start": 49.034,
+       "end": 49.405
+      },
+      {
+       "w": "off",
+       "start": 49.405,
+       "end": 49.628
+      },
+      {
+       "w": "the",
+       "start": 49.628,
+       "end": 49.851
+      },
+      {
+       "w": "seats",
+       "start": 49.851,
+       "end": 50.173
+      },
+      {
+       "w": "for",
+       "start": 50.173,
+       "end": 50.396
+      },
+      {
+       "w": "blankets.",
+       "start": 50.396,
+       "end": 50.866
+      }
+     ]
+    },
+    {
+     "text": "But snow is everywhere, and there is no fire.",
+     "start": 51.089,
+     "end": 53.931,
+     "words": [
+      {
+       "w": "But",
+       "start": 51.089,
+       "end": 51.353
+      },
+      {
+       "w": "snow",
+       "start": 51.353,
+       "end": 51.676
+      },
+      {
+       "w": "is",
+       "start": 51.676,
+       "end": 51.881
+      },
+      {
+       "w": "everywhere,",
+       "start": 51.881,
+       "end": 52.556
+      },
+      {
+       "w": "and",
+       "start": 52.759,
+       "end": 52.983
+      },
+      {
+       "w": "there",
+       "start": 52.983,
+       "end": 53.307
+      },
+      {
+       "w": "is",
+       "start": 53.307,
+       "end": 53.482
+      },
+      {
+       "w": "no",
+       "start": 53.482,
+       "end": 53.657
+      },
+      {
+       "w": "fire.",
+       "start": 53.657,
+       "end": 53.931
+      }
+     ]
+    },
+    {
+     "text": "Here is your guess.",
+     "start": 54.151,
+     "end": 54.969,
+     "words": [
+      {
+       "w": "Here",
+       "start": 54.151,
+       "end": 54.365
+      },
+      {
+       "w": "is",
+       "start": 54.365,
+       "end": 54.502
+      },
+      {
+       "w": "your",
+       "start": 54.502,
+       "end": 54.716
+      },
+      {
+       "w": "guess.",
+       "start": 54.716,
+       "end": 54.969
+      }
+     ]
+    },
+    {
+     "text": "How did they get drinking water?",
+     "start": 55.18,
+     "end": 57.162,
+     "words": [
+      {
+       "w": "How",
+       "start": 55.18,
+       "end": 55.435
+      },
+      {
+       "w": "did",
+       "start": 55.435,
+       "end": 55.689
+      },
+      {
+       "w": "they",
+       "start": 55.689,
+       "end": 56.001
+      },
+      {
+       "w": "get",
+       "start": 56.001,
+       "end": 56.256
+      },
+      {
+       "w": "drinking",
+       "start": 56.256,
+       "end": 56.794
+      },
+      {
+       "w": "water?",
+       "start": 56.794,
+       "end": 57.162
+      }
+     ]
+    },
+    {
+     "text": "A, a radio battery.",
+     "start": 57.374,
+     "end": 58.991,
+     "words": [
+      {
+       "w": "A,",
+       "start": 57.374,
+       "end": 58.391
+      },
+      {
+       "w": "a",
+       "start": 58.597,
+       "end": 58.653
+      },
+      {
+       "w": "radio",
+       "start": 58.653,
+       "end": 58.799
+      },
+      {
+       "w": "battery.",
+       "start": 58.799,
+       "end": 58.991
+      }
+     ]
+    },
+    {
+     "text": "B, metal trays in the sun.",
+     "start": 59.209,
+     "end": 61.351,
+     "words": [
+      {
+       "w": "B,",
+       "start": 59.209,
+       "end": 60.69
+      },
+      {
+       "w": "metal",
+       "start": 60.893,
+       "end": 61.01
+      },
+      {
+       "w": "trays",
+       "start": 61.01,
+       "end": 61.126
+      },
+      {
+       "w": "in",
+       "start": 61.126,
+       "end": 61.189
+      },
+      {
+       "w": "the",
+       "start": 61.189,
+       "end": 61.27
+      },
+      {
+       "w": "sun.",
+       "start": 61.27,
+       "end": 61.351
+      }
+     ]
+    },
+    {
+     "text": "C, body heat.",
+     "start": 61.596,
+     "end": 62.308,
+     "words": [
+      {
+       "w": "C,",
+       "start": 61.596,
+       "end": 61.728
+      },
+      {
+       "w": "body",
+       "start": 61.728,
+       "end": 62.018
+      },
+      {
+       "w": "heat.",
+       "start": 62.018,
+       "end": 62.308
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 62.515,
+     "end": 63.43,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 62.515,
+       "end": 62.876
+      },
+      {
+       "w": "your",
+       "start": 62.876,
+       "end": 63.111
+      },
+      {
+       "w": "answer.",
+       "start": 63.111,
+       "end": 63.43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "andes/vo/line6.mp3",
+   "start": 65.372,
+   "dur": 7.993,
+   "sentences": [
+    {
+     "text": "The answer is B. They bent thin metal from the seats into trays.",
+     "start": 65.372,
+     "end": 69.891,
+     "words": [
+      {
+       "w": "The",
+       "start": 65.372,
+       "end": 65.665
+      },
+      {
+       "w": "answer",
+       "start": 65.665,
+       "end": 66.153
+      },
+      {
+       "w": "is",
+       "start": 66.153,
+       "end": 66.38
+      },
+      {
+       "w": "B.",
+       "start": 66.38,
+       "end": 66.543
+      },
+      {
+       "w": "They",
+       "start": 66.543,
+       "end": 66.9
+      },
+      {
+       "w": "bent",
+       "start": 66.9,
+       "end": 67.258
+      },
+      {
+       "w": "thin",
+       "start": 67.258,
+       "end": 67.616
+      },
+      {
+       "w": "metal",
+       "start": 67.616,
+       "end": 68.038
+      },
+      {
+       "w": "from",
+       "start": 68.038,
+       "end": 68.396
+      },
+      {
+       "w": "the",
+       "start": 68.396,
+       "end": 68.688
+      },
+      {
+       "w": "seats",
+       "start": 68.688,
+       "end": 69.111
+      },
+      {
+       "w": "into",
+       "start": 69.111,
+       "end": 69.469
+      },
+      {
+       "w": "trays.",
+       "start": 69.469,
+       "end": 69.891
+      }
+     ]
+    },
+    {
+     "text": "The sun melted the snow, and it dripped into bottles.",
+     "start": 70.128,
+     "end": 73.145,
+     "words": [
+      {
+       "w": "The",
+       "start": 70.128,
+       "end": 70.366
+      },
+      {
+       "w": "sun",
+       "start": 70.366,
+       "end": 70.604
+      },
+      {
+       "w": "melted",
+       "start": 70.604,
+       "end": 71.001
+      },
+      {
+       "w": "the",
+       "start": 71.001,
+       "end": 71.239
+      },
+      {
+       "w": "snow,",
+       "start": 71.239,
+       "end": 71.53
+      },
+      {
+       "w": "and",
+       "start": 71.53,
+       "end": 71.769
+      },
+      {
+       "w": "it",
+       "start": 71.769,
+       "end": 71.954
+      },
+      {
+       "w": "dripped",
+       "start": 71.954,
+       "end": 72.404
+      },
+      {
+       "w": "into",
+       "start": 72.404,
+       "end": 72.695
+      },
+      {
+       "w": "bottles.",
+       "start": 72.695,
+       "end": 73.145
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "andes/vo/line7.mp3",
+   "start": 73.466,
+   "dur": 8.464,
+   "sentences": [
+    {
+     "text": "On day eleven, they got a small radio working, and heard the news.",
+     "start": 73.466,
+     "end": 77.416,
+     "words": [
+      {
+       "w": "On",
+       "start": 73.466,
+       "end": 73.684
+      },
+      {
+       "w": "day",
+       "start": 73.684,
+       "end": 73.965
+      },
+      {
+       "w": "eleven,",
+       "start": 73.965,
+       "end": 74.432
+      },
+      {
+       "w": "they",
+       "start": 74.682,
+       "end": 74.945
+      },
+      {
+       "w": "got",
+       "start": 74.945,
+       "end": 75.16
+      },
+      {
+       "w": "a",
+       "start": 75.16,
+       "end": 75.28
+      },
+      {
+       "w": "small",
+       "start": 75.28,
+       "end": 75.59
+      },
+      {
+       "w": "radio",
+       "start": 75.59,
+       "end": 75.901
+      },
+      {
+       "w": "working,",
+       "start": 75.901,
+       "end": 76.307
+      },
+      {
+       "w": "and",
+       "start": 76.468,
+       "end": 76.672
+      },
+      {
+       "w": "heard",
+       "start": 76.672,
+       "end": 76.965
+      },
+      {
+       "w": "the",
+       "start": 76.965,
+       "end": 77.168
+      },
+      {
+       "w": "news.",
+       "start": 77.168,
+       "end": 77.416
+      }
+     ]
+    },
+    {
+     "text": "The search had been called off.",
+     "start": 77.644,
+     "end": 79.174,
+     "words": [
+      {
+       "w": "The",
+       "start": 77.644,
+       "end": 77.847
+      },
+      {
+       "w": "search",
+       "start": 77.847,
+       "end": 78.184
+      },
+      {
+       "w": "had",
+       "start": 78.184,
+       "end": 78.387
+      },
+      {
+       "w": "been",
+       "start": 78.387,
+       "end": 78.634
+      },
+      {
+       "w": "called",
+       "start": 78.634,
+       "end": 78.971
+      },
+      {
+       "w": "off.",
+       "start": 78.971,
+       "end": 79.174
+      }
+     ]
+    },
+    {
+     "text": "The world thought they were dead.",
+     "start": 79.385,
+     "end": 80.741,
+     "words": [
+      {
+       "w": "The",
+       "start": 79.385,
+       "end": 79.554
+      },
+      {
+       "w": "world",
+       "start": 79.554,
+       "end": 79.799
+      },
+      {
+       "w": "thought",
+       "start": 79.799,
+       "end": 80.119
+      },
+      {
+       "w": "they",
+       "start": 80.119,
+       "end": 80.327
+      },
+      {
+       "w": "were",
+       "start": 80.327,
+       "end": 80.534
+      },
+      {
+       "w": "dead.",
+       "start": 80.534,
+       "end": 80.741
+      }
+     ]
+    },
+    {
+     "text": "So what now?",
+     "start": 80.956,
+     "end": 81.7,
+     "words": [
+      {
+       "w": "So",
+       "start": 80.956,
+       "end": 81.149
+      },
+      {
+       "w": "what",
+       "start": 81.149,
+       "end": 81.452
+      },
+      {
+       "w": "now?",
+       "start": 81.452,
+       "end": 81.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "andes/vo/line8.mp3",
+   "start": 82.03,
+   "dur": 8.699,
+   "sentences": [
+    {
+     "text": "The little food they had ran out.",
+     "start": 82.03,
+     "end": 83.994,
+     "words": [
+      {
+       "w": "The",
+       "start": 82.03,
+       "end": 82.272
+      },
+      {
+       "w": "little",
+       "start": 82.272,
+       "end": 82.676
+      },
+      {
+       "w": "food",
+       "start": 82.676,
+       "end": 82.972
+      },
+      {
+       "w": "they",
+       "start": 82.972,
+       "end": 83.268
+      },
+      {
+       "w": "had",
+       "start": 83.268,
+       "end": 83.51
+      },
+      {
+       "w": "ran",
+       "start": 83.51,
+       "end": 83.752
+      },
+      {
+       "w": "out.",
+       "start": 83.752,
+       "end": 83.994
+      }
+     ]
+    },
+    {
+     "text": "They made a pact: if I die, use my body so the others can live.",
+     "start": 84.164,
+     "end": 88.098,
+     "words": [
+      {
+       "w": "They",
+       "start": 84.164,
+       "end": 84.413
+      },
+      {
+       "w": "made",
+       "start": 84.413,
+       "end": 84.662
+      },
+      {
+       "w": "a",
+       "start": 84.662,
+       "end": 84.775
+      },
+      {
+       "w": "pact:",
+       "start": 84.775,
+       "end": 85.023
+      },
+      {
+       "w": "if",
+       "start": 85.209,
+       "end": 85.439
+      },
+      {
+       "w": "I",
+       "start": 85.439,
+       "end": 85.604
+      },
+      {
+       "w": "die,",
+       "start": 85.604,
+       "end": 85.9
+      },
+      {
+       "w": "use",
+       "start": 86.12,
+       "end": 86.348
+      },
+      {
+       "w": "my",
+       "start": 86.348,
+       "end": 86.526
+      },
+      {
+       "w": "body",
+       "start": 86.526,
+       "end": 86.805
+      },
+      {
+       "w": "so",
+       "start": 86.805,
+       "end": 86.982
+      },
+      {
+       "w": "the",
+       "start": 86.982,
+       "end": 87.21
+      },
+      {
+       "w": "others",
+       "start": 87.21,
+       "end": 87.591
+      },
+      {
+       "w": "can",
+       "start": 87.591,
+       "end": 87.819
+      },
+      {
+       "w": "live.",
+       "start": 87.819,
+       "end": 88.098
+      }
+     ]
+    },
+    {
+     "text": "It was the hardest choice of their lives.",
+     "start": 88.306,
+     "end": 90.483,
+     "words": [
+      {
+       "w": "It",
+       "start": 88.306,
+       "end": 88.475
+      },
+      {
+       "w": "was",
+       "start": 88.475,
+       "end": 88.693
+      },
+      {
+       "w": "the",
+       "start": 88.693,
+       "end": 88.911
+      },
+      {
+       "w": "hardest",
+       "start": 88.911,
+       "end": 89.322
+      },
+      {
+       "w": "choice",
+       "start": 89.322,
+       "end": 89.685
+      },
+      {
+       "w": "of",
+       "start": 89.685,
+       "end": 89.854
+      },
+      {
+       "w": "their",
+       "start": 89.854,
+       "end": 90.168
+      },
+      {
+       "w": "lives.",
+       "start": 90.168,
+       "end": 90.483
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "andes/vo/line9.mp3",
+   "start": 90.828,
+   "dur": 9.3,
+   "sentences": [
+    {
+     "text": "Then, one night in late October, an avalanche buried the plane while they slept.",
+     "start": 90.828,
+     "end": 95.822,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 90.828,
+       "end": 91.308
+      },
+      {
+       "w": "one",
+       "start": 91.603,
+       "end": 91.833
+      },
+      {
+       "w": "night",
+       "start": 91.833,
+       "end": 92.166
+      },
+      {
+       "w": "in",
+       "start": 92.166,
+       "end": 92.345
+      },
+      {
+       "w": "late",
+       "start": 92.345,
+       "end": 92.627
+      },
+      {
+       "w": "October,",
+       "start": 92.627,
+       "end": 93.062
+      },
+      {
+       "w": "an",
+       "start": 93.279,
+       "end": 93.454
+      },
+      {
+       "w": "avalanche",
+       "start": 93.454,
+       "end": 93.977
+      },
+      {
+       "w": "buried",
+       "start": 93.977,
+       "end": 94.351
+      },
+      {
+       "w": "the",
+       "start": 94.351,
+       "end": 94.576
+      },
+      {
+       "w": "plane",
+       "start": 94.576,
+       "end": 94.9
+      },
+      {
+       "w": "while",
+       "start": 94.9,
+       "end": 95.224
+      },
+      {
+       "w": "they",
+       "start": 95.224,
+       "end": 95.498
+      },
+      {
+       "w": "slept.",
+       "start": 95.498,
+       "end": 95.822
+      }
+     ]
+    },
+    {
+     "text": "Eight more died.",
+     "start": 96.053,
+     "end": 97.013,
+     "words": [
+      {
+       "w": "Eight",
+       "start": 96.053,
+       "end": 96.41
+      },
+      {
+       "w": "more",
+       "start": 96.41,
+       "end": 96.711
+      },
+      {
+       "w": "died.",
+       "start": 96.711,
+       "end": 97.013
+      }
+     ]
+    },
+    {
+     "text": "No one was coming.",
+     "start": 97.214,
+     "end": 98.19,
+     "words": [
+      {
+       "w": "No",
+       "start": 97.214,
+       "end": 97.385
+      },
+      {
+       "w": "one",
+       "start": 97.385,
+       "end": 97.604
+      },
+      {
+       "w": "was",
+       "start": 97.604,
+       "end": 97.824
+      },
+      {
+       "w": "coming.",
+       "start": 97.824,
+       "end": 98.19
+      }
+     ]
+    },
+    {
+     "text": "So they decided to walk out.",
+     "start": 98.407,
+     "end": 99.898,
+     "words": [
+      {
+       "w": "So",
+       "start": 98.407,
+       "end": 98.576
+      },
+      {
+       "w": "they",
+       "start": 98.576,
+       "end": 98.84
+      },
+      {
+       "w": "decided",
+       "start": 98.84,
+       "end": 99.249
+      },
+      {
+       "w": "to",
+       "start": 99.249,
+       "end": 99.417
+      },
+      {
+       "w": "walk",
+       "start": 99.417,
+       "end": 99.682
+      },
+      {
+       "w": "out.",
+       "start": 99.682,
+       "end": 99.898
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "andes/vo/line10.mp3",
+   "start": 100.228,
+   "dur": 11.99,
+   "sentences": [
+    {
+     "text": "December 12th.",
+     "start": 100.228,
+     "end": 101.296,
+     "words": [
+      {
+       "w": "December",
+       "start": 100.228,
+       "end": 100.904
+      },
+      {
+       "w": "12th.",
+       "start": 100.904,
+       "end": 101.296
+      }
+     ]
+    },
+    {
+     "text": "Three of them set off.",
+     "start": 101.529,
+     "end": 102.821,
+     "words": [
+      {
+       "w": "Three",
+       "start": 101.529,
+       "end": 101.872
+      },
+      {
+       "w": "of",
+       "start": 101.872,
+       "end": 102.056
+      },
+      {
+       "w": "them",
+       "start": 102.056,
+       "end": 102.346
+      },
+      {
+       "w": "set",
+       "start": 102.346,
+       "end": 102.584
+      },
+      {
+       "w": "off.",
+       "start": 102.584,
+       "end": 102.821
+      }
+     ]
+    },
+    {
+     "text": "One turned back to save food.",
+     "start": 103.04,
+     "end": 104.828,
+     "words": [
+      {
+       "w": "One",
+       "start": 103.04,
+       "end": 103.292
+      },
+      {
+       "w": "turned",
+       "start": 103.292,
+       "end": 103.711
+      },
+      {
+       "w": "back",
+       "start": 103.711,
+       "end": 104.018
+      },
+      {
+       "w": "to",
+       "start": 104.018,
+       "end": 104.213
+      },
+      {
+       "w": "save",
+       "start": 104.213,
+       "end": 104.52
+      },
+      {
+       "w": "food.",
+       "start": 104.52,
+       "end": 104.828
+      }
+     ]
+    },
+    {
+     "text": "Nando Parrado, who had lost his mother and sister on the mountain, and Roberto Canessa, a medical student, kept going.",
+     "start": 105.058,
+     "end": 111.958,
+     "words": [
+      {
+       "w": "Nando",
+       "start": 105.058,
+       "end": 105.475
+      },
+      {
+       "w": "Parrado,",
+       "start": 105.475,
+       "end": 106.021
+      },
+      {
+       "w": "who",
+       "start": 106.235,
+       "end": 106.419
+      },
+      {
+       "w": "had",
+       "start": 106.419,
+       "end": 106.604
+      },
+      {
+       "w": "lost",
+       "start": 106.604,
+       "end": 106.83
+      },
+      {
+       "w": "his",
+       "start": 106.83,
+       "end": 107.015
+      },
+      {
+       "w": "mother",
+       "start": 107.015,
+       "end": 107.323
+      },
+      {
+       "w": "and",
+       "start": 107.323,
+       "end": 107.508
+      },
+      {
+       "w": "sister",
+       "start": 107.508,
+       "end": 107.816
+      },
+      {
+       "w": "on",
+       "start": 107.816,
+       "end": 107.96
+      },
+      {
+       "w": "the",
+       "start": 107.96,
+       "end": 108.145
+      },
+      {
+       "w": "mountain,",
+       "start": 108.145,
+       "end": 108.536
+      },
+      {
+       "w": "and",
+       "start": 108.801,
+       "end": 109.057
+      },
+      {
+       "w": "Roberto",
+       "start": 109.057,
+       "end": 109.54
+      },
+      {
+       "w": "Canessa,",
+       "start": 109.54,
+       "end": 110.022
+      },
+      {
+       "w": "a",
+       "start": 110.222,
+       "end": 110.335
+      },
+      {
+       "w": "medical",
+       "start": 110.335,
+       "end": 110.72
+      },
+      {
+       "w": "student,",
+       "start": 110.72,
+       "end": 111.104
+      },
+      {
+       "w": "kept",
+       "start": 111.329,
+       "end": 111.617
+      },
+      {
+       "w": "going.",
+       "start": 111.617,
+       "end": 111.958
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "andes/vo/line11.mp3",
+   "start": 112.318,
+   "dur": 10.397,
+   "sentences": [
+    {
+     "text": "Parrado climbed to the top of the mountain ahead, hoping to see the green fields of Chile.",
+     "start": 112.318,
+     "end": 117.183,
+     "words": [
+      {
+       "w": "Parrado",
+       "start": 112.318,
+       "end": 112.712
+      },
+      {
+       "w": "climbed",
+       "start": 112.712,
+       "end": 113.105
+      },
+      {
+       "w": "to",
+       "start": 113.105,
+       "end": 113.268
+      },
+      {
+       "w": "the",
+       "start": 113.268,
+       "end": 113.476
+      },
+      {
+       "w": "top",
+       "start": 113.476,
+       "end": 113.684
+      },
+      {
+       "w": "of",
+       "start": 113.684,
+       "end": 113.846
+      },
+      {
+       "w": "the",
+       "start": 113.846,
+       "end": 114.055
+      },
+      {
+       "w": "mountain",
+       "start": 114.055,
+       "end": 114.495
+      },
+      {
+       "w": "ahead,",
+       "start": 114.495,
+       "end": 114.796
+      },
+      {
+       "w": "hoping",
+       "start": 115.084,
+       "end": 115.442
+      },
+      {
+       "w": "to",
+       "start": 115.442,
+       "end": 115.609
+      },
+      {
+       "w": "see",
+       "start": 115.609,
+       "end": 115.824
+      },
+      {
+       "w": "the",
+       "start": 115.824,
+       "end": 116.038
+      },
+      {
+       "w": "green",
+       "start": 116.038,
+       "end": 116.349
+      },
+      {
+       "w": "fields",
+       "start": 116.349,
+       "end": 116.706
+      },
+      {
+       "w": "of",
+       "start": 116.706,
+       "end": 116.873
+      },
+      {
+       "w": "Chile.",
+       "start": 116.873,
+       "end": 117.183
+      }
+     ]
+    },
+    {
+     "text": "He saw only snow-covered peaks, in every direction.",
+     "start": 117.395,
+     "end": 121.083,
+     "words": [
+      {
+       "w": "He",
+       "start": 117.395,
+       "end": 117.628
+      },
+      {
+       "w": "saw",
+       "start": 117.628,
+       "end": 117.927
+      },
+      {
+       "w": "only",
+       "start": 117.927,
+       "end": 118.293
+      },
+      {
+       "w": "snow-covered",
+       "start": 118.293,
+       "end": 119.124
+      },
+      {
+       "w": "peaks,",
+       "start": 119.124,
+       "end": 119.556
+      },
+      {
+       "w": "in",
+       "start": 119.777,
+       "end": 120
+      },
+      {
+       "w": "every",
+       "start": 120,
+       "end": 120.414
+      },
+      {
+       "w": "direction.",
+       "start": 120.414,
+       "end": 121.083
+      }
+     ]
+    },
+    {
+     "text": "Would they ever get out?",
+     "start": 121.31,
+     "end": 122.715,
+     "words": [
+      {
+       "w": "Would",
+       "start": 121.31,
+       "end": 121.655
+      },
+      {
+       "w": "they",
+       "start": 121.655,
+       "end": 121.946
+      },
+      {
+       "w": "ever",
+       "start": 121.946,
+       "end": 122.238
+      },
+      {
+       "w": "get",
+       "start": 122.238,
+       "end": 122.476
+      },
+      {
+       "w": "out?",
+       "start": 122.476,
+       "end": 122.715
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "andes/vo/line12.mp3",
+   "start": 122.815,
+   "dur": 7.445,
+   "sentences": [
+    {
+     "text": "After more than a week of walking, they reached a river and a green valley.",
+     "start": 122.815,
+     "end": 127.182,
+     "words": [
+      {
+       "w": "After",
+       "start": 122.815,
+       "end": 123.158
+      },
+      {
+       "w": "more",
+       "start": 123.158,
+       "end": 123.448
+      },
+      {
+       "w": "than",
+       "start": 123.448,
+       "end": 123.738
+      },
+      {
+       "w": "a",
+       "start": 123.738,
+       "end": 123.87
+      },
+      {
+       "w": "week",
+       "start": 123.87,
+       "end": 124.16
+      },
+      {
+       "w": "of",
+       "start": 124.16,
+       "end": 124.345
+      },
+      {
+       "w": "walking,",
+       "start": 124.345,
+       "end": 124.794
+      },
+      {
+       "w": "they",
+       "start": 125.083,
+       "end": 125.345
+      },
+      {
+       "w": "reached",
+       "start": 125.345,
+       "end": 125.75
+      },
+      {
+       "w": "a",
+       "start": 125.75,
+       "end": 125.87
+      },
+      {
+       "w": "river",
+       "start": 125.87,
+       "end": 126.18
+      },
+      {
+       "w": "and",
+       "start": 126.18,
+       "end": 126.394
+      },
+      {
+       "w": "a",
+       "start": 126.394,
+       "end": 126.514
+      },
+      {
+       "w": "green",
+       "start": 126.514,
+       "end": 126.824
+      },
+      {
+       "w": "valley.",
+       "start": 126.824,
+       "end": 127.182
+      }
+     ]
+    },
+    {
+     "text": "And on the far side, a man on a horse.",
+     "start": 127.409,
+     "end": 130.043,
+     "words": [
+      {
+       "w": "And",
+       "start": 127.409,
+       "end": 127.643
+      },
+      {
+       "w": "on",
+       "start": 127.643,
+       "end": 127.824
+      },
+      {
+       "w": "the",
+       "start": 127.824,
+       "end": 128.057
+      },
+      {
+       "w": "far",
+       "start": 128.057,
+       "end": 128.291
+      },
+      {
+       "w": "side,",
+       "start": 128.291,
+       "end": 128.576
+      },
+      {
+       "w": "a",
+       "start": 128.799,
+       "end": 128.958
+      },
+      {
+       "w": "man",
+       "start": 128.958,
+       "end": 129.245
+      },
+      {
+       "w": "on",
+       "start": 129.245,
+       "end": 129.469
+      },
+      {
+       "w": "a",
+       "start": 129.469,
+       "end": 129.628
+      },
+      {
+       "w": "horse.",
+       "start": 129.628,
+       "end": 130.043
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "andes/vo/line13.mp3",
+   "start": 130.36,
+   "dur": 16.457,
+   "sentences": [
+    {
+     "text": "The river was too loud to shout across.",
+     "start": 130.36,
+     "end": 132.854,
+     "words": [
+      {
+       "w": "The",
+       "start": 130.36,
+       "end": 130.621
+      },
+      {
+       "w": "river",
+       "start": 130.621,
+       "end": 130.998
+      },
+      {
+       "w": "was",
+       "start": 130.998,
+       "end": 131.259
+      },
+      {
+       "w": "too",
+       "start": 131.259,
+       "end": 131.52
+      },
+      {
+       "w": "loud",
+       "start": 131.52,
+       "end": 131.839
+      },
+      {
+       "w": "to",
+       "start": 131.839,
+       "end": 132.042
+      },
+      {
+       "w": "shout",
+       "start": 132.042,
+       "end": 132.419
+      },
+      {
+       "w": "across.",
+       "start": 132.419,
+       "end": 132.854
+      }
+     ]
+    },
+    {
+     "text": "So the man, a Chilean herdsman named Sergio Catalán, wrapped paper and a pencil around a rock and threw it over.",
+     "start": 133.057,
+     "end": 139.983,
+     "words": [
+      {
+       "w": "So",
+       "start": 133.057,
+       "end": 133.264
+      },
+      {
+       "w": "the",
+       "start": 133.264,
+       "end": 133.53
+      },
+      {
+       "w": "man,",
+       "start": 133.53,
+       "end": 133.796
+      },
+      {
+       "w": "a",
+       "start": 133.987,
+       "end": 134.128
+      },
+      {
+       "w": "Chilean",
+       "start": 134.128,
+       "end": 134.607
+      },
+      {
+       "w": "herdsman",
+       "start": 134.607,
+       "end": 135.144
+      },
+      {
+       "w": "named",
+       "start": 135.144,
+       "end": 135.51
+      },
+      {
+       "w": "Sergio",
+       "start": 135.51,
+       "end": 135.934
+      },
+      {
+       "w": "Catalán,",
+       "start": 135.934,
+       "end": 136.357
+      },
+      {
+       "w": "wrapped",
+       "start": 136.638,
+       "end": 137.076
+      },
+      {
+       "w": "paper",
+       "start": 137.076,
+       "end": 137.41
+      },
+      {
+       "w": "and",
+       "start": 137.41,
+       "end": 137.642
+      },
+      {
+       "w": "a",
+       "start": 137.642,
+       "end": 137.77
+      },
+      {
+       "w": "pencil",
+       "start": 137.77,
+       "end": 138.156
+      },
+      {
+       "w": "around",
+       "start": 138.156,
+       "end": 138.542
+      },
+      {
+       "w": "a",
+       "start": 138.542,
+       "end": 138.671
+      },
+      {
+       "w": "rock",
+       "start": 138.671,
+       "end": 138.954
+      },
+      {
+       "w": "and",
+       "start": 138.954,
+       "end": 139.186
+      },
+      {
+       "w": "threw",
+       "start": 139.186,
+       "end": 139.52
+      },
+      {
+       "w": "it",
+       "start": 139.52,
+       "end": 139.7
+      },
+      {
+       "w": "over.",
+       "start": 139.7,
+       "end": 139.983
+      }
+     ]
+    },
+    {
+     "text": "Remember the note?",
+     "start": 140.192,
+     "end": 140.916,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 140.192,
+       "end": 140.545
+      },
+      {
+       "w": "the",
+       "start": 140.545,
+       "end": 140.712
+      },
+      {
+       "w": "note?",
+       "start": 140.712,
+       "end": 140.916
+      }
+     ]
+    },
+    {
+     "text": "Parrado wrote: I come from a plane that fell in the mountains.",
+     "start": 141.15,
+     "end": 144.477,
+     "words": [
+      {
+       "w": "Parrado",
+       "start": 141.15,
+       "end": 141.6
+      },
+      {
+       "w": "wrote:",
+       "start": 141.6,
+       "end": 141.944
+      },
+      {
+       "w": "I",
+       "start": 142.148,
+       "end": 142.26
+      },
+      {
+       "w": "come",
+       "start": 142.26,
+       "end": 142.507
+      },
+      {
+       "w": "from",
+       "start": 142.507,
+       "end": 142.753
+      },
+      {
+       "w": "a",
+       "start": 142.753,
+       "end": 142.865
+      },
+      {
+       "w": "plane",
+       "start": 142.865,
+       "end": 143.156
+      },
+      {
+       "w": "that",
+       "start": 143.156,
+       "end": 143.402
+      },
+      {
+       "w": "fell",
+       "start": 143.402,
+       "end": 143.648
+      },
+      {
+       "w": "in",
+       "start": 143.648,
+       "end": 143.805
+      },
+      {
+       "w": "the",
+       "start": 143.805,
+       "end": 144.007
+      },
+      {
+       "w": "mountains.",
+       "start": 144.007,
+       "end": 144.477
+      }
+     ]
+    },
+    {
+     "text": "Fourteen friends are still up there.",
+     "start": 144.692,
+     "end": 146.54,
+     "words": [
+      {
+       "w": "Fourteen",
+       "start": 144.692,
+       "end": 145.142
+      },
+      {
+       "w": "friends",
+       "start": 145.142,
+       "end": 145.545
+      },
+      {
+       "w": "are",
+       "start": 145.545,
+       "end": 145.758
+      },
+      {
+       "w": "still",
+       "start": 145.758,
+       "end": 146.066
+      },
+      {
+       "w": "up",
+       "start": 146.066,
+       "end": 146.232
+      },
+      {
+       "w": "there.",
+       "start": 146.232,
+       "end": 146.54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "andes/vo/line14.mp3",
+   "start": 146.917,
+   "dur": 12.591,
+   "sentences": [
+    {
+     "text": "Catalán rode about ten hours for help.",
+     "start": 146.917,
+     "end": 149.494,
+     "words": [
+      {
+       "w": "Catalán",
+       "start": 146.917,
+       "end": 147.394
+      },
+      {
+       "w": "rode",
+       "start": 147.394,
+       "end": 147.744
+      },
+      {
+       "w": "about",
+       "start": 147.744,
+       "end": 148.158
+      },
+      {
+       "w": "ten",
+       "start": 148.158,
+       "end": 148.444
+      },
+      {
+       "w": "hours",
+       "start": 148.444,
+       "end": 148.858
+      },
+      {
+       "w": "for",
+       "start": 148.858,
+       "end": 149.144
+      },
+      {
+       "w": "help.",
+       "start": 149.144,
+       "end": 149.494
+      }
+     ]
+    },
+    {
+     "text": "On December 22nd, helicopters reached the glacier, with Parrado on board to guide them.",
+     "start": 149.705,
+     "end": 154.974,
+     "words": [
+      {
+       "w": "On",
+       "start": 149.705,
+       "end": 149.952
+      },
+      {
+       "w": "December",
+       "start": 149.952,
+       "end": 150.624
+      },
+      {
+       "w": "22nd,",
+       "start": 150.624,
+       "end": 151.012
+      },
+      {
+       "w": "helicopters",
+       "start": 151.26,
+       "end": 151.866
+      },
+      {
+       "w": "reached",
+       "start": 151.866,
+       "end": 152.277
+      },
+      {
+       "w": "the",
+       "start": 152.277,
+       "end": 152.495
+      },
+      {
+       "w": "glacier,",
+       "start": 152.495,
+       "end": 152.907
+      },
+      {
+       "w": "with",
+       "start": 153.101,
+       "end": 153.362
+      },
+      {
+       "w": "Parrado",
+       "start": 153.362,
+       "end": 153.765
+      },
+      {
+       "w": "on",
+       "start": 153.765,
+       "end": 153.931
+      },
+      {
+       "w": "board",
+       "start": 153.931,
+       "end": 154.239
+      },
+      {
+       "w": "to",
+       "start": 154.239,
+       "end": 154.405
+      },
+      {
+       "w": "guide",
+       "start": 154.405,
+       "end": 154.713
+      },
+      {
+       "w": "them.",
+       "start": 154.713,
+       "end": 154.974
+      }
+     ]
+    },
+    {
+     "text": "The last eight were lifted out the next day, two days before Christmas.",
+     "start": 155.222,
+     "end": 159.297,
+     "words": [
+      {
+       "w": "The",
+       "start": 155.222,
+       "end": 155.427
+      },
+      {
+       "w": "last",
+       "start": 155.427,
+       "end": 155.677
+      },
+      {
+       "w": "eight",
+       "start": 155.677,
+       "end": 155.973
+      },
+      {
+       "w": "were",
+       "start": 155.973,
+       "end": 156.224
+      },
+      {
+       "w": "lifted",
+       "start": 156.224,
+       "end": 156.565
+      },
+      {
+       "w": "out",
+       "start": 156.565,
+       "end": 156.77
+      },
+      {
+       "w": "the",
+       "start": 156.77,
+       "end": 156.975
+      },
+      {
+       "w": "next",
+       "start": 156.975,
+       "end": 157.225
+      },
+      {
+       "w": "day,",
+       "start": 157.225,
+       "end": 157.43
+      },
+      {
+       "w": "two",
+       "start": 157.634,
+       "end": 157.902
+      },
+      {
+       "w": "days",
+       "start": 157.902,
+       "end": 158.228
+      },
+      {
+       "w": "before",
+       "start": 158.228,
+       "end": 158.674
+      },
+      {
+       "w": "Christmas.",
+       "start": 158.674,
+       "end": 159.297
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "andes/vo/line15.mp3",
+   "start": 159.608,
+   "dur": 6.713,
+   "sentences": [
+    {
+     "text": "Sixteen survived seventy-two days on the mountain.",
+     "start": 159.608,
+     "end": 162.912,
+     "words": [
+      {
+       "w": "Sixteen",
+       "start": 159.608,
+       "end": 160.143
+      },
+      {
+       "w": "survived",
+       "start": 160.143,
+       "end": 160.741
+      },
+      {
+       "w": "seventy-two",
+       "start": 160.741,
+       "end": 161.464
+      },
+      {
+       "w": "days",
+       "start": 161.464,
+       "end": 161.81
+      },
+      {
+       "w": "on",
+       "start": 161.81,
+       "end": 162.031
+      },
+      {
+       "w": "the",
+       "start": 162.031,
+       "end": 162.314
+      },
+      {
+       "w": "mountain.",
+       "start": 162.314,
+       "end": 162.912
+      }
+     ]
+    },
+    {
+     "text": "Roberto Canessa became a heart doctor for children.",
+     "start": 163.14,
+     "end": 166.126,
+     "words": [
+      {
+       "w": "Roberto",
+       "start": 163.14,
+       "end": 163.601
+      },
+      {
+       "w": "Canessa",
+       "start": 163.601,
+       "end": 164.063
+      },
+      {
+       "w": "became",
+       "start": 164.063,
+       "end": 164.47
+      },
+      {
+       "w": "a",
+       "start": 164.47,
+       "end": 164.606
+      },
+      {
+       "w": "heart",
+       "start": 164.606,
+       "end": 164.959
+      },
+      {
+       "w": "doctor",
+       "start": 164.959,
+       "end": 165.366
+      },
+      {
+       "w": "for",
+       "start": 165.366,
+       "end": 165.61
+      },
+      {
+       "w": "children.",
+       "start": 165.61,
+       "end": 166.126
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "andes/vo/line16.mp3",
+   "start": 166.421,
+   "dur": 7.915,
+   "sentences": [
+    {
+     "text": "Another man once crossed frozen mountains to save his men.",
+     "start": 166.421,
+     "end": 169.862,
+     "words": [
+      {
+       "w": "Another",
+       "start": 166.421,
+       "end": 166.886
+      },
+      {
+       "w": "man",
+       "start": 166.886,
+       "end": 167.131
+      },
+      {
+       "w": "once",
+       "start": 167.131,
+       "end": 167.432
+      },
+      {
+       "w": "crossed",
+       "start": 167.432,
+       "end": 167.896
+      },
+      {
+       "w": "frozen",
+       "start": 167.896,
+       "end": 168.305
+      },
+      {
+       "w": "mountains",
+       "start": 168.305,
+       "end": 168.879
+      },
+      {
+       "w": "to",
+       "start": 168.879,
+       "end": 169.07
+      },
+      {
+       "w": "save",
+       "start": 169.07,
+       "end": 169.37
+      },
+      {
+       "w": "his",
+       "start": 169.37,
+       "end": 169.616
+      },
+      {
+       "w": "men.",
+       "start": 169.616,
+       "end": 169.862
+      }
+     ]
+    },
+    {
+     "text": "Follow, every story here is true, and watch how Shackleton did it.",
+     "start": 170.113,
+     "end": 174.125,
+     "words": [
+      {
+       "w": "Follow,",
+       "start": 170.113,
+       "end": 170.531
+      },
+      {
+       "w": "every",
+       "start": 170.75,
+       "end": 171.115
+      },
+      {
+       "w": "story",
+       "start": 171.115,
+       "end": 171.481
+      },
+      {
+       "w": "here",
+       "start": 171.481,
+       "end": 171.79
+      },
+      {
+       "w": "is",
+       "start": 171.79,
+       "end": 171.987
+      },
+      {
+       "w": "true,",
+       "start": 171.987,
+       "end": 172.296
+      },
+      {
+       "w": "and",
+       "start": 172.527,
+       "end": 172.732
+      },
+      {
+       "w": "watch",
+       "start": 172.732,
+       "end": 173.029
+      },
+      {
+       "w": "how",
+       "start": 173.029,
+       "end": 173.234
+      },
+      {
+       "w": "Shackleton",
+       "start": 173.234,
+       "end": 173.759
+      },
+      {
+       "w": "did",
+       "start": 173.759,
+       "end": 173.965
+      },
+      {
+       "w": "it.",
+       "start": 173.965,
+       "end": 174.125
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

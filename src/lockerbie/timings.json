@@ -1,0 +1,2608 @@
+{
+ "total": 174.775,
+ "lines": [
+  {
+   "index": 0,
+   "file": "lockerbie/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 11.442,
+   "sentences": [
+    {
+     "text": "December 21st, 1988.",
+     "start": 0.25,
+     "end": 2.476,
+     "words": [
+      {
+       "w": "December",
+       "start": 0.25,
+       "end": 0.748
+      },
+      {
+       "w": "21st,",
+       "start": 0.748,
+       "end": 1.402
+      },
+      {
+       "w": "1988.",
+       "start": 1.402,
+       "end": 2.476
+      }
+     ]
+    },
+    {
+     "text": "A jumbo jet is six miles above Scotland.",
+     "start": 2.849,
+     "end": 5.324,
+     "words": [
+      {
+       "w": "A",
+       "start": 2.849,
+       "end": 2.99
+      },
+      {
+       "w": "jumbo",
+       "start": 2.99,
+       "end": 3.355
+      },
+      {
+       "w": "jet",
+       "start": 3.355,
+       "end": 3.608
+      },
+      {
+       "w": "is",
+       "start": 3.608,
+       "end": 3.805
+      },
+      {
+       "w": "six",
+       "start": 3.805,
+       "end": 4.058
+      },
+      {
+       "w": "miles",
+       "start": 4.058,
+       "end": 4.424
+      },
+      {
+       "w": "above",
+       "start": 4.424,
+       "end": 4.79
+      },
+      {
+       "w": "Scotland.",
+       "start": 4.79,
+       "end": 5.324
+      }
+     ]
+    },
+    {
+     "text": "Thirty-eight minutes after takeoff, a bomb hidden inside a radio-cassette player tears it apart.",
+     "start": 5.8,
+     "end": 11.329,
+     "words": [
+      {
+       "w": "Thirty-eight",
+       "start": 5.8,
+       "end": 6.362
+      },
+      {
+       "w": "minutes",
+       "start": 6.362,
+       "end": 6.743
+      },
+      {
+       "w": "after",
+       "start": 6.743,
+       "end": 7.035
+      },
+      {
+       "w": "takeoff,",
+       "start": 7.035,
+       "end": 7.417
+      },
+      {
+       "w": "a",
+       "start": 7.863,
+       "end": 7.999
+      },
+      {
+       "w": "bomb",
+       "start": 7.999,
+       "end": 8.297
+      },
+      {
+       "w": "hidden",
+       "start": 8.297,
+       "end": 8.703
+      },
+      {
+       "w": "inside",
+       "start": 8.703,
+       "end": 9.109
+      },
+      {
+       "w": "a",
+       "start": 9.109,
+       "end": 9.244
+      },
+      {
+       "w": "radio-cassette",
+       "start": 9.244,
+       "end": 10.029
+      },
+      {
+       "w": "player",
+       "start": 10.029,
+       "end": 10.435
+      },
+      {
+       "w": "tears",
+       "start": 10.435,
+       "end": 10.787
+      },
+      {
+       "w": "it",
+       "start": 10.787,
+       "end": 10.977
+      },
+      {
+       "w": "apart.",
+       "start": 10.977,
+       "end": 11.329
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "lockerbie/vo/line1.mp3",
+   "start": 11.842,
+   "dur": 3.605,
+   "sentences": [
+    {
+     "text": "These are the final hours of Pan Am Flight 103.",
+     "start": 11.842,
+     "end": 15.236,
+     "words": [
+      {
+       "w": "These",
+       "start": 11.842,
+       "end": 12.216
+      },
+      {
+       "w": "are",
+       "start": 12.216,
+       "end": 12.474
+      },
+      {
+       "w": "the",
+       "start": 12.474,
+       "end": 12.733
+      },
+      {
+       "w": "final",
+       "start": 12.733,
+       "end": 13.107
+      },
+      {
+       "w": "hours",
+       "start": 13.107,
+       "end": 13.481
+      },
+      {
+       "w": "of",
+       "start": 13.481,
+       "end": 13.682
+      },
+      {
+       "w": "Pan",
+       "start": 13.682,
+       "end": 13.941
+      },
+      {
+       "w": "Am",
+       "start": 13.941,
+       "end": 14.143
+      },
+      {
+       "w": "Flight",
+       "start": 14.143,
+       "end": 14.574
+      },
+      {
+       "w": "103.",
+       "start": 14.574,
+       "end": 15.236
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "lockerbie/vo/line2.mp3",
+   "start": 15.597,
+   "dur": 10.762,
+   "sentences": [
+    {
+     "text": "At London's Heathrow Airport, 243 passengers board a Boeing 747 to New York.",
+     "start": 15.597,
+     "end": 21.93,
+     "words": [
+      {
+       "w": "At",
+       "start": 15.597,
+       "end": 15.786
+      },
+      {
+       "w": "London's",
+       "start": 15.786,
+       "end": 16.247
+      },
+      {
+       "w": "Heathrow",
+       "start": 16.247,
+       "end": 16.762
+      },
+      {
+       "w": "Airport,",
+       "start": 16.762,
+       "end": 17.223
+      },
+      {
+       "w": "243",
+       "start": 17.559,
+       "end": 18.857
+      },
+      {
+       "w": "passengers",
+       "start": 18.857,
+       "end": 19.466
+      },
+      {
+       "w": "board",
+       "start": 19.466,
+       "end": 19.811
+      },
+      {
+       "w": "a",
+       "start": 19.811,
+       "end": 19.943
+      },
+      {
+       "w": "Boeing",
+       "start": 19.943,
+       "end": 20.341
+      },
+      {
+       "w": "747",
+       "start": 20.341,
+       "end": 21.215
+      },
+      {
+       "w": "to",
+       "start": 21.215,
+       "end": 21.4
+      },
+      {
+       "w": "New",
+       "start": 21.4,
+       "end": 21.639
+      },
+      {
+       "w": "York.",
+       "start": 21.639,
+       "end": 21.93
+      }
+     ]
+    },
+    {
+     "text": "Students heading home.",
+     "start": 22.509,
+     "end": 23.708,
+     "words": [
+      {
+       "w": "Students",
+       "start": 22.509,
+       "end": 22.994
+      },
+      {
+       "w": "heading",
+       "start": 22.994,
+       "end": 23.427
+      },
+      {
+       "w": "home.",
+       "start": 23.427,
+       "end": 23.708
+      }
+     ]
+    },
+    {
+     "text": "Families.",
+     "start": 24.157,
+     "end": 24.837,
+     "words": [
+      {
+       "w": "Families.",
+       "start": 24.157,
+       "end": 24.837
+      }
+     ]
+    },
+    {
+     "text": "Holiday travelers.",
+     "start": 25.233,
+     "end": 26.359,
+     "words": [
+      {
+       "w": "Holiday",
+       "start": 25.233,
+       "end": 25.737
+      },
+      {
+       "w": "travelers.",
+       "start": 25.737,
+       "end": 26.359
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "lockerbie/vo/line3.mp3",
+   "start": 26.509,
+   "dur": 7.993,
+   "sentences": [
+    {
+     "text": "At 6:25 PM, Flight 103 takes off into the dark.",
+     "start": 26.509,
+     "end": 30.829,
+     "words": [
+      {
+       "w": "At",
+       "start": 26.509,
+       "end": 26.727
+      },
+      {
+       "w": "6:25",
+       "start": 26.727,
+       "end": 27.63
+      },
+      {
+       "w": "PM,",
+       "start": 27.63,
+       "end": 28.034
+      },
+      {
+       "w": "Flight",
+       "start": 28.332,
+       "end": 28.744
+      },
+      {
+       "w": "103",
+       "start": 28.744,
+       "end": 29.375
+      },
+      {
+       "w": "takes",
+       "start": 29.375,
+       "end": 29.732
+      },
+      {
+       "w": "off",
+       "start": 29.732,
+       "end": 29.978
+      },
+      {
+       "w": "into",
+       "start": 29.978,
+       "end": 30.28
+      },
+      {
+       "w": "the",
+       "start": 30.28,
+       "end": 30.527
+      },
+      {
+       "w": "dark.",
+       "start": 30.527,
+       "end": 30.829
+      }
+     ]
+    },
+    {
+     "text": "In the forward cargo hold sits a brown suitcase.",
+     "start": 31.301,
+     "end": 34.502,
+     "words": [
+      {
+       "w": "In",
+       "start": 31.301,
+       "end": 31.515
+      },
+      {
+       "w": "the",
+       "start": 31.515,
+       "end": 31.789
+      },
+      {
+       "w": "forward",
+       "start": 31.789,
+       "end": 32.307
+      },
+      {
+       "w": "cargo",
+       "start": 32.307,
+       "end": 32.704
+      },
+      {
+       "w": "hold",
+       "start": 32.704,
+       "end": 33.039
+      },
+      {
+       "w": "sits",
+       "start": 33.039,
+       "end": 33.374
+      },
+      {
+       "w": "a",
+       "start": 33.374,
+       "end": 33.527
+      },
+      {
+       "w": "brown",
+       "start": 33.527,
+       "end": 33.923
+      },
+      {
+       "w": "suitcase.",
+       "start": 33.923,
+       "end": 34.502
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "lockerbie/vo/line4.mp3",
+   "start": 34.652,
+   "dur": 7.549,
+   "sentences": [
+    {
+     "text": "Inside it, among the clothes, is a radio-cassette player.",
+     "start": 34.652,
+     "end": 38.243,
+     "words": [
+      {
+       "w": "Inside",
+       "start": 34.652,
+       "end": 35.093
+      },
+      {
+       "w": "it,",
+       "start": 35.093,
+       "end": 35.298
+      },
+      {
+       "w": "among",
+       "start": 35.578,
+       "end": 35.907
+      },
+      {
+       "w": "the",
+       "start": 35.907,
+       "end": 36.135
+      },
+      {
+       "w": "clothes,",
+       "start": 36.135,
+       "end": 36.566
+      },
+      {
+       "w": "is",
+       "start": 36.801,
+       "end": 36.981
+      },
+      {
+       "w": "a",
+       "start": 36.981,
+       "end": 37.11
+      },
+      {
+       "w": "radio-cassette",
+       "start": 37.11,
+       "end": 37.857
+      },
+      {
+       "w": "player.",
+       "start": 37.857,
+       "end": 38.243
+      }
+     ]
+    },
+    {
+     "text": "Inside that: plastic explosive, and a timer.",
+     "start": 38.756,
+     "end": 42.202,
+     "words": [
+      {
+       "w": "Inside",
+       "start": 38.756,
+       "end": 39.209
+      },
+      {
+       "w": "that:",
+       "start": 39.209,
+       "end": 39.542
+      },
+      {
+       "w": "plastic",
+       "start": 40.05,
+       "end": 40.627
+      },
+      {
+       "w": "explosive,",
+       "start": 40.627,
+       "end": 41.34
+      },
+      {
+       "w": "and",
+       "start": 41.588,
+       "end": 41.792
+      },
+      {
+       "w": "a",
+       "start": 41.792,
+       "end": 41.906
+      },
+      {
+       "w": "timer.",
+       "start": 41.906,
+       "end": 42.202
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "lockerbie/vo/line5.mp3",
+   "start": 42.352,
+   "dur": 11.389,
+   "sentences": [
+    {
+     "text": "Just after 7 PM, the jet is over Scotland at thirty-one thousand feet.",
+     "start": 42.352,
+     "end": 47.031,
+     "words": [
+      {
+       "w": "Just",
+       "start": 42.352,
+       "end": 42.674
+      },
+      {
+       "w": "after",
+       "start": 42.674,
+       "end": 43.054
+      },
+      {
+       "w": "7",
+       "start": 43.054,
+       "end": 43.434
+      },
+      {
+       "w": "PM,",
+       "start": 43.434,
+       "end": 43.815
+      },
+      {
+       "w": "the",
+       "start": 44.041,
+       "end": 44.279
+      },
+      {
+       "w": "jet",
+       "start": 44.279,
+       "end": 44.518
+      },
+      {
+       "w": "is",
+       "start": 44.518,
+       "end": 44.703
+      },
+      {
+       "w": "over",
+       "start": 44.703,
+       "end": 44.994
+      },
+      {
+       "w": "Scotland",
+       "start": 44.994,
+       "end": 45.496
+      },
+      {
+       "w": "at",
+       "start": 45.496,
+       "end": 45.682
+      },
+      {
+       "w": "thirty-one",
+       "start": 45.682,
+       "end": 46.237
+      },
+      {
+       "w": "thousand",
+       "start": 46.237,
+       "end": 46.74
+      },
+      {
+       "w": "feet.",
+       "start": 46.74,
+       "end": 47.031
+      }
+     ]
+    },
+    {
+     "text": "Air traffic control radios its clearance to cross the Atlantic.",
+     "start": 47.567,
+     "end": 50.758,
+     "words": [
+      {
+       "w": "Air",
+       "start": 47.567,
+       "end": 47.778
+      },
+      {
+       "w": "traffic",
+       "start": 47.778,
+       "end": 48.177
+      },
+      {
+       "w": "control",
+       "start": 48.177,
+       "end": 48.576
+      },
+      {
+       "w": "radios",
+       "start": 48.576,
+       "end": 48.928
+      },
+      {
+       "w": "its",
+       "start": 48.928,
+       "end": 49.139
+      },
+      {
+       "w": "clearance",
+       "start": 49.139,
+       "end": 49.632
+      },
+      {
+       "w": "to",
+       "start": 49.632,
+       "end": 49.796
+      },
+      {
+       "w": "cross",
+       "start": 49.796,
+       "end": 50.101
+      },
+      {
+       "w": "the",
+       "start": 50.101,
+       "end": 50.312
+      },
+      {
+       "w": "Atlantic.",
+       "start": 50.312,
+       "end": 50.758
+      }
+     ]
+    },
+    {
+     "text": "The pilots never answer.",
+     "start": 52.154,
+     "end": 53.741,
+     "words": [
+      {
+       "w": "The",
+       "start": 52.154,
+       "end": 52.428
+      },
+      {
+       "w": "pilots",
+       "start": 52.428,
+       "end": 52.886
+      },
+      {
+       "w": "never",
+       "start": 52.886,
+       "end": 53.283
+      },
+      {
+       "w": "answer.",
+       "start": 53.283,
+       "end": 53.741
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "lockerbie/vo/line6.mp3",
+   "start": 53.891,
+   "dur": 9.195,
+   "sentences": [
+    {
+     "text": "At 7:02 and 50 seconds, the bomb goes off.",
+     "start": 53.891,
+     "end": 57.157,
+     "words": [
+      {
+       "w": "At",
+       "start": 53.891,
+       "end": 54.096
+      },
+      {
+       "w": "7:02",
+       "start": 54.096,
+       "end": 54.77
+      },
+      {
+       "w": "and",
+       "start": 54.77,
+       "end": 55.034
+      },
+      {
+       "w": "50",
+       "start": 55.034,
+       "end": 55.415
+      },
+      {
+       "w": "seconds,",
+       "start": 55.415,
+       "end": 55.913
+      },
+      {
+       "w": "the",
+       "start": 56.083,
+       "end": 56.325
+      },
+      {
+       "w": "bomb",
+       "start": 56.325,
+       "end": 56.62
+      },
+      {
+       "w": "goes",
+       "start": 56.62,
+       "end": 56.915
+      },
+      {
+       "w": "off.",
+       "start": 56.915,
+       "end": 57.157
+      }
+     ]
+    },
+    {
+     "text": "It blasts a hole in the side of the cargo hold.",
+     "start": 57.548,
+     "end": 59.936,
+     "words": [
+      {
+       "w": "It",
+       "start": 57.548,
+       "end": 57.707
+      },
+      {
+       "w": "blasts",
+       "start": 57.707,
+       "end": 58.048
+      },
+      {
+       "w": "a",
+       "start": 58.048,
+       "end": 58.162
+      },
+      {
+       "w": "hole",
+       "start": 58.162,
+       "end": 58.412
+      },
+      {
+       "w": "in",
+       "start": 58.412,
+       "end": 58.571
+      },
+      {
+       "w": "the",
+       "start": 58.571,
+       "end": 58.776
+      },
+      {
+       "w": "side",
+       "start": 58.776,
+       "end": 59.026
+      },
+      {
+       "w": "of",
+       "start": 59.026,
+       "end": 59.185
+      },
+      {
+       "w": "the",
+       "start": 59.185,
+       "end": 59.39
+      },
+      {
+       "w": "cargo",
+       "start": 59.39,
+       "end": 59.685
+      },
+      {
+       "w": "hold.",
+       "start": 59.685,
+       "end": 59.936
+      }
+     ]
+    },
+    {
+     "text": "Within seconds, the nose breaks away.",
+     "start": 60.357,
+     "end": 62.663,
+     "words": [
+      {
+       "w": "Within",
+       "start": 60.357,
+       "end": 60.773
+      },
+      {
+       "w": "seconds,",
+       "start": 60.773,
+       "end": 61.244
+      },
+      {
+       "w": "the",
+       "start": 61.401,
+       "end": 61.648
+      },
+      {
+       "w": "nose",
+       "start": 61.648,
+       "end": 61.95
+      },
+      {
+       "w": "breaks",
+       "start": 61.95,
+       "end": 62.361
+      },
+      {
+       "w": "away.",
+       "start": 62.361,
+       "end": 62.663
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "lockerbie/vo/line7.mp3",
+   "start": 63.236,
+   "dur": 7.654,
+   "sentences": [
+    {
+     "text": "The wreckage rains down on the small town of Lockerbie.",
+     "start": 63.236,
+     "end": 66.195,
+     "words": [
+      {
+       "w": "The",
+       "start": 63.236,
+       "end": 63.458
+      },
+      {
+       "w": "wreckage",
+       "start": 63.458,
+       "end": 63.927
+      },
+      {
+       "w": "rains",
+       "start": 63.927,
+       "end": 64.247
+      },
+      {
+       "w": "down",
+       "start": 64.247,
+       "end": 64.519
+      },
+      {
+       "w": "on",
+       "start": 64.519,
+       "end": 64.691
+      },
+      {
+       "w": "the",
+       "start": 64.691,
+       "end": 64.913
+      },
+      {
+       "w": "small",
+       "start": 64.913,
+       "end": 65.234
+      },
+      {
+       "w": "town",
+       "start": 65.234,
+       "end": 65.505
+      },
+      {
+       "w": "of",
+       "start": 65.505,
+       "end": 65.678
+      },
+      {
+       "w": "Lockerbie.",
+       "start": 65.678,
+       "end": 66.195
+      }
+     ]
+    },
+    {
+     "text": "A wing full of jet fuel crashes into a street called Sherwood Crescent.",
+     "start": 66.727,
+     "end": 70.89,
+     "words": [
+      {
+       "w": "A",
+       "start": 66.727,
+       "end": 66.861
+      },
+      {
+       "w": "wing",
+       "start": 66.861,
+       "end": 67.157
+      },
+      {
+       "w": "full",
+       "start": 67.157,
+       "end": 67.452
+      },
+      {
+       "w": "of",
+       "start": 67.452,
+       "end": 67.64
+      },
+      {
+       "w": "jet",
+       "start": 67.64,
+       "end": 67.882
+      },
+      {
+       "w": "fuel",
+       "start": 67.882,
+       "end": 68.177
+      },
+      {
+       "w": "crashes",
+       "start": 68.177,
+       "end": 68.634
+      },
+      {
+       "w": "into",
+       "start": 68.634,
+       "end": 68.929
+      },
+      {
+       "w": "a",
+       "start": 68.929,
+       "end": 69.064
+      },
+      {
+       "w": "street",
+       "start": 69.064,
+       "end": 69.467
+      },
+      {
+       "w": "called",
+       "start": 69.467,
+       "end": 69.869
+      },
+      {
+       "w": "Sherwood",
+       "start": 69.869,
+       "end": 70.38
+      },
+      {
+       "w": "Crescent.",
+       "start": 70.38,
+       "end": 70.89
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "lockerbie/vo/line8.mp3",
+   "start": 71.04,
+   "dur": 6.713,
+   "sentences": [
+    {
+     "text": "The fireball leaves a crater more than 150 feet long.",
+     "start": 71.04,
+     "end": 75.036,
+     "words": [
+      {
+       "w": "The",
+       "start": 71.04,
+       "end": 71.287
+      },
+      {
+       "w": "fireball",
+       "start": 71.287,
+       "end": 71.807
+      },
+      {
+       "w": "leaves",
+       "start": 71.807,
+       "end": 72.217
+      },
+      {
+       "w": "a",
+       "start": 72.217,
+       "end": 72.354
+      },
+      {
+       "w": "crater",
+       "start": 72.354,
+       "end": 72.764
+      },
+      {
+       "w": "more",
+       "start": 72.764,
+       "end": 73.065
+      },
+      {
+       "w": "than",
+       "start": 73.065,
+       "end": 73.367
+      },
+      {
+       "w": "150",
+       "start": 73.367,
+       "end": 74.434
+      },
+      {
+       "w": "feet",
+       "start": 74.434,
+       "end": 74.735
+      },
+      {
+       "w": "long.",
+       "start": 74.735,
+       "end": 75.036
+      }
+     ]
+    },
+    {
+     "text": "Earthquake sensors record the impact.",
+     "start": 75.639,
+     "end": 77.754,
+     "words": [
+      {
+       "w": "Earthquake",
+       "start": 75.639,
+       "end": 76.255
+      },
+      {
+       "w": "sensors",
+       "start": 76.255,
+       "end": 76.71
+      },
+      {
+       "w": "record",
+       "start": 76.71,
+       "end": 77.111
+      },
+      {
+       "w": "the",
+       "start": 77.111,
+       "end": 77.352
+      },
+      {
+       "w": "impact.",
+       "start": 77.352,
+       "end": 77.754
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "lockerbie/vo/line9.mp3",
+   "start": 77.904,
+   "dur": 10.109,
+   "sentences": [
+    {
+     "text": "All 259 people on board are killed.",
+     "start": 77.904,
+     "end": 81.272,
+     "words": [
+      {
+       "w": "All",
+       "start": 77.904,
+       "end": 78.167
+      },
+      {
+       "w": "259",
+       "start": 78.167,
+       "end": 79.544
+      },
+      {
+       "w": "people",
+       "start": 79.544,
+       "end": 79.983
+      },
+      {
+       "w": "on",
+       "start": 79.983,
+       "end": 80.188
+      },
+      {
+       "w": "board",
+       "start": 80.188,
+       "end": 80.569
+      },
+      {
+       "w": "are",
+       "start": 80.569,
+       "end": 80.832
+      },
+      {
+       "w": "killed.",
+       "start": 80.832,
+       "end": 81.272
+      }
+     ]
+    },
+    {
+     "text": "Eleven more die on the ground.",
+     "start": 81.917,
+     "end": 83.578,
+     "words": [
+      {
+       "w": "Eleven",
+       "start": 81.917,
+       "end": 82.295
+      },
+      {
+       "w": "more",
+       "start": 82.295,
+       "end": 82.572
+      },
+      {
+       "w": "die",
+       "start": 82.572,
+       "end": 82.798
+      },
+      {
+       "w": "on",
+       "start": 82.798,
+       "end": 82.974
+      },
+      {
+       "w": "the",
+       "start": 82.974,
+       "end": 83.201
+      },
+      {
+       "w": "ground.",
+       "start": 83.201,
+       "end": 83.578
+      }
+     ]
+    },
+    {
+     "text": "270 lives, four days before Christmas.",
+     "start": 84.237,
+     "end": 88.013,
+     "words": [
+      {
+       "w": "270",
+       "start": 84.237,
+       "end": 85.565
+      },
+      {
+       "w": "lives,",
+       "start": 85.565,
+       "end": 85.966
+      },
+      {
+       "w": "four",
+       "start": 86.319,
+       "end": 86.64
+      },
+      {
+       "w": "days",
+       "start": 86.64,
+       "end": 86.961
+      },
+      {
+       "w": "before",
+       "start": 86.961,
+       "end": 87.4
+      },
+      {
+       "w": "Christmas.",
+       "start": 87.4,
+       "end": 88.013
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "lockerbie/vo/line10.mp3",
+   "start": 88.163,
+   "dur": 6.557,
+   "sentences": [
+    {
+     "text": "The crime scene covers more than 800 square miles.",
+     "start": 88.163,
+     "end": 91.427,
+     "words": [
+      {
+       "w": "The",
+       "start": 88.163,
+       "end": 88.394
+      },
+      {
+       "w": "crime",
+       "start": 88.394,
+       "end": 88.728
+      },
+      {
+       "w": "scene",
+       "start": 88.728,
+       "end": 89.063
+      },
+      {
+       "w": "covers",
+       "start": 89.063,
+       "end": 89.448
+      },
+      {
+       "w": "more",
+       "start": 89.448,
+       "end": 89.731
+      },
+      {
+       "w": "than",
+       "start": 89.731,
+       "end": 90.013
+      },
+      {
+       "w": "800",
+       "start": 90.013,
+       "end": 90.707
+      },
+      {
+       "w": "square",
+       "start": 90.707,
+       "end": 91.093
+      },
+      {
+       "w": "miles.",
+       "start": 91.093,
+       "end": 91.427
+      }
+     ]
+    },
+    {
+     "text": "And the clue that cracked it was smaller than a fingernail.",
+     "start": 91.801,
+     "end": 94.72,
+     "words": [
+      {
+       "w": "And",
+       "start": 91.801,
+       "end": 92.004
+      },
+      {
+       "w": "the",
+       "start": 92.004,
+       "end": 92.208
+      },
+      {
+       "w": "clue",
+       "start": 92.208,
+       "end": 92.457
+      },
+      {
+       "w": "that",
+       "start": 92.457,
+       "end": 92.706
+      },
+      {
+       "w": "cracked",
+       "start": 92.706,
+       "end": 93.09
+      },
+      {
+       "w": "it",
+       "start": 93.09,
+       "end": 93.249
+      },
+      {
+       "w": "was",
+       "start": 93.249,
+       "end": 93.453
+      },
+      {
+       "w": "smaller",
+       "start": 93.453,
+       "end": 93.837
+      },
+      {
+       "w": "than",
+       "start": 93.837,
+       "end": 94.086
+      },
+      {
+       "w": "a",
+       "start": 94.086,
+       "end": 94.199
+      },
+      {
+       "w": "fingernail.",
+       "start": 94.199,
+       "end": 94.72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "lockerbie/vo/line11.mp3",
+   "start": 94.87,
+   "dur": 6.844,
+   "sentences": [
+    {
+     "text": "Police and volunteers search the hills in long lines.",
+     "start": 94.87,
+     "end": 98.192,
+     "words": [
+      {
+       "w": "Police",
+       "start": 94.87,
+       "end": 95.303
+      },
+      {
+       "w": "and",
+       "start": 95.303,
+       "end": 95.563
+      },
+      {
+       "w": "volunteers",
+       "start": 95.563,
+       "end": 96.228
+      },
+      {
+       "w": "search",
+       "start": 96.228,
+       "end": 96.661
+      },
+      {
+       "w": "the",
+       "start": 96.661,
+       "end": 96.921
+      },
+      {
+       "w": "hills",
+       "start": 96.921,
+       "end": 97.296
+      },
+      {
+       "w": "in",
+       "start": 97.296,
+       "end": 97.499
+      },
+      {
+       "w": "long",
+       "start": 97.499,
+       "end": 97.816
+      },
+      {
+       "w": "lines.",
+       "start": 97.816,
+       "end": 98.192
+      }
+     ]
+    },
+    {
+     "text": "In the debris, they find a scrap of a burned shirt.",
+     "start": 98.744,
+     "end": 101.714,
+     "words": [
+      {
+       "w": "In",
+       "start": 98.744,
+       "end": 98.92
+      },
+      {
+       "w": "the",
+       "start": 98.92,
+       "end": 99.147
+      },
+      {
+       "w": "debris,",
+       "start": 99.147,
+       "end": 99.525
+      },
+      {
+       "w": "they",
+       "start": 99.744,
+       "end": 100.015
+      },
+      {
+       "w": "find",
+       "start": 100.015,
+       "end": 100.286
+      },
+      {
+       "w": "a",
+       "start": 100.286,
+       "end": 100.409
+      },
+      {
+       "w": "scrap",
+       "start": 100.409,
+       "end": 100.729
+      },
+      {
+       "w": "of",
+       "start": 100.729,
+       "end": 100.901
+      },
+      {
+       "w": "a",
+       "start": 100.901,
+       "end": 101.025
+      },
+      {
+       "w": "burned",
+       "start": 101.025,
+       "end": 101.394
+      },
+      {
+       "w": "shirt.",
+       "start": 101.394,
+       "end": 101.714
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "lockerbie/vo/line12.mp3",
+   "start": 101.864,
+   "dur": 7.68,
+   "sentences": [
+    {
+     "text": "Inside it is a tiny piece of a circuit board.",
+     "start": 101.864,
+     "end": 104.648,
+     "words": [
+      {
+       "w": "Inside",
+       "start": 101.864,
+       "end": 102.282
+      },
+      {
+       "w": "it",
+       "start": 102.282,
+       "end": 102.476
+      },
+      {
+       "w": "is",
+       "start": 102.476,
+       "end": 102.671
+      },
+      {
+       "w": "a",
+       "start": 102.671,
+       "end": 102.81
+      },
+      {
+       "w": "tiny",
+       "start": 102.81,
+       "end": 103.117
+      },
+      {
+       "w": "piece",
+       "start": 103.117,
+       "end": 103.479
+      },
+      {
+       "w": "of",
+       "start": 103.479,
+       "end": 103.674
+      },
+      {
+       "w": "a",
+       "start": 103.674,
+       "end": 103.813
+      },
+      {
+       "w": "circuit",
+       "start": 103.813,
+       "end": 104.286
+      },
+      {
+       "w": "board.",
+       "start": 104.286,
+       "end": 104.648
+      }
+     ]
+    },
+    {
+     "text": "It came from a timer made by a Swiss company that had sold timers to Libya.",
+     "start": 105.192,
+     "end": 109.544,
+     "words": [
+      {
+       "w": "It",
+       "start": 105.192,
+       "end": 105.375
+      },
+      {
+       "w": "came",
+       "start": 105.375,
+       "end": 105.664
+      },
+      {
+       "w": "from",
+       "start": 105.664,
+       "end": 105.952
+      },
+      {
+       "w": "a",
+       "start": 105.952,
+       "end": 106.083
+      },
+      {
+       "w": "timer",
+       "start": 106.083,
+       "end": 106.424
+      },
+      {
+       "w": "made",
+       "start": 106.424,
+       "end": 106.712
+      },
+      {
+       "w": "by",
+       "start": 106.712,
+       "end": 106.896
+      },
+      {
+       "w": "a",
+       "start": 106.896,
+       "end": 107.027
+      },
+      {
+       "w": "Swiss",
+       "start": 107.027,
+       "end": 107.368
+      },
+      {
+       "w": "company",
+       "start": 107.368,
+       "end": 107.813
+      },
+      {
+       "w": "that",
+       "start": 107.813,
+       "end": 108.102
+      },
+      {
+       "w": "had",
+       "start": 108.102,
+       "end": 108.338
+      },
+      {
+       "w": "sold",
+       "start": 108.338,
+       "end": 108.626
+      },
+      {
+       "w": "timers",
+       "start": 108.626,
+       "end": 109.02
+      },
+      {
+       "w": "to",
+       "start": 109.02,
+       "end": 109.203
+      },
+      {
+       "w": "Libya.",
+       "start": 109.203,
+       "end": 109.544
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "lockerbie/vo/line13.mp3",
+   "start": 109.694,
+   "dur": 7.079,
+   "sentences": [
+    {
+     "text": "The shirt led to a small clothes shop on the island of Malta.",
+     "start": 109.694,
+     "end": 113.065,
+     "words": [
+      {
+       "w": "The",
+       "start": 109.694,
+       "end": 109.919
+      },
+      {
+       "w": "shirt",
+       "start": 109.919,
+       "end": 110.243
+      },
+      {
+       "w": "led",
+       "start": 110.243,
+       "end": 110.468
+      },
+      {
+       "w": "to",
+       "start": 110.468,
+       "end": 110.643
+      },
+      {
+       "w": "a",
+       "start": 110.643,
+       "end": 110.768
+      },
+      {
+       "w": "small",
+       "start": 110.768,
+       "end": 111.092
+      },
+      {
+       "w": "clothes",
+       "start": 111.092,
+       "end": 111.517
+      },
+      {
+       "w": "shop",
+       "start": 111.517,
+       "end": 111.791
+      },
+      {
+       "w": "on",
+       "start": 111.791,
+       "end": 111.966
+      },
+      {
+       "w": "the",
+       "start": 111.966,
+       "end": 112.191
+      },
+      {
+       "w": "island",
+       "start": 112.191,
+       "end": 112.565
+      },
+      {
+       "w": "of",
+       "start": 112.565,
+       "end": 112.74
+      },
+      {
+       "w": "Malta.",
+       "start": 112.74,
+       "end": 113.065
+      }
+     ]
+    },
+    {
+     "text": "The shopkeeper remembered a customer he said was Libyan.",
+     "start": 113.594,
+     "end": 116.773,
+     "words": [
+      {
+       "w": "The",
+       "start": 113.594,
+       "end": 113.83
+      },
+      {
+       "w": "shopkeeper",
+       "start": 113.83,
+       "end": 114.434
+      },
+      {
+       "w": "remembered",
+       "start": 114.434,
+       "end": 115.039
+      },
+      {
+       "w": "a",
+       "start": 115.039,
+       "end": 115.17
+      },
+      {
+       "w": "customer",
+       "start": 115.17,
+       "end": 115.669
+      },
+      {
+       "w": "he",
+       "start": 115.669,
+       "end": 115.853
+      },
+      {
+       "w": "said",
+       "start": 115.853,
+       "end": 116.142
+      },
+      {
+       "w": "was",
+       "start": 116.142,
+       "end": 116.379
+      },
+      {
+       "w": "Libyan.",
+       "start": 116.379,
+       "end": 116.773
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "lockerbie/vo/line14.mp3",
+   "start": 116.923,
+   "dur": 7.105,
+   "sentences": [
+    {
+     "text": "In 1991, two Libyans are charged.",
+     "start": 116.923,
+     "end": 119.891,
+     "words": [
+      {
+       "w": "In",
+       "start": 116.923,
+       "end": 117.126
+      },
+      {
+       "w": "1991,",
+       "start": 117.126,
+       "end": 118.201
+      },
+      {
+       "w": "two",
+       "start": 118.505,
+       "end": 118.745
+      },
+      {
+       "w": "Libyans",
+       "start": 118.745,
+       "end": 119.198
+      },
+      {
+       "w": "are",
+       "start": 119.198,
+       "end": 119.438
+      },
+      {
+       "w": "charged.",
+       "start": 119.438,
+       "end": 119.891
+      }
+     ]
+    },
+    {
+     "text": "Libya refuses to hand them over until 1999.",
+     "start": 120.463,
+     "end": 124.028,
+     "words": [
+      {
+       "w": "Libya",
+       "start": 120.463,
+       "end": 120.843
+      },
+      {
+       "w": "refuses",
+       "start": 120.843,
+       "end": 121.34
+      },
+      {
+       "w": "to",
+       "start": 121.34,
+       "end": 121.544
+      },
+      {
+       "w": "hand",
+       "start": 121.544,
+       "end": 121.866
+      },
+      {
+       "w": "them",
+       "start": 121.866,
+       "end": 122.187
+      },
+      {
+       "w": "over",
+       "start": 122.187,
+       "end": 122.509
+      },
+      {
+       "w": "until",
+       "start": 122.509,
+       "end": 122.889
+      },
+      {
+       "w": "1999.",
+       "start": 122.889,
+       "end": 124.028
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "lockerbie/vo/line15.mp3",
+   "start": 124.178,
+   "dur": 10.815,
+   "sentences": [
+    {
+     "text": "The trial is held on neutral ground, in the Netherlands, under Scottish law.",
+     "start": 124.178,
+     "end": 128.651,
+     "words": [
+      {
+       "w": "The",
+       "start": 124.178,
+       "end": 124.42
+      },
+      {
+       "w": "trial",
+       "start": 124.42,
+       "end": 124.77
+      },
+      {
+       "w": "is",
+       "start": 124.77,
+       "end": 124.958
+      },
+      {
+       "w": "held",
+       "start": 124.958,
+       "end": 125.254
+      },
+      {
+       "w": "on",
+       "start": 125.254,
+       "end": 125.443
+      },
+      {
+       "w": "neutral",
+       "start": 125.443,
+       "end": 125.9
+      },
+      {
+       "w": "ground,",
+       "start": 125.9,
+       "end": 126.303
+      },
+      {
+       "w": "in",
+       "start": 126.555,
+       "end": 126.692
+      },
+      {
+       "w": "the",
+       "start": 126.692,
+       "end": 126.868
+      },
+      {
+       "w": "Netherlands,",
+       "start": 126.868,
+       "end": 127.358
+      },
+      {
+       "w": "under",
+       "start": 127.54,
+       "end": 127.892
+      },
+      {
+       "w": "Scottish",
+       "start": 127.892,
+       "end": 128.407
+      },
+      {
+       "w": "law.",
+       "start": 128.407,
+       "end": 128.651
+      }
+     ]
+    },
+    {
+     "text": "In 2001, Abdelbaset al-Megrahi is found guilty.",
+     "start": 129.165,
+     "end": 133.059,
+     "words": [
+      {
+       "w": "In",
+       "start": 129.165,
+       "end": 129.359
+      },
+      {
+       "w": "2001,",
+       "start": 129.359,
+       "end": 130.222
+      },
+      {
+       "w": "Abdelbaset",
+       "start": 130.475,
+       "end": 131.228
+      },
+      {
+       "w": "al-Megrahi",
+       "start": 131.228,
+       "end": 131.914
+      },
+      {
+       "w": "is",
+       "start": 131.914,
+       "end": 132.143
+      },
+      {
+       "w": "found",
+       "start": 132.143,
+       "end": 132.569
+      },
+      {
+       "w": "guilty.",
+       "start": 132.569,
+       "end": 133.059
+      }
+     ]
+    },
+    {
+     "text": "The other man walks free.",
+     "start": 133.586,
+     "end": 134.993,
+     "words": [
+      {
+       "w": "The",
+       "start": 133.586,
+       "end": 133.816
+      },
+      {
+       "w": "other",
+       "start": 133.816,
+       "end": 134.149
+      },
+      {
+       "w": "man",
+       "start": 134.149,
+       "end": 134.379
+      },
+      {
+       "w": "walks",
+       "start": 134.379,
+       "end": 134.712
+      },
+      {
+       "w": "free.",
+       "start": 134.712,
+       "end": 134.993
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "lockerbie/vo/line16.mp3",
+   "start": 135.143,
+   "dur": 10.893,
+   "sentences": [
+    {
+     "text": "In 2009, Scotland released him.",
+     "start": 135.143,
+     "end": 137.702,
+     "words": [
+      {
+       "w": "In",
+       "start": 135.143,
+       "end": 135.342
+      },
+      {
+       "w": "2009,",
+       "start": 135.342,
+       "end": 136.283
+      },
+      {
+       "w": "Scotland",
+       "start": 136.508,
+       "end": 136.991
+      },
+      {
+       "w": "released",
+       "start": 136.991,
+       "end": 137.473
+      },
+      {
+       "w": "him.",
+       "start": 137.473,
+       "end": 137.702
+      }
+     ]
+    },
+    {
+     "text": "He had cancer and three months to live.",
+     "start": 138.315,
+     "end": 140.548,
+     "words": [
+      {
+       "w": "He",
+       "start": 138.315,
+       "end": 138.497
+      },
+      {
+       "w": "had",
+       "start": 138.497,
+       "end": 138.73
+      },
+      {
+       "w": "cancer",
+       "start": 138.73,
+       "end": 139.12
+      },
+      {
+       "w": "and",
+       "start": 139.12,
+       "end": 139.354
+      },
+      {
+       "w": "three",
+       "start": 139.354,
+       "end": 139.691
+      },
+      {
+       "w": "months",
+       "start": 139.691,
+       "end": 140.081
+      },
+      {
+       "w": "to",
+       "start": 140.081,
+       "end": 140.263
+      },
+      {
+       "w": "live.",
+       "start": 140.263,
+       "end": 140.548
+      }
+     ]
+    },
+    {
+     "text": "He flew home to a hero's welcome, and lived almost three more years.",
+     "start": 141.599,
+     "end": 146.036,
+     "words": [
+      {
+       "w": "He",
+       "start": 141.599,
+       "end": 141.802
+      },
+      {
+       "w": "flew",
+       "start": 141.802,
+       "end": 142.12
+      },
+      {
+       "w": "home",
+       "start": 142.12,
+       "end": 142.438
+      },
+      {
+       "w": "to",
+       "start": 142.438,
+       "end": 142.641
+      },
+      {
+       "w": "a",
+       "start": 142.641,
+       "end": 142.786
+      },
+      {
+       "w": "hero's",
+       "start": 142.786,
+       "end": 143.162
+      },
+      {
+       "w": "welcome,",
+       "start": 143.162,
+       "end": 143.654
+      },
+      {
+       "w": "and",
+       "start": 143.95,
+       "end": 144.204
+      },
+      {
+       "w": "lived",
+       "start": 144.204,
+       "end": 144.57
+      },
+      {
+       "w": "almost",
+       "start": 144.57,
+       "end": 144.993
+      },
+      {
+       "w": "three",
+       "start": 144.993,
+       "end": 145.36
+      },
+      {
+       "w": "more",
+       "start": 145.36,
+       "end": 145.67
+      },
+      {
+       "w": "years.",
+       "start": 145.67,
+       "end": 146.036
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "lockerbie/vo/line17.mp3",
+   "start": 146.186,
+   "dur": 6.74,
+   "sentences": [
+    {
+     "text": "Some families still doubt the verdict.",
+     "start": 146.186,
+     "end": 148.424,
+     "words": [
+      {
+       "w": "Some",
+       "start": 146.186,
+       "end": 146.486
+      },
+      {
+       "w": "families",
+       "start": 146.486,
+       "end": 147.005
+      },
+      {
+       "w": "still",
+       "start": 147.005,
+       "end": 147.359
+      },
+      {
+       "w": "doubt",
+       "start": 147.359,
+       "end": 147.714
+      },
+      {
+       "w": "the",
+       "start": 147.714,
+       "end": 147.96
+      },
+      {
+       "w": "verdict.",
+       "start": 147.96,
+       "end": 148.424
+      }
+     ]
+    },
+    {
+     "text": "But in 2021, Scotland's highest court upheld it again.",
+     "start": 148.96,
+     "end": 152.926,
+     "words": [
+      {
+       "w": "But",
+       "start": 148.96,
+       "end": 149.179
+      },
+      {
+       "w": "in",
+       "start": 149.179,
+       "end": 149.35
+      },
+      {
+       "w": "2021,",
+       "start": 149.35,
+       "end": 150.156
+      },
+      {
+       "w": "Scotland's",
+       "start": 150.318,
+       "end": 150.955
+      },
+      {
+       "w": "highest",
+       "start": 150.955,
+       "end": 151.47
+      },
+      {
+       "w": "court",
+       "start": 151.47,
+       "end": 151.865
+      },
+      {
+       "w": "upheld",
+       "start": 151.865,
+       "end": 152.319
+      },
+      {
+       "w": "it",
+       "start": 152.319,
+       "end": 152.532
+      },
+      {
+       "w": "again.",
+       "start": 152.532,
+       "end": 152.926
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "lockerbie/vo/line18.mp3",
+   "start": 153.076,
+   "dur": 10.867,
+   "sentences": [
+    {
+     "text": "In 2003, Libya accepted responsibility and paid the families.",
+     "start": 153.076,
+     "end": 157.738,
+     "words": [
+      {
+       "w": "In",
+       "start": 153.076,
+       "end": 153.269
+      },
+      {
+       "w": "2003,",
+       "start": 153.269,
+       "end": 154.236
+      },
+      {
+       "w": "Libya",
+       "start": 154.546,
+       "end": 154.92
+      },
+      {
+       "w": "accepted",
+       "start": 154.92,
+       "end": 155.466
+      },
+      {
+       "w": "responsibility",
+       "start": 155.466,
+       "end": 156.358
+      },
+      {
+       "w": "and",
+       "start": 156.358,
+       "end": 156.616
+      },
+      {
+       "w": "paid",
+       "start": 156.616,
+       "end": 156.933
+      },
+      {
+       "w": "the",
+       "start": 156.933,
+       "end": 157.192
+      },
+      {
+       "w": "families.",
+       "start": 157.192,
+       "end": 157.738
+      }
+     ]
+    },
+    {
+     "text": "And in 2022, a third Libyan suspect was flown to the United States to face charges.",
+     "start": 158.156,
+     "end": 163.943,
+     "words": [
+      {
+       "w": "And",
+       "start": 158.156,
+       "end": 158.396
+      },
+      {
+       "w": "in",
+       "start": 158.396,
+       "end": 158.583
+      },
+      {
+       "w": "2022,",
+       "start": 158.583,
+       "end": 159.462
+      },
+      {
+       "w": "a",
+       "start": 159.684,
+       "end": 159.823
+      },
+      {
+       "w": "third",
+       "start": 159.823,
+       "end": 160.185
+      },
+      {
+       "w": "Libyan",
+       "start": 160.185,
+       "end": 160.603
+      },
+      {
+       "w": "suspect",
+       "start": 160.603,
+       "end": 161.076
+      },
+      {
+       "w": "was",
+       "start": 161.076,
+       "end": 161.326
+      },
+      {
+       "w": "flown",
+       "start": 161.326,
+       "end": 161.688
+      },
+      {
+       "w": "to",
+       "start": 161.688,
+       "end": 161.883
+      },
+      {
+       "w": "the",
+       "start": 161.883,
+       "end": 162.134
+      },
+      {
+       "w": "United",
+       "start": 162.134,
+       "end": 162.551
+      },
+      {
+       "w": "States",
+       "start": 162.551,
+       "end": 162.968
+      },
+      {
+       "w": "to",
+       "start": 162.968,
+       "end": 163.163
+      },
+      {
+       "w": "face",
+       "start": 163.163,
+       "end": 163.469
+      },
+      {
+       "w": "charges.",
+       "start": 163.469,
+       "end": 163.943
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "lockerbie/vo/line19.mp3",
+   "start": 164.093,
+   "dur": 9.482,
+   "sentences": [
+    {
+     "text": "Do you remember where you were when you heard the news?",
+     "start": 164.093,
+     "end": 166.457,
+     "words": [
+      {
+       "w": "Do",
+       "start": 164.093,
+       "end": 164.229
+      },
+      {
+       "w": "you",
+       "start": 164.229,
+       "end": 164.405
+      },
+      {
+       "w": "remember",
+       "start": 164.405,
+       "end": 164.776
+      },
+      {
+       "w": "where",
+       "start": 164.776,
+       "end": 165.03
+      },
+      {
+       "w": "you",
+       "start": 165.03,
+       "end": 165.206
+      },
+      {
+       "w": "were",
+       "start": 165.206,
+       "end": 165.421
+      },
+      {
+       "w": "when",
+       "start": 165.421,
+       "end": 165.636
+      },
+      {
+       "w": "you",
+       "start": 165.636,
+       "end": 165.812
+      },
+      {
+       "w": "heard",
+       "start": 165.812,
+       "end": 166.066
+      },
+      {
+       "w": "the",
+       "start": 166.066,
+       "end": 166.242
+      },
+      {
+       "w": "news?",
+       "start": 166.242,
+       "end": 166.457
+      }
+     ]
+    },
+    {
+     "text": "Tell me below.",
+     "start": 166.878,
+     "end": 167.562,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 166.878,
+       "end": 167.121
+      },
+      {
+       "w": "me",
+       "start": 167.121,
+       "end": 167.275
+      },
+      {
+       "w": "below.",
+       "start": 167.275,
+       "end": 167.562
+      }
+     ]
+    },
+    {
+     "text": "Then watch the Hindenburg's final hours.",
+     "start": 168.051,
+     "end": 170.789,
+     "words": [
+      {
+       "w": "Then",
+       "start": 168.051,
+       "end": 168.409
+      },
+      {
+       "w": "watch",
+       "start": 168.409,
+       "end": 168.833
+      },
+      {
+       "w": "the",
+       "start": 168.833,
+       "end": 169.127
+      },
+      {
+       "w": "Hindenburg's",
+       "start": 169.127,
+       "end": 169.942
+      },
+      {
+       "w": "final",
+       "start": 169.942,
+       "end": 170.365
+      },
+      {
+       "w": "hours.",
+       "start": 170.365,
+       "end": 170.789
+      }
+     ]
+    },
+    {
+     "text": "And follow for a new mystery every day.",
+     "start": 171.165,
+     "end": 173.575,
+     "words": [
+      {
+       "w": "And",
+       "start": 171.165,
+       "end": 171.417
+      },
+      {
+       "w": "follow",
+       "start": 171.417,
+       "end": 171.838
+      },
+      {
+       "w": "for",
+       "start": 171.838,
+       "end": 172.09
+      },
+      {
+       "w": "a",
+       "start": 172.09,
+       "end": 172.23
+      },
+      {
+       "w": "new",
+       "start": 172.23,
+       "end": 172.482
+      },
+      {
+       "w": "mystery",
+       "start": 172.482,
+       "end": 172.959
+      },
+      {
+       "w": "every",
+       "start": 172.959,
+       "end": 173.323
+      },
+      {
+       "w": "day.",
+       "start": 173.323,
+       "end": 173.575
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

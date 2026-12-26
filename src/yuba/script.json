@@ -1,0 +1,54 @@
+{
+  "title": "The Yuba County Five",
+  "series": "N VANISHED",
+  "style": "Halftone Dossier (lemo-opuscar style grammar, rebuilt in Remotion): cream paper, navy ink, cobalt overprint, yellow highlight, red stamps; numbered exhibits, stamps, dot wipes; the five men only as faceless ink figures, never named",
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "uFIXVu9mmnDZ7dTKCBTX",
+    "model": "eleven_v4"
+  },
+  "gap": 0.35,
+  "tail": 1.6,
+  "spoken": {
+    "February 24th, 1978": "February twenty fourth, nineteen seventy eight",
+    "June 4th": "June fourth"
+  },
+  "lines": [
+    "Five friends drove home from a basketball game. Their car was found seventy miles away, deep in the mountains, going the wrong way. Four of them were found dead. The fifth was never found.",
+    "This is the case of the Yuba County Five.",
+    "February 24th, 1978. Yuba City, California. Five friends drive to Chico to watch a college basketball game.",
+    "They had their own team, and their own big game the very next day. They were excited.",
+    "After the game, around ten at night, they stop at a small market. Snacks, sodas, milk. Then they drive off into the dark.",
+    "They never came home.",
+    "Four days later, a forest ranger finds their car. And nothing about it makes sense.",
+    "It is high in the mountains of Plumas National Forest, about seventy miles from the way home.",
+    "The keys are gone. The car is barely stuck. When police try it later, it starts.",
+    "Their families said these men would never just wander off. So why were they up there?",
+    "Then a witness comes forward. That same night, a man got his own car stuck on that mountain road. While pushing it, he had a heart attack.",
+    "Lying in his car, he says he saw headlights, and heard voices. He called out for help. The lights went off.",
+    "For months, the snow hid everything. And when it melted, what they found was worse.",
+    "June 4th. Nearly twenty miles from the car, riders open an empty Forest Service trailer.",
+    "Inside is one of the five, under eight sheets. He had lost almost half his body weight. His beard showed he had survived for weeks.",
+    "And here is the part no one can explain.",
+    "In a shed right outside, there was enough food to feed all five men for a year. Never opened. Fuel and propane to heat the trailer. Never used.",
+    "Three more of the friends were found in the woods nearby. The cold had killed them.",
+    "And in the trailer, investigators found a pair of shoes. They belonged to the fifth man.",
+    "He has never been found. No body. No trace. Not in almost fifty years.",
+    "Why leave a car that runs? Who took the keys? And where did the fifth man go, without his shoes? The case is still open.",
+    "What happened that night? Tell me in the comments. Then watch how fourteen men vanished on Flight 19. And follow for a new mystery every day."
+  ],
+  "structure": {
+    "hook": "0: car 70 miles off route, four dead, fifth never found (normal-to-intense, not whispered)",
+    "title": "1",
+    "5W1H": "who: five friends from Yuba City (never named); what: vanished after a game; when: 24 Feb 1978; where: Chico -> Plumas National Forest; why/how: unknown",
+    "rehooks": [
+      "6: car found, makes no sense (~25 s)",
+      "12: snow melted, worse (~70 s)",
+      "15: the part no one can explain (~95 s)"
+    ],
+    "tension_release": "witness headlights -> trailer -> food never opened -> shoes of the fifth man",
+    "payoff": "19-20: fifth man never found, case open",
+    "cta": "21: comment + Flight 19 (14 men vanished) + follow"
+  },
+  "notes": "Sources: Wikipedia 'Yuba County Five' (via search snippets; page itself blocked here), Mental Floss 'Bizarre as Hell: The Disappearance of the Yuba County Five', All That's Interesting, Grunge, Crime Junkie transcript, americandarkstories.com, Yuba County Sheriff case still open. Facts used: 24 Feb 1978 Chico State game; stop at Behr's Market ~10 pm; Mercury Montego found 28 Feb by a Forest Service ranger near Rogers Cow Camp, Plumas NF, ~70 mi off route; keys missing, car not seriously stuck and started when police got it running; witness Joseph Schons stuck on the same road, mild heart attack, saw headlights, called for help, lights went off (reliability disputed); trailer found 4 Jun 1978 ~19-20 mi from car by motorcyclists (sources vary on finder); body under eight sheets, lost ~half body weight (some say ~100 lb), beard growth -> survived up to ~13 weeks; locker in shed with food for five men for a year unopened; matches/fuel/propane unused; three others found along the road/nearby, hypothermia; fifth man's shoes in the trailer; never found; case open. Men never named on screen or in VO; shown only as faceless ink figures."
+}

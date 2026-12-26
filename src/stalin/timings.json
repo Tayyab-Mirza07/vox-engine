@@ -1,0 +1,2638 @@
+{
+ "total": 160.617,
+ "lines": [
+  {
+   "index": 0,
+   "file": "stalin/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 6.609,
+   "sentences": [
+    {
+     "text": "Joseph Stalin lay dying on the floor for hours.",
+     "start": 0.25,
+     "end": 3.434,
+     "words": [
+      {
+       "w": "Joseph",
+       "start": 0.25,
+       "end": 0.714
+      },
+      {
+       "w": "Stalin",
+       "start": 0.714,
+       "end": 1.177
+      },
+      {
+       "w": "lay",
+       "start": 1.177,
+       "end": 1.456
+      },
+      {
+       "w": "dying",
+       "start": 1.456,
+       "end": 1.857
+      },
+      {
+       "w": "on",
+       "start": 1.857,
+       "end": 2.074
+      },
+      {
+       "w": "the",
+       "start": 2.074,
+       "end": 2.352
+      },
+      {
+       "w": "floor",
+       "start": 2.352,
+       "end": 2.754
+      },
+      {
+       "w": "for",
+       "start": 2.754,
+       "end": 3.032
+      },
+      {
+       "w": "hours.",
+       "start": 3.032,
+       "end": 3.434
+      }
+     ]
+    },
+    {
+     "text": "And his own guards were too scared to open the door.",
+     "start": 3.672,
+     "end": 6.54,
+     "words": [
+      {
+       "w": "And",
+       "start": 3.672,
+       "end": 3.896
+      },
+      {
+       "w": "his",
+       "start": 3.896,
+       "end": 4.121
+      },
+      {
+       "w": "own",
+       "start": 4.121,
+       "end": 4.345
+      },
+      {
+       "w": "guards",
+       "start": 4.345,
+       "end": 4.719
+      },
+      {
+       "w": "were",
+       "start": 4.719,
+       "end": 4.994
+      },
+      {
+       "w": "too",
+       "start": 4.994,
+       "end": 5.218
+      },
+      {
+       "w": "scared",
+       "start": 5.218,
+       "end": 5.592
+      },
+      {
+       "w": "to",
+       "start": 5.592,
+       "end": 5.767
+      },
+      {
+       "w": "open",
+       "start": 5.767,
+       "end": 6.041
+      },
+      {
+       "w": "the",
+       "start": 6.041,
+       "end": 6.266
+      },
+      {
+       "w": "door.",
+       "start": 6.266,
+       "end": 6.54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "stalin/vo/line1.mp3",
+   "start": 6.979,
+   "dur": 7.079,
+   "sentences": [
+    {
+     "text": "And when his most powerful men finally came, they did not call a doctor.",
+     "start": 6.979,
+     "end": 11.744,
+     "words": [
+      {
+       "w": "And",
+       "start": 6.979,
+       "end": 7.257
+      },
+      {
+       "w": "when",
+       "start": 7.257,
+       "end": 7.596
+      },
+      {
+       "w": "his",
+       "start": 7.596,
+       "end": 7.874
+      },
+      {
+       "w": "most",
+       "start": 7.874,
+       "end": 8.214
+      },
+      {
+       "w": "powerful",
+       "start": 8.214,
+       "end": 8.8
+      },
+      {
+       "w": "men",
+       "start": 8.8,
+       "end": 9.078
+      },
+      {
+       "w": "finally",
+       "start": 9.078,
+       "end": 9.602
+      },
+      {
+       "w": "came,",
+       "start": 9.602,
+       "end": 9.942
+      },
+      {
+       "w": "they",
+       "start": 10.168,
+       "end": 10.457
+      },
+      {
+       "w": "did",
+       "start": 10.457,
+       "end": 10.693
+      },
+      {
+       "w": "not",
+       "start": 10.693,
+       "end": 10.929
+      },
+      {
+       "w": "call",
+       "start": 10.929,
+       "end": 11.218
+      },
+      {
+       "w": "a",
+       "start": 11.218,
+       "end": 11.35
+      },
+      {
+       "w": "doctor.",
+       "start": 11.35,
+       "end": 11.744
+      }
+     ]
+    },
+    {
+     "text": "Did his own men let him die?",
+     "start": 11.968,
+     "end": 13.789,
+     "words": [
+      {
+       "w": "Did",
+       "start": 11.968,
+       "end": 12.228
+      },
+      {
+       "w": "his",
+       "start": 12.228,
+       "end": 12.488
+      },
+      {
+       "w": "own",
+       "start": 12.488,
+       "end": 12.749
+      },
+      {
+       "w": "men",
+       "start": 12.749,
+       "end": 13.009
+      },
+      {
+       "w": "let",
+       "start": 13.009,
+       "end": 13.269
+      },
+      {
+       "w": "him",
+       "start": 13.269,
+       "end": 13.529
+      },
+      {
+       "w": "die?",
+       "start": 13.529,
+       "end": 13.789
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "stalin/vo/line2.mp3",
+   "start": 14.178,
+   "dur": 7.732,
+   "sentences": [
+    {
+     "text": "February 28th, 1953.",
+     "start": 14.178,
+     "end": 16.803,
+     "words": [
+      {
+       "w": "February",
+       "start": 14.178,
+       "end": 14.974
+      },
+      {
+       "w": "28th,",
+       "start": 14.974,
+       "end": 15.434
+      },
+      {
+       "w": "1953.",
+       "start": 15.591,
+       "end": 16.803
+      }
+     ]
+    },
+    {
+     "text": "Stalin has ruled the Soviet Union by fear for almost thirty years.",
+     "start": 17.027,
+     "end": 21.656,
+     "words": [
+      {
+       "w": "Stalin",
+       "start": 17.027,
+       "end": 17.51
+      },
+      {
+       "w": "has",
+       "start": 17.51,
+       "end": 17.799
+      },
+      {
+       "w": "ruled",
+       "start": 17.799,
+       "end": 18.217
+      },
+      {
+       "w": "the",
+       "start": 18.217,
+       "end": 18.506
+      },
+      {
+       "w": "Soviet",
+       "start": 18.506,
+       "end": 18.988
+      },
+      {
+       "w": "Union",
+       "start": 18.988,
+       "end": 19.406
+      },
+      {
+       "w": "by",
+       "start": 19.406,
+       "end": 19.631
+      },
+      {
+       "w": "fear",
+       "start": 19.631,
+       "end": 19.985
+      },
+      {
+       "w": "for",
+       "start": 19.985,
+       "end": 20.274
+      },
+      {
+       "w": "almost",
+       "start": 20.274,
+       "end": 20.756
+      },
+      {
+       "w": "thirty",
+       "start": 20.756,
+       "end": 21.238
+      },
+      {
+       "w": "years.",
+       "start": 21.238,
+       "end": 21.656
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "stalin/vo/line3.mp3",
+   "start": 22.03,
+   "dur": 7.602,
+   "sentences": [
+    {
+     "text": "That night, at his country house outside Moscow, he eats and drinks with his four closest men, until about four in the morning.",
+     "start": 22.03,
+     "end": 29.632,
+     "words": [
+      {
+       "w": "That",
+       "start": 22.03,
+       "end": 22.327
+      },
+      {
+       "w": "night,",
+       "start": 22.327,
+       "end": 22.677
+      },
+      {
+       "w": "at",
+       "start": 22.877,
+       "end": 23.059
+      },
+      {
+       "w": "his",
+       "start": 23.059,
+       "end": 23.293
+      },
+      {
+       "w": "country",
+       "start": 23.293,
+       "end": 23.736
+      },
+      {
+       "w": "house",
+       "start": 23.736,
+       "end": 24.075
+      },
+      {
+       "w": "outside",
+       "start": 24.075,
+       "end": 24.517
+      },
+      {
+       "w": "Moscow,",
+       "start": 24.517,
+       "end": 24.908
+      },
+      {
+       "w": "he",
+       "start": 25.126,
+       "end": 25.31
+      },
+      {
+       "w": "eats",
+       "start": 25.31,
+       "end": 25.599
+      },
+      {
+       "w": "and",
+       "start": 25.599,
+       "end": 25.835
+      },
+      {
+       "w": "drinks",
+       "start": 25.835,
+       "end": 26.228
+      },
+      {
+       "w": "with",
+       "start": 26.228,
+       "end": 26.517
+      },
+      {
+       "w": "his",
+       "start": 26.517,
+       "end": 26.753
+      },
+      {
+       "w": "four",
+       "start": 26.753,
+       "end": 27.042
+      },
+      {
+       "w": "closest",
+       "start": 27.042,
+       "end": 27.488
+      },
+      {
+       "w": "men,",
+       "start": 27.488,
+       "end": 27.724
+      },
+      {
+       "w": "until",
+       "start": 27.947,
+       "end": 28.26
+      },
+      {
+       "w": "about",
+       "start": 28.26,
+       "end": 28.573
+      },
+      {
+       "w": "four",
+       "start": 28.573,
+       "end": 28.837
+      },
+      {
+       "w": "in",
+       "start": 28.837,
+       "end": 29.006
+      },
+      {
+       "w": "the",
+       "start": 29.006,
+       "end": 29.223
+      },
+      {
+       "w": "morning.",
+       "start": 29.223,
+       "end": 29.632
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "stalin/vo/line4.mp3",
+   "start": 29.752,
+   "dur": 5.616,
+   "sentences": [
+    {
+     "text": "Then, a guard later said, he told them something strange: go to bed.",
+     "start": 29.752,
+     "end": 34.219,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 29.752,
+       "end": 30.244
+      },
+      {
+       "w": "a",
+       "start": 30.511,
+       "end": 30.631
+      },
+      {
+       "w": "guard",
+       "start": 30.631,
+       "end": 30.944
+      },
+      {
+       "w": "later",
+       "start": 30.944,
+       "end": 31.257
+      },
+      {
+       "w": "said,",
+       "start": 31.257,
+       "end": 31.521
+      },
+      {
+       "w": "he",
+       "start": 31.728,
+       "end": 31.912
+      },
+      {
+       "w": "told",
+       "start": 31.912,
+       "end": 32.2
+      },
+      {
+       "w": "them",
+       "start": 32.2,
+       "end": 32.489
+      },
+      {
+       "w": "something",
+       "start": 32.489,
+       "end": 33.04
+      },
+      {
+       "w": "strange:",
+       "start": 33.04,
+       "end": 33.486
+      },
+      {
+       "w": "go",
+       "start": 33.686,
+       "end": 33.848
+      },
+      {
+       "w": "to",
+       "start": 33.848,
+       "end": 34.011
+      },
+      {
+       "w": "bed.",
+       "start": 34.011,
+       "end": 34.219
+      }
+     ]
+    },
+    {
+     "text": "I won't need you.",
+     "start": 34.442,
+     "end": 35.146,
+     "words": [
+      {
+       "w": "I",
+       "start": 34.442,
+       "end": 34.539
+      },
+      {
+       "w": "won't",
+       "start": 34.539,
+       "end": 34.755
+      },
+      {
+       "w": "need",
+       "start": 34.755,
+       "end": 34.97
+      },
+      {
+       "w": "you.",
+       "start": 34.97,
+       "end": 35.146
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "stalin/vo/line5.mp3",
+   "start": 35.488,
+   "dur": 9.117,
+   "sentences": [
+    {
+     "text": "The next day, Stalin does not come out.",
+     "start": 35.488,
+     "end": 38.123,
+     "words": [
+      {
+       "w": "The",
+       "start": 35.488,
+       "end": 35.743
+      },
+      {
+       "w": "next",
+       "start": 35.743,
+       "end": 36.055
+      },
+      {
+       "w": "day,",
+       "start": 36.055,
+       "end": 36.31
+      },
+      {
+       "w": "Stalin",
+       "start": 36.574,
+       "end": 36.997
+      },
+      {
+       "w": "does",
+       "start": 36.997,
+       "end": 37.306
+      },
+      {
+       "w": "not",
+       "start": 37.306,
+       "end": 37.56
+      },
+      {
+       "w": "come",
+       "start": 37.56,
+       "end": 37.87
+      },
+      {
+       "w": "out.",
+       "start": 37.87,
+       "end": 38.123
+      }
+     ]
+    },
+    {
+     "text": "No call.",
+     "start": 38.354,
+     "end": 39.035,
+     "words": [
+      {
+       "w": "No",
+       "start": 38.354,
+       "end": 38.618
+      },
+      {
+       "w": "call.",
+       "start": 38.618,
+       "end": 39.035
+      }
+     ]
+    },
+    {
+     "text": "No order.",
+     "start": 39.247,
+     "end": 39.911,
+     "words": [
+      {
+       "w": "No",
+       "start": 39.247,
+       "end": 39.479
+      },
+      {
+       "w": "order.",
+       "start": 39.479,
+       "end": 39.911
+      }
+     ]
+    },
+    {
+     "text": "Hours pass.",
+     "start": 40.144,
+     "end": 41.045,
+     "words": [
+      {
+       "w": "Hours",
+       "start": 40.144,
+       "end": 40.632
+      },
+      {
+       "w": "pass.",
+       "start": 40.632,
+       "end": 41.045
+      }
+     ]
+    },
+    {
+     "text": "And nobody dares to go in.",
+     "start": 41.244,
+     "end": 43.094,
+     "words": [
+      {
+       "w": "And",
+       "start": 41.244,
+       "end": 41.531
+      },
+      {
+       "w": "nobody",
+       "start": 41.531,
+       "end": 42.009
+      },
+      {
+       "w": "dares",
+       "start": 42.009,
+       "end": 42.424
+      },
+      {
+       "w": "to",
+       "start": 42.424,
+       "end": 42.647
+      },
+      {
+       "w": "go",
+       "start": 42.647,
+       "end": 42.87
+      },
+      {
+       "w": "in.",
+       "start": 42.87,
+       "end": 43.094
+      }
+     ]
+    },
+    {
+     "text": "Why so afraid?",
+     "start": 43.293,
+     "end": 44.605,
+     "words": [
+      {
+       "w": "Why",
+       "start": 43.293,
+       "end": 43.674
+      },
+      {
+       "w": "so",
+       "start": 43.674,
+       "end": 43.97
+      },
+      {
+       "w": "afraid?",
+       "start": 43.97,
+       "end": 44.605
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "stalin/vo/line6.mp3",
+   "start": 44.725,
+   "dur": 6.975,
+   "sentences": [
+    {
+     "text": "Because near Stalin, one wrong step could mean prison, or a bullet.",
+     "start": 44.725,
+     "end": 49.223,
+     "words": [
+      {
+       "w": "Because",
+       "start": 44.725,
+       "end": 45.242
+      },
+      {
+       "w": "near",
+       "start": 45.242,
+       "end": 45.576
+      },
+      {
+       "w": "Stalin,",
+       "start": 45.576,
+       "end": 46.032
+      },
+      {
+       "w": "one",
+       "start": 46.316,
+       "end": 46.556
+      },
+      {
+       "w": "wrong",
+       "start": 46.556,
+       "end": 46.903
+      },
+      {
+       "w": "step",
+       "start": 46.903,
+       "end": 47.196
+      },
+      {
+       "w": "could",
+       "start": 47.196,
+       "end": 47.542
+      },
+      {
+       "w": "mean",
+       "start": 47.542,
+       "end": 47.836
+      },
+      {
+       "w": "prison,",
+       "start": 47.836,
+       "end": 48.236
+      },
+      {
+       "w": "or",
+       "start": 48.48,
+       "end": 48.672
+      },
+      {
+       "w": "a",
+       "start": 48.672,
+       "end": 48.81
+      },
+      {
+       "w": "bullet.",
+       "start": 48.81,
+       "end": 49.223
+      }
+     ]
+    },
+    {
+     "text": "Even his own doctors were not safe.",
+     "start": 49.464,
+     "end": 51.52,
+     "words": [
+      {
+       "w": "Even",
+       "start": 49.464,
+       "end": 49.758
+      },
+      {
+       "w": "his",
+       "start": 49.758,
+       "end": 49.998
+      },
+      {
+       "w": "own",
+       "start": 49.998,
+       "end": 50.239
+      },
+      {
+       "w": "doctors",
+       "start": 50.239,
+       "end": 50.693
+      },
+      {
+       "w": "were",
+       "start": 50.693,
+       "end": 50.986
+      },
+      {
+       "w": "not",
+       "start": 50.986,
+       "end": 51.227
+      },
+      {
+       "w": "safe.",
+       "start": 51.227,
+       "end": 51.52
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "stalin/vo/line7.mp3",
+   "start": 51.82,
+   "dur": 13.558,
+   "sentences": [
+    {
+     "text": "So here is your guess.",
+     "start": 51.82,
+     "end": 53.289,
+     "words": [
+      {
+       "w": "So",
+       "start": 51.82,
+       "end": 52.03
+      },
+      {
+       "w": "here",
+       "start": 52.03,
+       "end": 52.359
+      },
+      {
+       "w": "is",
+       "start": 52.359,
+       "end": 52.569
+      },
+      {
+       "w": "your",
+       "start": 52.569,
+       "end": 52.899
+      },
+      {
+       "w": "guess.",
+       "start": 52.899,
+       "end": 53.289
+      }
+     ]
+    },
+    {
+     "text": "Where was Stalin's personal doctor that night?",
+     "start": 53.511,
+     "end": 56.024,
+     "words": [
+      {
+       "w": "Where",
+       "start": 53.511,
+       "end": 53.848
+      },
+      {
+       "w": "was",
+       "start": 53.848,
+       "end": 54.081
+      },
+      {
+       "w": "Stalin's",
+       "start": 54.081,
+       "end": 54.522
+      },
+      {
+       "w": "personal",
+       "start": 54.522,
+       "end": 55.014
+      },
+      {
+       "w": "doctor",
+       "start": 55.014,
+       "end": 55.403
+      },
+      {
+       "w": "that",
+       "start": 55.403,
+       "end": 55.687
+      },
+      {
+       "w": "night?",
+       "start": 55.687,
+       "end": 56.024
+      }
+     ]
+    },
+    {
+     "text": "A, on holiday.",
+     "start": 56.252,
+     "end": 57.497,
+     "words": [
+      {
+       "w": "A,",
+       "start": 56.252,
+       "end": 56.584
+      },
+      {
+       "w": "on",
+       "start": 56.812,
+       "end": 57.012
+      },
+      {
+       "w": "holiday.",
+       "start": 57.012,
+       "end": 57.497
+      }
+     ]
+    },
+    {
+     "text": "B, in prison, on Stalin's orders.",
+     "start": 57.724,
+     "end": 60.243,
+     "words": [
+      {
+       "w": "B,",
+       "start": 57.724,
+       "end": 58.126
+      },
+      {
+       "w": "in",
+       "start": 58.352,
+       "end": 58.48
+      },
+      {
+       "w": "prison,",
+       "start": 58.48,
+       "end": 58.754
+      },
+      {
+       "w": "on",
+       "start": 58.754,
+       "end": 59.022
+      },
+      {
+       "w": "Stalin's",
+       "start": 59.022,
+       "end": 59.671
+      },
+      {
+       "w": "orders.",
+       "start": 59.671,
+       "end": 60.243
+      }
+     ]
+    },
+    {
+     "text": "C, asleep in the next room.",
+     "start": 60.457,
+     "end": 62.461,
+     "words": [
+      {
+       "w": "C,",
+       "start": 60.457,
+       "end": 60.883
+      },
+      {
+       "w": "asleep",
+       "start": 61.113,
+       "end": 61.494
+      },
+      {
+       "w": "in",
+       "start": 61.494,
+       "end": 61.672
+      },
+      {
+       "w": "the",
+       "start": 61.672,
+       "end": 61.901
+      },
+      {
+       "w": "next",
+       "start": 61.901,
+       "end": 62.181
+      },
+      {
+       "w": "room.",
+       "start": 62.181,
+       "end": 62.461
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 62.682,
+     "end": 63.534,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 62.682,
+       "end": 63.019
+      },
+      {
+       "w": "your",
+       "start": 63.019,
+       "end": 63.237
+      },
+      {
+       "w": "answer.",
+       "start": 63.237,
+       "end": 63.534
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "stalin/vo/line8.mp3",
+   "start": 65.497,
+   "dur": 10.815,
+   "sentences": [
+    {
+     "text": "The answer is B. Months earlier, his doctor told him to rest and work less.",
+     "start": 65.497,
+     "end": 70.809,
+     "words": [
+      {
+       "w": "The",
+       "start": 65.497,
+       "end": 65.688
+      },
+      {
+       "w": "answer",
+       "start": 65.688,
+       "end": 66.005
+      },
+      {
+       "w": "is",
+       "start": 66.005,
+       "end": 66.153
+      },
+      {
+       "w": "B.",
+       "start": 66.153,
+       "end": 66.259
+      },
+      {
+       "w": "Months",
+       "start": 66.259,
+       "end": 66.576
+      },
+      {
+       "w": "earlier,",
+       "start": 66.576,
+       "end": 66.936
+      },
+      {
+       "w": "his",
+       "start": 67.169,
+       "end": 67.521
+      },
+      {
+       "w": "doctor",
+       "start": 67.521,
+       "end": 68.108
+      },
+      {
+       "w": "told",
+       "start": 68.108,
+       "end": 68.539
+      },
+      {
+       "w": "him",
+       "start": 68.539,
+       "end": 68.891
+      },
+      {
+       "w": "to",
+       "start": 68.891,
+       "end": 69.165
+      },
+      {
+       "w": "rest",
+       "start": 69.165,
+       "end": 69.596
+      },
+      {
+       "w": "and",
+       "start": 69.596,
+       "end": 69.948
+      },
+      {
+       "w": "work",
+       "start": 69.948,
+       "end": 70.379
+      },
+      {
+       "w": "less.",
+       "start": 70.379,
+       "end": 70.809
+      }
+     ]
+    },
+    {
+     "text": "Stalin had him arrested, with many of Moscow's top doctors, accused of a plot.",
+     "start": 71.03,
+     "end": 76.101,
+     "words": [
+      {
+       "w": "Stalin",
+       "start": 71.03,
+       "end": 71.433
+      },
+      {
+       "w": "had",
+       "start": 71.433,
+       "end": 71.674
+      },
+      {
+       "w": "him",
+       "start": 71.674,
+       "end": 71.916
+      },
+      {
+       "w": "arrested,",
+       "start": 71.916,
+       "end": 72.427
+      },
+      {
+       "w": "with",
+       "start": 72.623,
+       "end": 72.956
+      },
+      {
+       "w": "many",
+       "start": 72.956,
+       "end": 73.288
+      },
+      {
+       "w": "of",
+       "start": 73.288,
+       "end": 73.5
+      },
+      {
+       "w": "Moscow's",
+       "start": 73.5,
+       "end": 74.014
+      },
+      {
+       "w": "top",
+       "start": 74.014,
+       "end": 74.286
+      },
+      {
+       "w": "doctors,",
+       "start": 74.286,
+       "end": 74.801
+      },
+      {
+       "w": "accused",
+       "start": 74.994,
+       "end": 75.464
+      },
+      {
+       "w": "of",
+       "start": 75.464,
+       "end": 75.658
+      },
+      {
+       "w": "a",
+       "start": 75.658,
+       "end": 75.796
+      },
+      {
+       "w": "plot.",
+       "start": 75.796,
+       "end": 76.101
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "stalin/vo/line9.mp3",
+   "start": 76.432,
+   "dur": 9.665,
+   "sentences": [
+    {
+     "text": "Late that night, a package arrives.",
+     "start": 76.432,
+     "end": 78.694,
+     "words": [
+      {
+       "w": "Late",
+       "start": 76.432,
+       "end": 76.723
+      },
+      {
+       "w": "that",
+       "start": 76.723,
+       "end": 77.014
+      },
+      {
+       "w": "night,",
+       "start": 77.014,
+       "end": 77.357
+      },
+      {
+       "w": "a",
+       "start": 77.624,
+       "end": 77.761
+      },
+      {
+       "w": "package",
+       "start": 77.761,
+       "end": 78.228
+      },
+      {
+       "w": "arrives.",
+       "start": 78.228,
+       "end": 78.694
+      }
+     ]
+    },
+    {
+     "text": "Now a guard has an excuse to go in.",
+     "start": 78.912,
+     "end": 81.132,
+     "words": [
+      {
+       "w": "Now",
+       "start": 78.912,
+       "end": 79.165
+      },
+      {
+       "w": "a",
+       "start": 79.165,
+       "end": 79.305
+      },
+      {
+       "w": "guard",
+       "start": 79.305,
+       "end": 79.67
+      },
+      {
+       "w": "has",
+       "start": 79.67,
+       "end": 79.923
+      },
+      {
+       "w": "an",
+       "start": 79.923,
+       "end": 80.12
+      },
+      {
+       "w": "excuse",
+       "start": 80.12,
+       "end": 80.542
+      },
+      {
+       "w": "to",
+       "start": 80.542,
+       "end": 80.738
+      },
+      {
+       "w": "go",
+       "start": 80.738,
+       "end": 80.935
+      },
+      {
+       "w": "in.",
+       "start": 80.935,
+       "end": 81.132
+      }
+     ]
+    },
+    {
+     "text": "He opens the door.",
+     "start": 81.352,
+     "end": 82.278,
+     "words": [
+      {
+       "w": "He",
+       "start": 81.352,
+       "end": 81.514
+      },
+      {
+       "w": "opens",
+       "start": 81.514,
+       "end": 81.815
+      },
+      {
+       "w": "the",
+       "start": 81.815,
+       "end": 82.024
+      },
+      {
+       "w": "door.",
+       "start": 82.024,
+       "end": 82.278
+      }
+     ]
+    },
+    {
+     "text": "Stalin is on the floor, awake, but he cannot speak.",
+     "start": 82.498,
+     "end": 85.863,
+     "words": [
+      {
+       "w": "Stalin",
+       "start": 82.498,
+       "end": 82.905
+      },
+      {
+       "w": "is",
+       "start": 82.905,
+       "end": 83.095
+      },
+      {
+       "w": "on",
+       "start": 83.095,
+       "end": 83.285
+      },
+      {
+       "w": "the",
+       "start": 83.285,
+       "end": 83.53
+      },
+      {
+       "w": "floor,",
+       "start": 83.53,
+       "end": 83.882
+      },
+      {
+       "w": "awake,",
+       "start": 84.111,
+       "end": 84.619
+      },
+      {
+       "w": "but",
+       "start": 84.83,
+       "end": 85.041
+      },
+      {
+       "w": "he",
+       "start": 85.041,
+       "end": 85.206
+      },
+      {
+       "w": "cannot",
+       "start": 85.206,
+       "end": 85.558
+      },
+      {
+       "w": "speak.",
+       "start": 85.558,
+       "end": 85.863
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "stalin/vo/line10.mp3",
+   "start": 86.217,
+   "dur": 9.038,
+   "sentences": [
+    {
+     "text": "The guards call for help.",
+     "start": 86.217,
+     "end": 87.714,
+     "words": [
+      {
+       "w": "The",
+       "start": 86.217,
+       "end": 86.462
+      },
+      {
+       "w": "guards",
+       "start": 86.462,
+       "end": 86.87
+      },
+      {
+       "w": "call",
+       "start": 86.87,
+       "end": 87.17
+      },
+      {
+       "w": "for",
+       "start": 87.17,
+       "end": 87.415
+      },
+      {
+       "w": "help.",
+       "start": 87.415,
+       "end": 87.714
+      }
+     ]
+    },
+    {
+     "text": "Hours later, two of his men arrive: his deputy Malenkov, and the feared secret police chief, Lavrentiy Beria.",
+     "start": 87.937,
+     "end": 95.047,
+     "words": [
+      {
+       "w": "Hours",
+       "start": 87.937,
+       "end": 88.326
+      },
+      {
+       "w": "later,",
+       "start": 88.326,
+       "end": 88.715
+      },
+      {
+       "w": "two",
+       "start": 88.946,
+       "end": 89.155
+      },
+      {
+       "w": "of",
+       "start": 89.155,
+       "end": 89.317
+      },
+      {
+       "w": "his",
+       "start": 89.317,
+       "end": 89.526
+      },
+      {
+       "w": "men",
+       "start": 89.526,
+       "end": 89.735
+      },
+      {
+       "w": "arrive:",
+       "start": 89.735,
+       "end": 90.084
+      },
+      {
+       "w": "his",
+       "start": 90.326,
+       "end": 90.597
+      },
+      {
+       "w": "deputy",
+       "start": 90.597,
+       "end": 91.048
+      },
+      {
+       "w": "Malenkov,",
+       "start": 91.048,
+       "end": 91.62
+      },
+      {
+       "w": "and",
+       "start": 91.891,
+       "end": 92.107
+      },
+      {
+       "w": "the",
+       "start": 92.107,
+       "end": 92.323
+      },
+      {
+       "w": "feared",
+       "start": 92.323,
+       "end": 92.684
+      },
+      {
+       "w": "secret",
+       "start": 92.684,
+       "end": 93.044
+      },
+      {
+       "w": "police",
+       "start": 93.044,
+       "end": 93.404
+      },
+      {
+       "w": "chief,",
+       "start": 93.404,
+       "end": 93.717
+      },
+      {
+       "w": "Lavrentiy",
+       "start": 93.99,
+       "end": 94.643
+      },
+      {
+       "w": "Beria.",
+       "start": 94.643,
+       "end": 95.047
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "stalin/vo/line11.mp3",
+   "start": 95.376,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "Beria looks at him, and says, by a guard's account: Comrade Stalin is sleeping soundly.",
+     "start": 95.376,
+     "end": 100.824,
+     "words": [
+      {
+       "w": "Beria",
+       "start": 95.376,
+       "end": 95.721
+      },
+      {
+       "w": "looks",
+       "start": 95.721,
+       "end": 96.066
+      },
+      {
+       "w": "at",
+       "start": 96.066,
+       "end": 96.252
+      },
+      {
+       "w": "him,",
+       "start": 96.252,
+       "end": 96.491
+      },
+      {
+       "w": "and",
+       "start": 96.713,
+       "end": 96.996
+      },
+      {
+       "w": "says,",
+       "start": 96.996,
+       "end": 97.342
+      },
+      {
+       "w": "by",
+       "start": 97.568,
+       "end": 97.72
+      },
+      {
+       "w": "a",
+       "start": 97.72,
+       "end": 97.828
+      },
+      {
+       "w": "guard's",
+       "start": 97.828,
+       "end": 98.154
+      },
+      {
+       "w": "account:",
+       "start": 98.154,
+       "end": 98.523
+      },
+      {
+       "w": "Comrade",
+       "start": 98.726,
+       "end": 99.202
+      },
+      {
+       "w": "Stalin",
+       "start": 99.202,
+       "end": 99.622
+      },
+      {
+       "w": "is",
+       "start": 99.622,
+       "end": 99.817
+      },
+      {
+       "w": "sleeping",
+       "start": 99.817,
+       "end": 100.349
+      },
+      {
+       "w": "soundly.",
+       "start": 100.349,
+       "end": 100.824
+      }
+     ]
+    },
+    {
+     "text": "Don't disturb him.",
+     "start": 101.027,
+     "end": 101.799,
+     "words": [
+      {
+       "w": "Don't",
+       "start": 101.027,
+       "end": 101.257
+      },
+      {
+       "w": "disturb",
+       "start": 101.257,
+       "end": 101.611
+      },
+      {
+       "w": "him.",
+       "start": 101.611,
+       "end": 101.799
+      }
+     ]
+    },
+    {
+     "text": "And they leave.",
+     "start": 102.029,
+     "end": 102.873,
+     "words": [
+      {
+       "w": "And",
+       "start": 102.029,
+       "end": 102.259
+      },
+      {
+       "w": "they",
+       "start": 102.259,
+       "end": 102.541
+      },
+      {
+       "w": "leave.",
+       "start": 102.541,
+       "end": 102.873
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "stalin/vo/line12.mp3",
+   "start": 102.993,
+   "dur": 8.281,
+   "sentences": [
+    {
+     "text": "No doctor comes until the next morning, more than ten hours after he was found.",
+     "start": 102.993,
+     "end": 107.97,
+     "words": [
+      {
+       "w": "No",
+       "start": 102.993,
+       "end": 103.181
+      },
+      {
+       "w": "doctor",
+       "start": 103.181,
+       "end": 103.583
+      },
+      {
+       "w": "comes",
+       "start": 103.583,
+       "end": 103.932
+      },
+      {
+       "w": "until",
+       "start": 103.932,
+       "end": 104.281
+      },
+      {
+       "w": "the",
+       "start": 104.281,
+       "end": 104.522
+      },
+      {
+       "w": "next",
+       "start": 104.522,
+       "end": 104.817
+      },
+      {
+       "w": "morning,",
+       "start": 104.817,
+       "end": 105.273
+      },
+      {
+       "w": "more",
+       "start": 105.498,
+       "end": 105.814
+      },
+      {
+       "w": "than",
+       "start": 105.814,
+       "end": 106.13
+      },
+      {
+       "w": "ten",
+       "start": 106.13,
+       "end": 106.389
+      },
+      {
+       "w": "hours",
+       "start": 106.389,
+       "end": 106.763
+      },
+      {
+       "w": "after",
+       "start": 106.763,
+       "end": 107.136
+      },
+      {
+       "w": "he",
+       "start": 107.136,
+       "end": 107.338
+      },
+      {
+       "w": "was",
+       "start": 107.338,
+       "end": 107.596
+      },
+      {
+       "w": "found.",
+       "start": 107.596,
+       "end": 107.97
+      }
+     ]
+    },
+    {
+     "text": "A stroke.",
+     "start": 108.179,
+     "end": 108.825,
+     "words": [
+      {
+       "w": "A",
+       "start": 108.179,
+       "end": 108.34
+      },
+      {
+       "w": "stroke.",
+       "start": 108.34,
+       "end": 108.825
+      }
+     ]
+    },
+    {
+     "text": "Bleeding in the brain.",
+     "start": 109.024,
+     "end": 109.957,
+     "words": [
+      {
+       "w": "Bleeding",
+       "start": 109.024,
+       "end": 109.393
+      },
+      {
+       "w": "in",
+       "start": 109.393,
+       "end": 109.529
+      },
+      {
+       "w": "the",
+       "start": 109.529,
+       "end": 109.704
+      },
+      {
+       "w": "brain.",
+       "start": 109.704,
+       "end": 109.957
+      }
+     ]
+    },
+    {
+     "text": "It is too late.",
+     "start": 110.154,
+     "end": 111.07,
+     "words": [
+      {
+       "w": "It",
+       "start": 110.154,
+       "end": 110.342
+      },
+      {
+       "w": "is",
+       "start": 110.342,
+       "end": 110.531
+      },
+      {
+       "w": "too",
+       "start": 110.531,
+       "end": 110.774
+      },
+      {
+       "w": "late.",
+       "start": 110.774,
+       "end": 111.07
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "stalin/vo/line13.mp3",
+   "start": 111.394,
+   "dur": 12.016,
+   "sentences": [
+    {
+     "text": "For four days, his men stand around his bed.",
+     "start": 111.394,
+     "end": 114.547,
+     "words": [
+      {
+       "w": "For",
+       "start": 111.394,
+       "end": 111.731
+      },
+      {
+       "w": "four",
+       "start": 111.731,
+       "end": 112.144
+      },
+      {
+       "w": "days,",
+       "start": 112.144,
+       "end": 112.557
+      },
+      {
+       "w": "his",
+       "start": 112.807,
+       "end": 113.052
+      },
+      {
+       "w": "men",
+       "start": 113.052,
+       "end": 113.296
+      },
+      {
+       "w": "stand",
+       "start": 113.296,
+       "end": 113.65
+      },
+      {
+       "w": "around",
+       "start": 113.65,
+       "end": 114.057
+      },
+      {
+       "w": "his",
+       "start": 114.057,
+       "end": 114.302
+      },
+      {
+       "w": "bed.",
+       "start": 114.302,
+       "end": 114.547
+      }
+     ]
+    },
+    {
+     "text": "On March 5th, at 9:50 at night, Stalin dies.",
+     "start": 114.754,
+     "end": 118.359,
+     "words": [
+      {
+       "w": "On",
+       "start": 114.754,
+       "end": 114.967
+      },
+      {
+       "w": "March",
+       "start": 114.967,
+       "end": 115.363
+      },
+      {
+       "w": "5th,",
+       "start": 115.363,
+       "end": 115.637
+      },
+      {
+       "w": "at",
+       "start": 115.862,
+       "end": 116.046
+      },
+      {
+       "w": "9:50",
+       "start": 116.046,
+       "end": 116.599
+      },
+      {
+       "w": "at",
+       "start": 116.599,
+       "end": 116.784
+      },
+      {
+       "w": "night,",
+       "start": 116.784,
+       "end": 117.126
+      },
+      {
+       "w": "Stalin",
+       "start": 117.332,
+       "end": 117.925
+      },
+      {
+       "w": "dies.",
+       "start": 117.925,
+       "end": 118.359
+      }
+     ]
+    },
+    {
+     "text": "His daughter said that at the very end, he opened his eyes, and raised one hand.",
+     "start": 118.558,
+     "end": 123.165,
+     "words": [
+      {
+       "w": "His",
+       "start": 118.558,
+       "end": 118.659
+      },
+      {
+       "w": "daughter",
+       "start": 118.659,
+       "end": 118.871
+      },
+      {
+       "w": "said",
+       "start": 118.871,
+       "end": 118.994
+      },
+      {
+       "w": "that",
+       "start": 118.994,
+       "end": 119.117
+      },
+      {
+       "w": "at",
+       "start": 119.117,
+       "end": 119.195
+      },
+      {
+       "w": "the",
+       "start": 119.195,
+       "end": 119.295
+      },
+      {
+       "w": "very",
+       "start": 119.295,
+       "end": 119.418
+      },
+      {
+       "w": "end,",
+       "start": 119.418,
+       "end": 119.519
+      },
+      {
+       "w": "he",
+       "start": 119.776,
+       "end": 119.92
+      },
+      {
+       "w": "opened",
+       "start": 119.92,
+       "end": 120.228
+      },
+      {
+       "w": "his",
+       "start": 120.228,
+       "end": 120.413
+      },
+      {
+       "w": "eyes,",
+       "start": 120.413,
+       "end": 120.639
+      },
+      {
+       "w": "and",
+       "start": 120.815,
+       "end": 121.295
+      },
+      {
+       "w": "raised",
+       "start": 121.295,
+       "end": 122.097
+      },
+      {
+       "w": "one",
+       "start": 122.097,
+       "end": 122.577
+      },
+      {
+       "w": "hand.",
+       "start": 122.577,
+       "end": 123.165
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "stalin/vo/line14.mp3",
+   "start": 123.53,
+   "dur": 7.367,
+   "sentences": [
+    {
+     "text": "Millions push into Moscow's streets to see his coffin.",
+     "start": 123.53,
+     "end": 126.724,
+     "words": [
+      {
+       "w": "Millions",
+       "start": 123.53,
+       "end": 124.058
+      },
+      {
+       "w": "push",
+       "start": 124.058,
+       "end": 124.363
+      },
+      {
+       "w": "into",
+       "start": 124.363,
+       "end": 124.669
+      },
+      {
+       "w": "Moscow's",
+       "start": 124.669,
+       "end": 125.141
+      },
+      {
+       "w": "streets",
+       "start": 125.141,
+       "end": 125.613
+      },
+      {
+       "w": "to",
+       "start": 125.613,
+       "end": 125.808
+      },
+      {
+       "w": "see",
+       "start": 125.808,
+       "end": 126.057
+      },
+      {
+       "w": "his",
+       "start": 126.057,
+       "end": 126.307
+      },
+      {
+       "w": "coffin.",
+       "start": 126.307,
+       "end": 126.724
+      }
+     ]
+    },
+    {
+     "text": "In the crush, at least a hundred people die, maybe many more.",
+     "start": 126.935,
+     "end": 130.657,
+     "words": [
+      {
+       "w": "In",
+       "start": 126.935,
+       "end": 127.13
+      },
+      {
+       "w": "the",
+       "start": 127.13,
+       "end": 127.38
+      },
+      {
+       "w": "crush,",
+       "start": 127.38,
+       "end": 127.741
+      },
+      {
+       "w": "at",
+       "start": 127.927,
+       "end": 128.098
+      },
+      {
+       "w": "least",
+       "start": 128.098,
+       "end": 128.416
+      },
+      {
+       "w": "a",
+       "start": 128.416,
+       "end": 128.539
+      },
+      {
+       "w": "hundred",
+       "start": 128.539,
+       "end": 128.955
+      },
+      {
+       "w": "people",
+       "start": 128.955,
+       "end": 129.322
+      },
+      {
+       "w": "die,",
+       "start": 129.322,
+       "end": 129.542
+      },
+      {
+       "w": "maybe",
+       "start": 129.773,
+       "end": 130.101
+      },
+      {
+       "w": "many",
+       "start": 130.101,
+       "end": 130.379
+      },
+      {
+       "w": "more.",
+       "start": 130.379,
+       "end": 130.657
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "stalin/vo/line15.mp3",
+   "start": 131.017,
+   "dur": 13.035,
+   "sentences": [
+    {
+     "text": "So, remember the question?",
+     "start": 131.017,
+     "end": 132.47,
+     "words": [
+      {
+       "w": "So,",
+       "start": 131.017,
+       "end": 131.39
+      },
+      {
+       "w": "remember",
+       "start": 131.612,
+       "end": 131.959
+      },
+      {
+       "w": "the",
+       "start": 131.959,
+       "end": 132.123
+      },
+      {
+       "w": "question?",
+       "start": 132.123,
+       "end": 132.47
+      }
+     ]
+    },
+    {
+     "text": "Did his own men let him die?",
+     "start": 132.682,
+     "end": 134.483,
+     "words": [
+      {
+       "w": "Did",
+       "start": 132.682,
+       "end": 132.94
+      },
+      {
+       "w": "his",
+       "start": 132.94,
+       "end": 133.197
+      },
+      {
+       "w": "own",
+       "start": 133.197,
+       "end": 133.454
+      },
+      {
+       "w": "men",
+       "start": 133.454,
+       "end": 133.711
+      },
+      {
+       "w": "let",
+       "start": 133.711,
+       "end": 133.969
+      },
+      {
+       "w": "him",
+       "start": 133.969,
+       "end": 134.226
+      },
+      {
+       "w": "die?",
+       "start": 134.226,
+       "end": 134.483
+      }
+     ]
+    },
+    {
+     "text": "Beria later boasted, a minister wrote: I took him out.",
+     "start": 134.715,
+     "end": 138.143,
+     "words": [
+      {
+       "w": "Beria",
+       "start": 134.715,
+       "end": 135.123
+      },
+      {
+       "w": "later",
+       "start": 135.123,
+       "end": 135.532
+      },
+      {
+       "w": "boasted,",
+       "start": 135.532,
+       "end": 136.067
+      },
+      {
+       "w": "a",
+       "start": 136.281,
+       "end": 136.391
+      },
+      {
+       "w": "minister",
+       "start": 136.391,
+       "end": 136.809
+      },
+      {
+       "w": "wrote:",
+       "start": 136.809,
+       "end": 137.095
+      },
+      {
+       "w": "I",
+       "start": 137.34,
+       "end": 137.458
+      },
+      {
+       "w": "took",
+       "start": 137.458,
+       "end": 137.718
+      },
+      {
+       "w": "him",
+       "start": 137.718,
+       "end": 137.931
+      },
+      {
+       "w": "out.",
+       "start": 137.931,
+       "end": 138.143
+      }
+     ]
+    },
+    {
+     "text": "Poison was never proven.",
+     "start": 138.374,
+     "end": 139.821,
+     "words": [
+      {
+       "w": "Poison",
+       "start": 138.374,
+       "end": 138.791
+      },
+      {
+       "w": "was",
+       "start": 138.791,
+       "end": 139.042
+      },
+      {
+       "w": "never",
+       "start": 139.042,
+       "end": 139.404
+      },
+      {
+       "w": "proven.",
+       "start": 139.404,
+       "end": 139.821
+      }
+     ]
+    },
+    {
+     "text": "But they waited.",
+     "start": 140.05,
+     "end": 140.814,
+     "words": [
+      {
+       "w": "But",
+       "start": 140.05,
+       "end": 140.247
+      },
+      {
+       "w": "they",
+       "start": 140.247,
+       "end": 140.487
+      },
+      {
+       "w": "waited.",
+       "start": 140.487,
+       "end": 140.814
+      }
+     ]
+    },
+    {
+     "text": "And that December, Beria himself was shot.",
+     "start": 141.042,
+     "end": 143.817,
+     "words": [
+      {
+       "w": "And",
+       "start": 141.042,
+       "end": 141.246
+      },
+      {
+       "w": "that",
+       "start": 141.246,
+       "end": 141.495
+      },
+      {
+       "w": "December,",
+       "start": 141.495,
+       "end": 141.926
+      },
+      {
+       "w": "Beria",
+       "start": 142.19,
+       "end": 142.613
+      },
+      {
+       "w": "himself",
+       "start": 142.613,
+       "end": 143.166
+      },
+      {
+       "w": "was",
+       "start": 143.166,
+       "end": 143.459
+      },
+      {
+       "w": "shot.",
+       "start": 143.459,
+       "end": 143.817
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "stalin/vo/line16.mp3",
+   "start": 144.172,
+   "dur": 8.438,
+   "sentences": [
+    {
+     "text": "Eight years later, Stalin's body was carried out of Lenin's tomb at night, and buried by the Kremlin wall.",
+     "start": 144.172,
+     "end": 150.193,
+     "words": [
+      {
+       "w": "Eight",
+       "start": 144.172,
+       "end": 144.495
+      },
+      {
+       "w": "years",
+       "start": 144.495,
+       "end": 144.819
+      },
+      {
+       "w": "later,",
+       "start": 144.819,
+       "end": 145.143
+      },
+      {
+       "w": "Stalin's",
+       "start": 145.366,
+       "end": 145.813
+      },
+      {
+       "w": "body",
+       "start": 145.813,
+       "end": 146.103
+      },
+      {
+       "w": "was",
+       "start": 146.103,
+       "end": 146.34
+      },
+      {
+       "w": "carried",
+       "start": 146.34,
+       "end": 146.787
+      },
+      {
+       "w": "out",
+       "start": 146.787,
+       "end": 147.024
+      },
+      {
+       "w": "of",
+       "start": 147.024,
+       "end": 147.208
+      },
+      {
+       "w": "Lenin's",
+       "start": 147.208,
+       "end": 147.603
+      },
+      {
+       "w": "tomb",
+       "start": 147.603,
+       "end": 147.892
+      },
+      {
+       "w": "at",
+       "start": 147.892,
+       "end": 148.076
+      },
+      {
+       "w": "night,",
+       "start": 148.076,
+       "end": 148.418
+      },
+      {
+       "w": "and",
+       "start": 148.616,
+       "end": 148.824
+      },
+      {
+       "w": "buried",
+       "start": 148.824,
+       "end": 149.172
+      },
+      {
+       "w": "by",
+       "start": 149.172,
+       "end": 149.335
+      },
+      {
+       "w": "the",
+       "start": 149.335,
+       "end": 149.544
+      },
+      {
+       "w": "Kremlin",
+       "start": 149.544,
+       "end": 149.938
+      },
+      {
+       "w": "wall.",
+       "start": 149.938,
+       "end": 150.193
+      }
+     ]
+    },
+    {
+     "text": "Even Stalingrad lost his name.",
+     "start": 150.404,
+     "end": 152.34,
+     "words": [
+      {
+       "w": "Even",
+       "start": 150.404,
+       "end": 150.732
+      },
+      {
+       "w": "Stalingrad",
+       "start": 150.732,
+       "end": 151.417
+      },
+      {
+       "w": "lost",
+       "start": 151.417,
+       "end": 151.744
+      },
+      {
+       "w": "his",
+       "start": 151.744,
+       "end": 152.012
+      },
+      {
+       "w": "name.",
+       "start": 152.012,
+       "end": 152.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "stalin/vo/line17.mp3",
+   "start": 152.729,
+   "dur": 6.687,
+   "sentences": [
+    {
+     "text": "Follow, every story here is true, and watch how Hitler took Germany, in just fifty-two days.",
+     "start": 152.729,
+     "end": 159.074,
+     "words": [
+      {
+       "w": "Follow,",
+       "start": 152.729,
+       "end": 153.341
+      },
+      {
+       "w": "every",
+       "start": 153.57,
+       "end": 153.977
+      },
+      {
+       "w": "story",
+       "start": 153.977,
+       "end": 154.385
+      },
+      {
+       "w": "here",
+       "start": 154.385,
+       "end": 154.73
+      },
+      {
+       "w": "is",
+       "start": 154.73,
+       "end": 154.949
+      },
+      {
+       "w": "true,",
+       "start": 154.949,
+       "end": 155.294
+      },
+      {
+       "w": "and",
+       "start": 155.575,
+       "end": 155.783
+      },
+      {
+       "w": "watch",
+       "start": 155.783,
+       "end": 156.084
+      },
+      {
+       "w": "how",
+       "start": 156.084,
+       "end": 156.292
+      },
+      {
+       "w": "Hitler",
+       "start": 156.292,
+       "end": 156.638
+      },
+      {
+       "w": "took",
+       "start": 156.638,
+       "end": 156.893
+      },
+      {
+       "w": "Germany,",
+       "start": 156.893,
+       "end": 157.286
+      },
+      {
+       "w": "in",
+       "start": 157.487,
+       "end": 157.719
+      },
+      {
+       "w": "just",
+       "start": 157.719,
+       "end": 158.082
+      },
+      {
+       "w": "fifty-two",
+       "start": 158.082,
+       "end": 158.711
+      },
+      {
+       "w": "days.",
+       "start": 158.711,
+       "end": 159.074
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

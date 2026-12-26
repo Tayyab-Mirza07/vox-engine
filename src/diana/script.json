@@ -1,0 +1,152 @@
+{
+ "title": "Princess Diana's Final Hours: The Back Door Plan That Put Her in That Car",
+ "gap": 0.12,
+ "tail": 1.2,
+ "lines": [
+  "To escape the cameras, Princess Diana slipped out a back door. Three minutes later, her car crashed.",
+  "Four people were in that car. Only one survived, and he says he can't remember the crash. So what happened?",
+  "August 1997. Diana is thirty-six, divorced from Prince Charles for a year, and the most photographed woman on Earth.",
+  "She has spent the summer by the sea with Dodi Fayed, son of the billionaire who owns the Ritz hotel in Paris.",
+  "On Saturday, August 30th, they fly into Paris for one night. Photographers on motorbikes follow them from the airport.",
+  "Why so many? Dodi had picked up a ring from a jeweller. Every camera wanted the first picture of an engagement. The inquest later found no proof there was one.",
+  "That night, they try a restaurant. Too many cameras outside. They give up, go back to the Ritz, and eat in a private suite.",
+  "Then comes a plan. A decoy car will leave from the front of the hotel. The real car will slip out the back.",
+  "But the usual drivers are out front with the decoy. So who drives the real car? Henri Paul, the hotel's acting head of security.",
+  "He had gone off duty that evening, and was called back. Tests later showed he had been drinking, about three times the French limit.",
+  "Twenty past midnight. Diana, Dodi and their bodyguard, Trevor Rees-Jones, get into a black Mercedes at the back door. Some photographers spot it.",
+  "The car speeds along the river Seine, towards a tunnel under the Alma bridge.",
+  "So here is your guess. How fast was the car going in that tunnel? A, thirty miles an hour. B, more than sixty. C, a hundred and twenty. Comment your answer.",
+  "The answer is B. Investigators believe it was doing about sixty-five, more than twice the speed limit.",
+  "At 12:23 AM, it touched a small white car, swerved, and hit the thirteenth pillar. Nobody in the back wore a seatbelt.",
+  "Dodi and the driver died there. Some photographers kept taking pictures. But Diana was still alive.",
+  "At 4 AM, Diana, Princess of Wales, was declared dead. Her two sons, fifteen and twelve, were asleep in Scotland.",
+  "A week later, about two and a half billion people watched her funeral. Outside her London home, people left a sea of flowers.",
+  "So what happened in that tunnel? Remember the one survivor, who can't remember? In 2008, a London jury gave the answer.",
+  "Unlawful killing, by the grossly negligent driving of Henri Paul, and of the photographers chasing the car. The small white car was never found.",
+  "The back door plan, meant to protect her, put her in the one car that crashed.",
+  "Follow, every story here is true, and watch JFK's last day, the other day the whole world remembers where it was."
+ ],
+ "tts": [
+  "To escape the cameras, Princess Diana slipped out a back door. [serious] Three minutes later, her car crashed.",
+  "Four people were in that car. Only one survived... and he says he can't remember the crash. [curious] So what happened?",
+  "August, nineteen ninety seven. Diana is thirty six, divorced from Prince Charles for a year, and the most photographed woman on Earth.",
+  "She has spent the summer by the sea with Dodi Fayed, son of the billionaire who owns the Ritz hotel in Paris.",
+  "On Saturday, August thirtieth, they fly into Paris for one night. Photographers on motorbikes follow them from the airport.",
+  "Why so many? Dodi had picked up a ring from a jeweller. Every camera wanted the first picture of an engagement. The inquest later found no proof there was one.",
+  "That night, they try a restaurant. Too many cameras outside. They give up, go back to the Ritz, and eat in a private suite.",
+  "Then comes a plan. A decoy car will leave from the front of the hotel. [softly] The real car will slip out the back.",
+  "But the usual drivers are out front with the decoy. So who drives the real car? Henri Paul... the hotel's acting head of security.",
+  "He had gone off duty that evening, and was called back. [serious] Tests later showed he had been drinking... about three times the French limit.",
+  "Twenty past midnight. Diana, Dodi, and their bodyguard, Trevor Rees-Jones, get into a black Mercedes at the back door. Some photographers spot it.",
+  "The car speeds along the river Seine, towards a tunnel under the Alma bridge.",
+  "So here is your guess. How fast was the car going in that tunnel? A, thirty miles an hour. B, more than sixty. C, a hundred and twenty. Comment your answer.",
+  "The answer is B. Investigators believe it was doing about sixty five... more than twice the speed limit.",
+  "At twelve twenty three A M, it touched a small white car, swerved, and hit the thirteenth pillar. [softly] Nobody in the back wore a seatbelt.",
+  "Dodi and the driver died there. Some photographers kept taking pictures. [serious] But Diana was still alive.",
+  "At four A M, Diana, Princess of Wales, was declared dead. [softly] Her two sons, fifteen and twelve, were asleep in Scotland.",
+  "A week later, about two and a half billion people watched her funeral. Outside her London home, people left a sea of flowers.",
+  "So what happened in that tunnel? Remember the one survivor, who can't remember? In two thousand eight, a London jury gave the answer.",
+  "Unlawful killing... by the grossly negligent driving of Henri Paul, and of the photographers chasing the car. [softly] The small white car was never found.",
+  "The back door plan, meant to protect her... put her in the one car that crashed.",
+  "Follow, every story here is true, and watch J F K's last day... the other day the whole world remembers where it was."
+ ],
+ "spoken": {
+  "1997.": "nineteen ninety seven",
+  "30th,": "thirtieth",
+  "12:23": "twelve twenty three",
+  "4": "four",
+  "2008,": "two thousand eight",
+  "thirty-six,": "thirty six",
+  "sixty-five,": "sixty five",
+  "Rees-Jones,": "Rees Jones",
+  "JFK's": "J F K's"
+ },
+ "structure": {
+  "series": "FINAL HOURS #16 · Princess Diana's last night (30–31 Aug 1997, Paris)",
+  "oneLiner": "The back door plan to escape the photographers put Princess Diana in the car that crashed.",
+  "hook": "To escape the cameras, Princess Diana slipped out a back door. Three minutes later, her car crashed.",
+  "hookCheck": {
+   "simple": "one idea, 17 words, no date first",
+   "stakes": "her life: the car crashed three minutes later",
+   "subject": "'Princess Diana' is said in the first second; her 1997 photo fills frame 1",
+   "curiosityGap": "what happened in those three minutes, if the only survivor can't remember?"
+  },
+  "bigQuestion": "What happened in those three minutes?",
+  "loops": [
+   {
+    "opens": 1,
+    "question": "What happened in the tunnel? (master)",
+    "closes": 19
+   },
+   {
+    "opens": 4,
+    "question": "Why so many photographers?",
+    "closes": 5
+   },
+   {
+    "opens": 6,
+    "question": "How do they get away from the cameras?",
+    "closes": 7
+   },
+   {
+    "opens": 8,
+    "question": "Who drives the real car?",
+    "closes": 8
+   },
+   {
+    "opens": 8,
+    "question": "Why was he the wrong man to drive?",
+    "closes": 9
+   },
+   {
+    "opens": 11,
+    "question": "How fast? (quiz)",
+    "closes": 13
+   },
+   {
+    "opens": 15,
+    "question": "Diana is alive — will she make it?",
+    "closes": 16
+   },
+   {
+    "opens": 19,
+    "question": "Who was in the white car?",
+    "closes": "never — stated as unsolved"
+   },
+   {
+    "opens": 21,
+    "question": "CTA → JFK FINAL HOURS #12",
+    "closes": "next Short"
+   }
+  ],
+  "quiz": {
+   "line": 12,
+   "question": "How fast was the car going in the tunnel?",
+   "options": [
+    "30 mph",
+    "More than 60 mph",
+    "120 mph"
+   ],
+   "answer": 1
+  },
+  "pinnedComment": "Quiz: Which pillar of the Alma tunnel did the car hit? A) the 3rd B) the 13th C) the 30th. The answer is in the video.",
+  "direction": {
+   "story": "beats: hook back door (0–9 s) → Paris day + cameras (9–45 s) → decoy plan + driver (45–75 s) → quiz (75–95 s) → PEAK crash line 14, with ~0.6 s near-silence before it → hospital/4 AM (quiet) → funeral flowers → verdict payoff → CTA",
+   "movement": "car: slow pull-away from the back door with a small backward settle (anticipation), heavy and eased; flash pops lead, light spill follows 0.08 s late; tunnel lights stream past with ease-in; flowers and candles never fully still (flicker, petals drift); icons/badges overshoot then settle; captions pop with squash",
+   "light": "one source per shot: warm hotel door lamp (A), river lamps + reflections (B), orange sodium tunnel lamps (C), candles at dawn (D); brightest spot always where the story is (door, tail lights, pillar 13, flowers); 3 colours: night blue, sodium orange/gold, red accent",
+   "camera": "A handheld drift + slow push to the door; B tracking behind the car, gentle sway; C push in down the tunnel, then hold on the empty pillar (no crash shown); D slow crane down over the flowers; photos: alive dolly/drift",
+   "sound": "flash pops + motorbikes in A/B, engine rise into the tunnel, tunnel hum; cut to near-silence ~0.6 s before line 14, one low hit on 'pillar', no crash sound effect; heartbeat-like soft pulse for hospital; bells + crowd murmur at funeral"
+  },
+  "respect": "crash, wreck, injuries and the crash-scene photos are never shown; no photos of Dodi or Henri Paul; Rees-Jones (alive) only named, never pictured; paparazzi not named; sons not pictured",
+  "cta": "JFK FINAL HOURS #12",
+  "fiveW1H": {
+   "who": "Diana, Dodi Fayed, driver Henri Paul, bodyguard Trevor Rees-Jones, paparazzi",
+   "what": "the Alma tunnel crash",
+   "when": "30–31 Aug 1997, 12:20–12:23 AM; death 4 AM",
+   "where": "Ritz hotel → Seine → Pont de l'Alma tunnel, Paris",
+   "why": "decoy plan, drunk driver, speed, chasing photographers, no seatbelts",
+   "how": "Mercedes hit the 13th pillar at ~65 mph after touching a white Fiat Uno"
+  },
+  "sources": "2008 inquest verdict (Hello!/CBS/Irish Times/NBC reports); Operation Paget 2006 (alcohol ~3x French limit, no conspiracy, no seatbelts); French investigation 1999 (Fiat Uno contact, 13th pillar); speed ~105 km/h vs 50 km/h limit"
+ }
+}

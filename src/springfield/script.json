@@ -1,0 +1,38 @@
+{
+ "title": "The Springfield Three",
+ "series": "N VANISHED",
+ "style": "Halftone Dossier kit (src/dossier/kit.tsx) with the 5 Dec 2026 design rules: Anton / Inter / mono labels, kicker -> one headline -> one visual on the grid; the three women only as faceless numbered figures, never named",
+ "voice": {"provider": "elevenlabs", "voice_id": "uFIXVu9mmnDZ7dTKCBTX", "model": "eleven_v4"},
+ "gap": 0.3,
+ "tail": 1.6,
+ "spoken": {"1992": "nineteen ninety two", "2007": "two thousand seven", "2:00": "two"},
+ "lines": [
+  "Three women went to sleep in the same house. By morning, all three were gone. Their purses were still inside. Their cars were still in the driveway.",
+  "This is the case of the Springfield Three.",
+  "June 6th, 1992. Springfield, Missouri. Two best friends graduate from high school. They're eighteen.",
+  "They spend the night going from party to party. The plan for tomorrow? A water park, with friends.",
+  "Around 2:00 a.m., they leave the last party, and drive to one girl's house. Her mother is home. All three go to bed.",
+  "The next morning, friends come to pick them up. The front door is unlocked. Nobody answers.",
+  "Inside, three purses sit side by side. Money, keys, cigarettes. The family dog is still in the house.",
+  "Only one thing is wrong. The glass globe of the porch light is shattered. A friend sweeps it up.",
+  "And that's when the mistakes begin.",
+  "Before police take it seriously, people walk through the house. Ten. Maybe twenty. Whatever was there, gets lost.",
+  "A strange message on the answering machine? Erased, by accident.",
+  "No forced entry. No struggle. No blood. Three adults, gone in the middle of the night, from a house full of their things.",
+  "Police chase hundreds of tips. A convicted kidnapper later claims he knows they're dead. He's never charged.",
+  "Then in 2007, a radar scan of a hospital parking garage, built a year after they vanished, shows three shapes under the concrete.",
+  "No bodies were ever found.",
+  "Thirty four years later, the FBI is still asking for tips. The house is still there. The three women are not.",
+  "What happened after that porch light broke? Tell me in the comments. Then watch the Yuba County Five, where five men vanished on one night. And follow for a new mystery every day."
+ ],
+ "structure": {
+  "hook": "0: three women, one house, purses and cars left behind (normal-to-intense, not whispered)",
+  "title": "1",
+  "5W1H": "who: two 18-year-old graduates and one mother (never named); what: vanished overnight; when: 6-7 June 1992; where: a house on Delmar St, Springfield, Missouri; why/how: unknown",
+  "rehooks": ["7-8: shattered porch light -> 'that's when the mistakes begin' (~40 s)", "13: 2007 radar, three shapes under concrete (~85 s)"],
+  "tension_release": "normal night -> empty house -> broken globe -> evidence lost -> suspects -> garage -> nothing",
+  "payoff": "14-15: no bodies, 34 years, FBI still asking (Nov 2026 appeal)",
+  "cta": "16: comment + Yuba County Five + follow"
+ },
+ "notes": "Sources (via search snippets): Wikipedia 'Springfield Three'; KY3 (2022 30-year piece; 11 Jun 2026 'Ozarks Unsolved'); Newsweek; NBC Dateline 2021; Springfield Daily Citizen 2022; KOAM 2026; FBI Kansas City appeal 25 Nov 2026. Facts kept to what several sources agree on: graduated 6 Jun 1992, left last party ~2 am, purses/cars/keys left, porch light globe broken and swept by a friend, many people entered before police, answering-machine message erased, no struggle; convicted kidnapper (Robert Craig Cox) claimed they were dead, never charged (not named on screen); 2007 ground-penetrating radar on a hospital garage built ~1993 showed anomalies, nothing found. Women never named or pictured; the mother who searched not named."
+}

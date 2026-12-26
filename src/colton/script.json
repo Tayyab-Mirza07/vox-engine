@@ -1,0 +1,77 @@
+{
+  "title": "He Never Took a Flying Lesson. Then He Stole a Plane.",
+  "gap": 0.1,
+  "tail": 1.0,
+  "lines": [
+    "A teenager who had never taken a single flying lesson broke into a hangar, stole a plane, and took off.",
+    "No licence. No teacher. Just a seventeen-year-old runaway, alone at the controls. So how do you fly a plane you have never flown?",
+    "His name was Colton Harris-Moore. He grew up on Camano Island, north of Seattle, in a small home at the edge of the woods.",
+    "Neighbours said he was often left alone. By ten, police say, he was breaking into houses. By twelve, he had his first felony conviction.",
+    "In April 2008, while serving three years for burglary, he walked out of a group home near Seattle and vanished into the trees.",
+    "For months he lived in the forest. Hidden camps. Break-ins at empty holiday homes for food. Locals started calling him a ghost.",
+    "Then, one November night, he reached Orcas Island, in the San Juan Islands. Inside a hangar sat a Cessna, and no one was guarding it.",
+    "So here is your guess. How did a boy with no lessons learn to fly? A, a pilot friend. B, a flight-simulator game and manuals. C, air cadets. Comment your answer.",
+    "The answer is B. Investigators believe he taught himself from aircraft manuals, a how-to-fly DVD and flight-simulator games. No one has ever proved exactly how.",
+    "On the twelfth of November 2008, the stolen Cessna came down on the Yakama reservation, about two hundred miles away. Police rushed to the wreck. The cockpit was empty.",
+    "The pilot was gone. No body. No one in the plane. And every clue pointed to the same seventeen-year-old.",
+    "Soon the papers gave him a name: the Barefoot Bandit, because, they said, he did some break-ins with no shoes. Yet back home, police said, he was never barefoot at all.",
+    "He had crashed his first plane and vanished. But he was not done. He would steal at least four more, and next time, he would leave the police a message.",
+    "Part two is coming, so follow, every story here is true. And while you wait, watch the Alcatraz escape that was never solved."
+  ],
+  "tts": [
+    "[serious] A teenager who had never taken a single flying lesson... broke into a hangar, stole a plane, and took off.",
+    "No licence. No teacher. Just a seventeen-year-old runaway, alone at the controls. [curious] So how do you fly a plane you have never flown?",
+    "His name was Colton Harris-Moore. He grew up on Camano Island, north of Seattle, in a small home at the edge of the woods.",
+    "[softly] Neighbours said he was often left alone. By ten, police say, he was breaking into houses. By twelve, he had his first felony conviction.",
+    "In April 2008, while serving three years for burglary, he walked out of a group home near Seattle... and vanished into the trees.",
+    "For months he lived in the forest. Hidden camps. Break-ins at empty holiday homes for food. [whispers] Locals started calling him a ghost.",
+    "Then, one November night, he reached Orcas Island, in the San Juan Islands. Inside a hangar sat a Cessna... and no one was guarding it.",
+    "[curious] So here is your guess. How did a boy with no lessons learn to fly? A... a pilot friend. B... a flight-simulator game and manuals. C... air cadets. Comment your answer.",
+    "The answer is B. Investigators believe he taught himself from aircraft manuals, a how-to-fly DVD, and flight-simulator games. [softly] No one has ever proved exactly how.",
+    "On the twelfth of November 2008, the stolen Cessna came down on the Yakama reservation, about two hundred miles away. Police rushed to the wreck. [whispers] The cockpit was empty.",
+    "The pilot was gone. No body. No one in the plane. [serious] And every clue pointed to the same seventeen-year-old.",
+    "Soon the papers gave him a name: the Barefoot Bandit, because, they said, he did some break-ins with no shoes. [curious] Yet back home, police said, he was never barefoot at all.",
+    "He had crashed his first plane... and vanished. But he was not done. He would steal at least four more... [serious] and next time, he would leave the police a message.",
+    "Part two is coming, so follow, every story here is true. And while you wait, watch the Alcatraz escape that was never solved."
+  ],
+  "structure": {
+    "series": "ESCAPED · THE BAREFOOT BANDIT · PART 1 of 3",
+    "oneLiner": "A teenager who never took a flying lesson stole a plane, and flew it.",
+    "hook": "Line 0: no lessons, broke into a hangar, stole a plane, took off; frame 1 = a small plane on a dark runway with the poster 'NO LESSONS. HE WAS 17.'; no name or date first",
+    "hookCheck": {
+      "simple": "one sentence, everyday words, 19 words, one idea (a teen with no lessons stole a plane)",
+      "stakes": "a 17-year-old alone at the controls of a plane he has never flown; a crash is likely",
+      "subject": "'plane' is said in the first sentence and the plane is on screen in frame 1; the teen is named in line 2",
+      "curiosityGap": "how do you fly a plane you have never flown? (master loop, line 1 -> quiz closes it in line 8)"
+    },
+    "bigQuestion": "How does a boy with no lessons fly a stolen plane?",
+    "masterLoop": {"opens": 1, "question": "how did he fly with no lessons?", "closes": 8},
+    "loops": [
+      {"opens": 1, "question": "how do you fly a plane you have never flown?", "closes": 8},
+      {"opens": 3, "question": "a boy left alone, breaking in by ten: where does it lead?", "closes": 4},
+      {"opens": 4, "question": "he vanished into the trees: where does he go?", "closes": 6},
+      {"opens": 6, "question": "an unguarded Cessna: will he take it?", "closes": 9},
+      {"opens": 7, "question": "quiz: how did he learn to fly?", "closes": 8},
+      {"opens": 9, "question": "the cockpit was empty: where is the pilot?", "closes": 10},
+      {"opens": 11, "question": "legend vs truth: was he really barefoot?", "closes": 11},
+      {"opens": 12, "question": "cliffhanger: what message will he leave the police? (Part 2)", "closes": "Part 2"},
+      {"opens": 13, "question": "the Alcatraz escape never solved (CTA to Alcatraz Part 2)", "closes": "next Short"}
+    ],
+    "quiz": {"line": 7, "question": "How did a boy with no lessons learn to fly?", "options": ["A pilot friend", "A flight-simulator game and manuals", "Air cadets"], "answer": "B"},
+    "pinnedComment": "Quick quiz: how far away did his FIRST stolen plane come down? A) 20 miles B) about 200 miles C) 2,000 miles. Answer before Part 2!",
+    "rehooks": [6, 9, 12],
+    "payoff": "the quiz answer (self-taught from manuals, a DVD and flight-simulator games) and the empty cockpit",
+    "legendVsTruth": "the 'Barefoot Bandit' name vs Camano police: never barefoot there",
+    "cta": "Part 2 coming (follow) + Alcatraz Part 2 thumbnail",
+    "fiveW1H": {"who": "Colton Harris-Moore, 17", "what": "stole and flew a Cessna with no lessons", "when": "April 2008 escape, 12 Nov 2008 plane", "where": "Camano Island and Orcas Island (Washington state) -> Yakama reservation", "why": "on the run after escaping a group home", "how": "investigators believe: manuals, a DVD, flight-simulator games"},
+    "factNotes": [
+      "Born 22 Mar 1991, Camano Island WA; first felony conviction by 12 (Wikipedia/HistoryLink); CBS: crime spree began at 10 ('police say').",
+      "22 Apr 2008 escaped a group home for juvenile offenders in Renton while serving 3 years for burglary (HeraldNet timeline).",
+      "Cessna 182 taken from a hangar at Orcas Island Airport; found abandoned on 12 Nov 2008 near White Swan on the Yakama Reservation, pilot not found (NTSB/AOPA/HeraldNet). Straight-line distance ~190 mi, press said ~250: script says 'about two hundred miles'.",
+      "How he learned: manuals, a 'how to fly' DVD, flight simulator (investigators' belief; no hard evidence) - stated as 'investigators believe'.",
+      "At least five planes in total (DOJ/HeraldNet) -> 'at least four more'.",
+      "HeraldNet 'myths falter': police said he was never barefoot in his Camano Island crimes.",
+      "Plane owner and burglary victims never named; mother not named; no AI likeness of him (he is alive)."
+    ]
+  }
+}

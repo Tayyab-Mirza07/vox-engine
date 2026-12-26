@@ -1,0 +1,127 @@
+{
+ "title": "Stalin Lay Dying for Hours. Why Did Nobody Open the Door?",
+ "gap": 0.12,
+ "tail": 1.2,
+ "lines": [
+  "Joseph Stalin lay dying on the floor for hours. And his own guards were too scared to open the door.",
+  "And when his most powerful men finally came, they did not call a doctor. Did his own men let him die?",
+  "February 28th, 1953. Stalin has ruled the Soviet Union by fear for almost thirty years.",
+  "That night, at his country house outside Moscow, he eats and drinks with his four closest men, until about four in the morning.",
+  "Then, a guard later said, he told them something strange: go to bed. I won't need you.",
+  "The next day, Stalin does not come out. No call. No order. Hours pass. And nobody dares to go in. Why so afraid?",
+  "Because near Stalin, one wrong step could mean prison, or a bullet. Even his own doctors were not safe.",
+  "So here is your guess. Where was Stalin's personal doctor that night? A, on holiday. B, in prison, on Stalin's orders. C, asleep in the next room. Comment your answer.",
+  "The answer is B. Months earlier, his doctor told him to rest and work less. Stalin had him arrested, with many of Moscow's top doctors, accused of a plot.",
+  "Late that night, a package arrives. Now a guard has an excuse to go in. He opens the door. Stalin is on the floor, awake, but he cannot speak.",
+  "The guards call for help. Hours later, two of his men arrive: his deputy Malenkov, and the feared secret police chief, Lavrentiy Beria.",
+  "Beria looks at him, and says, by a guard's account: Comrade Stalin is sleeping soundly. Don't disturb him. And they leave.",
+  "No doctor comes until the next morning, more than ten hours after he was found. A stroke. Bleeding in the brain. It is too late.",
+  "For four days, his men stand around his bed. On March 5th, at 9:50 at night, Stalin dies. His daughter said that at the very end, he opened his eyes, and raised one hand.",
+  "Millions push into Moscow's streets to see his coffin. In the crush, at least a hundred people die, maybe many more.",
+  "So, remember the question? Did his own men let him die? Beria later boasted, a minister wrote: I took him out. Poison was never proven. But they waited. And that December, Beria himself was shot.",
+  "Eight years later, Stalin's body was carried out of Lenin's tomb at night, and buried by the Kremlin wall. Even Stalingrad lost his name.",
+  "Follow, every story here is true, and watch how Hitler took Germany, in just fifty-two days."
+ ],
+ "tts": [
+  "Joseph Stalin lay dying on the floor for hours. [serious] And his own guards were too scared to open the door.",
+  "And when his most powerful men finally came... they did not call a doctor. [curious] Did his own men let him die?",
+  "February twenty-eighth, nineteen fifty-three. Stalin has ruled the Soviet Union by fear for almost thirty years.",
+  "That night, at his country house outside Moscow, he eats and drinks with his four closest men, until about four in the morning.",
+  "Then, a guard later said, he told them something strange: [softly] go to bed. I won't need you.",
+  "The next day, Stalin does not come out. No call. No order. Hours pass. And nobody dares to go in. [curious] Why so afraid?",
+  "Because near Stalin, one wrong step could mean prison... or a bullet. Even his own doctors were not safe.",
+  "So here is your guess. Where was Stalin's personal doctor that night? A... on holiday. B... in prison, on Stalin's orders. C... asleep in the next room. Comment your answer.",
+  "The answer is B. Months earlier, his doctor told him to rest and work less. Stalin had him arrested, with many of Moscow's top doctors, accused of a plot.",
+  "Late that night, a package arrives. Now a guard has an excuse to go in. He opens the door. [serious] Stalin is on the floor... awake... but he cannot speak.",
+  "The guards call for help. Hours later, two of his men arrive: his deputy Malenkov, and the feared secret police chief, Lavrentiy Beria.",
+  "Beria looks at him, and says, by a guard's account: [calmly] Comrade Stalin is sleeping soundly. Don't disturb him. [serious] And they leave.",
+  "No doctor comes until the next morning, more than ten hours after he was found. A stroke. Bleeding in the brain. [softly] It is too late.",
+  "For four days, his men stand around his bed. On March fifth, at nine fifty at night, Stalin dies. [softly] His daughter said that at the very end, he opened his eyes... and raised one hand.",
+  "Millions push into Moscow's streets to see his coffin. [somber] In the crush, at least a hundred people die... maybe many more.",
+  "So, remember the question? Did his own men let him die? Beria later boasted, a minister wrote: [quietly] I took him out. [serious] Poison was never proven. But they waited. And that December, Beria himself was shot.",
+  "Eight years later, Stalin's body was carried out of Lenin's tomb at night, and buried by the Kremlin wall. Even Stalingrad lost his name.",
+  "[warmly] Follow, every story here is true, and watch how Hitler took Germany, in just fifty-two days."
+ ],
+ "spoken": {
+  "28th,": "twenty eighth",
+  "1953.": "nineteen fifty three",
+  "5th,": "fifth",
+  "9:50": "nine fifty"
+ },
+ "structure": {
+  "series": "FINAL HOURS #14 · Stalin's last days (28 Feb – 5 Mar 1953)",
+  "oneLiner": "Stalin lay dying for hours because his own guards were too scared to open his door.",
+  "hook": "Joseph Stalin lay dying on the floor for hours. And his own guards were too scared to open the door.",
+  "hookCheck": {
+   "simple": "one idea, 19 words, everyday words",
+   "stakes": "a dying man nobody helps",
+   "subject": "'Joseph Stalin' are the first two words; Stalin portrait in frame 1",
+   "curiosityGap": "why were his own guards too scared to help?"
+  },
+  "bigQuestion": "Did his own men let him die?",
+  "loops": [
+   {
+    "opens": 0,
+    "question": "Why were the guards too scared?",
+    "closes": 6
+   },
+   {
+    "opens": 1,
+    "question": "Did his own men let him die? (master)",
+    "closes": 15
+   },
+   {
+    "opens": 4,
+    "question": "Why 'I won't need you'? What happens next?",
+    "closes": 5
+   },
+   {
+    "opens": 6,
+    "question": "Doctors not safe: where was his doctor?",
+    "closes": 8
+   },
+   {
+    "opens": 9,
+    "question": "Found on the floor: who comes?",
+    "closes": 11
+   },
+   {
+    "opens": 11,
+    "question": "They leave: when does a doctor come?",
+    "closes": 12
+   },
+   {
+    "opens": 13,
+    "question": "He dies: what happens to his men and his name?",
+    "closes": 16
+   },
+   {
+    "opens": 17,
+    "question": "CTA: how did Hitler take Germany?",
+    "closes": null
+   }
+  ],
+  "quiz": {
+   "line": 7,
+   "question": "Where was Stalin's personal doctor that night?",
+   "options": [
+    "On holiday",
+    "In prison, on Stalin's orders",
+    "Asleep in the next room"
+   ],
+   "answer": "B"
+  },
+  "legendVsTruth": "Poisoning theory (Beria's 'I took him out' boast in Molotov's recollections) vs record: never proven; certain only that help was delayed.",
+  "pinnedComment": "QUIZ: How long did Stalin's body lie on display in Lenin's tomb before it was carried out at night? A) 8 months B) 8 years C) 80 years. Answer in the video's last minute! Follow — every story here is true.",
+  "cta": "Hitler FINAL HOURS #13 (52 days)",
+  "sources": [
+   "Radzinsky, Stalin (1996) — guard Lozgachev's testimony",
+   "Brent & Naumov, Stalin's Last Crime (2003)",
+   "Faria, Surgical Neurology International 2011 'Stalin's mysterious death'",
+   "Smithsonian Magazine 'The True Story of the Death of Stalin' (2017)",
+   "Svetlana Alliluyeva, Twenty Letters to a Friend (1967)",
+   "Molotov Remembers (Chuev, 1993)",
+   "History.com: Stalin's body removed from Lenin's tomb, 31 Oct 1961"
+  ]
+ }
+}

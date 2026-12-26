@@ -1,0 +1,141 @@
+{
+  "title": "3 Men Escaped Alcatraz. Did They Survive? (1962 → today)",
+  "gap": 0.1,
+  "tail": 1.0,
+  "spoken": {
+    "1962": "nineteen sixty-two",
+    "2014": "twenty fourteen",
+    "11:30": "eleven thirty",
+    "1979": "nineteen seventy-nine",
+    "1975": "nineteen seventy-five",
+    "2013": "twenty thirteen",
+    "100": "one hundred"
+  },
+  "lines": [
+    "Three men escaped from Alcatraz. The FBI searched for seventeen years, and never found a single body.",
+    "The FBI says they drowned. So why is the US government still hunting them today?",
+    "June 1962. Fake heads in their beds. A raft made of fifty stolen raincoats. Then they paddled into the dark. But could anyone survive that water?",
+    "San Francisco Bay, on the US West Coast, is around fifty degrees, with deadly currents. The guards said nobody could make it. But the tide turns every few hours, and that changes everything.",
+    "In 2014, scientists in the Netherlands rebuilt that night's tides. They launched virtual rafts every half hour. Leave before 11:30, and the bay sweeps you into the Pacific. Leave between 11:30 and midnight, and you land just north of the Golden Gate Bridge.",
+    "So when did they leave? The FBI's best guess was ten PM. Too early. Then the bay started giving things back. A paddle. Pieces of the life vests. A sealed packet of the Anglin family's photos and addresses. Why would a man lose the one thing he needed on the outside?",
+    "Weeks later, sailors on a freighter reported a body floating past the Golden Gate, in a dark pea coat. It was never recovered. Was it one of them?",
+    "No one will ever know. In 1979, the FBI closed the case. Most likely, it said, they drowned. But the Anglin family never believed it.",
+    "Their mother, the family says, got Christmas cards in her sons' handwriting. When she died, they say FBI agents watched her funeral, just in case. Then came a photo.",
+    "Brazil, 1975. Two men on a farm, said to be John and Clarence Anglin. One expert called it highly likely. Others say the faces don't match.",
+    "In 2013, San Francisco police got a letter. My name is John Anglin. We all made it that night, but barely. The FBI tested it. Inconclusive.",
+    "So which is it? The tides say it was possible. But not one of them was ever seen again, for certain.",
+    "And here's the twist. Less than a year after the escape, Alcatraz closed for good. Not because of them. It simply cost too much to run.",
+    "So why is the government still hunting them? The US Marshals took the case, and their rule is simple. No body, no closing the case. Frank Morris would be 100 this year.",
+    "If they drowned, the bay kept all three. If they lived, they beat America's most famous prison, and never said a word.",
+    "How they got out is in my first Alcatraz Short. Watch it next, and follow for a new mystery every day."
+  ],
+  "tts": [
+    "[serious] Three men escaped from Alcatraz. The F.B.I. searched for seventeen years... and never found a single body.",
+    "The F.B.I. says they drowned. [curious] So why is the U.S. government still hunting them... today?",
+    "June, nineteen sixty-two. Fake heads in their beds. A raft made of fifty stolen raincoats. Then they paddled into the dark. [curious] But could anyone survive that water?",
+    "San Francisco Bay, on the U.S. West Coast, is around fifty degrees, with deadly currents. The guards said nobody could make it. But the tide turns every few hours... and that changes everything.",
+    "In twenty fourteen, scientists in the Netherlands rebuilt that night's tides. They launched virtual rafts every half hour. Leave before eleven thirty, and the bay sweeps you into the Pacific. Leave between eleven thirty and midnight... and you land just north of the Golden Gate Bridge.",
+    "So when did they leave? The F.B.I.'s best guess was ten P.M. Too early. Then the bay started giving things back. A paddle. Pieces of the life vests. A sealed packet of the Anglin family's photos and addresses. [curious] Why would a man lose the one thing he needed on the outside?",
+    "[serious] Weeks later, sailors on a freighter reported a body floating past the Golden Gate, in a dark pea coat. It was never recovered. [softly] Was it one of them?",
+    "No one will ever know. In nineteen seventy-nine, the F.B.I. closed the case. Most likely, it said, they drowned. But the Anglin family never believed it.",
+    "Their mother, the family says, got Christmas cards in her sons' handwriting. When she died, they say F.B.I. agents watched her funeral... just in case. Then came a photo.",
+    "Brazil, nineteen seventy-five. Two men on a farm, said to be John and Clarence Anglin. One expert called it highly likely. Others say the faces don't match.",
+    "In twenty thirteen, San Francisco police got a letter. [softly] My name is John Anglin. We all made it that night... but barely. [serious] The F.B.I. tested it. Inconclusive.",
+    "So which is it? The tides say it was possible. But not one of them was ever seen again... for certain.",
+    "And here's the twist. Less than a year after the escape, Alcatraz closed for good. Not because of them. It simply cost too much to run.",
+    "[serious] So why is the government still hunting them? The U.S. Marshals took the case, and their rule is simple. No body... no closing the case. Frank Morris would be one hundred this year.",
+    "[softly] If they drowned, the bay kept all three. If they lived... they beat America's most famous prison, and never said a word.",
+    "How they got out is in my first Alcatraz Short. Watch it next, and follow for a new mystery every day."
+  ],
+  "structure": {
+    "series": "ESCAPED · ALCATRAZ PART 2 (illustrated style test #2)",
+    "hook": "L0: three men escaped, FBI searched 17 years, never one body (cold open, poster frame: empty raincoat raft on a storm bay)",
+    "bigQuestion": "L1: if they drowned, why is the US government still hunting them?",
+    "masterLoop": {
+      "opens": 1,
+      "question": "Why is the government still hunting them?",
+      "closes": 13
+    },
+    "loops": [
+      {
+        "opens": 2,
+        "question": "Could anyone survive that water?",
+        "closes": 3
+      },
+      {
+        "opens": 3,
+        "question": "How does the tide change everything?",
+        "closes": 4
+      },
+      {
+        "opens": 4,
+        "question": "When did they actually leave?",
+        "closes": 5
+      },
+      {
+        "opens": 5,
+        "question": "Why lose the packet of family photos?",
+        "closes": 6
+      },
+      {
+        "opens": 6,
+        "question": "Was the floating body one of them?",
+        "closes": 7
+      },
+      {
+        "opens": 7,
+        "question": "Why did the family never believe it?",
+        "closes": 8
+      },
+      {
+        "opens": 8,
+        "question": "What photo?",
+        "closes": 9
+      },
+      {
+        "opens": 9,
+        "question": "Is it really them?",
+        "closes": 11
+      },
+      {
+        "opens": 11,
+        "question": "So which is it?",
+        "closes": 11
+      },
+      {
+        "opens": 15,
+        "question": "How did they get out? (first Alcatraz Short)",
+        "closes": null
+      }
+    ],
+    "rehooks": [
+      5,
+      6,
+      12,
+      13
+    ],
+    "tension": "tide window vs FBI's 10 PM guess; debris; body sighting",
+    "release": "family evidence, Brazil photo, letter",
+    "twist": "TU Delft model says survival possible; Alcatraz closed for cost, not the escape",
+    "payoff": "L13: Marshals keep it open with no body; Morris (b. 1 Sep 1926) would be 100 in 2026",
+    "5W1H": {
+      "who": "Frank Morris, John and Clarence Anglin",
+      "what": "fate after the 1962 escape",
+      "when": "11-12 Jun 1962 to today",
+      "where": "San Francisco Bay, US West Coast",
+      "why": "no bodies, case still open",
+      "how": "tides model, debris, family evidence"
+    },
+    "factNotes": [
+      "TU Delft/Deltares 2014 (AGU Fall Meeting, 3Di model): rafts launched every half hour 20:00-04:00; leaving 23:30-midnight lands just north of the Golden Gate, debris drifts to Angel Island; earlier = swept to the Pacific. Researchers say it proves nothing.",
+      "FBI presumed departure ~10 PM.",
+      "Body sighting: freighter (Norefjell) reported a body in a navy pea coat past the Golden Gate weeks after the escape; never recovered (NPR 2009). Exact date disputed, so not stated.",
+      "FBI closed its file 31 Dec 1979 (most likely drowned); US Marshals keep it open (Dyke: 'There's no body recovered. I can't close the case.').",
+      "Christmas cards, funeral surveillance: family claims, stated as such.",
+      "Brazil photo 1975 (Fred Brizzi), shown on History 2015; commissioned expert 'highly likely'; Streed/Dyke doubt it.",
+      "2013 letter: FBI fingerprints/DNA/handwriting inconclusive.",
+      "Alcatraz closed 21 Mar 1963, high operating cost.",
+      "Frank Morris born 1 Sep 1926."
+    ]
+  }
+}
