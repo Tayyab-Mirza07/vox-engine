@@ -516,6 +516,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   effects (door creak/open/shut/knock, floor creak, snow step, glasses, clock); Isdal music re-used (trimmed); 2:41; cover
   `CoverStalin` (hero = Stalin crop from the Yalta photo).
   Upload planned by the owner: 25 Dec 2026, 7:30 PM (owner's local time).
+  Result (owner screenshots, 26 Dec 2026): Facebook ~1,009 views, #1 of last 10, non-follower views +355%, 15 engagement, 2 follows;
+  YouTube after 15 h 37 min only 9 views, 13.4% APV, 0 likes (9 of 10) — the Shorts feed did not push it (cause unknown; check
+  restrictions/claims and swipe rate). Channel same day: 107 subs, 13.7K views / 301 h watch time in 28 days.
 - `Lincoln` — FINAL HOURS #15: Lincoln's last day (14–15 Apr 1865: hook "the night Abraham Lincoln was shot, the one guard outside
   his door had left. His chair was empty." on the real Gardner 1865 photo + poster "HIS GUARD / WAS GONE." → master loop "the killer's own
   brother had saved Lincoln's son. How?" → war almost over → the ship dream ("before big news") → Ford's Theatre, Grant says no → Booth knew
