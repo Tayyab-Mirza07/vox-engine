@@ -140,8 +140,8 @@ const SFX: Fx[] = [
   {at: wk(3, 3), file: 'ku-swell', vol: 0.3, until: S(4)},
   {at: wk(4, 9), file: 'ku-rope', vol: 0.35},
   {at: wk(4, 14), file: 'ku-pant', vol: 0.25, until: S(5)},
-  {at: wk(4, 14), file: 'ku-step', vol: 0.4},
-  {at: wk(4, 14) + 9, file: 'ku-step', vol: 0.35},
+  // Raju's running steps, one per half stride of the animation (19-frame cycle), louder as he comes closer
+  ...Array.from({length: 14}, (_, i) => ({at: wk(4, 6) - 2 + Math.round(5 + i * 9.5), file: 'ku-step', vol: 0.14 + i * 0.022})),
   {at: S(5), file: 'ku-creak', vol: 0.3},
   {at: wk(5, 9), file: 'ku-boom', vol: 0.35},
   {at: S(6), file: 'ku-heart', vol: 0.35, until: J, loop: true},
@@ -151,8 +151,7 @@ const SFX: Fx[] = [
   {at: J - 1, file: 'ku-sting', vol: 1.0},
   {at: J, file: 'ku-splash', vol: 0.7},
   {at: J, file: 'impact', vol: 0.6},
-  {at: S(8), file: 'ku-owl', vol: 0.25},
-  {at: S(8) + 20, file: 'ku-thunder', vol: 0.2},
+  {at: S(8), file: 'bm-birds', vol: 0.14, until: S(9)},
   {at: wk(8, 7) - 25, file: 'ku-rev', vol: 0.25},
   {at: wk(9, 6), file: 'ku-boom', vol: 0.4},
   {at: wk(9, 8), file: 'ku-creak', vol: 0.2},
@@ -206,7 +205,7 @@ export const Kuan: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem 
 export const KuanThumb: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>
     <Img src={staticFile('kuan/3d/cover.png')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-    <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0) 45%, rgba(0,0,0,0.92) 75%)'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0) 50%, rgba(0,0,0,0.92) 72%)'}} />
     <div style={{position: 'absolute', left: 40, right: 40, top: 1180, textAlign: 'center'}}>
       <div style={{fontFamily: TITLE, fontSize: 150, lineHeight: 1.1, color: '#f3e7d0', textShadow: '0 10px 40px #000'}}>कुएँ वाली</div>
       <div style={{fontFamily: TITLE, fontSize: 180, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 10px 40px #000'}}>आवाज़</div>
