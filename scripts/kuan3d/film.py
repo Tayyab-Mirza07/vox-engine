@@ -285,13 +285,13 @@ def shot_g2(f, a, b):                                   # L6b: the whisper: "tha
     camera(mix((-.25, -2.05, 1.62), (-.05, -1.45, 1.50), k), mix((0, .1, .95), (0, .15, .80), k), f, 40, (0, -.5, .9), 2.4)
 def shot_h(f, a, b):                                    # L7: the torch looks down the well
     show('deep', 1); show('torch', 1); show('ghost', 0); k = ease(a, b, f); t = f / FPS; tr = np.array([math.sin(f * 1.7), math.cos(f * 2.3)]) * .018
-    camera((DW + .10, -.92 + .22 * k, 2.02 - .32 * k), (DW + .02 + tr[0] * .4, .14 + tr[1] * .4, -1.35), f, 34, (DW, .1, -1.2), 4, 1.6); beam_o.hide_render = True
+    camera((DW + .10, -.92 + .22 * k, 2.02 - .32 * k), (DW + .02 + tr[0] * .4, .14 + tr[1] * .4, -1.35), f, 34, (DW, .1, -1.2), 4, 1.6); show('torch', 0); spot.hide_render = False; W.well_glow.data.energy = 5 + 5 * k; W.well_glow.location = (DW - .25, .45, -.95)     # only its light is seen: the torch is in our own hand
     bpy.context.view_layer.update(); C = cam.matrix_world;
-    TO.matrix_world = C @ Matrix.Translation((.10 + tr[0] * .3, -.235 + tr[1] * .3, -.60)) @ basis((-.030 + tr[0], .075 + tr[1], -1), (0, 1, 0)).to_4x4(); spot.data.energy = 170 * ease(a, a + 14, f); spot.data.spot_size = math.radians(44)
+    TO.matrix_world = C @ Matrix.Translation((.10 + tr[0] * .3, -.235 + tr[1] * .3, -.60)) @ basis((-.030 + tr[0], .075 + tr[1], -1), (0, 1, 0)).to_4x4(); spot.data.energy = 330 * ease(a, a + 14, f); spot.data.spot_size = math.radians(44)
     x, y = wv[:, 0] - DW, wv[:, 1]; r_ = np.hypot(x, y - .1); z = wv[:, 2] + .012 * np.sin(r_ * 22 - t * 6) * np.exp(-r_ * 1.4) + .004 * np.sin(x * 9 + t * 2) * np.sin(y * 8 - t); water2.data.vertices.foreach_set('co', np.c_[wv[:, :2], z].astype('f').ravel()); water2.data.update()
     setcurve(fhair, fstr(t))
     # she floats face down; just before the scare the head begins to roll over
-    q = ease(J - 40, J + 4, f); G.scale = (1.9,) * 3; W.sun.data.energy = .4; G.location = (DW + .02, .12, -1.66 + .24 * ease(a + 20, J, f)); G.rotation_euler = (0, 0, .25 + .05 * math.sin(t)); HD.rotation_euler = (1.0 - 2.2 * q, 0, .1 * math.sin(t * .8)); W.head.hide_render = W.hair.hide_render = False
+    q = ease(J - 46, J + 2, f); G.scale = (1.9,) * 3; W.sun.data.energy = .4; G.location = (DW + .02, .12, -1.66 + .24 * ease(a + 20, J, f)); G.rotation_euler = (0, 0, .25 + .05 * math.sin(t)); HD.rotation_euler = (1.0 - 2.2 * q, 0, .1 * math.sin(t * .8)); W.head.hide_render = W.hair.hide_render = False
     for o in W.eyes: o.hide_render = False
     H = HB.copy(); rr = np.linspace(0, 1, NP)[None, :]; H[..., 1] += .7 * smooth(.4, 1, rr); hair.data.update_tag()
     for i in range(NH): hair.data.splines[i].points.foreach_set('co', np.c_[H[i] * HS, np.ones(NP)].astype('f').ravel())
