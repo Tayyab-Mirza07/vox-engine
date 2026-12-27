@@ -1,0 +1,79 @@
+{
+ "title": "आख़िरी लाइटहाउस (The Last Lighthouse) — Hindi horror short #2, channel Kaali Laalten, FICTION",
+ "tail": 1.3,
+ "lines": [
+  "इस लाइटहाउस का बस एक नियम था। रात तीन बजे, दरवाज़ा मत खोलना।",
+  "मीरा की यहाँ पहली रात थी। बाहर तूफ़ान, और अंदर वो बिल्कुल अकेली।",
+  "मीरा… मैं पुराना चौकीदार बोल रहा हूँ। कोई भी आए, दरवाज़ा मत खोलना।",
+  "तभी रोशनी घूमी, और दूर चट्टान पर कोई खड़ा दिखा।",
+  "रोशनी फिर घूमी। अब वो और क़रीब था।",
+  "वहाँ… वहाँ कोई है!",
+  "ठीक तीन बजे, दरवाज़े पर दस्तक हुई।",
+  "मीरा! दरवाज़ा खोलो! रेडियो पर मैं नहीं हूँ!",
+  "मत खोलना, मीरा। वो झूठ बोल रहा है।",
+  "मीरा ने काँपते हुए, खिड़की से बाहर देखा…",
+  "सुबह लाइटहाउस ख़ाली मिला। मेज़ पर बस एक लॉगबुक खुली थी।",
+  "आख़िरी पन्ने पर मीरा की लिखाई थी। और तारीख़… दस साल पुरानी।",
+  "तो सच कौन बोल रहा था? रेडियो, या दरवाज़ा? कमेंट में बताओ। और काली लालटेन को फ़ॉलो करो।"
+ ],
+ "speakers": [
+  "narrator",
+  "narrator",
+  "radio",
+  "narrator",
+  "narrator",
+  "meera",
+  "narrator",
+  "door",
+  "radio",
+  "narrator",
+  "narrator",
+  "narrator",
+  "narrator"
+ ],
+ "structure": {
+  "label": "FICTION — original story, not a true event. Series: \"Akele ki Night Duty\" (one person, one lonely place, one night, one rule).",
+  "oneLiner": "A lighthouse keeper's one rule: never open the door at 3 AM.",
+  "hook": "line 0: the rule",
+  "hookCheck": {
+   "simple": "one rule, everyday words",
+   "stakes": "something comes to the door at 3 AM",
+   "subject": "the word lighthouse is 2nd; tower and beam in frame 1",
+   "curiosity": "what is at the door at 3 AM?"
+  },
+  "masterLoop": {
+   "opens": 0,
+   "question": "what happens if the door is opened at 3 AM?",
+   "closes": 11,
+   "twist": "the logbook: Meera opened it, ten years ago"
+  },
+  "loops": [
+   {
+    "opens": 3,
+    "question": "who stands on the rocks?",
+    "closes": 6
+   },
+   {
+    "opens": 7,
+    "question": "who is the real keeper: radio or door?",
+    "closes": 12
+   }
+  ],
+  "jumpscare": "after line 9: the beam sweeps over the window and his face is on the glass",
+  "direction": {
+   "peak": "the held silence at the dark window after line 9, then the face",
+   "light": "warm oil lamp inside against cold storm blue; the rotating beam is the clock of the story",
+   "camera": "slow push-ins, handheld drift, never locked",
+   "signature": "he carries the black lantern of the channel"
+  },
+  "voices": {
+   "narrator": "Kanika mSYK1wXyDo9la60dBOyK",
+   "meera": "Kriti 49QFhMCjH5UKXIZ8gs7u",
+   "radio": "Danish Khan CpNnySMkmwruhz4pkGpo (radio filter)",
+   "door": "Danish Khan (through the door)",
+   "model": "eleven_v4",
+   "credits": 390
+  },
+  "reference": "owner's Light_House_1.mp4 (setting and 3D style only); story, characters and shots are our own"
+ }
+}

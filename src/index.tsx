@@ -87,6 +87,7 @@ import {Lincoln, T as lincoln} from './lincoln/Video';
 import {Diana, T as diana} from './diana/Video';
 import {Elvis, T as elvis} from './elvis/Video';
 import {Kuan, KuanThumb, T as kuan} from './kuan/Video';
+import {Lighthouse, LighthouseThumb, T as lighthouse} from './lighthouse/Video';
 import {Napoleon, T as napoleon} from './napoleon/Video';
 import {HorrorTest, HORROR_FRAMES} from './horrortest/Video';
 import {AquiryTeaser, TEASER_FRAMES} from './aquiry/Teaser';
@@ -197,6 +198,8 @@ const Root: React.FC = () => (
     <Composition id="Elvis" component={Elvis} durationInFrames={elvis.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Kuan" component={Kuan} durationInFrames={kuan.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="KuanThumb" component={KuanThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="LighthouseThumb" component={LighthouseThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Lighthouse" component={Lighthouse} durationInFrames={lighthouse.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Napoleon" component={Napoleon} durationInFrames={napoleon.totalFrames} fps={FPS} width={W} height={H} />
       <Composition id="HorrorTest" component={HorrorTest} durationInFrames={HORROR_FRAMES} fps={30} width={1920} height={1080} />
       {Object.keys(COVERS).map((id) => (
