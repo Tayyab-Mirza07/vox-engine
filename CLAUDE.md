@@ -597,6 +597,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   /home/user/ext/blender-env/bin/python bpy==5.2.6 scikit-image` (download.blender.org is blocked). Hindi captions in Mukta 800, title in Rozha One, "काल्पनिक कहानी · FICTION" tag;
   voice "Shardul K - Deep Horror Storyteller" (`Aano0MRpH01ekWzUtv60`, eleven_v4, Hindi); earshot `ku-*` + `ku-sting`; ffmpeg drone
   bed that cuts out ~1.3 s before the scare; 0:59; ~1,500 ElevenLabs credits. `build-timings.mjs` now splits sentences on "।" and "…".
+- **Cadence (owner, 27 Dec 2026):** Chronos Galaxy 1 Short every day + Hindi horror channel **2 Shorts per week** (Blender animation, fiction,
+  voice only ≈400 ElevenLabs credits, no AI images). Look at the views of the first 3 horror Shorts before making it daily. No extra credits
+  bought (106K left on 27 Dec, reset 21 Jan 2027; image discount slots are used up, so stills now cost the full ~190 each).
 - **Hindi horror-mystery channel (planned, owner 25 Dec 2026):** plan in `docs/horror-channel-plan.md` (true haunted places, legend vs records,
   lighthouse 3D + painted plates, Hindi ElevenLabs narrator). Not before 3–4 weeks of daily Chronos Shorts; then 3 test Shorts (Bhangarh,
   Kuldhara, Dumas) and keep it only if one reaches ≥65% stayed to watch or 1K+ views.
