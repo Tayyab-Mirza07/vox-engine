@@ -129,3 +129,6 @@ All real images are public domain; credits shown on screen. Each is used as an "
 - Original fictional story. All pictures are AI illustrations (ElevenLabs gpt-image-2.5-sunburst) of fictional characters and
   places: `ai/` well, dadi, raju, door, down, ghost; animated with `scripts/alive.py` (`3d/a-*.mp4`). No real person or place.
 - Voice: ElevenLabs library voice "Shardul K - Deep Horror Storyteller". Sound effects: earshot `ku-*`; drone bed made in ffmpeg.
+
+**Update (Dec 2026):** the picture is now one code-built Blender film (`scripts/kuan3d/`, our own models, no AI images); the stills in
+`public/kuan/ai/` and `a-*.mp4` belong to the first cut and are no longer used in the video.

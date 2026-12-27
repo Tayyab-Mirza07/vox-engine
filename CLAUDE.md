@@ -588,7 +588,13 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   आवाज़" (a boy hears his mother's voice from the village well at 3 AM, then her voice from inside the house too; the well says "it isn't
   me"; jump scare = hard cut to the face in the well; loop question "who was in the house?"); `src/kuan/{script.json,Video.tsx}`
   (`Kuan`, cover `KuanThumb`), `public/kuan/{vo,ai,3d,music.mp3}`. Style after the owner's @aakhriframe_ village reel (style only, own
-  story): 6 AI stills (stylised 3D look) as alive clips, Hindi captions in Mukta 800, title in Rozha One, "काल्पनिक कहानी · FICTION" tag;
+  story). The first cut (6 AI stills as alive clips) was **rejected by the owner: "static pictures jod di hain, animated nahi"** → horror
+  Shorts must be really animated. Now the whole film is code-built **Blender** 3D, 0 credits: `scripts/kuan3d/well.py` (village, well, ghost,
+  jump scare) + `film.py` (Raju, Dadi, doorway woman, all shots cut to `timings.json`, lips follow the voice), Cycles CPU ~15 s/frame, every
+  second frame (scare at full 30 fps), ~3.5 h: `SKIP=1 THREADS=2 <py> scripts/kuan3d/film.py <dir> 0 1773 4 75 12` and the same with start 2 in
+  parallel (background limit is 2 h → rerun, SKIP=1 resumes; `FRAMES=a,b` previews), then `scripts/kuan3d/assemble_film.py` → `public/kuan/3d/film.mp4`.
+  Blender setup: `uv venv --python /usr/bin/python3.13 /home/user/ext/blender-env && uv pip install --python
+  /home/user/ext/blender-env/bin/python bpy==5.2.6 scikit-image` (download.blender.org is blocked). Hindi captions in Mukta 800, title in Rozha One, "काल्पनिक कहानी · FICTION" tag;
   voice "Shardul K - Deep Horror Storyteller" (`Aano0MRpH01ekWzUtv60`, eleven_v4, Hindi); earshot `ku-*` + `ku-sting`; ffmpeg drone
   bed that cuts out ~1.3 s before the scare; 0:59; ~1,500 ElevenLabs credits. `build-timings.mjs` now splits sentences on "।" and "…".
 - **Hindi horror-mystery channel (planned, owner 25 Dec 2026):** plan in `docs/horror-channel-plan.md` (true haunted places, legend vs records,
