@@ -600,6 +600,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
 - **Cadence (owner, 27 Dec 2026):** Chronos Galaxy 1 Short every day + Hindi horror channel **3 Shorts per week** (was 2; changed the same day),
   60–75 s each, Blender animation, fiction, no AI images. Voices: one **female narrator** (the same in every video = the channel's identity)
   and **a separate voice for each character** (Dadi, Raju, mother/ghost with an ffmpeg echo effect); lips follow each character's own voice.
+  **Narrator = Kanika** (owner's choice, `mSYK1wXyDo9la60dBOyK`, eleven_v4, Hindi), from horror video #2 on. Character voices (proposed, not yet
+  heard by the owner in our mix): ghost Anjura `nersejR7R1Z5oU9HjCpV`, frightened girl/woman Kriti `49QFhMCjH5UKXIZ8gs7u`, Dadi = Dulari Didi
+  `wSMP2ehaozb5I36yi8vg`; no good Hindi boy voice found yet → prefer a girl as the main character.
   Budget ≈400–500 ElevenLabs credits per video (~850 for 2 min), ~20 h of Blender render per week. A 2-minute Part 2 only for a video that
   does well; review after the first 3 videos. No extra credits bought (106K left on 27 Dec, reset 21 Jan 2027; image discount slots are used
   up, so stills now cost the full ~190 each). Both channels share one ElevenLabs account: Chronos daily needs ~105K/month of 126K.
