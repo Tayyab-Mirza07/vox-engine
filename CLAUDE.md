@@ -613,7 +613,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   voice begs at the door; jump scare = the drowned keeper's face on the glass; dawn: empty room, logbook dated ten years ago; "who told the truth, the radio or the door?"; `src/lighthouse/`
   (`Lighthouse`, cover `LighthouseThumb`), `public/lighthouse/`. 1:10, 390 ElevenLabs credits (voices only): Kanika narrates, separate voices for Meera, radio, door.
   `scripts/lighthouse3d/voices.py` (exact timings from measured pauses), `textures.mjs` (Hindi sign/logbook/clock), `film.py` (3 sets: storm exterior, watch room, door; writes `shots.json`,
-  which also drives the sounds), assembled with `scripts/kuan3d/assemble_film.py`. Render: two workers `SKIP=1 THREADS=2 <py> scripts/lighthouse3d/film.py <dir> 0|2 2087 4 75 10`, ~3 h.
+  which also drives the sounds), assembled with `scripts/kuan3d/assemble_film.py`. Render: two workers `SKIP=1 THREADS=2 <py> scripts/lighthouse3d/film.py <dir> 0|2 2087 4 75 10`, ~3 h. Finished 27 Dec 2026 (0 image credits).
+  Mix: `MUSIC_GAIN=1.2 MUSIC_THRESHOLD=0.022 MUSIC_RATIO=7`; `scripts/check-mix.py` misreports this episode, compare the stems directly. Captions move above any handwriting that must be read.
 - **Hindi horror-mystery channel (planned, owner 25 Dec 2026):** plan in `docs/horror-channel-plan.md` (true haunted places, legend vs records,
   lighthouse 3D + painted plates, Hindi ElevenLabs narrator). Not before 3–4 weeks of daily Chronos Shorts; then 3 test Shorts (Bhangarh,
   Kuldhara, Dumas) and keep it only if one reaches ≥65% stayed to watch or 1K+ views.
