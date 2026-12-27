@@ -6,6 +6,7 @@ import '@fontsource/rozha-one/devanagari-400.css';
 import '@fontsource/rozha-one/latin-400.css';
 import {createTimeline, f} from '../lib';
 import {createMix} from '../mix';
+import cues from './cues.json';
 import timings from './timings.json';
 
 /**
@@ -17,7 +18,8 @@ import timings from './timings.json';
  */
 export const T = createTimeline(timings);
 const S = (l: number) => T.sceneStart(l);
-const words = (l: number) => timings.lines[l].sentences.flatMap((s) => s.words);
+// picture and sound cues use the timings the film was cut to; the captions use the corrected ones
+const words = (l: number) => cues.lines[l].sentences.flatMap((s) => s.words);
 const wk = (l: number, k: number) => f(words(l)[k].start);
 const we = (l: number, k: number) => f(words(l)[k].end);
 const END = T.totalFrames;
@@ -205,8 +207,8 @@ export const Kuan: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem 
 export const KuanThumb: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>
     <Img src={staticFile('kuan/3d/cover.png')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-    <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0) 50%, rgba(0,0,0,0.92) 72%)'}} />
-    <div style={{position: 'absolute', left: 40, right: 40, top: 1180, textAlign: 'center'}}>
+    <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0) 60%, rgba(0,0,0,0.92) 78%)'}} />
+    <div style={{position: 'absolute', left: 40, right: 40, top: 1330, textAlign: 'center'}}>
       <div style={{fontFamily: TITLE, fontSize: 150, lineHeight: 1.1, color: '#f3e7d0', textShadow: '0 10px 40px #000'}}>कुएँ वाली</div>
       <div style={{fontFamily: TITLE, fontSize: 180, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 10px 40px #000'}}>आवाज़</div>
       <div style={{fontFamily: HIND, fontWeight: 800, fontSize: 50, color: '#fff', marginTop: 18}}>रात 3 बजे… माँ की आवाज़ में</div>

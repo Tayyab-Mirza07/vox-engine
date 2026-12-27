@@ -1,4 +1,4 @@
-"""The whole Hindi horror short in Blender, posed from the voice-over timings (src/kuan/timings.json).
+"""The whole Hindi horror short in Blender, posed from the voice-over timings (src/kuan/cues.json).
 usage: blender-env/bin/python scripts/kuan3d/film.py OUTDIR first last [step] [scale%] [samples]     (global 30 fps frame numbers)
 Uses the village set and the ghost from well.py; adds Raju, Dadi, the woman in the doorway and the deep well.
 """
@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from well import *
 import well as W
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
-TM = json.load(open(ROOT + '/src/kuan/timings.json')); L = TM['lines']
+TM = json.load(open(ROOT + '/src/kuan/cues.json')); L = TM['lines']
 def wd(l): return [w for s_ in L[l]['sentences'] for w in s_['words']]
 def ws(l, k): return round(wd(l)[k]['start'] * FPS)
 def we(l, k): return round(wd(l)[k]['end'] * FPS)
@@ -301,7 +301,7 @@ def shot_j(f, a, b):                                    # L8: next morning, besi
     show('dadi', 1); daytime(True); show('lantern', 0); dframe.hide_render = False; house(.0); t = f / FPS; k = ease(a, b, f); x0, y0 = .10, -2.3; dadi_at((x0, y0, 1.32 + .004 * math.sin(t * 2)), .05)
     for o in flames: o.hide_render = True
     for o in dl: o.data.energy = 0
-    s0 = ws(8, 7); tk = env[f] * (f > s0 - 3); up = ease(s0 - 12, s0, f)
+    s0 = round(49.32 * FPS); tk = env[f] * (f > s0 - 3); up = ease(s0 - 12, s0, f)
     DD.head.rotation_euler = (.30 - .30 * up + .05 * tk, .06 * up, -.35 + .35 * up + .02 * math.sin(t)); DD.look(-.25 + .25 * up, -.18 + .18 * up, .30 + .28 * up - 1.0 * blink(f, a + 26, a + 70, b - 34), .40, -.1 + .5 * up, .02 + .19 * tk)
     for sd in (-1, 1): DD.arm(sd, (sd * 1.05, .25, -1.85), (sd * 1.5, .10, -3.5), (sd * 1.1, -.4, -4.9), (-sd * .2, -.3, -1), (0, -1, .3))
     put(fill, (x0 - 1.1, y0 - 1.3, 1.9), (x0, y0, 1.3), (.80, .88, 1), 22, .9); put(rim, (x0 + 1.0, y0 + .8, 1.9), (x0, y0, 1.35), (1, .78, .55), 16, .5)
