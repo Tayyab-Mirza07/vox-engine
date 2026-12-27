@@ -101,8 +101,9 @@ const Captions: React.FC = () => {
       for (let i = 0; i < ws.length; i += 4) chunks.push(ws.slice(i, i + 4));
       if (chunks.length > 1 && chunks.at(-1)!.length === 1) chunks.at(-2)!.push(chunks.pop()![0]);
       const c = chunks.find((ch) => t <= ch.at(-1)!.end + 0.05) ?? chunks.at(-1)!;
+      const book = frame >= 1688 && frame < 1902; // pale logbook page: dark band, and above the handwriting in the wide shot
       return (
-        <div style={{position: 'absolute', left: 60, right: 60, top: 1280, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 22px'}}>
+        <div style={{position: 'absolute', left: 60, right: 60, top: book && frame < 1848 ? 170 : 1280, background: book ? 'rgba(0,0,0,0.72)' : undefined, borderRadius: 24, padding: '8px 10px', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 22px'}}>
           {c.map((w, i) => {
             const on = t >= w.start - 0.03 && t < w.end;
             const said = t >= w.end;
@@ -219,8 +220,8 @@ export const Lighthouse: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = (
 /** Shorts cover: the drowned keeper on the glass + the title. */
 export const LighthouseThumb: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>
-    <Img src={staticFile('lighthouse/3d/cover.png')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-    <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0) 58%, rgba(0,0,0,0.94) 76%)'}} />
+    <Img src={staticFile('lighthouse/3d/cover.png')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: 'translateY(-170px)'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0) 58%, rgba(0,0,0,0.94) 76%, #000 90%)'}} />
     <div style={{position: 'absolute', left: 30, right: 30, top: 1310, textAlign: 'center'}}>
       <div style={{fontFamily: TITLE, fontSize: 130, lineHeight: 1.12, color: '#f3e7d0', textShadow: '0 10px 40px #000'}}>आख़िरी</div>
       <div style={{fontFamily: TITLE, fontSize: 196, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 10px 40px #000'}}>लाइटहाउस</div>
