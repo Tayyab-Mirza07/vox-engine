@@ -606,6 +606,14 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Budget ≈400–500 ElevenLabs credits per video (~850 for 2 min), ~20 h of Blender render per week. A 2-minute Part 2 only for a video that
   does well; review after the first 3 videos. No extra credits bought (106K left on 27 Dec, reset 21 Jan 2027; image discount slots are used
   up, so stills now cost the full ~190 each). Both channels share one ElevenLabs account: Chronos daily needs ~105K/month of 126K.
+- **Hindi horror channel = "Kaali Laalten" (काली लालटेन), owner's choice 27 Dec 2026.** Brand made in Blender (`scripts/kaali3d/`, 0 credits): `public/kaali/logo.png`,
+  `youtube-banner.jpg`, `facebook-cover.jpg` (black lantern with a screaming ghost flame; the lantern may appear in every story). Series "Akele ki Night Duty": one person alone on a
+  night job (lighthouse, mortuary, petrol pump, toll booth…), one rule, one jump scare, a question for the comments, CTA "काली लालटेन को फ़ॉलो करो".
+- `Lighthouse` — Kaali Laalten #2 (FICTION), "आख़िरी लाइटहाउस": Meera's first night, rule "never open the door at 3 AM", the old keeper warns her on the radio while the same
+  voice begs at the door; jump scare = the drowned keeper's face on the glass; dawn: empty room, logbook dated ten years ago; "who told the truth, the radio or the door?"; `src/lighthouse/`
+  (`Lighthouse`, cover `LighthouseThumb`), `public/lighthouse/`. 1:10, 390 ElevenLabs credits (voices only): Kanika narrates, separate voices for Meera, radio, door.
+  `scripts/lighthouse3d/voices.py` (exact timings from measured pauses), `textures.mjs` (Hindi sign/logbook/clock), `film.py` (3 sets: storm exterior, watch room, door; writes `shots.json`,
+  which also drives the sounds), assembled with `scripts/kuan3d/assemble_film.py`. Render: two workers `SKIP=1 THREADS=2 <py> scripts/lighthouse3d/film.py <dir> 0|2 2087 4 75 10`, ~3 h.
 - **Hindi horror-mystery channel (planned, owner 25 Dec 2026):** plan in `docs/horror-channel-plan.md` (true haunted places, legend vs records,
   lighthouse 3D + painted plates, Hindi ElevenLabs narrator). Not before 3–4 weeks of daily Chronos Shorts; then 3 test Shorts (Bhangarh,
   Kuldhara, Dumas) and keep it only if one reaches ≥65% stayed to watch or 1K+ views.
