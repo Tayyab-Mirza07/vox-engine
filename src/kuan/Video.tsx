@@ -11,7 +11,7 @@ import timings from './timings.json';
 /**
  * Hindi horror short #1 — "कुएँ वाली आवाज़" (The Voice in the Well). FICTION: an original story, not a true event, made for a
  * separate Hindi horror channel (not Chronos Galaxy). Style after the owner's reference reel (stylised 3D village at night,
- * diyas, torch, a pale ghost reveal): 6 AI stills as `scripts/alive.py` clips, Hindi captions, one jump scare at the end of
+ * diyas, torch, a pale ghost reveal): built and animated in Blender (`scripts/kuan3d/`), Hindi captions, one jump scare at the end of
  * line 7 (hard cut to the face in the well, sting + flash + shake, then black), and a loop ending that sends the viewer back to
  * line 0.
  */
@@ -21,52 +21,24 @@ const words = (l: number) => timings.lines[l].sentences.flatMap((s) => s.words);
 const wk = (l: number, k: number) => f(words(l)[k].start);
 const we = (l: number, k: number) => f(words(l)[k].end);
 const END = T.totalFrames;
-const XF = 8;
 
 /** The jump scare: just after "…अंदर की" has been said. */
 const J = we(7, 8) + 8;
 const J_FACE = 30;
 
-type Shot = {src: string; from: number; start?: number; scale?: number; origin?: string; gray?: boolean};
-const v = (n: string) => `kuan/3d/a-${n}.mp4`;
-const SHOTS: Shot[] = [
-  {src: v('well'), from: 0},
-  {src: v('dadi'), from: S(1)},
-  {src: v('well'), from: S(2), start: 30, scale: 1.25, origin: '30% 62%'},
-  {src: v('well'), from: S(3), start: 200, scale: 1.55, origin: '33% 66%'},
-  {src: v('raju'), from: S(4)},
-  {src: v('door'), from: S(5)},
-  {src: v('well'), from: S(6), start: 120, scale: 1.8, origin: '33% 66%'},
-  {src: v('down'), from: S(7)},
-  {src: v('dadi'), from: S(8), start: 120, scale: 1.12, origin: '45% 35%', gray: true},
-  {src: v('door'), from: S(9), start: 90, scale: 1.1},
-];
-const shotEnd = (i: number) => (i + 1 < SHOTS.length ? SHOTS[i + 1].from : END);
-
-const ShotView: React.FC<{s: Shot; i: number}> = ({s, i}) => {
-  const frame = useCurrentFrame();
-  const len = shotEnd(i) - s.from;
-  const inA = i === 0 ? 1 : interpolate(frame, [0, XF], [0, 1], {extrapolateRight: 'clamp'});
-  const drift = interpolate(frame, [0, len], [0, 1]);
-  const sc = (s.scale ?? 1) * (1 + 0.04 * drift);
-  return (
-    <AbsoluteFill style={{opacity: inA}}>
-      <OffthreadVideo
-        src={staticFile(s.src)}
-        startFrom={s.start ?? 0}
-        muted
-        style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${sc}) translate(${2 * Math.sin(frame / 37)}px, ${2 * Math.cos(frame / 29)}px)`, transformOrigin: s.origin ?? '50% 50%', filter: s.gray ? 'saturate(0.35) brightness(0.9)' : undefined}}
-      />
-    </AbsoluteFill>
-  );
-};
+/** Picture: one Blender film (scripts/kuan3d/film.py), already cut to the voice timings; frame numbers match this composition. */
+const Film: React.FC = () => (
+  <OffthreadVideo src={staticFile('kuan/3d/film.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+);
+/** Shot changes in the film (whoosh on each). */
+const CUTS = [S(1), S(2), S(3), S(4), wk(4, 6) - 2, S(5), wk(5, 9) - 3, S(6), wk(6, 11) - 8, S(7), S(8), S(9)];
 
 /** Vignette, cold grade, film grain, and a slow handheld breath on everything. */
 const Grade: React.FC = () => {
   const frame = useCurrentFrame();
   return (
     <>
-      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.72) 100%)'}} />
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 52%, rgba(0,0,0,0.55) 100%)'}} />
       <AbsoluteFill style={{background: 'rgba(20,60,80,0.10)', mixBlendMode: 'multiply'}} />
       <AbsoluteFill style={{opacity: 0.09, mixBlendMode: 'overlay'}}>
         <svg width="1080" height="1920">
@@ -93,10 +65,10 @@ const Scare: React.FC = () => {
   const k = Math.exp(-d / 9);
   const sx = 26 * k * Math.sin(d * 2.7);
   const sy = 20 * k * Math.cos(d * 3.3);
-  const sc = interpolate(d, [0, 6, J_FACE], [1.35, 1.05, 1.0], {extrapolateRight: 'clamp'});
+  const sc = interpolate(d, [0, 6, J_FACE], [1.5, 1.14, 1.22], {extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill style={{background: '#000'}}>
-      <Img src={staticFile('kuan/ai/ghost.png')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `translate(${sx}px, ${sy}px) scale(${sc})`, filter: `contrast(1.2) brightness(${1 + 0.4 * k})`}} />
+      <OffthreadVideo src={staticFile('kuan/3d/film.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover', transformOrigin: '50% 40%', transform: `translate(${sx}px, ${sy}px) scale(${sc})`, filter: `contrast(1.2) brightness(${1 + 0.4 * k})`}} />
       {d < 4 ? <AbsoluteFill style={{background: '#fff', opacity: 0.85 - d * 0.2}} /> : null}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 40%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.8) 100%)'}} />
     </AbsoluteFill>
@@ -199,11 +171,7 @@ export const Kuan: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem 
   }, [handle]);
   return (
     <AbsoluteFill style={{background: '#000'}}>
-      {SHOTS.map((s, i) => (
-        <Sequence key={i} from={s.from} durationInFrames={shotEnd(i) - s.from + XF}>
-          <ShotView s={s} i={i} />
-        </Sequence>
-      ))}
+      <Film />
       <Grade />
       <Scare />
       <Title />
@@ -216,13 +184,11 @@ export const Kuan: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem 
           ))
         : null}
       {play('fx')
-        ? SHOTS.map((s, i) =>
-            i === 0 ? null : (
-              <Sequence key={`cut${i}`} from={Math.max(0, s.from - 6)} durationInFrames={40}>
-                <Audio src={staticFile('sfx/whoosh2.wav')} volume={(fr) => MIXER.fx(0.08, s.from - 6 + fr)} />
-              </Sequence>
-            ),
-          )
+        ? CUTS.map((c, i) => (
+            <Sequence key={`cut${i}`} from={Math.max(0, c - 6)} durationInFrames={40}>
+              <Audio src={staticFile('sfx/whoosh2.wav')} volume={(fr) => MIXER.fx(0.08, c - 6 + fr)} />
+            </Sequence>
+          ))
         : null}
       {play('fx')
         ? SFX.map((x, k) => (
@@ -239,7 +205,7 @@ export const Kuan: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem 
 /** Shorts cover: the face in the well + the title. */
 export const KuanThumb: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>
-    <Img src={staticFile('kuan/ai/ghost.png')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: 'scale(1.12)', transformOrigin: '50% 30%'}} />
+    <Img src={staticFile('kuan/3d/cover.png')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
     <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0) 45%, rgba(0,0,0,0.92) 75%)'}} />
     <div style={{position: 'absolute', left: 40, right: 40, top: 1180, textAlign: 'center'}}>
       <div style={{fontFamily: TITLE, fontSize: 150, lineHeight: 1.1, color: '#f3e7d0', textShadow: '0 10px 40px #000'}}>कुएँ वाली</div>

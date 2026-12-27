@@ -77,6 +77,7 @@ EYE = material('eye', (.62, .66, .62), (.42, .40, .34), .12, 1, 0, emit=(.75, .9
 TOOTH = material('tooth', (.34, .30, .19), (.12, .09, .05), .35, 14, .2)
 NAIL = material('nail', (.018, .016, .015), None, .3, 1, 0)
 FLAME = material('flame', (0, 0, 0), None, 1, 1, 0, emit=(1, .42, .09), power=26, fog=False)
+SKIN2 = material('skin2', (.13, .17, .18), (.33, .39, .39), .45, 9, .25, coat=.3)     # curves carry no tint attribute
 GLOW = material('glow', (0, 0, 0), None, 1, 1, 0, emit=(1, .33, .07), power=.5, fog=False)
 MOON = material('moon', (0, 0, 0), None, 1, 1, 0, emit=(.80, .88, 1), power=3.0, fog=False)
 
@@ -187,10 +188,10 @@ def box(c, s):
     v = [(c[0] + x * s[0], c[1] + y * s[1], c[2] + z * s[2]) for x in (-1, 1) for y in (-1, 1) for z in (-1, 1)]
     return np.array(v), [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
 HX, HY = -1.25, 6.2
-obj('hut', *merge([box((HX - 1.35, HY, 1.1), (1.0, 1.2, 1.2)), box((HX + 1.2, HY, 1.1), (.85, 1.2, 1.2)), box((HX, HY, 2.1), (.4, 1.2, .25))]), WALL, False)
+obj('hut', *merge([box((HX - 1.35, HY, 1.1), (1.0, 1.2, 1.2)), box((HX + 1.2, HY, 1.1), (.85, 1.2, 1.2)), box((HX, HY, 2.1), (.349, 1.199, .199))]), WALL, False)
 obj('stripe', *merge([box((HX - 1.35, HY, .32), (1.01, 1.22, .28)), box((HX + 1.2, HY, .32), (.86, 1.22, .28))]), STRIPE, False)
 obj('inside', *box((HX, HY + .6, .9), (.4, .05, .95)), GLOW, False)
-light('POINT', (HX, HY - .9, 1.2), (1, .45, .15), 22, .25)
+hutl = light('POINT', (HX, HY - .9, 1.2), (1, .45, .15), 22, .25)
 S, R_ = [], []
 for i in range(2600):
     x = rng.uniform(HX - 2.7, HX + 2.4); u = rng.uniform(0, 1); y = HY - 1.75 + u * 1.9; z = 2.18 + u * 1.25 + rng.normal(0, .03)
@@ -230,7 +231,7 @@ wl.new(tc.outputs['Generated'], sp.inputs[0]); wl.new(sp.outputs[2], rp.inputs[0
 sun = light('SUN', (0, 0, 9), (.50, .68, 1), 1.7); sun.data.angle = .03; sun.rotation_euler = (math.radians(-52), math.radians(20), 0)
 key = light('AREA', (-2.6, -3.2, 3.4), (.45, .62, 1), 26, 1.6); key.rotation_euler = Vector((2.6, 3.0, -2.3)).to_track_quat('-Z', 'Y').to_euler()
 face_light = light('SPOT', (0, 0, 0), (.50, .86, .95), 0, .05); face_light.data.spot_size = math.radians(34); face_light.data.spot_blend = .8
-well_glow = light('POINT', (0, -.15, .55), (.35, .85, .80), 0, .25)
+well_glow = light('POINT', (0, -.15, .55), (.35, .85, .80), 0, .25); well_glow.visible_glossy = well_glow.visible_camera = False
 
 # ========== GHOST ==========
 G = empty('ghost'); HD = empty('head', G); HS = .150
@@ -263,6 +264,7 @@ lip = np.exp(-((z + .65) / .10) ** 2) * smooth(.30, .20, ax) * (y < -.6); tint *
 inside = (ell(hv, (0, -.52, -.655), (.29, .33, .12)) < 0) | ((np.abs(z + .65) < .028) & (ax < .25) & (y < -.45)); tint[inside] = (.035, .006, .006)
 veins = smooth(.93, 1, np.abs(np.sin(hv[:, 0] * 5 + 1.6 * np.sin(z * 4) + .8 * np.sin(y * 7)))); tint *= (1 - .38 * veins)[:, None] * np.array([1, 1, 1])
 cheek = smooth(.32, .5, ax) * smooth(-.25, -.6, z) * (y < -.2); tint *= (1 - .35 * cheek)[:, None]
+tint *= (1 - .97 * np.maximum(smooth(.62, .84, z) * smooth(-.80, -.60, y), smooth(.05, .3, y) * (z > -.6)))[:, None]
 head = obj('face', hv * HS, hf, SKIN, parent=HD)
 def paint(o, c): a = o.data.color_attributes.new('tint', 'FLOAT_COLOR', 'POINT'); a.data.foreach_set('color', np.c_[c, np.ones(len(c))].astype('f').ravel())
 paint(head, tint)
@@ -322,14 +324,14 @@ def cloth(name, prof, mat, parent, nth=130, open_=0., wr=.03, seed=0):
 hood = cloth('hood', [(1.36, .05, .05, .25), (1.28, .55, .6, .25), (.95, .92, 1.0, .22), (.3, 1.05, 1.14, .2), (-.5, 1.08, 1.12, .22), (-1.2, 1.18, 1.0, .3), (-1.9, 1.5, .95, .35)], SARI, HD, open_=.80, seed=3)
 body = cloth('body', [(-1.25, .38, .38, .2), (-1.5, .62, .48, .22), (-1.66, 1.05, .56, .24), (-1.95, 1.45, .68, .25), (-2.6, 1.55, .78, .25), (-4.2, 1.35, .8, .25), (-6.5, 1.3, .8, .25)], SARI, G, wr=.075, seed=5)
 # hands: six meshes from open to clenched, swapped by pose
-def hand_mesh(curl):
-    J = []
+def hand_mesh(curl, nail=1.):
+    cs = list(curl) if hasattr(curl, '__len__') else [curl] * 4; tc = min(1, sum(cs) / 4); J = []
     for k, (bx, L, spread) in enumerate([(-.30, .92, -.16), (-.10, 1.06, -.04), (.11, 1.0, .07), (.30, .80, .20)]):
-        p = np.array([bx, -.42, .03]); pitch = .35 - 1.0 * curl * .55; pts = [p]
+        p = np.array([bx, -.42, .03]); curl = cs[k]; pitch = .35 - 1.0 * curl * .55; pts = [p]
         for q, seg in enumerate((.46, .32, .26)):
             d = np.array([math.sin(spread) * math.cos(pitch), -math.cos(spread) * math.cos(pitch), math.sin(pitch)]); p = p + d * L * seg * 1.25; pts.append(p); pitch -= (.25 + curl * .95) * (1. if q == 0 else .75)
         J.append((pts, d))
-    tp = [np.array([-.36, -.05, -.02]), np.array([-.66, -.30, -.03 - .05 * curl]), np.array([-.72 + .12 * curl, -.62, -.10 - .18 * curl])]
+    curl = tc; tp = [np.array([-.36, -.05, -.02]), np.array([-.66, -.30, -.03 - .05 * curl]), np.array([-.72 + .12 * curl, -.62, -.10 - .18 * curl])]
     def fn(P):
         d = ell(P, (0, -.12, 0), (.40, .44, .155)); d = su(d, cap(P, (0, .1, 0), (0, .85, .02), .19, .165), .16)
         for pts, _ in J:
@@ -337,7 +339,7 @@ def hand_mesh(curl):
             f_ = np.minimum(np.minimum(cap(P, pts[0], pts[1],     .100, .084), cap(P, pts[1], pts[2], .088, .070)), cap(P, pts[2], pts[3], .072, .054)); d = su(d, f_, .05)
         d = su(d, cap(P, tp[0], tp[1], .12, .08), .10); return su(d, cap(P, tp[1], tp[2], .078, .05), .04)
     v, f = mesh_sdf(fn, (-1.0, -1.85, -1.35), (.85, 1.0, .75), .030)
-    nails = [(np.array([pts[3] - d * .02, pts[3] + d * .10, pts[3] + d * .21 + [0, 0, -.02]]), [.042, .036, .004]) for pts, d in J] + [(np.array([tp[2], tp[2] + (tp[2] - tp[1]) * .4]), [.044, .004])]
+    nails = [(np.array([pts[3] - d * .02, pts[3] + d * .10 * nail, pts[3] + d * .21 * nail + [0, 0, -.02 * nail]]), [.042, .036, .004]) for pts, d in J] + [(np.array([tp[2], tp[2] + (tp[2] - tp[1]) * .4]), [.044, .004])]
     tips_ = np.array([p[3] for p, _ in J]); kn = np.array([q for p, _ in J for q in p[:3]])
     dt = np.min(np.stack([ln(v - t_) for t_ in tips_]), 0); dk = np.min(np.stack([ln(v - t_) for t_ in kn]), 0)
     tn = np.ones((len(v), 3)) * (1 - .65 * np.exp(-(dt / .16) ** 2))[:, None] * (1 - .28 * np.exp(-(dk / .09) ** 2))[:, None]
@@ -349,7 +351,7 @@ for s_ in (-1, 1):
     for v, f, nails, tn in base:
         k = np.array([-s_, 1, 1]) * HNS; o = obj('h', v * k, f if s_ < 0 else f[:, ::-1], SKIN, parent=e); paint(o, tn)
         c = curves('n', [p * k for p, _ in nails], [np.array(r) * HNS for _, r in nails], NAIL, 2, e); vs.append((o, c))
-    arm = curves('arm', [np.zeros((14, 3))], [np.full(14, .03)], SKIN, 6)
+    arm = curves('arm', [np.zeros((14, 3))], [np.full(14, .03)], SKIN2, 6)
     slv = curves('sleeve', [np.zeros((8, 3))], [np.full(8, .05)], SARI, 6); hands.append((e, vs, arm, slv, s_))
 # drops / dust in the air
 dust = [(rng.uniform(-1.6, 1.6), rng.uniform(-1.7, 1.5), rng.uniform(.2, 2.6), rng.uniform(0, 6)) for _ in range(70)]
@@ -373,14 +375,15 @@ def setcurve(o, strands, radii=None):
         if radii is not None: s_.points.foreach_set('radius', np.asarray(radii[i], 'f'))
     o.data.update_tag()
 def back(x, s_=1.9): x = min(max(x, 0), 1) - 1; return x * x * ((s_ + 1) * x + s_) + 1
-def pose(f):
-    t = f / FPS
+JERK = [0.]
+def pose(f, t=None):
+    t = f / FPS if t is None else t
     fl = 1 + .16 * math.sin(t * 17) + .10 * math.sin(t * 31 + 1) + .08 * math.sin(t * 47 + 2)
     gust = ease(T_SNAP - 16, T_SNAP - 3, f)                       # the flames die before the head snaps up
     for i, o in enumerate(flames):
         k = max(.0, 1 - gust * 1.0); o.hide_render = k < .06; o.scale = (1, 1, (.9 + .25 * fl * (.9 + .1 * i)) * max(k, .05)); o.rotation_euler = (.12 * math.sin(t * 9 + i) - .5 * gust, .15 * math.sin(t * 7 + i * 2) + .7 * gust, 0); dl[i].data.energy = 7 * fl * k
     # rope: sways, and jerks when each hand lands
-    kick = sum(math.exp(-(f - h) / 14) * math.sin((f - h) * .55) for h in (T_H1 + 6, T_H2 + 6) if f > h)
+    kick = sum(math.exp(-(f - h) / 14) * math.sin((f - h) * .55) for h in (T_H1 + 6, T_H2 + 6) if f > h) + JERK[0]
     u = np.linspace(0, 1, 40); sw = .035 * math.sin(t * 1.5) + .05 * kick
     cx = .02 + sw * u ** 1.4 + .012 * np.sin(u * 7 + t * 2); cy = .1 - .12 * u + .4 * sw * u; cz = 2.3 - 1.75 * u
     setcurve(rope, [np.c_[cx + .011 * np.cos(u * 95 + k * 2.094), cy + .011 * np.sin(u * 95 + k * 2.094), cz] for k in range(3)])
@@ -439,8 +442,10 @@ r = sc.render; r.engine = 'CYCLES'; r.resolution_x, r.resolution_y, r.resolution
 c = sc.cycles; c.samples = SPP; c.use_adaptive_sampling = True; c.adaptive_threshold = .06; c.use_denoising = True; c.max_bounces = 4; c.diffuse_bounces = 2; c.glossy_bounces = 2; c.sample_clamp_indirect = 3; c.sample_clamp_direct = 12
 r.use_persistent_data = True; r.image_settings.file_format = 'PNG'; r.threads_mode = 'FIXED'; r.threads = int(os.environ.get('THREADS', '4'))
 sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'; sc.view_settings.exposure = .95
-os.makedirs(OUT, exist_ok=True)
-for f in range(F0, F1 + 1, STEP):
-    p = f'{OUT}/{f:04d}.png'
-    if os.path.exists(p) and os.environ.get('SKIP'): continue
-    pose(f); r.filepath = p; bpy.ops.render.render(write_still=True)
+def run(fn, frames):
+    os.makedirs(OUT, exist_ok=True)
+    for f in frames:
+        p = f'{OUT}/{f:04d}.png'
+        if os.path.exists(p) and os.environ.get('SKIP'): continue
+        fn(f); r.filepath = OUT + f'/tmp-{f:04d}.png'; bpy.ops.render.render(write_still=True); os.replace(r.filepath, p)
+if __name__ == '__main__': run(pose, range(F0, F1 + 1, STEP))
