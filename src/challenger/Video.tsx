@@ -1,7 +1,7 @@
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import type {LucideIcon} from 'lucide-react';
-import {Ban, Building2, CircleHelp, Clock, Flame, GraduationCap, Hand, Moon, Phone, Rocket, ScrollText, Snowflake, ThumbsUp, Thermometer, Tv, Users, Wind, Wrench} from 'lucide-react';
+import {Ban, Building2, CircleHelp, Clock, Flame, GraduationCap, Moon, Phone, Rocket, ScrollText, Snowflake, ThumbsUp, Thermometer, Tv, Users, Wind, Wrench} from 'lucide-react';
 import {createTimeline, f} from '../lib';
 import {createMix} from '../mix';
 import {ProgressBar} from '../ui';
@@ -310,7 +310,7 @@ const BigText: React.FC<{at: number; until: number; text: string; label: string;
   const out = interpolate(frame, [until - 6, until], [1, 0], {extrapolateLeft: 'clamp'});
   return (
     <div style={{position: 'absolute', left: 0, right: 0, top, textAlign: 'center', opacity: out, transform: `scale(${e.s})`}}>
-      <div style={{fontFamily: F.head, fontSize: 300, lineHeight: 0.9, color: HI, textShadow: '0 10px 40px rgba(0,0,0,0.9)'}}>{text}</div>
+      <div style={{fontFamily: F.head, fontSize: 250, lineHeight: 0.95, color: HI, textShadow: '0 10px 40px rgba(0,0,0,0.9)'}}>{text}</div>
       <div style={{display: 'inline-block', fontFamily: F.mono, fontWeight: 800, fontSize: 40, letterSpacing: 8, color: '#fff', background: RED, padding: '6px 20px', marginTop: 10}}>{label}</div>
     </div>
   );
@@ -387,7 +387,7 @@ const Packs: React.FC<{until: number; at: number[]}> = ({until, at}) => {
   const frame = useCurrentFrame();
   if (frame < at[0] - 20 || frame >= until) return null;
   return (
-    <div style={{position: 'absolute', left: 0, right: 0, top: 1130, display: 'flex', justifyContent: 'center', gap: 34}}>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 270, display: 'flex', justifyContent: 'center', gap: 34}}>
       {at.map((t, k) => {
         const on = frame >= t;
         const e = on ? 1 + 0.25 * Math.exp(-(frame - t) / 5) : 1;
@@ -538,11 +538,11 @@ export const Challenger: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = (
       <Poster until={SHOTS[1].from - 2} />
       <Card at={wk(0, 10) - 2} until={S(1)} head="BOB EBELING, ENGINEER · TO HIS WIFE" words={BLOW} top={240} />
       {/* 1 — he knew the part; master loop: what the divers found */}
-      <Icons until={wk(1, 7) - 6} y={1080} items={[{I: Wrench, at: wk(1, 2)}, {I: Ban, at: wk(1, 6), color: RED, anim: 'shake'}]} />
+      <Icons until={wk(1, 7) - 6} y={240} items={[{I: Wrench, at: wk(1, 2)}, {I: Ban, at: wk(1, 6), color: RED, anim: 'shake'}]} />
       <Big I={CircleHelp} at={wk(1, 13)} until={S(2)} y={300} size={300} />
       {/* 2 — Florida, seven people, a schoolteacher, freezing */}
-      <Icons until={wk(2, 14) - 5} y={1100} items={[{I: Users, at: wk(2, 3)}, {I: GraduationCap, at: wk(2, 13), color: RED, anim: 'tilt'}]} />
-      <Icons until={S(3)} y={1100} items={[{I: Moon, at: wk(2, 16)}, {I: Snowflake, at: wk(2, 18), color: '#2f6fb5', anim: 'spin'}]} />
+      <Icons until={wk(2, 14) - 5} y={240} items={[{I: Users, at: wk(2, 3)}, {I: GraduationCap, at: wk(2, 13), color: RED, anim: 'tilt'}]} />
+      <Icons until={S(3)} y={240} items={[{I: Moon, at: wk(2, 16)}, {I: Snowflake, at: wk(2, 18), color: '#2f6fb5', anim: 'spin'}]} />
       {/* 3 — the seals hold the fire; cold makes them stiff */}
       <Icons until={S(4)} y={240} items={[{I: Flame, at: wk(3, 4), color: RED, anim: 'flicker'}, {I: Rocket, at: wk(3, 7)}, {I: Thermometer, at: wk(3, 12), color: '#2f6fb5', anim: 'shake'}]} />
       {/* 4 — don't launch / next April? */}
@@ -562,7 +562,6 @@ export const Challenger: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = (
       <Big I={CircleHelp} at={wk(9, 1)} until={wk(9, 6) - 2} y={280} size={260} />
       {/* 10 — the master loop closes: three switches, by hand */}
       <Packs until={S(11)} at={FLIPS} />
-      <Icons until={wk(10, 15) - 4} y={260} items={[{I: Hand, at: wk(10, 10), color: RED, anim: 'pulse'}]} />
       {/* 11 — the report */}
       <Big I={CircleHelp} at={wk(11, 14)} until={S(12)} y={300} size={280} />
       {/* 12 — thirty years */}

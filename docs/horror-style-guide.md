@@ -1,0 +1,37 @@
+# Kaali Laalten — style guide from the owner's reference videos (28 Dec 2026)
+
+Read this before every Hindi horror Short. The references show the *level and the craft* the owner wants. Never copy their story,
+characters, names, captions or shots. Studied from frames, cut times and loudness only (the voices were not transcribed).
+
+| | Ref A "Maut ke baad galat pata" (@kyugatha) | Ref B "Ammi ne kaha tha: mat rona, Part 1" |
+|---|---|---|
+| Length / cuts | 2:11, ~42 cuts → a new shot every ~3 s | 1:28, ~43 cuts → a new shot every ~2 s |
+| Look | red-orange house vs blue night, lantern, torches, marigolds, knitted jumper, wrinkled carved faces | one hall, black + deep red carpet, orange heroine vs white shroud and grey crowd |
+| Story engine | a village ritual with one rule (whisper a wrong address to the dead) → a boy breaks it → the dead come home | one rule said in the first 3 s ("if I cry they will eat me") → a creature smells for tears → counting to ten |
+| Ending | the one who protects him is the dead one; then the mother opens her eyes | the mother herself says "count to ten" with the wrong smile; hard cut to the monster's face |
+| Loudness | −14.3 LUFS | −14.1 LUFS; the voice bed drops ~7 dB for ~2 s, then the scare hits at −7 LUFS momentary |
+
+## What both do (and we did not do well enough yet)
+1. **Faces carry the film.** Half of the shots are close-ups: big wet eyes that look around, brows that move, lips that speak, tears.
+   Our first films used small or faceless figures. → Build ONE good reusable head rig first (eyes with iris + highlight, lids, brows,
+   jaw + lip shapes, tears, hair strands, dupatta), then re-dress it for each character.
+2. **One rule, said in the first 3 seconds by the person in danger**, then a scene that forces them to break it.
+3. **Emotion before fear:** a father's funeral, a doll in a dead hand. The viewer must care before the monster comes.
+4. **The safe person is the twist** (Dadi, Ammi).
+5. **Two colours only:** warm = the living, cold blue = the dead. The hero wears the one strong colour.
+6. **Shot ladder:** wide (place) → medium → close → extreme close as the danger grows; low angles; over-the-body foreground; bars, shroud or
+   door in front; a shadow on the wall before the thing itself.
+7. **Crowds of still figures with white eyes**: cheap to render, very strong.
+8. **A countdown or repeated line** (ek… do… teen…) that comes back at the end with a new meaning.
+9. **Scare recipe:** quiet ~2 s → calm close-up, slightly wrong smile → hard cut to a full-screen face with the mouth opening, camera shake,
+   red light, about 1 s → black.
+10. **End on an open question, "Part 1"** → comments and a reason to follow.
+11. **Captions:** 2–5 words, centred low, one key word in orange/yellow, never over the mouth.
+
+## Rules that stay
+Fiction label, no gore close-ups for their own sake, no copying, no real people, faith and funerals treated with respect (no holy words
+used as a scare). Cuts 2–3 s. 60–90 s. Female narrator Kanika + a separate voice per character. 0 image credits (Blender).
+
+## Order of work for video #3
+1. Head rig + 3 test expressions (calm, fear, crying) + 1 creature face → show the owner stills BEFORE writing the full film.
+2. Story with one rule + countdown + safe-person twist. 3. Voices. 4. Shots cut to the voice. 5. Scare check on a phone at low volume.
