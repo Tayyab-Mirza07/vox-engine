@@ -56,6 +56,11 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   Choi 1,129 · Apollo 8 992. Escapes, crime and unsolved disappearances lead; last-day-of-a-famous-person stories (except JFK) are not in the YouTube top 20
   but do well on Facebook. Fame + face cover is not enough (Apollo 13: 27 views, Stalin: 9) and small-sample retention does not predict the push.
   Small-channel Shorts that broke out: Challenger (543 subs → 51K, 0:48; 11.8K subs → 362K, 1:37), Lennon (12.9K → 140K, 1:27): mostly 0:45–1:40 long.
+- **Skyscraper check (owner's reference reel by Tamoor Pardasi, 28 Dec 2026):** take an idea that already worked, but build it visibly BIGGER; the same title
+  again is only a copy (his examples: 15 channels reused one title, 12 of them got ~500 views, the one that made the idea bigger got 1M). Before a topic
+  that others already covered, answer three questions and need at least one clear yes: (1) can the number be bigger? (2) is there a rule/countdown the
+  viewer can count along with? (3) can it follow ONE named character? For our true stories "bigger" means a stronger real fact, never an exaggerated one.
+  Record it in `structure.skyscraper`.
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).

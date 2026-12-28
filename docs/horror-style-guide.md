@@ -35,3 +35,6 @@ used as a scare). Cuts 2–3 s. 60–90 s. Female narrator Kanika + a separate v
 ## Order of work for video #3
 1. Head rig + 3 test expressions (calm, fear, crying) + 1 creature face → show the owner stills BEFORE writing the full film.
 2. Story with one rule + countdown + safe-person twist. 3. Voices. 4. Shots cut to the voice. 5. Scare check on a phone at low volume.
+
+## Skyscraper check (28 Dec 2026)
+Before each story: bigger number? a rule the viewer can count (ek… do… teen…)? one named character? If all three are no, it is only a copy.
