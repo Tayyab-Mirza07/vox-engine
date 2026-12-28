@@ -86,6 +86,7 @@ import {Stalin, T as stalin} from './stalin/Video';
 import {Lincoln, T as lincoln} from './lincoln/Video';
 import {Diana, T as diana} from './diana/Video';
 import {Elvis, T as elvis} from './elvis/Video';
+import {Challenger, T as challenger} from './challenger/Video';
 import {Kuan, KuanThumb, T as kuan} from './kuan/Video';
 import {Lighthouse, LighthouseThumb, T as lighthouse} from './lighthouse/Video';
 import {Napoleon, T as napoleon} from './napoleon/Video';
@@ -195,6 +196,7 @@ const Root: React.FC = () => (
     <Composition id="Stalin" component={Stalin} durationInFrames={stalin.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Lincoln" component={Lincoln} durationInFrames={lincoln.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Diana" component={Diana} durationInFrames={diana.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="Challenger" component={Challenger} durationInFrames={challenger.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Elvis" component={Elvis} durationInFrames={elvis.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Kuan" component={Kuan} durationInFrames={kuan.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="KuanThumb" component={KuanThumb} durationInFrames={1} fps={FPS} width={W} height={H} />

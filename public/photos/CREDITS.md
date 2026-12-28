@@ -132,3 +132,9 @@ All real images are public domain; credits shown on screen. Each is used as an "
 
 **Update (Dec 2026):** the picture is now one code-built Blender film (`scripts/kuan3d/`, our own models, no AI images); the stills in
 `public/kuan/ai/` and `a-*.mp4` belong to the first cut and are no longer used in the video.
+
+## The night before Challenger — FINAL HOURS #18 (`public/challenger/`)
+- `photos/{launch,explosion,cabin,smoke,crew,fog}.jpg` — NASA, public domain, via Wikimedia Commons (STS-51-L.jpg, Challenger explosion.jpg,
+  Challenger breakup cabin.jpg, STS-51-L grey smoke on SRB.jpg, Challenger flight 51-l crew.jpg, Space Shuttle Challenger moving through fog.jpg [1982 rollout]).
+- `3d/` — our own Blender models (`scripts/challenger3d/film.py`, faceless figures) and `scripts/alive.py` photo clips. No AI images.
+- Voice: ElevenLabs "Justin Time". Music re-used from the Apollo 8 Short. Effects: shared set + earshot `ch-switch`, `ch-under`.
