@@ -596,7 +596,7 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   "management hat" → ice, liftoff, "we just dodged a bullet" → smoke, 73 seconds → cabin almost in one piece → three air packs switched on by
   hand, one the pilot's → crew probably survived the explosion, consciousness unknown → the engineer's thirty years of guilt → CTA Apollo 8);
   `src/challenger/Video.tsx` (Elvis template), `public/challenger/{vo,photos,3d,cta,music.mp3}`. All story shots are **Blender animation**
-  (`scripts/challenger3d/film.py` K phone, O seal, I ice, M bosses, P launch, U divers' light, L engineer alone; every 2nd frame at 48 % scale,
+  (`scripts/challenger3d/film.py` K kitchen, O rubber seal, I ice on the tower, M phone meeting, P three air packs, U divers, L the engineer alone; every 2nd frame at 48 % scale,
   ~2.5 h on 4 cores in 4 parallel workers; then `assemble.py <frames dir>`; always run `captions.py` after build-timings) + 5 NASA PD photos as
   alive clips. Faceless figures, no bodies, no crew inside the cabin, Ebeling not named on screen. Apollo 8 music re-used (trimmed); earshot
   `ch-switch`, `ch-under`; ~826 ElevenLabs credits, 0 for images; cover `CoverChallenger` (hero crew photo, "NASA WAS WARNED. / THEY LAUNCHED.").
