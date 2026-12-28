@@ -51,6 +51,11 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   the 2-line headline over a dark fade below it, stamp kept off the face. No face available (a ship, a place) → the old exhibit layout.
   Time goes into the topic and the first 2 seconds first, visuals second. Ask the owner for "Viewed vs. swiped away" after ~48 h
   and record the result under the episode.
+- **YouTube data check (vidIQ, 28 Dec 2026; views since 10 Nov):** Alcatraz 2,794 · MH370 2,060 (13 subs, the most) · Kemper 2,031 · D.B. Cooper 2,018 ·
+  Alcatraz 2 1,509 · Hiroshima 1,475 · Dillinger 1,463 · Fitzgerald 1,387 · Mary Celeste 1,306 · Pompeii 1,287 · McNair 1,271 · JFK 1,211 (10 subs) ·
+  Choi 1,129 · Apollo 8 992. Escapes, crime and unsolved disappearances lead; last-day-of-a-famous-person stories (except JFK) are not in the YouTube top 20
+  but do well on Facebook. Fame + face cover is not enough (Apollo 13: 27 views, Stalin: 9) and small-sample retention does not predict the push.
+  Small-channel Shorts that broke out: Challenger (543 subs → 51K, 0:48; 11.8K subs → 362K, 1:37), Lennon (12.9K → 140K, 1:27): mostly 0:45–1:40 long.
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
