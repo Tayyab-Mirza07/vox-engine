@@ -590,6 +590,16 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   engine, car door); Fitzgerald music re-used (atempo 0.953); 1.2 s pause after the quiz (apad on line 8); 2:52; cover `CoverElvis`
   (hero 1957 photo, stamp "AUG 16, 1977"). Commons search API and LOC were both down/429 this session: the two photos came straight
   from `upload.wikimedia.org/.../thumb/<h0>/<h01>/<name>/1280px-<name>` (md5 of the file name gives the hash path).
+- `Challenger` — FINAL HOURS #18, ~1:40 length test (owner asked for ~90 s): the night before Challenger (hook "The night before Challenger
+  exploded, an engineer told his wife: 'It's going to blow up.'" → master loop "what divers found, weeks later, is harder to forget" → freezing
+  night, stiff rubber seals → "launch, next April?" → quiz "what did the bosses decide? A back the engineers B overrule them C one more day" → B,
+  "management hat" → ice, liftoff, "we just dodged a bullet" → smoke, 73 seconds → cabin almost in one piece → three air packs switched on by
+  hand, one the pilot's → crew probably survived the explosion, consciousness unknown → the engineer's thirty years of guilt → CTA Apollo 8);
+  `src/challenger/Video.tsx` (Elvis template), `public/challenger/{vo,photos,3d,cta,music.mp3}`. All story shots are **Blender animation**
+  (`scripts/challenger3d/film.py` K phone, O seal, I ice, M bosses, P launch, U divers' light, L engineer alone; every 2nd frame at 48 % scale,
+  ~2.5 h on 4 cores in 4 parallel workers; then `assemble.py <frames dir>`; always run `captions.py` after build-timings) + 5 NASA PD photos as
+  alive clips. Faceless figures, no bodies, no crew inside the cabin, Ebeling not named on screen. Apollo 8 music re-used (trimmed); earshot
+  `ch-switch`, `ch-under`; ~826 ElevenLabs credits, 0 for images; cover `CoverChallenger` (hero crew photo, "NASA WAS WARNED. / THEY LAUNCHED.").
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
