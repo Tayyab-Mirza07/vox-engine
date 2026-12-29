@@ -68,6 +68,9 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   (5) **Translator** = clear 100 % of the time: every technical word gets an everyday comparison and a picture that shows it; (6) **Maestro** = our signature
   (same frame-1 design, narrator, closing line, "the part nobody told you"). Applies to Chronos and Kaali Laalten. Record it in `structure.ladder`
   (one short proof line per level, plus the two misdirections).
+- **Motion blur on camera moves (owner, 29 Dec 2026):** from the next video on, every fast zoom in/out, pan and whip transition gets real motion blur like After
+  Effects (180° shutter: blur along the direction of movement, radial on zooms), and none while the camera is slow or still, so text and captions stay sharp.
+  MH370 Part 2 only has a soft overall blur on fast moves and stays as it is (owner: "abhi rehne do"). Test it on one zoom first and check the render time.
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
@@ -620,6 +623,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   cover `MH370bThumb` (jet + rings over Malaysia).
   Speed: `PUBLIC_DIR=<copy of only this episode's public folders + sfx> node scripts/contact-sheet.mjs <Comp> <out> <t1,t2,…>` bundles in seconds instead of
   minutes, and `ENTRY=<out>/bundle scripts/mix.sh …` renders from that bundle.
+  **Render the map style with `ENTRY=… scripts/render-parts.sh MH370b mh370b <frames>`** (one tab per process) and check it with `scripts/check-tiles.py`: the normal
+  multi-tab render repeated a screen tile in half of the frames. Then `SKIP_VIDEO=1 scripts/mix.sh`.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
@@ -637,8 +642,6 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   /home/user/ext/blender-env/bin/python bpy==5.2.6 scikit-image` (download.blender.org is blocked). Hindi captions in Mukta 800, title in Rozha One, "काल्पनिक कहानी · FICTION" tag;
   voice "Shardul K - Deep Horror Storyteller" (`Aano0MRpH01ekWzUtv60`, eleven_v4, Hindi); earshot `ku-*` + `ku-sting`; ffmpeg drone
   bed that cuts out ~1.3 s before the scare; 0:59; ~1,500 ElevenLabs credits in the first cut, 0 for the Blender version. `build-timings.mjs` now splits sentences on "।" and "…".
-  **Render the map style with `ENTRY=… scripts/render-parts.sh MH370b mh370b <frames>`** (one tab per process) and check it with `scripts/check-tiles.py`: the normal
-  multi-tab render repeated a screen tile in half of the frames. Then `SKIP_VIDEO=1 scripts/mix.sh`.
 - **Cadence (owner, 27 Dec 2026):** Chronos Galaxy 1 Short every day + Hindi horror channel **3 Shorts per week** (was 2; changed the same day),
   60–75 s each, Blender animation, fiction, no AI images. Voices: one **female narrator** (the same in every video = the channel's identity)
   and **a separate voice for each character** (Dadi, Raju, mother/ghost with an ffmpeg echo effect); lips follow each character's own voice.
