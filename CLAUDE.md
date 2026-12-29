@@ -637,6 +637,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   /home/user/ext/blender-env/bin/python bpy==5.2.6 scikit-image` (download.blender.org is blocked). Hindi captions in Mukta 800, title in Rozha One, "काल्पनिक कहानी · FICTION" tag;
   voice "Shardul K - Deep Horror Storyteller" (`Aano0MRpH01ekWzUtv60`, eleven_v4, Hindi); earshot `ku-*` + `ku-sting`; ffmpeg drone
   bed that cuts out ~1.3 s before the scare; 0:59; ~1,500 ElevenLabs credits in the first cut, 0 for the Blender version. `build-timings.mjs` now splits sentences on "।" and "…".
+  **Render the map style with `ENTRY=… scripts/render-parts.sh MH370b mh370b <frames>`** (one tab per process) and check it with `scripts/check-tiles.py`: the normal
+  multi-tab render repeated a screen tile in half of the frames. Then `SKIP_VIDEO=1 scripts/mix.sh`.
 - **Cadence (owner, 27 Dec 2026):** Chronos Galaxy 1 Short every day + Hindi horror channel **3 Shorts per week** (was 2; changed the same day),
   60–75 s each, Blender animation, fiction, no AI images. Voices: one **female narrator** (the same in every video = the channel's identity)
   and **a separate voice for each character** (Dadi, Raju, mother/ghost with an ffmpeg echo effect); lips follow each character's own voice.
