@@ -61,6 +61,13 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
   that others already covered, answer three questions and need at least one clear yes: (1) can the number be bigger? (2) is there a rule/countdown the
   viewer can count along with? (3) can it follow ONE named character? For our true stories "bigger" means a stronger real fact, never an exaggerated one.
   Record it in `structure.skyscraper`.
+- **Story ladder check (owner's reference reel by @kallawaymarketing, 29 Dec 2026):** before recording the voice, rate the script on six levels and fix the
+  lowest missing one first: (1) **Reporter** = facts in a predictable "this happened, then this happened" order (never stop here); (2) **Illusionist** = hooks
+  in the intro AND the body: lean the viewer one way, then snap to the other, at least twice; (3) **Champion** = stakes: one person or problem the viewer
+  cares about, set up by the second line and seen again in the middle and at the end; (4) **Architect** = tension/release waves + open and closed loops;
+  (5) **Translator** = clear 100 % of the time: every technical word gets an everyday comparison and a picture that shows it; (6) **Maestro** = our signature
+  (same frame-1 design, narrator, closing line, "the part nobody told you"). Applies to Chronos and Kaali Laalten. Record it in `structure.ladder`
+  (one short proof line per level, plus the two misdirections).
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
