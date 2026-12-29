@@ -667,7 +667,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   the count becomes eight, the eighth sheet is empty, the phone says nurse Kamla died last night; scare = Kamla's real face; dawn: eight sheets, "who was under the eighth?"; `src/laash/`
   (`Laash`, cover `LaashThumb`), `public/laash/`; 1:14, 426 ElevenLabs credits (voices only). First Short with the **speaking head rig** (`scripts/kaali3d/{heads,faces}.py`: `naina()`, `kamla(dead)`,
   `eight()`, `garment`, `sari_hood`). `scripts/laash3d/`: `voices.py` → `sheets.py` (cloth bake → sheets.npz) → `SHOTS=1 film.py` (cuts only) → `pv.sh DIR scale spp f1,f2 …` (preview strip, ~1 min)
-  → `render.sh DIR` (4 one-thread workers, rerun = resume) → `kuan3d/assemble_film.py`; `audio.sh` (ring, lamp buzz, hum, drone), `mixcheck.py`. No hands in frame (code-made hands look bad); nobody is shown under a sheet.
+  → `render.sh DIR` (4 one-thread workers, rerun = resume) → `scripts/kaali3d/assemble.py FRAMES shots.json OUT <whip shots>` (use this one from now on: rendered odd frames replace interpolated ones, 180° motion blur on fast camera moves; in shots with
+  fast camera moves render the odd frames too, `FRAMES=…`, because interpolation tears there; view frames INSIDE the whips, not only at shot middles); `audio.sh` (ring, lamp buzz, hum, drone), `mixcheck.py`. No hands in frame (code-made hands look bad); nobody is shown under a sheet.
 - **Horror style guide (owner's reference videos, 28 Dec 2026): `docs/horror-style-guide.md` — read it before every Kaali Laalten Short.** Speaking close-up faces with
   moving eyes/brows/tears (build one reusable Blender head rig first and show the owner stills), one rule in the first 3 s, a cut every 2–3 s, warm = living /
   blue = dead, the safe person is the twist, quiet ~2 s before a full-screen face scare, open ending "Part 1". Style only, never copy story or characters.
