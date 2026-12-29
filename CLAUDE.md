@@ -660,6 +660,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `scripts/lighthouse3d/voices.py` (exact timings from measured pauses), `textures.mjs` (Hindi sign/logbook/clock), `film.py` (3 sets: storm exterior, watch room, door; writes `shots.json`,
   which also drives the sounds), assembled with `scripts/kuan3d/assemble_film.py`. Render: two workers `SKIP=1 THREADS=2 <py> scripts/lighthouse3d/film.py <dir> 0|2 2087 4 75 10`, ~3 h. Finished 27 Dec 2026 (0 image credits).
   Mix: `MUSIC_GAIN=1.2 MUSIC_THRESHOLD=0.022 MUSIC_RATIO=7`; `scripts/check-mix.py` misreports this episode, compare the stems directly. Captions move above any handwriting that must be read.
+- **Horror channel renamed: "Khaufzada" (खौफ़ज़दा), owner's choice 29 Dec 2026** ("Kaali Laalten" is already used by other channels; wherever these notes say Kaali Laalten, read
+  Khaufzada). Same lantern logo; brand files in `public/khaufzada/` (`scripts/kaali3d/title.mjs` writes the name). Owner still has to confirm the name/handle is free on YouTube, FB, IG.
+  `Lighthouse` still SPEAKS and captions the old name in its last line ("काली लालटेन को फ़ॉलो करो"): re-record that line before it is uploaded.
 - **Horror style guide (owner's reference videos, 28 Dec 2026): `docs/horror-style-guide.md` — read it before every Kaali Laalten Short.** Speaking close-up faces with
   moving eyes/brows/tears (build one reusable Blender head rig first and show the owner stills), one rule in the first 3 s, a cut every 2–3 s, warm = living /
   blue = dead, the safe person is the twist, quiet ~2 s before a full-screen face scare, open ending "Part 1". Style only, never copy story or characters.
