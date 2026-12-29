@@ -607,6 +607,19 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   ~2.5 h on 4 cores in 4 parallel workers; then `assemble.py <frames dir>`; always run `captions.py` after build-timings) + 5 NASA PD photos as
   alive clips. Faceless figures, no bodies, no crew faces in the 3D cabin shots; quotes carry the speaker (Ebeling, Boisjoly) on a card. Apollo 8 music re-used (trimmed); earshot
   `ch-switch`, `ch-under`; ~826 ElevenLabs credits, 0 for images; cover `CoverChallenger` (hero crew photo, "NASA WAS WARNED. / THEY LAUNCHED.").
+- `MH370b` — N VANISHED · MH370 PART 2, first Short in the **map style** (owner liked a moving-map MH370 reel, 28 Dec 2026; look only, own story):
+  hook "MH370 vanished from air traffic radar. One hour later, it came back online." → master loop "why is a ship searching an empty ocean today?" →
+  239 aboard, last words 1:19, off the screens 1:21 → military radar until 2:22 → 2:25 satellite unit logs back on, power cut and return, nobody knows how →
+  quiz "how long did it keep flying? A 20 min B 2 h C 6 h" → C → two unanswered calls → hourly "are you still there?" → reply delay = distance
+  (lightning/thunder) → 8:19 last signal → the curve in the Indian Ocean → Réunion wing piece July 2015 → Dec 2026 search, no find no fee, $70M → CTA Part 1;
+  `src/mh370b/Video.tsx`, `public/mh370b/{vo,props,music.mp3}`. Built on the new reusable **`src/mapkit/kit.tsx`**: `MapSheet` (world-atlas map, tilt, cloth
+  texture), one `Cam[]` list = one continuous camera, `Route`, `along`, `arcPts` (distance rings), `Sprite`, glowing country highlights (`hot`). Max 4 colours: red =
+  the plane, yellow = the signal, blue = sea/search, paper = quotes. Blender props with alpha from `scripts/mh370b/props.py` (jet from above, jet 3/4, satellite, box,
+  ship). Path after 2:22 AM always dashed and labelled "ESTIMATED"; no crew/passenger named, shown or blamed. Exact word times from ElevenLabs:
+  `scripts/mh370b/captions.py` after build-timings. MH370 music re-used; `m2-ping`/`m2-low` signal sounds (ffmpeg); 2:06; 911 ElevenLabs credits, 0 for images;
+  cover `MH370bThumb` (jet + rings over Malaysia).
+  Speed: `PUBLIC_DIR=<copy of only this episode's public folders + sfx> node scripts/contact-sheet.mjs <Comp> <out> <t1,t2,…>` bundles in seconds instead of
+  minutes, and `ENTRY=<out>/bundle scripts/mix.sh …` renders from that bundle.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing

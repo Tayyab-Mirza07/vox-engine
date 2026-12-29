@@ -1,0 +1,131 @@
+{
+ "title": "MH370 Came Back Online",
+ "gap": 0.14,
+ "tail": 1.0,
+ "lines": [
+  "MH370 vanished from air traffic radar. One hour later, it came back online.",
+  "No voice. No message. But that one signal is why a ship is still searching an empty ocean today.",
+  "March 8, 2014. Two hundred and thirty-nine people are flying from Kuala Lumpur to Beijing.",
+  "At 1:19 AM, the last words: “Good night, Malaysian three seven zero”. Two minutes later, the plane drops off the screens.",
+  "But it was still flying. Military radar saw it turn around, cross back over Malaysia, and head out to sea. At 2:22, radar lost it too.",
+  "Three minutes later, a small box on board, a bit like your home Wi-Fi router, logged back on to a satellite.",
+  "Investigators think its power had been cut, and then came back. How? Nobody knows.",
+  "So guess. After that signal, how long did the plane keep flying? A, twenty minutes. B, two hours. C, six hours.",
+  "C. Almost six more hours. Through the night, and into the morning.",
+  "Twice, the airline called the plane's satellite phone. Nobody answered.",
+  "But about once an hour, the satellite asked: are you still there? And the box answered: yes.",
+  "It never said where. But each reply took a tiny moment to arrive, and that gave the distance. Like counting the seconds between lightning and thunder.",
+  "8:19 AM. One last signal. Then, silence. Investigators believe the fuel had run out.",
+  "That last distance draws one long curve across the Indian Ocean. Somewhere near that line, 239 people are still missing.",
+  "Sixteen months later, a piece of the wing washed up on an island near Africa. The rest of the plane? Never found.",
+  "In December 2026, a ship went back to look. If it finds the plane, it earns seventy million dollars. If not, nothing.",
+  "Now watch Part 1, and the turn nobody can explain. Follow. Every story here is true."
+ ],
+ "spoken": {
+  "2014.": "twenty fourteen",
+  "2014": "twenty fourteen",
+  "1:19": "one nineteen",
+  "2:22": "two twenty two",
+  "8:19": "eight nineteen",
+  "239": "two hundred and thirty nine",
+  "2026": "twenty twenty six",
+  "MH370": "M H three seventy",
+  "8": "eighth",
+  "AM": "A M",
+  "A": "A",
+  "1": "one"
+ },
+ "structure": {
+  "series": "N VANISHED · MH370 PART 2",
+  "oneLiner": "An hour after MH370 vanished, it came back online.",
+  "hook": "MH370 vanished from air traffic radar. One hour later, it came back online.",
+  "hookCheck": {
+   "simple": "13 words, everyday words",
+   "stakes": "a famous lost plane was still alive after it vanished; 239 people",
+   "subject": "'MH370' is the first word; the plane on the map in frame 1",
+   "curiosity": "who or what switched it back on, and where did it go?"
+  },
+  "bigQuestion": "What did that one signal give away?",
+  "loops": [
+   {
+    "opens": 1,
+    "question": "Why is a ship still searching because of one signal? (master loop)",
+    "closes": 13
+   },
+   {
+    "opens": 3,
+    "question": "Did it crash when it left the screens?",
+    "closes": 4
+   },
+   {
+    "opens": 4,
+    "question": "Radar lost it; now what?",
+    "closes": 5
+   },
+   {
+    "opens": 7,
+    "question": "How long did it keep flying?",
+    "closes": 8
+   },
+   {
+    "opens": 10,
+    "question": "How can 'yes' tell you where?",
+    "closes": 11
+   },
+   {
+    "opens": 12,
+    "question": "Where did it end?",
+    "closes": 13
+   },
+   {
+    "opens": 13,
+    "question": "Was anything found?",
+    "closes": 14
+   },
+   {
+    "opens": 15,
+    "question": "Will the ship find it?",
+    "closes": "open in real life, stated as such"
+   }
+  ],
+  "quiz": {
+   "line": 7,
+   "question": "After that signal, how long did it keep flying?",
+   "options": [
+    "20 minutes",
+    "2 hours",
+    "6 hours"
+   ],
+   "answer": "C"
+  },
+  "pinnedComment": "Quiz: what was the last signal's time? A) 2:25 AM B) 5:41 AM C) 8:19 AM. Answer before the end!",
+  "skyscraper": {
+   "bigger": "most MH370 Shorts stop at 'it vanished'; ours starts an hour after that",
+   "countable": "seven signals, about one an hour, counted on the map",
+   "character": "the plane itself, followed as one red line"
+  },
+  "ladder": {
+   "reporter": "facts in time order underneath",
+   "illusionist": "(1) vanished -> back online; (2) you think it crashed -> six more hours",
+   "champion": "239 people: seat map (2), line 13, callback in the search (15)",
+   "architect": "tension at 2:22 and 8:19, release at C and the distance trick",
+   "translator": "satellite unit = home Wi-Fi router; delay = lightning and thunder",
+   "maestro": "narrator, frame-1 poster, 'every story here is true'"
+  },
+  "direction": {
+   "peak": "line 12, one last signal then near silence",
+   "movement": "one continuous map camera; the red line never teleports",
+   "light": "near-black map, red = plane, yellow = signal, blue = sea search",
+   "sound": "radio click, radar ping per signal, phone ringing out, hard quiet after 8:19"
+  },
+  "respect": "No crew or passenger names or photos; nobody is blamed (the 2018 report did not determine the cause).",
+  "cta": "MH370 Part 1",
+  "sources": [
+   "Malaysian ICAO Annex 13 Safety Investigation Report, 2018 (cause not determined)",
+   "ATSB MH370 Definition of Underwater Search Areas, Dec 2015 (last radar 18:22:12 UTC, SDU log-on 18:25:27, 00:19 log-on, power interruption likely; fuel exhaustion)",
+   "ATSB public data communication logs; unanswered calls 18:39 and 23:13 UTC",
+   "Ashton et al., Journal of Navigation 2015 (timing -> distance -> arcs)",
+   "AP/CBS/Al Jazeera 7 Dec 2026; New Straits Times Dec 2026 (search resumed 6 Dec, no-find-no-fee US$70M)"
+  ]
+ }
+}

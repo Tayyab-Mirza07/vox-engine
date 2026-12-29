@@ -4,13 +4,15 @@
 # Renders the video without sound plus three audio stems, then mixes and masters them with ffmpeg.
 set -euo pipefail
 COMP=$1; NAME=$2
+# ENTRY=<ready bundle dir> skips four slow re-bundles (scripts/contact-sheet.mjs leaves one in <outDir>/bundle)
+ENTRY=${ENTRY:-src/index.tsx}
 BROWSER=${BROWSER:-/opt/pw-browsers/chromium}
 mkdir -p out/stems/$NAME
 if [ "${SKIP_VIDEO:-0}" != 1 ]; then
-  npx remotion render src/index.tsx "$COMP" "out/$NAME-video.mp4" --muted --codec=h264 --crf=18 --browser-executable="$BROWSER" --log=error
+  npx remotion render "$ENTRY" "$COMP" "out/$NAME-video.mp4" --muted --codec=h264 --crf=18 --browser-executable="$BROWSER" --log=error
 fi
 for st in voice fx music; do
-  npx remotion render src/index.tsx "$COMP" "out/stems/$NAME/$st.wav" --codec=wav --props="{\"stem\":\"$st\"}" --browser-executable="$BROWSER" --log=error
+  npx remotion render "$ENTRY" "$COMP" "out/stems/$NAME/$st.wav" --codec=wav --props="{\"stem\":\"$st\"}" --browser-executable="$BROWSER" --log=error
 done
 S=out/stems/$NAME
 FILTER="[0:a]asplit=3[v][vk1][vk2];\
