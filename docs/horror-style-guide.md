@@ -38,3 +38,11 @@ used as a scare). Cuts 2–3 s. 60–90 s. Female narrator Kanika + a separate v
 
 ## Skyscraper check (28 Dec 2026)
 Before each story: bigger number? a rule the viewer can count (ek… do… teen…)? one named character? If all three are no, it is only a copy.
+
+## Head rig (29 Dec 2026)
+`scripts/kaali3d/heads.py` = the reusable speaking head: MakeHuman CC0 base mesh + 60 face pose units (packed once by `pack_heads.py` into `data/heads.npz`), our own
+skin, strand hair, brows, lashes, wet eyes, tears, teeth, cloth. `h.pose(units, targets=…, gaze=(yaw, pitch), head=(pitch, yaw, roll))` poses any frame from scratch.
+Brows and mouth corners: use the shape targets (`eyebrows-left-inner-up`, `mouth-depression`), not the brow pose units (they slide sideways).
+`scripts/kaali3d/faces.py OUT scale% samples <shot,…>` renders the cast proposed for #3: Naina (`n_calm n_fear n_cry`), Kamla the old night nurse
+(`k_kind k_wrong`), Number Eight (`g_still g_scream`), and `m0/2` + `m1/2` = a 3 s acting test. Quick strip: `SCRIPT=scripts/kaali3d/faces.py scripts/kaali3d/ft.sh 38 14 n_fear k_wrong`.
+Status: shown to the owner, waiting for approval before the film.
