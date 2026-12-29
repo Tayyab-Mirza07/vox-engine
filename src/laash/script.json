@@ -1,0 +1,100 @@
+{
+ "title": "आठवीं लाश (The Eighth Body) — Hindi horror short #3, channel Khaufzada, FICTION",
+ "tail": 1.1,
+ "lines": [
+  "इस मुर्दाघर में सात लाशें हैं। अगर आठ निकलें… तो दोबारा मत गिनना।",
+  "नैना की यहाँ पहली रात थी। साथ में थी बूढ़ी नर्स, कमला।",
+  "डर मत, बेटी। मैं हूँ ना। चल, साथ में गिनते हैं।",
+  "एक… दो… तीन… चार… पाँच… छह… सात।",
+  "एक घंटे बाद, बत्ती झपकी। नैना ने फिर गिना।",
+  "पाँच… छह… सात… आठ? अम्मा, यहाँ आठ हैं!",
+  "तो फिर से गिन, बेटी।",
+  "नैना ने दोबारा गिना। इस बार आठवीं चादर ख़ाली थी। तभी फ़ोन बजा।",
+  "नैना, आज तुम अकेली हो। नर्स कमला… कल रात गुज़र गईं।",
+  "तो… मेरे साथ कौन है?",
+  "गिनती पूरी हुई, बेटी?",
+  "सुबह कमरा ख़ाली मिला। बस चादरें थीं… अब पूरी आठ।",
+  "आठवीं चादर के नीचे कौन था? कमला, या नैना? कमेंट में बताओ। और खौफ़ज़दा को फ़ॉलो करो।"
+ ],
+ "speakers": [
+  "narrator",
+  "narrator",
+  "kamla",
+  "naina",
+  "narrator",
+  "naina",
+  "kamla",
+  "narrator",
+  "phone",
+  "naina",
+  "kamla",
+  "narrator",
+  "narrator"
+ ],
+ "structure": {
+  "label": "FICTION — original story, not a true event. Series: \"Akele ki Night Duty\".",
+  "oneLiner": "A mortuary has seven bodies. If you count eight, never count again.",
+  "hook": "line 0: the rule",
+  "hookCheck": {
+   "simple": "one rule, everyday words",
+   "stakes": "something extra is lying among the dead",
+   "subject": "mortuary + seven sheets in frame 1",
+   "curiosity": "who is the eighth?"
+  },
+  "masterLoop": {
+   "opens": 0,
+   "question": "who is the eighth?",
+   "closes": 10,
+   "twist": "the kind old nurse who counts with her died last night"
+  },
+  "loops": [
+   {
+    "opens": 4,
+    "question": "why did the light flicker?",
+    "closes": 5
+   },
+   {
+    "opens": 6,
+    "question": "why does Kamla ask her to break the rule?",
+    "closes": 8
+   },
+   {
+    "opens": 9,
+    "question": "who is with me?",
+    "closes": 10
+   },
+   {
+    "opens": 11,
+    "question": "who lies under the eighth sheet?",
+    "closes": null
+   }
+  ],
+  "skyscraper": {
+   "rule_to_count": "the viewer counts along: seven, then eight",
+   "one_character": "Naina, first night"
+  },
+  "ladder": {
+   "reporter": "one night, clear order",
+   "illusionist": "lean: Kamla protects her / snap: Kamla is the eighth; lean: eight bodies / snap: the eighth sheet is empty",
+   "champion": "Naina, alone on her first night",
+   "architect": "count - relief - count - fear - quiet - scare",
+   "translator": "sheets with big numbers 1-8",
+   "maestro": "narrator Kanika, black lantern, question ending"
+  },
+  "jumpscare": "after line 10",
+  "direction": {
+   "peak": "0.9 s of dead quiet after \"beti?\"",
+   "light": "warm = Naina and her lamp, cold blue = the dead",
+   "camera": "slow push-ins; the count moves table by table",
+   "signature": "the black lantern of the channel on the last table"
+  },
+  "voices": {
+   "narrator": "Kanika mSYK1wXyDo9la60dBOyK",
+   "kamla": "Dulari Didi wSMP2ehaozb5I36yi8vg",
+   "naina": "Kriti 49QFhMCjH5UKXIZ8gs7u",
+   "phone": "Danish Khan CpNnySMkmwruhz4pkGpo (phone filter)",
+   "model": "eleven_v4",
+   "credits": 426
+  }
+ }
+}

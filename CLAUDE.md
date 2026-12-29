@@ -662,7 +662,12 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Mix: `MUSIC_GAIN=1.2 MUSIC_THRESHOLD=0.022 MUSIC_RATIO=7`; `scripts/check-mix.py` misreports this episode, compare the stems directly. Captions move above any handwriting that must be read.
 - **Horror channel renamed: "Khaufzada" (खौफ़ज़दा), owner's choice 29 Dec 2026** ("Kaali Laalten" is already used by other channels; wherever these notes say Kaali Laalten, read
   Khaufzada). Same lantern logo; brand files in `public/khaufzada/` (`scripts/kaali3d/title.mjs` writes the name). Owner still has to confirm the name/handle is free on YouTube, FB, IG.
-  `Lighthouse` still SPEAKS and captions the old name in its last line ("काली लालटेन को फ़ॉलो करो"): re-record that line before it is uploaded.
+  `Lighthouse`'s last line now says खौफ़ज़दा (fixed 29 Dec 2026, words cut from the #3 take, 0 credits).
+- `Laash` — Khaufzada #3 (FICTION), "आठवीं लाश": Naina's first night in a mortuary, rule "seven bodies; if you count eight, never count again"; the kind old nurse Kamla counts with her,
+  the count becomes eight, the eighth sheet is empty, the phone says nurse Kamla died last night; scare = Kamla's real face; dawn: eight sheets, "who was under the eighth?"; `src/laash/`
+  (`Laash`, cover `LaashThumb`), `public/laash/`; 1:14, 426 ElevenLabs credits (voices only). First Short with the **speaking head rig** (`scripts/kaali3d/{heads,faces}.py`: `naina()`, `kamla(dead)`,
+  `eight()`, `garment`, `sari_hood`). `scripts/laash3d/`: `voices.py` → `sheets.py` (cloth bake → sheets.npz) → `SHOTS=1 film.py` (cuts only) → `pv.sh DIR scale spp f1,f2 …` (preview strip, ~1 min)
+  → `render.sh DIR` (4 one-thread workers, rerun = resume) → `kuan3d/assemble_film.py`; `audio.sh` (ring, lamp buzz, hum, drone), `mixcheck.py`. No hands in frame (code-made hands look bad); nobody is shown under a sheet.
 - **Horror style guide (owner's reference videos, 28 Dec 2026): `docs/horror-style-guide.md` — read it before every Kaali Laalten Short.** Speaking close-up faces with
   moving eyes/brows/tears (build one reusable Blender head rig first and show the owner stills), one rule in the first 3 s, a cut every 2–3 s, warm = living /
   blue = dead, the safe person is the twist, quiet ~2 s before a full-screen face scare, open ending "Part 1". Style only, never copy story or characters.

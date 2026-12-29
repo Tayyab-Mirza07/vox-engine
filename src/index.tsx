@@ -89,6 +89,7 @@ import {Elvis, T as elvis} from './elvis/Video';
 import {Challenger, T as challenger} from './challenger/Video';
 import {MH370b, MH370bThumb, T as mh370b} from './mh370b/Video';
 import {Kuan, KuanThumb, T as kuan} from './kuan/Video';
+import {Laash, LaashThumb, T as laash} from './laash/Video';
 import {Lighthouse, LighthouseThumb, T as lighthouse} from './lighthouse/Video';
 import {Napoleon, T as napoleon} from './napoleon/Video';
 import {HorrorTest, HORROR_FRAMES} from './horrortest/Video';
@@ -203,6 +204,8 @@ const Root: React.FC = () => (
     <Composition id="Elvis" component={Elvis} durationInFrames={elvis.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Kuan" component={Kuan} durationInFrames={kuan.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="KuanThumb" component={KuanThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="LaashThumb" component={LaashThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Laash" component={Laash} durationInFrames={laash.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="LighthouseThumb" component={LighthouseThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Lighthouse" component={Lighthouse} durationInFrames={lighthouse.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Napoleon" component={Napoleon} durationInFrames={napoleon.totalFrames} fps={FPS} width={W} height={H} />

@@ -34,6 +34,15 @@ def shirt(h, mat, drop=.25, off=.035):
     v = h.v; y = v[h.fi].mean(1)[:, 1] - h.ey; f = h.fi[y < -1.15]; i = np.unique(f); r = np.full(len(v), -1); r[i] = np.arange(len(i)); n = np.zeros_like(v); c = np.cross(v[h.tri[:, 1]] - v[h.tri[:, 0]], v[h.tri[:, 2]] - v[h.tri[:, 0]]); [np.add.at(n, h.tri[:, k], c) for k in range(3)]; n /= np.linalg.norm(n, axis=1)[:, None] + 1e-9
     o = mesh(h.name + '_kurta', B(v[i] + n[i] * off), r[f], mat, h.root); m = o.modifiers.new('s', 'SUBSURF'); m.levels = m.render_levels = 2; bpy.context.view_layer.update(); me = bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get())); o.modifiers.clear(); o.data = me
     bm = bmesh.new(); bm.from_mesh(me); bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=B([0, h.ey - 1.50 - drop * .5, h.ez - .75]), plane_no=B([0, 1, drop]), clear_outer=True); bm.to_mesh(me); m = o.modifiers.new('t', 'SOLIDIFY'); m.thickness = .0022; return o
+def garment(h, mat, seed=0, neck=0.):
+    """a loose, plain long top with sleeves: draped surfaces from the collar to the hips (no body shape shows)"""
+    for sd in (-1, 1):
+        n, m = 40, 60; g = np.random.default_rng(seed + sd + 5); V_ = []; pr = np.array([(-1.72, .95, .30, .34), (-1.90, 1.28, .42, .44), (-2.25, 1.50, .46, .50), (-3.2, 1.62, .44, .50), (-4.6, 1.72, .42, .48), (-7.2, 1.78, .42, .46)]); u = np.linspace(0, 1, n); P = np.stack([np.interp(u, np.linspace(0, 1, 6), pr[:, k]) for k in range(4)], 1); ph = g.uniform(0, 6, 4)
+        for _ in range(5): P[1:-1] = (P[:-2] + 2 * P[1:-1] + P[2:]) / 4
+        for y, x, a, b in P:
+            for t in np.linspace(0, 2 * math.pi, m, endpoint=False): r = 1 + .035 * math.sin(3 * t + y * 2.1 + ph[0]) + .03 * math.sin(5 * t - y * 3.3 + ph[1]) + .02 * math.sin(y * 9 + 2 * t + ph[2]); V_.append((sd * x + a * r * math.sin(t), h.ey + y, h.ez - .66 + b * r * math.cos(t)))
+        mesh(h.name + '_sleeve', B(V_), [(i * m + j, (i + 1) * m + j, (i + 1) * m + (j + 1) % m, i * m + (j + 1) % m) for i in range(n - 1) for j in range(m)] + [tuple(range(m))], mat, h.root)
+    return rings(h, '_top', [(-1.50 - neck, .58, .50, -.66, .1), (-1.58 - neck, .80, .62, -.66, .2), (-1.72, 1.10, .72, -.66, .3), (-1.95, 1.36, .82, -.64, .4), (-2.45, 1.44, .92, -.60, .7), (-3.2, 1.42, 1.00, -.55, 1.), (-4.6, 1.42, 1.04, -.52, 1.2), (-7.2, 1.55, 1.12, -.52, 1.4)], mat, 0, .034, seed=seed, thick=.02)
 def show(*heads):
     for h in ALL:
         for o in [h.root, *h.root.children_recursive]: o.hide_render = h not in heads
@@ -44,24 +53,29 @@ def lr(d):       # '*' in a name = both sides
     return o
 # ---- NAINA: 22, first night on the job ----
 def naina():
-    sk = skin_mat('nsk', .43, .16, pores=.30, wet=.10); h = Head('naina', {'head-oval': .55, 'head-fat-decr': .15, '*-eye-scale-incr': .42, '*-eye-height2-incr': .30, 'nose-scale-horiz-decr': .25, 'nose-point-up': .15, 'nose-hump-decr': .2, 'mouth-scale-horiz-decr': .20, 'mouth-lowerlip-volume-incr': .20, 'chin-width-decr': .35, 'chin-jaw-drop-decr': .2, '*-cheek-bones-incr': .15, 'neck-scale-horiz-decr': .25, '*-eye-bag-decr': .4}, (.43, .235, .145), sk, {'young': .82, 'child': .18}, lashes=1.15)
-    e = eye_mat('ne', pupil=1.25); [o.data.materials.__setitem__(0, e) for o in h.eyes]; h.brows(h.hairm, 460, .95, lift=.005, tilt=-.02); hm = hair_mat('nh', .985, .25, .26); h.hair(hm, 'down', 3400, 12, seed=1, length=2.5, puff=.13, rad=.000045, wild=.022); yel = cloth_mat('mustard', (.62, .24, .025)); mar = cloth_mat('kurta', (.16, .022, .028)); shirt(h, mar)
+    sk = skin_mat('nsk', .43, .16, pores=.30, wet=.10); h = Head('naina', {'head-oval': .55, 'head-fat-decr': .15, '*-eye-scale-incr': .42, '*-eye-height2-incr': .30, 'nose-scale-horiz-decr': .25, 'nose-point-up': .15, 'nose-hump-decr': .2, 'mouth-scale-horiz-decr': .20, 'mouth-lowerlip-volume-incr': .20, 'chin-width-decr': .35, 'chin-jaw-drop-decr': .2, '*-cheek-bones-incr': .15, 'neck-scale-horiz-decr': .25, '*-eye-bag-decr': .4}, (.43, .235, .145), sk, {'young': .82, 'child': .18}, lashes=1.15, ymin=1.72)
+    e = eye_mat('ne', pupil=1.25); [o.data.materials.__setitem__(0, e) for o in h.eyes]; h.brows(h.hairm, 460, .95, lift=.005, tilt=-.02); hm = hair_mat('nh', .985, .25, .26); h.hair(hm, 'down', 3400, 12, seed=1, length=2.5, puff=.13, rad=.000045, wild=.022); yel = cloth_mat('mustard', (.62, .24, .025)); mar = cloth_mat('kurta', (.16, .022, .028)); garment(h, mar, 8, .08)
     rings(h, '_dup', [(-1.62, .50, .46, -.60, .3), (-1.40, .60, .54, -.56, .7), (-1.30, .74, .66, -.54, 1), (-1.42, .92, .80, -.52, 1.3), (-1.72, 1.12, .90, -.50, 1.5), (-2.02, 1.32, .98, -.50, 1.5), (-2.16, 1.26, .92, -.50, 1.2), (-2.08, 1.10, .78, -.50, .8)], yel, 0, .060, seed=3, twist=2.4); ALL.append(h); return h
 # ---- KAMLA: the old night nurse everybody trusts ----
 K0 = (.33, .175, .11)
-def kamla():
-    sk = skin_mat('ksk', .50, .13, pores=.45, wrinkle=.34, wet=.05); h = Head('kamla', {'head-age-incr': .9, 'head-fat-decr': .30, '*-eye-bag-incr': .6, 'mouth-laugh-lines-in': .55, 'nose-hump-incr': .3, 'nose-scale-vert-incr': .2, '*-cheek-inner-decr': .45, 'mouth-upperlip-volume-decr': .4, 'mouth-lowerlip-volume-decr': .3, 'neck-double-incr': .15, '*-eye-scale-incr': .25, '*-eye-height2-incr': .15}, K0, sk, {'old': 1.}, teeth=(.50, .43, .30), weight='minweight', lashes=.6)
-    e = eye_mat('ke', iris=(.55, 1.0, 1.0), pupil=.9, red=.12); [o.data.materials.__setitem__(0, e) for o in h.eyes]; gr = hair_mat('kh', rough=.35, color=(.46, .47, .50)); h.brows(hair_mat('kb', rough=.35, color=(.07, .07, .075)), 230, .85, rad=.000075); h.hair(gr, 'back', 3600, 12, seed=4, puff=.05, rad=.000060, wild=.012, low=.13)
-    white = cloth_mat('sari', (.66, .66, .62)); bord = cloth_mat('border', (.20, .018, .022)); blouse = cloth_mat('blouse', (.52, .54, .54)); shirt(h, blouse, .30)
-    rings(h, '_hood', [(1.24, .03, .03, -.50, 0), (1.21, .36, .46, -.62, .2), (1.07, .66, .82, -.72, .35), (.72, .86, 1.00, -.78, .5), (.15, .93, 1.03, -.82, .6), (-.45, .92, 1.00, -.82, .8), (-1.05, .86, .92, -.80, 1.1), (-1.7, 1.42, 1.02, -.66, 1.4), (-2.3, 1.80, 1.12, -.60, 1.6), (-3.6, 1.95, 1.22, -.58, 1.7)], white, .62, .042, seed=6, border=(bord, 8)); ALL.append(h); return h
+def sari_hood(h, k=1.):
+    white = cloth_mat('sari', tuple(k * x for x in (.66, .66, .62))); bord = cloth_mat('border', (.20, .018, .022))
+    rings(h, '_hood', [(1.24, .03, .03, -.50, 0), (1.21, .36, .46, -.62, .2), (1.07, .66, .82, -.72, .35), (.72, .86, 1.00, -.78, .5), (.15, .93, 1.03, -.82, .6), (-.45, .92, 1.00, -.82, .8), (-1.05, .86, .92, -.80, 1.1), (-1.7, 1.42, 1.02, -.66, 1.4), (-2.3, 1.80, 1.12, -.60, 1.6), (-3.6, 1.95, 1.22, -.58, 1.7)], white, .62, .042, seed=6, border=(bord, 8))
+def kamla(dead=False):
+    sk = skin_mat('ksk', .50, .13, pores=.45, wrinkle=.34, wet=.05); h = Head('kamla', {'head-age-incr': .9, 'head-fat-decr': .30, '*-eye-bag-incr': .6, 'mouth-laugh-lines-in': .55, 'nose-hump-incr': .3, 'nose-scale-vert-incr': .2, '*-cheek-inner-decr': .45, 'mouth-upperlip-volume-decr': .4, 'mouth-lowerlip-volume-decr': .3, 'neck-double-incr': .15, '*-eye-scale-incr': .25, '*-eye-height2-incr': .15}, K0, sk, {'old': 1.}, teeth=(.50, .43, .30), weight='minweight', lashes=.6, ymin=1.72)
+    e = eye_mat('ke', iris=(.55, 1.0, 1.0), pupil=.9, red=.12); [o.data.materials.__setitem__(0, e) for o in h.eyes]; gr = hair_mat('kh', rough=.35, color=(.46, .47, .50)); h.brows(hair_mat('kb', rough=.35, color=(.07, .07, .075)), 230, .85, rad=.000075); h.hair(gr, 'back', 5200, 12, seed=4, puff=.06, rad=.000085, wild=.012, low=.20)
+    blouse = cloth_mat('blouse', (.09, .10, .11) if dead else (.52, .54, .54)); garment(h, blouse, 9, .10); sari_hood(h, .45 if dead else 1.)
+    if dead:             # the same woman, the way she really looks
+        h.paint(G0, lips=(.10, .085, .10), dark=1., blush=0, dead=1., veins=.6); e = eye_mat('gke', dead=.85, pupil=.45, red=.25); [o.data.materials.__setitem__(0, e) for o in h.eyes]; h.hair(hair_mat('gkh', .995, .1, .16, wet=.6), 'face', 12, 26, seed=11, length=1.7, puff=.035, rad=.000055, wild=.02)
+    ALL.append(h); return h
 KIND = lr({'*CheekUp': .6, '*LowerLidUp': .25}), lr({'mouth-corner-puller': .8, 'eyebrows-*-inner-up': .35})
 WRONG = lr({'*UpperLidOpen': .9, 'JawDrop': .05, 'UpperLipUp': .25, '*CheekUp': .3}), lr({'mouth-corner-puller': 1.15, 'mouth-retraction': .7, 'mouth-part-later': .7, 'eyebrows-*-down': .35, 'neck-platysma': .4})
 # ---- NUMBER EIGHT: the one under the sheet that was never counted ----
 G0 = (.30, .345, .355)
 def eight():
-    sk = skin_mat('gsk', .36, .10, radius=(.5, .6, .7), pores=.40, wrinkle=.05, wet=.40); h = Head('eight', {'head-fat-decr': .9, '*-cheek-inner-decr': .9, '*-cheek-volume-decr': .5, '*-cheek-bones-incr': .7, '*-eye-scale-incr': .55, 'head-scale-vert-incr': .25, 'nose-scale-horiz-decr': .4, 'chin-width-decr': .5, 'neck-scale-horiz-decr': .5, 'head-age-incr': .35}, G0, sk, teeth=(.34, .28, .17), age={'young': .55, 'old': .45}, weight='minweight', lashes=.5)
+    sk = skin_mat('gsk', .36, .10, radius=(.5, .6, .7), pores=.40, wrinkle=.05, wet=.40); h = Head('eight', {'head-fat-decr': .9, '*-cheek-inner-decr': .9, '*-cheek-volume-decr': .5, '*-cheek-bones-incr': .7, '*-eye-scale-incr': .55, 'head-scale-vert-incr': .25, 'nose-scale-horiz-decr': .4, 'chin-width-decr': .5, 'neck-scale-horiz-decr': .5, 'head-age-incr': .35}, G0, sk, teeth=(.34, .28, .17), age={'young': .55, 'old': .45}, weight='minweight', lashes=.5, ymin=1.72)
     h.paint(G0, lips=(.10, .085, .10), dark=.9, blush=0, dead=1., veins=.45); e = eye_mat('ge', dead=.80, pupil=.55, red=.25); [o.data.materials.__setitem__(0, e) for o in h.eyes]; h.brows(h.hairm, 160, .8); hm = hair_mat('gh', .995, .1, .16, wet=.6); h.hair(hm, 'down', 2600, 12, seed=2, length=3.4, puff=.05, rad=.00005, wild=.035, part=.05); h.hair(hm, 'face', 15, 26, seed=11, length=1.9, puff=.035, rad=.000055, wild=.02)
-    h.v[verts_of('helper-upper-teeth')] += [0, -.07, -.03]; shirt(h, cloth_mat('shroud', (.30, .33, .34)), .35); ALL.append(h); return h
+    h.v[verts_of('helper-upper-teeth')] += [0, -.07, -.03]; garment(h, cloth_mat('shroud', (.30, .33, .34)), 10, .16); ALL.append(h); return h
 # expression = (pose units, shape targets): brows and mouth corners come from the shape targets, jaw/lids/cheeks from the pose units
 CALM = lr({'*CheekUp': .10}), lr({'mouth-corner-puller': .12})
 FEAR = lr({'*UpperLidOpen': 1.15, 'JawDrop': .30, 'lowerLipDown': .5, 'Mouth*PullSide': .25}), lr({'eyebrows-*-inner-up': 1.1, 'eyebrows-*-up': .75, 'mouth-retraction': .55, 'neck-platysma': .6, 'nose-*-dilatation': .7})
