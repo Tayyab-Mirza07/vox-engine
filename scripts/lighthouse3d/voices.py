@@ -17,9 +17,9 @@ L = [
  (K, .50, ['मीरा ने काँपते हुए,', 'खिड़की से बाहर देखा…']),
  (K, 3.30, ['सुबह लाइटहाउस ख़ाली मिला।', 'मेज़ पर बस एक लॉगबुक खुली थी।']),
  (K, .40, ['आख़िरी पन्ने पर मीरा की लिखाई थी।', 'और तारीख़…', 'दस साल पुरानी।']),
- (K, .50, ['तो सच कौन बोल रहा था?', 'रेडियो,', 'या दरवाज़ा?', 'कमेंट में बताओ।', 'और काली लालटेन को फ़ॉलो करो।']),
+ (K, .50, ['तो सच कौन बोल रहा था?', 'रेडियो,', 'या दरवाज़ा?', 'कमेंट में बताओ।', 'और खौफ़ज़दा को फ़ॉलो करो।']),
 ]
-TAIL, KEEP = 1.3, .34
+TAIL, KEEP = 1.3558, .34
 FX = {K: 'highpass=f=70', M: 'highpass=f=110,aecho=.9:.5:38|61:.16|.09',
       R: 'highpass=f=420,lowpass=f=2700,acrusher=bits=9:mix=.35:mode=log:aa=1,acompressor=threshold=.08:ratio=6:attack=4:release=90,aecho=.9:.4:22:.12',
       D: 'highpass=f=130,lowpass=f=2100,aecho=.9:.6:55|97|150:.26|.17|.10'}
@@ -46,7 +46,7 @@ for i, (who, gap, ph) in enumerate(L):
     run('ffmpeg', '-y', '-v', 'error', '-i', raw, '-af', f"aselect='{sel}',asetpts=N/SR/TB,{FX[who]},loudnorm=I={-18 if who == D else -17}:TP=-1.5:LRA=11", '-ar', '44100', '-b:a', '192k', f)
     out.append(dict(index=i, who=who, file=f'lighthouse/vo/line{i}.mp3', start=round(t, 3), dur=round(dur(f), 3), sentences=sent)); print(i, who, f'{t:.2f}-{t + pos:.2f}'); t += pos
 json.dump(dict(total=round(t + TAIL, 3), lines=out), open('src/lighthouse/timings.json', 'w'), ensure_ascii=False, indent=1); print('total', t + TAIL)
-json.dump(dict(title='आख़िरी लाइटहाउस (The Last Lighthouse) — Hindi horror short #2, channel Kaali Laalten, FICTION', tail=TAIL, lines=[' '.join(p) for _, _, p in L], speakers=[w for w, _, _ in L],
+json.dump(dict(title='आख़िरी लाइटहाउस (The Last Lighthouse) — Hindi horror short #2, channel Khaufzada, FICTION', tail=TAIL, lines=[' '.join(p) for _, _, p in L], speakers=[w for w, _, _ in L],
   structure=dict(label='FICTION — original story, not a true event. Series: "Akele ki Night Duty" (one person, one lonely place, one night, one rule).',
     oneLiner="A lighthouse keeper's one rule: never open the door at 3 AM.", hook='line 0: the rule',
     hookCheck=dict(simple='one rule, everyday words', stakes='something comes to the door at 3 AM', subject='the word lighthouse is 2nd; tower and beam in frame 1', curiosity='what is at the door at 3 AM?'),

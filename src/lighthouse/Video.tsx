@@ -10,7 +10,7 @@ import shots from './shots.json';
 import timings from './timings.json';
 
 /**
- * Hindi horror short #2 for the channel "Kaali Laalten", series "Akele ki Night Duty": "आख़िरी लाइटहाउस" (The Last Lighthouse). FICTION.
+ * Hindi horror short #2 for the channel "Khaufzada", series "Akele ki Night Duty": "आख़िरी लाइटहाउस" (The Last Lighthouse). FICTION.
  * Built and animated in Blender (`scripts/lighthouse3d/film.py`, which also writes shots.json); a separate voice for each character
  * (`scripts/lighthouse3d/voices.py`). One jump scare after line 9; the last shot is the first one again, so the Short loops.
  */
