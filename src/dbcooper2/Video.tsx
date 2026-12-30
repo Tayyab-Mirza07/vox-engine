@@ -518,6 +518,14 @@ const Ending: React.FC = () => {
   );
 };
 
+/** Keeps text readable over the 3D film: dark behind the quiz answer, soft dark at the top of the bright shots. */
+const Shade: React.FC = () => {
+  const frame = useCurrentFrame();
+  if (!FILMS.some((r) => between(frame, r[0], r[1]))) return null;
+  const k = between(frame, D1[0], D1[1]) ? clampI(frame, wk(9, 2) - 2, wk(9, 2) + 8, 0.8, 0) : 0;
+  return <><AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(6,9,16,0.6) 0%, rgba(6,9,16,0.42) 17%, rgba(6,9,16,0) 27%)'}} />{k > 0 ? <AbsoluteFill style={{background: `rgba(6,9,16,${k})`}} /> : null}</>;
+};
+
 const LINE_TIME = ['NOV 1971', 'BY THE RIVER', '24 NOV 1971', 'NOV 1971', 'FEB 1980', 'THE PROBLEM', 'THE RIVERS', 'AUG 2020', 'YOUR GUESS', 'UNDER GLASS', 'THE ANSWER', 'THEORY 1', 'THEORY 2 · 3', 'STILL MISSING', 'TODAY', 'WATCH NEXT'];
 const Hud: React.FC = () => {
   const frame = useCurrentFrame();
@@ -593,7 +601,8 @@ export const DBCooper2: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({
           <IconCss />
           <Camera>
             <TheMap />
-            {FILMS.map((r) => <Sequence key={r[0]} from={r[0]} durationInFrames={r[1] - r[0]}><OffthreadVideo src={staticFile(FILM)} muted startFrom={r[0]} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Sequence>)}
+            {FILMS.map((r) => <Sequence key={r[0]} from={r[0]} durationInFrames={r[1] - r[0]}><OffthreadVideo src={staticFile(FILM)} muted startFrom={r[0]} style={{width: '100%', height: '100%', objectFit: 'cover', transform: r === J1 ? 'translateY(-330px) scale(1.35)' : undefined}} /></Sequence>)}
+            <Shade />
             <Hero />
             <Photo />
             <Months />
