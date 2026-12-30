@@ -89,6 +89,7 @@ import {Elvis, T as elvis} from './elvis/Video';
 import {Challenger, T as challenger} from './challenger/Video';
 import {Bunker, T as bunker} from './bunker/Video';
 import {MH370b, MH370bThumb, T as mh370b} from './mh370b/Video';
+import {DBCooper2, T as dbcooper2} from './dbcooper2/Video';
 import {Kuan, KuanThumb, T as kuan} from './kuan/Video';
 import {Laash, LaashThumb, T as laash} from './laash/Video';
 import {Lighthouse, LighthouseThumb, T as lighthouse} from './lighthouse/Video';
@@ -202,6 +203,7 @@ const Root: React.FC = () => (
     <Composition id="Challenger" component={Challenger} durationInFrames={challenger.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Bunker" component={Bunker} durationInFrames={bunker.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="MH370b" component={MH370b} durationInFrames={mh370b.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="DBCooper2" component={DBCooper2} durationInFrames={dbcooper2.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="MH370bThumb" component={MH370bThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Elvis" component={Elvis} durationInFrames={elvis.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Kuan" component={Kuan} durationInFrames={kuan.totalFrames} fps={FPS} width={W} height={H} />
