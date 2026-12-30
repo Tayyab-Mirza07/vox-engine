@@ -5,7 +5,7 @@
  "structure": {
   "series": "N VANISHED · D.B. COOPER PART 2",
   "oneLiner": "D.B. Cooper's money reached the river months after he jumped.",
-  "status": "DRAFT 30 Dec 2026, waiting for the owner's OK before the voice is recorded",
+  "status": "approved by the owner 30 Dec 2026",
   "hook": "D.B. Cooper jumped in November. But his money seems to have reached the river months later.",
   "hookCheck": {
    "simple": "two short sentences, everyday words",
@@ -22,7 +22,7 @@
    {
     "opens": 0,
     "question": "Where was the money for months? (master loop)",
-    "closes": 13
+    "closes": 12
    },
    {
     "opens": 3,
@@ -32,26 +32,26 @@
    {
     "opens": 5,
     "question": "How did it get 20 miles away?",
-    "closes": 7
+    "closes": 6
    },
    {
-    "opens": 8,
+    "opens": 7,
     "question": "What dates the money?",
-    "closes": 10
+    "closes": 9
    },
    {
-    "opens": 11,
+    "opens": 10,
     "question": "Then how did it get there?",
-    "closes": 13
+    "closes": 12
    },
    {
-    "opens": 14,
+    "opens": 13,
     "question": "Where are the other bills?",
     "closes": "open in real life, stated as such"
    }
   ],
   "quiz": {
-   "line": 9,
+   "line": 8,
    "question": "What gave the date away?",
    "options": [
     "The ink",
@@ -69,7 +69,7 @@
   "ladder": {
    "reporter": "time order underneath",
    "illusionist": "(1) river carried it -> wrong direction; (2) lost that night -> months later",
-   "champion": "the money: lines 1, 9, 15",
+   "champion": "the money: lines 1, 9, 13",
    "architect": "tension at the map and the microscope, release at B and the count",
    "translator": "algae = a calendar on the bill",
    "maestro": "narrator, frame-1 poster, 'every story here is true'"
@@ -80,11 +80,6 @@
    "light": "night map, yellow = money, red = Cooper's jet, blue = rivers",
    "sound": "storm, water, sand, microscope click, near silence before 'months later'"
   },
-  "checkBeforeVoice": [
-   "river direction: Lewis River mouth is Columbia river mile 87 (NW Power Council); Tena Bar lies upstream of it (near Frenchman's Bar / Caterpillar Island): confirm with coordinates from map data",
-   "diatoms: one study, one bill tested; keep 'seems to' in the hook and soften lines 11-12 if the paper is weaker",
-   "other drop zones exist (Washougal theory): keep 'the FBI works out' and add a short on-screen note"
-  ],
   "respect": "No suspect is named or accused.",
   "cta": "D.B. Cooper Part 1",
   "sources": [
@@ -93,7 +88,8 @@
    "FBI video: Scientists Hunt for D.B. Cooper",
    "PCGS: serial numbers, two packets of 100 and one of 90",
    "NW Power and Conservation Council, Lewis River plan (RM 87)"
-  ]
+  ],
+  "checked": "River direction confirmed 30 Dec 2026 with Overture/OSM flow lines: the Lewis River joins the Columbia at 45.852 N; Tena Bar is about 45.72 N, upstream, 19 miles from Ariel."
  },
  "lines": [
   "D.B. Cooper jumped in November. But his money seems to have reached the river months later.",
@@ -102,11 +98,10 @@
   "The FBI works out where he should have landed: here, in the forests of Washington State. They search for weeks, and find nothing.",
   "Nine years later, a boy is digging in the sand by a river. He finds three bundles of rotting twenty dollar bills. The serial numbers match. It's Cooper's money.",
   "Case solved? Look where the boy was. About twenty miles from the jump zone.",
-  "So the river carried it there. Right?",
-  "Look again. The river from the jump zone joins the big one here. The money was found up here. It would have had to float upstream.",
+  "So the river carried it there. Right? Look again. The river from the jump zone joins the big one here. The money was up here. It would have had to float upstream.",
   "So when did the money get there? In 2020, scientists put one bill under a microscope. Something on it gave them a date.",
   "Your guess. A, the ink. B, tiny algae. C, a fingerprint.",
-  "It's B. River algae too small to see. And the kinds on that bill bloom in the warm months. Not in November.",
+  "It's B. River algae too small to see. And the kinds on that bill, the study says, bloom in warmer months. Not in November.",
   "So the money probably didn't fall into the river that night. It went in months later.",
   "So, three possibilities. Cooper died, and his money lay in the wild until something washed it out.",
   "Or a stranger found it, and never told anyone. Or Cooper came back.",
