@@ -237,12 +237,12 @@ const Name: React.FC<{at: number; until: number; name: string; sub: string; top?
   );
 };
 /** Headline on the grid: small red kicker + one or two big lines. */
-const Head: React.FC<{at: number; until: number; kick: string; lines: string[]; top?: number; size?: number}> = ({at, until, kick, lines, top = 200, size = 150}) => {
+const Head: React.FC<{at: number; until: number; kick: string; lines: string[]; top?: number; left?: number; size?: number}> = ({at, until, kick, lines, top = 200, left = 80, size = 150}) => {
   const frame = useCurrentFrame();
   if (frame < at || frame >= until) return null;
   const out = cl(frame, until - 5, until, 1, 0);
   return (
-    <div style={{position: 'absolute', left: 80, top, opacity: out}}>
+    <div style={{position: 'absolute', left, top, opacity: out}}>
       <div style={{display: 'inline-block', fontFamily: F.mono, fontWeight: 800, fontSize: 32, letterSpacing: 5, color: '#fff', background: RED, padding: '6px 18px', opacity: cl(frame, at, at + 5)}}>{kick}</div>
       {lines.map((l, i) => (
         <div key={i} style={{overflow: 'hidden', height: size * 1.16}}>
@@ -568,7 +568,7 @@ export const Bunker: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({ste
       <Quiz at={at(5, 0) + 2} until={at(6, 2)} reveal={wk(6, 1) - 4} answer={2} title="WHO DID HE TEST IT ON?" opts={[['A PRISONER', wk(5, 4) - 2, Lock], ['A GUARD', wk(5, 7) - 2, Shield], ['HIS OWN DOG', wk(5, 10) - 2, Dog]]} />
       <Name at={at(6, 2) + 4} until={wk(6, 6)} name="BLONDI" sub="HITLER’S GERMAN SHEPHERD" top={1080} />
       {/* 7 — the wedding */}
-      <Head at={wk(7, 5) - 4} until={wk(7, 10)} kick="29 APRIL · AFTER MIDNIGHT" lines={['JUST MARRIED']} />
+      <Head at={wk(7, 5) - 4} until={wk(7, 10)} kick="AFTER MIDNIGHT" lines={['JUST', 'MARRIED']} left={500} />
       <BigText at={wk(7, 11) - 2} until={at(8, 0)} text="< 2 DAYS" label="A MARRIAGE" top={250} />
       {/* 8 — the door */}
       <Head at={at(8, 0) + 2} until={wk(8, 2) + 2} kick="AFTERNOON" lines={['30 APRIL 1945']} size={136} />
