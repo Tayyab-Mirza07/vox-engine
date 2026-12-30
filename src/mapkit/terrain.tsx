@@ -21,9 +21,9 @@ const Sheet: React.FC<{v: View; tiles: Tile[]; svg: React.ReactNode; top?: React
 );
 /** How many shutter samples a frame needs: about one per 4 px of movement, 1 when the camera is slow. */
 export const samplesAt = (keys: Cam[], f: number, max = 14) => { const v = viewAt(keys, f); return v.speed < 16 ? 1 : Math.min(max, Math.max(3, Math.ceil(v.speed / 2 / 4))); };
-export const TerrainMap: React.FC<{keys: Cam[]; tiles: Tile[]; cloth: string; children: (v: View, f: number) => {svg: React.ReactNode; top?: React.ReactNode}; dim?: number; night?: number}> = ({keys, tiles, cloth, children, dim = 0, night = 0}) => {
+export const TerrainMap: React.FC<{keys: Cam[]; tiles: Tile[]; cloth: string; children: (v: View, f: number) => {svg: React.ReactNode; top?: React.ReactNode}; dim?: number; night?: number; least?: number}> = ({keys, tiles, cloth, children, dim = 0, night = 0, least = 1}) => {
   const frame = useCurrentFrame();
-  const n = samplesAt(keys, frame);
+  const n = Math.max(least, samplesAt(keys, frame)); // least: more samples while something ON the map moves fast
   return (
     <AbsoluteFill style={{background: M.sea, overflow: 'hidden'}}>
       {Array.from({length: n}, (_, i) => {

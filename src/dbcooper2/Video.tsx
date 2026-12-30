@@ -282,7 +282,7 @@ const TheMap: React.FC = () => {
   if (FILMS.some((r) => between(frame, r[0], r[1])) || between(frame, PHOTO[0], PHOTO[1]) || between(frame, CAL[0], CAL[1]) || between(frame, COUNT[0], END) || frame < W1[0]) return null;
   const quiz = between(frame, QUIZ[0], QUIZ[1]);
   return (
-    <TerrainMap keys={CAM} tiles={TILES} cloth={P('cloth.jpg')} night={between(frame, S(2), S(3)) ? 0.75 : between(frame, S(10), wk(10, 11)) ? 0.55 : 0} dim={quiz ? 0.72 : 0}>
+    <TerrainMap keys={CAM} tiles={TILES} cloth={P('cloth.jpg')} night={between(frame, S(2), S(3)) ? 0.75 : between(frame, S(10), wk(10, 11)) ? 0.55 : 0} dim={quiz ? 0.72 : 0} least={between(frame, UPS - 14, UPS + 1) || between(frame, wk(10, 13) - 9, wk(10, 13)) ? 14 : 1}>
       {(v, fr) => {
         const at = (p: LL) => place(v, p);
         const g: React.ReactNode[] = [];
