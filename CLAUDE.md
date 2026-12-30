@@ -540,6 +540,12 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Result (owner screenshots, 26 Dec 2026): Facebook ~1,009 views, #1 of last 10, non-follower views +355%, 15 engagement, 2 follows;
   YouTube after 15 h 37 min only 9 views, 13.4% APV, 0 likes (9 of 10) — the Shorts feed did not push it (cause unknown; check
   restrictions/claims and swipe rate). Channel same day: 107 subs, 13.7K views / 301 h watch time in 28 days.
+  Facebook update (Meta assistant report pasted by the owner, 30 Dec 2026): Stalin 3,543 views = the page's best (17× the typical 205; the other four recent reels 164–231), 99.2% non-followers,
+  1,776 three-second views (Challenger is next with 104), 430 one-minute views (others 4–17), average watch 24 s (others 5–15 s), 36 reactions; page has 53 followers. Retention: 48% at 0:04, 38% at 0:08,
+  20% by 0:24, 7–8% from 1:30 (Diana 13.5% and Lincoln 27% at 0:04).
+  Our own check: all these reels share the same first-frame design AND an A/B/C quiz (Stalin 0:45, Challenger 0:28, Elvis 0:52, Lincoln 1:24, Diana 1:26), so neither explains the gap (the report wrongly says only Stalin has a quiz).
+  What differs: the topic (dictators: Stalin 3,543, Hitler 1,527) and a hook that is strange and still unanswered at 0:04. Working rules for Facebook (hypothesis, test on the next reels): dictators / WWII–Cold War first;
+  at 0:04 the viewer must still be missing the answer; biggest loss is 0:04–0:24, so no background there, only the next step of the mystery; quiz by ~0:45.
 - `Lincoln` — FINAL HOURS #15: Lincoln's last day (14–15 Apr 1865: hook "the night Abraham Lincoln was shot, the one guard outside
   his door had left. His chair was empty." on the real Gardner 1865 photo + poster "HIS GUARD / WAS GONE." → master loop "the killer's own
   brother had saved Lincoln's son. How?" → war almost over → the ship dream ("before big news") → Ford's Theatre, Grant says no → Booth knew
