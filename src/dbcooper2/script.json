@@ -1,0 +1,117 @@
+{
+ "title": "D.B. Cooper's Money Came Later",
+ "gap": 0.14,
+ "tail": 1.0,
+ "structure": {
+  "series": "N VANISHED · D.B. COOPER PART 2",
+  "oneLiner": "D.B. Cooper's money reached the river months after he jumped.",
+  "status": "DRAFT 30 Dec 2026, waiting for the owner's OK before the voice is recorded",
+  "hook": "D.B. Cooper jumped in November. But his money seems to have reached the river months later.",
+  "hookCheck": {
+   "simple": "two short sentences, everyday words",
+   "stakes": "the only trace of America's unsolved skyjacking",
+   "subject": "'D.B. Cooper' first; FBI sketch in frame 1",
+   "curiosity": "where was the money for months?"
+  },
+  "poster": [
+   "THE MONEY",
+   "CAME LATER."
+  ],
+  "bigQuestion": "Where was the money, and who or what moved it?",
+  "loops": [
+   {
+    "opens": 0,
+    "question": "Where was the money for months? (master loop)",
+    "closes": 13
+   },
+   {
+    "opens": 3,
+    "question": "Will anything be found?",
+    "closes": 4
+   },
+   {
+    "opens": 5,
+    "question": "How did it get 20 miles away?",
+    "closes": 7
+   },
+   {
+    "opens": 8,
+    "question": "What dates the money?",
+    "closes": 10
+   },
+   {
+    "opens": 11,
+    "question": "Then how did it get there?",
+    "closes": 13
+   },
+   {
+    "opens": 14,
+    "question": "Where are the other bills?",
+    "closes": "open in real life, stated as such"
+   }
+  ],
+  "quiz": {
+   "line": 9,
+   "question": "What gave the date away?",
+   "options": [
+    "The ink",
+    "Tiny algae",
+    "A fingerprint"
+   ],
+   "answer": "B"
+  },
+  "pinnedComment": "What happened to Cooper? A) He died in the woods B) A stranger found the money C) He came back for it",
+  "skyscraper": {
+   "bigger": "most Cooper Shorts end with the jump or the boy; ours starts with what the money itself proves",
+   "countable": "10,000 bills - 290 = 9,710 still missing",
+   "character": "the money, followed on one map"
+  },
+  "ladder": {
+   "reporter": "time order underneath",
+   "illusionist": "(1) river carried it -> wrong direction; (2) lost that night -> months later",
+   "champion": "the money: lines 1, 9, 15",
+   "architect": "tension at the map and the microscope, release at B and the count",
+   "translator": "algae = a calendar on the bill",
+   "maestro": "narrator, frame-1 poster, 'every story here is true'"
+  },
+  "direction": {
+   "peak": "line 7-8: the camera whips along the river, stops dead on the arrow pointing the wrong way",
+   "movement": "one continuous map camera, real 180-degree motion blur on whips",
+   "light": "night map, yellow = money, red = Cooper's jet, blue = rivers",
+   "sound": "storm, water, sand, microscope click, near silence before 'months later'"
+  },
+  "checkBeforeVoice": [
+   "river direction: Lewis River mouth is Columbia river mile 87 (NW Power Council); Tena Bar lies upstream of it (near Frenchman's Bar / Caterpillar Island): confirm with coordinates from map data",
+   "diatoms: one study, one bill tested; keep 'seems to' in the hook and soften lines 11-12 if the paper is weaker",
+   "other drop zones exist (Washougal theory): keep 'the FBI works out' and add a short on-screen note"
+  ],
+  "respect": "No suspect is named or accused.",
+  "cta": "D.B. Cooper Part 1",
+  "sources": [
+   "Kaye & Meltzer, Scientific Reports 10, 2020 (PMC7400570)",
+   "HistoryLink file 23059 (Tena Bar find)",
+   "FBI video: Scientists Hunt for D.B. Cooper",
+   "PCGS: serial numbers, two packets of 100 and one of 90",
+   "NW Power and Conservation Council, Lewis River plan (RM 87)"
+  ]
+ },
+ "lines": [
+  "D.B. Cooper jumped in November. But his money seems to have reached the river months later.",
+  "So where was it all that time? And who, or what, moved it?",
+  "1971. Cooper hijacks a passenger jet, takes two hundred thousand dollars, and jumps into a storm at night. He is never seen again.",
+  "The FBI works out where he should have landed: here, in the forests of Washington State. They search for weeks, and find nothing.",
+  "Nine years later, a boy is digging in the sand by a river. He finds three bundles of rotting twenty dollar bills. The serial numbers match. It's Cooper's money.",
+  "Case solved? Look where the boy was. About twenty miles from the jump zone.",
+  "So the river carried it there. Right?",
+  "Look again. The river from the jump zone joins the big one here. The money was found up here. It would have had to float upstream.",
+  "So when did the money get there? In 2020, scientists put one bill under a microscope. Something on it gave them a date.",
+  "Your guess. A, the ink. B, tiny algae. C, a fingerprint.",
+  "It's B. River algae too small to see. And the kinds on that bill bloom in the warm months. Not in November.",
+  "Which means the money didn't fall into the river that night. It went in months later. After the FBI had searched the woods.",
+  "So, three possibilities. Cooper died, and his money lay in the wild until something washed it out.",
+  "Or a stranger found it, and never told anyone. Or Cooper came back.",
+  "Nobody has proved any of them. But count what's missing. He took ten thousand bills. The boy found two hundred and ninety. The other nine thousand, seven hundred and ten have never been found.",
+  "The FBI has every serial number. So check your old twenties.",
+  "Follow. Every story here is true. And how did he get off that plane? That's part one."
+ ]
+}
