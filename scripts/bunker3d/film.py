@@ -121,14 +121,21 @@ elif SHOT == 'R':
             box((x - w / 2 + (i + .5) * cw, y, top * ch + .1), (cw * g.uniform(.3, .9), .3, g.uniform(.2, .8)), BR, .02, (0, g.uniform(-.5, .5), 0))
     for a in ((-4.4, 9, 5.5, 7.5, 1, 0), (4.6, 10, 5.5, 8.5, 2, 1), (-2.2, 18, 6, 10, 3, 1), (4, 21, 7, 11, 4, 0), (-9, 15, 6, 11, 5, 1)): ruin(*a)
     ground((-9, -4), (9, 24), lambda X, Y:   .03 * np.sin(X * 1.7 + 1) * np.cos(Y * 1.3) + .22 * np.exp(-((np.abs(X) - 3.6) / 1.2) ** 2) + .008 * np.sin(X * 6 + Y * 5), mat('street', (.030, .029, .030), (.060, .056, .052), .72, 9, .8, coat=.12)); [box((g.choice((-1, 1)) * abs(g.normal(2.9, .8)), g.uniform(1.5, 14), .15), g.uniform(.12, .6, 3), BR, .02, g.uniform(-1, 1, 3)) for _ in range(70)]
-    MENS = []
+    MENS, LEGS = [], []
+    def stride(i, u):   # legs swing under the coat, boots stay on the street
+        bd, B0, bt = LEGS[i]; w = np.clip((.66 - B0[:, 2]) / .55, 0, 1); C = B0.copy()
+        for s_, o in ((1, bt[0]), (-1, bt[1])): p_ = u + (0 if s_ > 0 else math.pi); dy, dz = .17 * math.sin(p_), .085 * max(0, math.cos(p_)); m_ = (B0[:, 0] * s_ > 0); C[m_, 1] += (w * dy)[m_]; C[m_, 2] += (w * dz)[m_]; o.location = (s_ * .10, dy, dz); o.rotation_euler = (-.35 * max(0, math.cos(p_)), 0, 0)
+        bd.data.vertices.foreach_set('co', C.ravel()); bd.data.update()
     for i, (x, y) in enumerate(((-.75, 2.5), (.55, 3.3), (-.15, 4.9), (1.5, 5.6))):
         r, h = person((x, y, 0), .06 * (i - 1), UNI, SKIN, BRN, ((.12, .34, 1.02), (-.16, .20, 1.12)), ((.33, .02, .98), (-.32, .02, .98)), seated=False, bow=.05, headbow=.10); helmet(h, .05, UNI); rf = [cyl((.16, .02, .86), (-.24, .60, 1.34), .016, BLACK), cyl((.20, -.05, .80), (.10, .10, .94), .032, WOOD)]; [setattr(o, 'parent', r) for o in rf]; sk = sdf(lambda Q: cap(Q, (0, .02, 1.0), (0, 0, .42), .165, .205), (-.32, -.32, .3), (.32, .32, 1.25), .02, UNI); sk.parent = r; MENS.append((r, h, x, y))
+        bd = next(o for o in r.children if o.name.startswith('body')); B0 = np.array([v.co[:] for v in bd.data.vertices]); bt = [sdf(lambda Q: su(cap(Q, (0, -.02, .055), (0, .13, .045), .055, .046), cap(Q, (0, 0, .06), (0, 0, .22), .052, .066), .03), (-.09, -.10, -.01), (.09, .20, .30), .012, BLACK, 'boot') for _ in (0, 1)]
+        for o in bt: o.parent = r
+        LEGS.append((bd, B0, bt))
     FI = [fire((-2.9, 8.7, 2.2), 1.3, 3.2), fire((3.4, 17, .2), 2.6, 5)]; fl = [light('POINT', (-2.9, 8.0, 3), (0, 0, 0), (1, .42, .12), 900, .8), light('POINT', (3.4, 15, 2), (0, 0, 0), (1, .42, .12), 2200, 1)]; sh = light('POINT', (.5, 27, 7), (0, 0, 0), (1, .74, .46), 0, 2); moon = light('AREA', (-5, -4, 7), (0, 4, 0), (.38, .52, 1), 420, 2); mv, _ = swarm(420, (-4, -1, 0), (4, 12, 7), .012, mat('emb', (1, .4, .1), None, 1, 5, 0, emit=(1, .36, .08), power=6)); bm = beam((.55, .68, 1), .05, 30, 2.2, .3)
     fog((.060, .040, .036), 5, 30, .92); world((.050, .036, .036)); H_ = [S_['R1'] + 12, S_['R1'] + 47, S_['R2'] + 8, S_['R2'] + 52]
     def pose(f):
         n = SEG(f); k = K(f, n); mv(np.array((.012 * f, -.004 * f, .020 * f))); b = boom(f, *H_); sh.data.energy = 30000 * b; world(mix((.050, .036, .036), (.30, .17, .10), b * .6)); [u(f + 40 * i) for i, u in enumerate(FI)]; fl[0].data.energy = 900 * (.8 + .2 * math.sin(f * .7) + .15 * math.sin(f * 1.9)); aim(bm, (-3, 24, 1), (-3 + 6 * math.sin(f * .012), 26, 14))
-        for i, (r, h, x, y) in enumerate(MENS): u = f * .30 + i * 1.7; r.location = (x + .03 * math.sin(u), y + (.020 * (f - S_['R2']) if n == 'R2' else -9), .035 * abs(math.sin(u))); r.rotation_euler = (-.07, .03 * math.sin(u), .06 * (i - 1) + .05 * math.sin(u * .5)); h.rotation_euler = (h['b'], 0, .30 * math.sin(f * .05 + i * 2))
+        for i, (r, h, x, y) in enumerate(MENS): u = f * .16 + i * 1.7; X_, Y_ = x + .02 * math.sin(u), y + (.020 * (f - S_['R2']) if n == 'R2' else -9); r.location = (X_, Y_, .03 * math.sin(X_ * 1.7 + 1) * math.cos(Y_ * 1.3) - .012); r.rotation_euler = (-.05, .025 * math.sin(u), .06 * (i - 1) + .05 * math.sin(u)); h.rotation_euler = (h['b'], 0, .30 * math.sin(f * .05 + i * 2)); stride(i, u)
         if n == 'R1': camera(mix((.6, -2.6, 1.1), (.2, -.6, 1.7), k), mix((0, 9, 4.0), (0, 9, 3.6), k), 25, (0, 8, 3), 5, f, 1.5 + 6 * b)
         else: camera(mix((-.10, -.35, 1.42), (.05, .55, 1.50), k), (.1, 6, 1.75), 27, (0, 3.6, 1.4), 3.6, f, 2.5 + 6 * b)
 elif SHOT == 'X':   # the garden cut open: the camera sinks through soil and concrete into the bunker
