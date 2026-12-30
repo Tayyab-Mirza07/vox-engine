@@ -449,6 +449,7 @@ const CW = 9.4; const RH = 9.4;
 const cell = (i: number) => `M${((i % 100) * CW + 1).toFixed(1)} ${(Math.floor(i / 100) * RH + 1).toFixed(1)}h7.4v5.4h-7.4z`;
 const ALL = Array.from({length: 10000}, (_, i) => cell(i));
 const FOUND = ALL.slice(0, 290).join('');
+const ALL_D = ALL.join('');
 const LOST = ALL.slice(290).join('');
 const Count: React.FC = () => {
   const frame = useCurrentFrame();
@@ -467,12 +468,14 @@ const Count: React.FC = () => {
         <>
           <svg width={940} height={945} style={{position: 'absolute', left: 70, top: 428, overflow: 'visible', transform: `scale(${clampI(frame, a, COUNT[1], 1, 1.03)})`}}>
             <defs><clipPath id="cr"><rect width={940} height={rows * RH} /></clipPath></defs>
+            <path d={ALL_D} fill="#33415a" opacity={clampI(frame, a, a + 10)} />
             <g clipPath="url(#cr)">
               <path d={LOST} fill={red > 0 ? RED : '#a9bd74'} opacity={red > 0 ? 0.62 + 0.3 * (1 - red) + 0.12 * Math.sin(frame / 7) * red : 0.85} />
               <path d={FOUND} fill={frame >= got ? M.yel : '#a9bd74'} opacity={frame >= got ? 1 : 0.85} />
             </g>
             {frame >= got ? <rect x={-9} y={-9} width={958} height={3 * RH + 14} fill="none" stroke={M.yel} strokeWidth={7} opacity={clampI(frame, got, got + 6)} /> : null}
           </svg>
+          <Head at={a} until={ten - 13} kick="COUNT WHAT IS" text="MISSING" top={150} size={150} />
           <Head at={ten - 12} until={got - 1} kick="HE TOOK" text={`${n1.toLocaleString('en-US')} BILLS`} top={150} size={150} />
           <Head at={got - 1} until={lost - 1} kick="THE BOY FOUND" text={<span style={{color: M.yel}}>{n2}</span>} top={140} size={190} />
           <Head at={lost - 1} until={COUNT[1] + 8} kick="NEVER FOUND" text={<span style={{color: '#ff5a4e'}}>{n3.toLocaleString('en-US')}</span>} top={140} size={190} />
