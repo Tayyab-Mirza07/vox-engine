@@ -87,6 +87,7 @@ import {Lincoln, T as lincoln} from './lincoln/Video';
 import {Diana, T as diana} from './diana/Video';
 import {Elvis, T as elvis} from './elvis/Video';
 import {Challenger, T as challenger} from './challenger/Video';
+import {Bunker, T as bunker} from './bunker/Video';
 import {MH370b, MH370bThumb, T as mh370b} from './mh370b/Video';
 import {Kuan, KuanThumb, T as kuan} from './kuan/Video';
 import {Laash, LaashThumb, T as laash} from './laash/Video';
@@ -199,6 +200,7 @@ const Root: React.FC = () => (
     <Composition id="Lincoln" component={Lincoln} durationInFrames={lincoln.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Diana" component={Diana} durationInFrames={diana.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Challenger" component={Challenger} durationInFrames={challenger.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="Bunker" component={Bunker} durationInFrames={bunker.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="MH370b" component={MH370b} durationInFrames={mh370b.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="MH370bThumb" component={MH370bThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Elvis" component={Elvis} durationInFrames={elvis.totalFrames} fps={FPS} width={W} height={H} />

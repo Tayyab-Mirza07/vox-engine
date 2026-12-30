@@ -1,0 +1,2134 @@
+{
+ "total": 128.183,
+ "lines": [
+  {
+   "index": 0,
+   "file": "bunker/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.198,
+   "sentences": [
+    {
+     "text": "Stalin had proof that Hitler was dead.",
+     "start": 0.49,
+     "end": 3.141,
+     "words": [
+      {
+       "w": "Stalin",
+       "start": 0.49,
+       "end": 0.89
+      },
+      {
+       "w": "had",
+       "start": 0.97,
+       "end": 1.21
+      },
+      {
+       "w": "proof",
+       "start": 1.29,
+       "end": 1.69
+      },
+      {
+       "w": "that",
+       "start": 1.77,
+       "end": 1.85
+      },
+      {
+       "w": "Hitler",
+       "start": 1.93,
+       "end": 2.17
+      },
+      {
+       "w": "was",
+       "start": 2.29,
+       "end": 2.41
+      },
+      {
+       "w": "dead.",
+       "start": 2.49,
+       "end": 3.141
+      }
+     ]
+    },
+    {
+     "text": "And he hid it from the whole world.",
+     "start": 3.221,
+     "end": 5.414,
+     "words": [
+      {
+       "w": "And",
+       "start": 3.221,
+       "end": 3.301
+      },
+      {
+       "w": "he",
+       "start": 3.421,
+       "end": 3.541
+      },
+      {
+       "w": "hid",
+       "start": 3.621,
+       "end": 3.701
+      },
+      {
+       "w": "it",
+       "start": 3.781,
+       "end": 3.861
+      },
+      {
+       "w": "from",
+       "start": 3.941,
+       "end": 4.021
+      },
+      {
+       "w": "the",
+       "start": 4.141,
+       "end": 4.261
+      },
+      {
+       "w": "whole",
+       "start": 4.421,
+       "end": 4.581
+      },
+      {
+       "w": "world.",
+       "start": 4.661,
+       "end": 5.414
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "bunker/vo/line1.mp3",
+   "start": 5.568,
+   "dur": 6.661,
+   "sentences": [
+    {
+     "text": "The proof fit inside a small box.",
+     "start": 5.568,
+     "end": 8.064,
+     "words": [
+      {
+       "w": "The",
+       "start": 5.568,
+       "end": 5.728
+      },
+      {
+       "w": "proof",
+       "start": 5.808,
+       "end": 6.128
+      },
+      {
+       "w": "fit",
+       "start": 6.288,
+       "end": 6.448
+      },
+      {
+       "w": "inside",
+       "start": 6.648,
+       "end": 6.848
+      },
+      {
+       "w": "a",
+       "start": 6.888,
+       "end": 6.928
+      },
+      {
+       "w": "small",
+       "start": 7.008,
+       "end": 7.328
+      },
+      {
+       "w": "box.",
+       "start": 7.408,
+       "end": 8.064
+      }
+     ]
+    },
+    {
+     "text": "And the woman who could confirm it was locked away for years.",
+     "start": 8.167,
+     "end": 11.367,
+     "words": [
+      {
+       "w": "And",
+       "start": 8.167,
+       "end": 8.247
+      },
+      {
+       "w": "the",
+       "start": 8.327,
+       "end": 8.367
+      },
+      {
+       "w": "woman",
+       "start": 8.407,
+       "end": 8.647
+      },
+      {
+       "w": "who",
+       "start": 8.727,
+       "end": 8.807
+      },
+      {
+       "w": "could",
+       "start": 8.887,
+       "end": 8.967
+      },
+      {
+       "w": "confirm",
+       "start": 9.047,
+       "end": 9.447
+      },
+      {
+       "w": "it",
+       "start": 9.527,
+       "end": 9.687
+      },
+      {
+       "w": "was",
+       "start": 9.767,
+       "end": 9.847
+      },
+      {
+       "w": "locked",
+       "start": 10.007,
+       "end": 10.247
+      },
+      {
+       "w": "away",
+       "start": 10.367,
+       "end": 10.487
+      },
+      {
+       "w": "for",
+       "start": 10.567,
+       "end": 10.647
+      },
+      {
+       "w": "years.",
+       "start": 10.807,
+       "end": 11.367
+      }
+     ]
+    },
+    {
+     "text": "Why?",
+     "start": 11.632,
+     "end": 12.272,
+     "words": [
+      {
+       "w": "Why?",
+       "start": 11.632,
+       "end": 12.272
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "bunker/vo/line2.mp3",
+   "start": 12.35,
+   "dur": 8.385,
+   "sentences": [
+    {
+     "text": "Berlin, April 1945.",
+     "start": 12.35,
+     "end": 15.085,
+     "words": [
+      {
+       "w": "Berlin,",
+       "start": 12.35,
+       "end": 13.136
+      },
+      {
+       "w": "April",
+       "start": 13.336,
+       "end": 13.536
+      },
+      {
+       "w": "1945.",
+       "start": 13.696,
+       "end": 15.085
+      }
+     ]
+    },
+    {
+     "text": "Hitler is hiding in a bunker under his own garden.",
+     "start": 15.165,
+     "end": 18.09,
+     "words": [
+      {
+       "w": "Hitler",
+       "start": 15.165,
+       "end": 15.405
+      },
+      {
+       "w": "is",
+       "start": 15.485,
+       "end": 15.645
+      },
+      {
+       "w": "hiding",
+       "start": 15.752,
+       "end": 15.965
+      },
+      {
+       "w": "in",
+       "start": 16.005,
+       "end": 16.045
+      },
+      {
+       "w": "a",
+       "start": 16.125,
+       "end": 16.205
+      },
+      {
+       "w": "bunker",
+       "start": 16.338,
+       "end": 16.605
+      },
+      {
+       "w": "under",
+       "start": 16.725,
+       "end": 16.845
+      },
+      {
+       "w": "his",
+       "start": 16.965,
+       "end": 17.085
+      },
+      {
+       "w": "own",
+       "start": 17.165,
+       "end": 17.325
+      },
+      {
+       "w": "garden.",
+       "start": 17.405,
+       "end": 18.09
+      }
+     ]
+    },
+    {
+     "text": "Soviet soldiers are only streets away.",
+     "start": 18.13,
+     "end": 20.81,
+     "words": [
+      {
+       "w": "Soviet",
+       "start": 18.13,
+       "end": 18.57
+      },
+      {
+       "w": "soldiers",
+       "start": 18.65,
+       "end": 19.13
+      },
+      {
+       "w": "are",
+       "start": 19.21,
+       "end": 19.29
+      },
+      {
+       "w": "only",
+       "start": 19.37,
+       "end": 19.61
+      },
+      {
+       "w": "streets",
+       "start": 19.69,
+       "end": 20.09
+      },
+      {
+       "w": "away.",
+       "start": 20.29,
+       "end": 20.81
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "bunker/vo/line3.mp3",
+   "start": 20.855,
+   "dur": 6.766,
+   "sentences": [
+    {
+     "text": "Then comes the news that breaks him.",
+     "start": 20.855,
+     "end": 22.855,
+     "words": [
+      {
+       "w": "Then",
+       "start": 20.855,
+       "end": 21.175
+      },
+      {
+       "w": "comes",
+       "start": 21.255,
+       "end": 21.495
+      },
+      {
+       "w": "the",
+       "start": 21.535,
+       "end": 21.575
+      },
+      {
+       "w": "news",
+       "start": 21.655,
+       "end": 21.895
+      },
+      {
+       "w": "that",
+       "start": 21.975,
+       "end": 22.135
+      },
+      {
+       "w": "breaks",
+       "start": 22.215,
+       "end": 22.535
+      },
+      {
+       "w": "him.",
+       "start": 22.615,
+       "end": 22.855
+      }
+     ]
+    },
+    {
+     "text": "Himmler, one of his most loyal men, is secretly talking to the enemy.",
+     "start": 23.047,
+     "end": 27.672,
+     "words": [
+      {
+       "w": "Himmler,",
+       "start": 23.047,
+       "end": 23.767
+      },
+      {
+       "w": "one",
+       "start": 23.847,
+       "end": 23.927
+      },
+      {
+       "w": "of",
+       "start": 23.967,
+       "end": 24.007
+      },
+      {
+       "w": "his",
+       "start": 24.087,
+       "end": 24.167
+      },
+      {
+       "w": "most",
+       "start": 24.247,
+       "end": 24.487
+      },
+      {
+       "w": "loyal",
+       "start": 24.647,
+       "end": 24.887
+      },
+      {
+       "w": "men,",
+       "start": 25.047,
+       "end": 25.512
+      },
+      {
+       "w": "is",
+       "start": 25.592,
+       "end": 25.752
+      },
+      {
+       "w": "secretly",
+       "start": 25.832,
+       "end": 26.312
+      },
+      {
+       "w": "talking",
+       "start": 26.352,
+       "end": 26.712
+      },
+      {
+       "w": "to",
+       "start": 26.752,
+       "end": 26.792
+      },
+      {
+       "w": "the",
+       "start": 26.872,
+       "end": 26.952
+      },
+      {
+       "w": "enemy.",
+       "start": 27.032,
+       "end": 27.672
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "bunker/vo/line4.mp3",
+   "start": 27.741,
+   "dur": 6.348,
+   "sentences": [
+    {
+     "text": "And Hitler's poison capsules came from Himmler's men.",
+     "start": 27.741,
+     "end": 30.93,
+     "words": [
+      {
+       "w": "And",
+       "start": 27.741,
+       "end": 27.901
+      },
+      {
+       "w": "Hitler's",
+       "start": 27.981,
+       "end": 28.381
+      },
+      {
+       "w": "poison",
+       "start": 28.461,
+       "end": 28.781
+      },
+      {
+       "w": "capsules",
+       "start": 28.861,
+       "end": 29.421
+      },
+      {
+       "w": "came",
+       "start": 29.541,
+       "end": 29.661
+      },
+      {
+       "w": "from",
+       "start": 29.741,
+       "end": 29.901
+      },
+      {
+       "w": "Himmler's",
+       "start": 29.981,
+       "end": 30.381
+      },
+      {
+       "w": "men.",
+       "start": 30.461,
+       "end": 30.93
+      }
+     ]
+    },
+    {
+     "text": "So are they even real?",
+     "start": 31.12,
+     "end": 32.7,
+     "words": [
+      {
+       "w": "So",
+       "start": 31.12,
+       "end": 31.36
+      },
+      {
+       "w": "are",
+       "start": 31.6,
+       "end": 31.68
+      },
+      {
+       "w": "they",
+       "start": 31.76,
+       "end": 31.84
+      },
+      {
+       "w": "even",
+       "start": 31.92,
+       "end": 32.16
+      },
+      {
+       "w": "real?",
+       "start": 32.24,
+       "end": 32.7
+      }
+     ]
+    },
+    {
+     "text": "He has one tested.",
+     "start": 32.783,
+     "end": 34.143,
+     "words": [
+      {
+       "w": "He",
+       "start": 32.783,
+       "end": 32.943
+      },
+      {
+       "w": "has",
+       "start": 33.023,
+       "end": 33.103
+      },
+      {
+       "w": "one",
+       "start": 33.183,
+       "end": 33.343
+      },
+      {
+       "w": "tested.",
+       "start": 33.583,
+       "end": 34.143
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "bunker/vo/line5.mp3",
+   "start": 34.208,
+   "dur": 7.523,
+   "sentences": [
+    {
+     "text": "On who?",
+     "start": 34.208,
+     "end": 34.995,
+     "words": [
+      {
+       "w": "On",
+       "start": 34.208,
+       "end": 34.448
+      },
+      {
+       "w": "who?",
+       "start": 34.528,
+       "end": 34.995
+      }
+     ]
+    },
+    {
+     "text": "Your guess.",
+     "start": 35.137,
+     "end": 35.919,
+     "words": [
+      {
+       "w": "Your",
+       "start": 35.137,
+       "end": 35.297
+      },
+      {
+       "w": "guess.",
+       "start": 35.377,
+       "end": 35.919
+      }
+     ]
+    },
+    {
+     "text": "A, a prisoner.",
+     "start": 36.068,
+     "end": 37.307,
+     "words": [
+      {
+       "w": "A,",
+       "start": 36.068,
+       "end": 36.587
+      },
+      {
+       "w": "a",
+       "start": 36.627,
+       "end": 36.667
+      },
+      {
+       "w": "prisoner.",
+       "start": 36.747,
+       "end": 37.307
+      }
+     ]
+    },
+    {
+     "text": "B, a guard.",
+     "start": 37.629,
+     "end": 38.853,
+     "words": [
+      {
+       "w": "B,",
+       "start": 37.629,
+       "end": 38.213
+      },
+      {
+       "w": "a",
+       "start": 38.253,
+       "end": 38.293
+      },
+      {
+       "w": "guard.",
+       "start": 38.373,
+       "end": 38.853
+      }
+     ]
+    },
+    {
+     "text": "C, his own dog.",
+     "start": 39.176,
+     "end": 40.947,
+     "words": [
+      {
+       "w": "C,",
+       "start": 39.176,
+       "end": 39.747
+      },
+      {
+       "w": "his",
+       "start": 39.827,
+       "end": 39.987
+      },
+      {
+       "w": "own",
+       "start": 40.107,
+       "end": 40.227
+      },
+      {
+       "w": "dog.",
+       "start": 40.427,
+       "end": 40.947
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "bunker/vo/line6.mp3",
+   "start": 41.852,
+   "dur": 4.336,
+   "sentences": [
+    {
+     "text": "It's C. Blondi, his German shepherd.",
+     "start": 41.852,
+     "end": 44.682,
+     "words": [
+      {
+       "w": "It's",
+       "start": 41.852,
+       "end": 42.092
+      },
+      {
+       "w": "C.",
+       "start": 42.172,
+       "end": 42.669
+      },
+      {
+       "w": "Blondi,",
+       "start": 42.787,
+       "end": 43.492
+      },
+      {
+       "w": "his",
+       "start": 43.572,
+       "end": 43.732
+      },
+      {
+       "w": "German",
+       "start": 43.812,
+       "end": 44.052
+      },
+      {
+       "w": "shepherd.",
+       "start": 44.132,
+       "end": 44.682
+      }
+     ]
+    },
+    {
+     "text": "The poison was real.",
+     "start": 44.808,
+     "end": 46.248,
+     "words": [
+      {
+       "w": "The",
+       "start": 44.808,
+       "end": 44.888
+      },
+      {
+       "w": "poison",
+       "start": 44.968,
+       "end": 45.288
+      },
+      {
+       "w": "was",
+       "start": 45.368,
+       "end": 45.528
+      },
+      {
+       "w": "real.",
+       "start": 45.608,
+       "end": 46.248
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "bunker/vo/line7.mp3",
+   "start": 46.308,
+   "dur": 6.06,
+   "sentences": [
+    {
+     "text": "Only hours earlier, he had married Eva Braun.",
+     "start": 46.308,
+     "end": 49.508,
+     "words": [
+      {
+       "w": "Only",
+       "start": 46.308,
+       "end": 46.628
+      },
+      {
+       "w": "hours",
+       "start": 46.708,
+       "end": 47.108
+      },
+      {
+       "w": "earlier,",
+       "start": 47.188,
+       "end": 47.828
+      },
+      {
+       "w": "he",
+       "start": 47.908,
+       "end": 47.988
+      },
+      {
+       "w": "had",
+       "start": 48.068,
+       "end": 48.148
+      },
+      {
+       "w": "married",
+       "start": 48.228,
+       "end": 48.548
+      },
+      {
+       "w": "Eva",
+       "start": 48.708,
+       "end": 48.948
+      },
+      {
+       "w": "Braun.",
+       "start": 49.028,
+       "end": 49.508
+      }
+     ]
+    },
+    {
+     "text": "The marriage lasted less than two days.",
+     "start": 49.695,
+     "end": 52.415,
+     "words": [
+      {
+       "w": "The",
+       "start": 49.695,
+       "end": 49.775
+      },
+      {
+       "w": "marriage",
+       "start": 49.855,
+       "end": 50.255
+      },
+      {
+       "w": "lasted",
+       "start": 50.335,
+       "end": 50.735
+      },
+      {
+       "w": "less",
+       "start": 50.815,
+       "end": 51.055
+      },
+      {
+       "w": "than",
+       "start": 51.135,
+       "end": 51.295
+      },
+      {
+       "w": "two",
+       "start": 51.375,
+       "end": 51.535
+      },
+      {
+       "w": "days.",
+       "start": 51.615,
+       "end": 52.415
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "bunker/vo/line8.mp3",
+   "start": 52.488,
+   "dur": 7.732,
+   "sentences": [
+    {
+     "text": "April 30th.",
+     "start": 52.488,
+     "end": 53.653,
+     "words": [
+      {
+       "w": "April",
+       "start": 52.488,
+       "end": 52.888
+      },
+      {
+       "w": "30th.",
+       "start": 52.968,
+       "end": 53.653
+      }
+     ]
+    },
+    {
+     "text": "A door closes.",
+     "start": 53.732,
+     "end": 54.948,
+     "words": [
+      {
+       "w": "A",
+       "start": 53.732,
+       "end": 53.812
+      },
+      {
+       "w": "door",
+       "start": 53.892,
+       "end": 54.132
+      },
+      {
+       "w": "closes.",
+       "start": 54.212,
+       "end": 54.948
+      }
+     ]
+    },
+    {
+     "text": "They never come out alive.",
+     "start": 55.161,
+     "end": 56.608,
+     "words": [
+      {
+       "w": "They",
+       "start": 55.161,
+       "end": 55.188
+      },
+      {
+       "w": "never",
+       "start": 55.268,
+       "end": 55.508
+      },
+      {
+       "w": "come",
+       "start": 55.588,
+       "end": 55.668
+      },
+      {
+       "w": "out",
+       "start": 55.748,
+       "end": 55.828
+      },
+      {
+       "w": "alive.",
+       "start": 55.908,
+       "end": 56.608
+      }
+     ]
+    },
+    {
+     "text": "His men burn the bodies, so that nothing would be left to find.",
+     "start": 56.728,
+     "end": 60.288,
+     "words": [
+      {
+       "w": "His",
+       "start": 56.728,
+       "end": 56.848
+      },
+      {
+       "w": "men",
+       "start": 56.968,
+       "end": 57.088
+      },
+      {
+       "w": "burn",
+       "start": 57.168,
+       "end": 57.328
+      },
+      {
+       "w": "the",
+       "start": 57.408,
+       "end": 57.488
+      },
+      {
+       "w": "bodies,",
+       "start": 57.528,
+       "end": 58.288
+      },
+      {
+       "w": "so",
+       "start": 58.368,
+       "end": 58.448
+      },
+      {
+       "w": "that",
+       "start": 58.528,
+       "end": 58.688
+      },
+      {
+       "w": "nothing",
+       "start": 58.848,
+       "end": 59.008
+      },
+      {
+       "w": "would",
+       "start": 59.088,
+       "end": 59.168
+      },
+      {
+       "w": "be",
+       "start": 59.208,
+       "end": 59.248
+      },
+      {
+       "w": "left",
+       "start": 59.328,
+       "end": 59.488
+      },
+      {
+       "w": "to",
+       "start": 59.568,
+       "end": 59.648
+      },
+      {
+       "w": "find.",
+       "start": 59.808,
+       "end": 60.288
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "bunker/vo/line9.mp3",
+   "start": 60.341,
+   "dur": 9.091,
+   "sentences": [
+    {
+     "text": "But something was left.",
+     "start": 60.341,
+     "end": 61.921,
+     "words": [
+      {
+       "w": "But",
+       "start": 60.341,
+       "end": 60.581
+      },
+      {
+       "w": "something",
+       "start": 60.661,
+       "end": 61.061
+      },
+      {
+       "w": "was",
+       "start": 61.181,
+       "end": 61.301
+      },
+      {
+       "w": "left.",
+       "start": 61.381,
+       "end": 61.921
+      }
+     ]
+    },
+    {
+     "text": "Soviet soldiers dig in the garden, and find a jaw, with strange gold bridges.",
+     "start": 62.11,
+     "end": 67.447,
+     "words": [
+      {
+       "w": "Soviet",
+       "start": 62.11,
+       "end": 62.51
+      },
+      {
+       "w": "soldiers",
+       "start": 62.59,
+       "end": 63.07
+      },
+      {
+       "w": "dig",
+       "start": 63.15,
+       "end": 63.31
+      },
+      {
+       "w": "in",
+       "start": 63.39,
+       "end": 63.43
+      },
+      {
+       "w": "the",
+       "start": 63.47,
+       "end": 63.55
+      },
+      {
+       "w": "garden,",
+       "start": 63.63,
+       "end": 64.19
+      },
+      {
+       "w": "and",
+       "start": 64.23,
+       "end": 64.27
+      },
+      {
+       "w": "find",
+       "start": 64.35,
+       "end": 64.59
+      },
+      {
+       "w": "a",
+       "start": 64.63,
+       "end": 64.67
+      },
+      {
+       "w": "jaw,",
+       "start": 64.83,
+       "end": 65.47
+      },
+      {
+       "w": "with",
+       "start": 65.55,
+       "end": 65.63
+      },
+      {
+       "w": "strange",
+       "start": 65.79,
+       "end": 66.27
+      },
+      {
+       "w": "gold",
+       "start": 66.35,
+       "end": 66.67
+      },
+      {
+       "w": "bridges.",
+       "start": 66.75,
+       "end": 67.447
+      }
+     ]
+    },
+    {
+     "text": "They put it in a small box.",
+     "start": 67.569,
+     "end": 69.489,
+     "words": [
+      {
+       "w": "They",
+       "start": 67.569,
+       "end": 67.729
+      },
+      {
+       "w": "put",
+       "start": 67.809,
+       "end": 67.889
+      },
+      {
+       "w": "it",
+       "start": 67.969,
+       "end": 68.049
+      },
+      {
+       "w": "in",
+       "start": 68.089,
+       "end": 68.129
+      },
+      {
+       "w": "a",
+       "start": 68.209,
+       "end": 68.289
+      },
+      {
+       "w": "small",
+       "start": 68.449,
+       "end": 68.609
+      },
+      {
+       "w": "box.",
+       "start": 68.689,
+       "end": 69.489
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "bunker/vo/line10.mp3",
+   "start": 69.551,
+   "dur": 6.452,
+   "sentences": [
+    {
+     "text": "But whose teeth are these?",
+     "start": 69.551,
+     "end": 71.308,
+     "words": [
+      {
+       "w": "But",
+       "start": 69.551,
+       "end": 69.711
+      },
+      {
+       "w": "whose",
+       "start": 69.871,
+       "end": 70.111
+      },
+      {
+       "w": "teeth",
+       "start": 70.271,
+       "end": 70.511
+      },
+      {
+       "w": "are",
+       "start": 70.591,
+       "end": 70.671
+      },
+      {
+       "w": "these?",
+       "start": 70.751,
+       "end": 71.308
+      }
+     ]
+    },
+    {
+     "text": "One woman would know.",
+     "start": 71.496,
+     "end": 72.456,
+     "words": [
+      {
+       "w": "One",
+       "start": 71.496,
+       "end": 71.656
+      },
+      {
+       "w": "woman",
+       "start": 71.736,
+       "end": 71.976
+      },
+      {
+       "w": "would",
+       "start": 72.056,
+       "end": 72.136
+      },
+      {
+       "w": "know.",
+       "start": 72.256,
+       "end": 72.456
+      }
+     ]
+    },
+    {
+     "text": "Käthe Heusermann, the assistant of Hitler's dentist.",
+     "start": 72.66,
+     "end": 76.02,
+     "words": [
+      {
+       "w": "Käthe",
+       "start": 72.66,
+       "end": 72.98
+      },
+      {
+       "w": "Heusermann,",
+       "start": 73.06,
+       "end": 73.86
+      },
+      {
+       "w": "the",
+       "start": 73.94,
+       "end": 73.98
+      },
+      {
+       "w": "assistant",
+       "start": 74.02,
+       "end": 74.58
+      },
+      {
+       "w": "of",
+       "start": 74.66,
+       "end": 74.74
+      },
+      {
+       "w": "Hitler's",
+       "start": 74.82,
+       "end": 75.22
+      },
+      {
+       "w": "dentist.",
+       "start": 75.34,
+       "end": 76.02
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "bunker/vo/line11.mp3",
+   "start": 76.123,
+   "dur": 6.296,
+   "sentences": [
+    {
+     "text": "First, she has to describe his teeth from memory.",
+     "start": 76.123,
+     "end": 79.214,
+     "words": [
+      {
+       "w": "First,",
+       "start": 76.123,
+       "end": 76.763
+      },
+      {
+       "w": "she",
+       "start": 76.843,
+       "end": 77.003
+      },
+      {
+       "w": "has",
+       "start": 77.083,
+       "end": 77.163
+      },
+      {
+       "w": "to",
+       "start": 77.243,
+       "end": 77.323
+      },
+      {
+       "w": "describe",
+       "start": 77.563,
+       "end": 77.803
+      },
+      {
+       "w": "his",
+       "start": 77.883,
+       "end": 77.963
+      },
+      {
+       "w": "teeth",
+       "start": 78.123,
+       "end": 78.363
+      },
+      {
+       "w": "from",
+       "start": 78.443,
+       "end": 78.603
+      },
+      {
+       "w": "memory.",
+       "start": 78.683,
+       "end": 79.214
+      }
+     ]
+    },
+    {
+     "text": "Then, they open the box.",
+     "start": 79.378,
+     "end": 81.002,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 79.378,
+       "end": 79.858
+      },
+      {
+       "w": "they",
+       "start": 79.938,
+       "end": 80.018
+      },
+      {
+       "w": "open",
+       "start": 80.098,
+       "end": 80.258
+      },
+      {
+       "w": "the",
+       "start": 80.338,
+       "end": 80.378
+      },
+      {
+       "w": "box.",
+       "start": 80.418,
+       "end": 81.002
+      }
+     ]
+    },
+    {
+     "text": "Everything matches.",
+     "start": 81.109,
+     "end": 82.469,
+     "words": [
+      {
+       "w": "Everything",
+       "start": 81.109,
+       "end": 81.589
+      },
+      {
+       "w": "matches.",
+       "start": 81.669,
+       "end": 82.469
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "bunker/vo/line12.mp3",
+   "start": 82.539,
+   "dur": 8.098,
+   "sentences": [
+    {
+     "text": "Case closed?",
+     "start": 82.539,
+     "end": 83.419,
+     "words": [
+      {
+       "w": "Case",
+       "start": 82.539,
+       "end": 82.779
+      },
+      {
+       "w": "closed?",
+       "start": 82.859,
+       "end": 83.419
+      }
+     ]
+    },
+    {
+     "text": "No.",
+     "start": 83.824,
+     "end": 84.338,
+     "words": [
+      {
+       "w": "No.",
+       "start": 83.824,
+       "end": 84.338
+      }
+     ]
+    },
+    {
+     "text": "That summer, Stalin tells the Americans that Hitler probably escaped, to Spain or Argentina.",
+     "start": 84.51,
+     "end": 90.699,
+     "words": [
+      {
+       "w": "That",
+       "start": 84.51,
+       "end": 84.67
+      },
+      {
+       "w": "summer,",
+       "start": 84.75,
+       "end": 85.39
+      },
+      {
+       "w": "Stalin",
+       "start": 85.47,
+       "end": 85.79
+      },
+      {
+       "w": "tells",
+       "start": 85.87,
+       "end": 86.11
+      },
+      {
+       "w": "the",
+       "start": 86.19,
+       "end": 86.23
+      },
+      {
+       "w": "Americans",
+       "start": 86.27,
+       "end": 86.83
+      },
+      {
+       "w": "that",
+       "start": 86.91,
+       "end": 86.99
+      },
+      {
+       "w": "Hitler",
+       "start": 87.07,
+       "end": 87.47
+      },
+      {
+       "w": "probably",
+       "start": 87.55,
+       "end": 88.03
+      },
+      {
+       "w": "escaped,",
+       "start": 88.31,
+       "end": 88.859
+      },
+      {
+       "w": "to",
+       "start": 88.899,
+       "end": 88.939
+      },
+      {
+       "w": "Spain",
+       "start": 89.019,
+       "end": 89.499
+      },
+      {
+       "w": "or",
+       "start": 89.579,
+       "end": 89.659
+      },
+      {
+       "w": "Argentina.",
+       "start": 89.739,
+       "end": 90.699
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "bunker/vo/line13.mp3",
+   "start": 90.757,
+   "dur": 6.922,
+   "sentences": [
+    {
+     "text": "Why would he lie?",
+     "start": 90.757,
+     "end": 91.936,
+     "words": [
+      {
+       "w": "Why",
+       "start": 90.757,
+       "end": 90.997
+      },
+      {
+       "w": "would",
+       "start": 91.077,
+       "end": 91.157
+      },
+      {
+       "w": "he",
+       "start": 91.197,
+       "end": 91.237
+      },
+      {
+       "w": "lie?",
+       "start": 91.397,
+       "end": 91.936
+      }
+     ]
+    },
+    {
+     "text": "He never explained it.",
+     "start": 92.018,
+     "end": 93.245,
+     "words": [
+      {
+       "w": "He",
+       "start": 92.018,
+       "end": 92.178
+      },
+      {
+       "w": "never",
+       "start": 92.298,
+       "end": 92.418
+      },
+      {
+       "w": "explained",
+       "start": 92.498,
+       "end": 92.898
+      },
+      {
+       "w": "it.",
+       "start": 92.978,
+       "end": 93.245
+      }
+     ]
+    },
+    {
+     "text": "Some historians think a Hitler on the run was simply more useful to him.",
+     "start": 93.441,
+     "end": 97.681,
+     "words": [
+      {
+       "w": "Some",
+       "start": 93.441,
+       "end": 93.601
+      },
+      {
+       "w": "historians",
+       "start": 93.801,
+       "end": 94.241
+      },
+      {
+       "w": "think",
+       "start": 94.321,
+       "end": 94.481
+      },
+      {
+       "w": "a",
+       "start": 94.561,
+       "end": 94.641
+      },
+      {
+       "w": "Hitler",
+       "start": 94.721,
+       "end": 95.041
+      },
+      {
+       "w": "on",
+       "start": 95.121,
+       "end": 95.201
+      },
+      {
+       "w": "the",
+       "start": 95.241,
+       "end": 95.281
+      },
+      {
+       "w": "run",
+       "start": 95.361,
+       "end": 95.681
+      },
+      {
+       "w": "was",
+       "start": 95.761,
+       "end": 96.001
+      },
+      {
+       "w": "simply",
+       "start": 96.121,
+       "end": 96.321
+      },
+      {
+       "w": "more",
+       "start": 96.401,
+       "end": 96.561
+      },
+      {
+       "w": "useful",
+       "start": 96.721,
+       "end": 97.041
+      },
+      {
+       "w": "to",
+       "start": 97.121,
+       "end": 97.201
+      },
+      {
+       "w": "him.",
+       "start": 97.321,
+       "end": 97.681
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "bunker/vo/line14.mp3",
+   "start": 97.799,
+   "dur": 12.095,
+   "sentences": [
+    {
+     "text": "But Käthe knew the truth.",
+     "start": 97.799,
+     "end": 99.399,
+     "words": [
+      {
+       "w": "But",
+       "start": 97.799,
+       "end": 98.039
+      },
+      {
+       "w": "Käthe",
+       "start": 98.119,
+       "end": 98.519
+      },
+      {
+       "w": "knew",
+       "start": 98.599,
+       "end": 98.679
+      },
+      {
+       "w": "the",
+       "start": 98.759,
+       "end": 98.839
+      },
+      {
+       "w": "truth.",
+       "start": 98.919,
+       "end": 99.399
+      }
+     ]
+    },
+    {
+     "text": "So she was taken to Moscow, and kept alone in a cell for six years.",
+     "start": 99.616,
+     "end": 104.344,
+     "words": [
+      {
+       "w": "So",
+       "start": 99.616,
+       "end": 99.856
+      },
+      {
+       "w": "she",
+       "start": 100.016,
+       "end": 100.096
+      },
+      {
+       "w": "was",
+       "start": 100.176,
+       "end": 100.256
+      },
+      {
+       "w": "taken",
+       "start": 100.336,
+       "end": 100.576
+      },
+      {
+       "w": "to",
+       "start": 100.656,
+       "end": 100.736
+      },
+      {
+       "w": "Moscow,",
+       "start": 100.816,
+       "end": 101.536
+      },
+      {
+       "w": "and",
+       "start": 101.616,
+       "end": 101.696
+      },
+      {
+       "w": "kept",
+       "start": 101.776,
+       "end": 101.936
+      },
+      {
+       "w": "alone",
+       "start": 102.016,
+       "end": 102.336
+      },
+      {
+       "w": "in",
+       "start": 102.416,
+       "end": 102.496
+      },
+      {
+       "w": "a",
+       "start": 102.576,
+       "end": 102.656
+      },
+      {
+       "w": "cell",
+       "start": 102.816,
+       "end": 102.976
+      },
+      {
+       "w": "for",
+       "start": 103.056,
+       "end": 103.296
+      },
+      {
+       "w": "six",
+       "start": 103.376,
+       "end": 103.616
+      },
+      {
+       "w": "years.",
+       "start": 103.776,
+       "end": 104.344
+      }
+     ]
+    },
+    {
+     "text": "Then came the sentence: ten years.",
+     "start": 104.458,
+     "end": 106.787,
+     "words": [
+      {
+       "w": "Then",
+       "start": 104.458,
+       "end": 104.698
+      },
+      {
+       "w": "came",
+       "start": 104.778,
+       "end": 104.938
+      },
+      {
+       "w": "the",
+       "start": 104.978,
+       "end": 105.018
+      },
+      {
+       "w": "sentence:",
+       "start": 105.098,
+       "end": 105.658
+      },
+      {
+       "w": "ten",
+       "start": 105.931,
+       "end": 106.171
+      },
+      {
+       "w": "years.",
+       "start": 106.251,
+       "end": 106.787
+      }
+     ]
+    },
+    {
+     "text": "Part of her crime?",
+     "start": 106.891,
+     "end": 107.771,
+     "words": [
+      {
+       "w": "Part",
+       "start": 106.891,
+       "end": 107.051
+      },
+      {
+       "w": "of",
+       "start": 107.091,
+       "end": 107.131
+      },
+      {
+       "w": "her",
+       "start": 107.211,
+       "end": 107.291
+      },
+      {
+       "w": "crime?",
+       "start": 107.371,
+       "end": 107.771
+      }
+     ]
+    },
+    {
+     "text": "She had treated Hitler's teeth.",
+     "start": 108.053,
+     "end": 109.973,
+     "words": [
+      {
+       "w": "She",
+       "start": 108.053,
+       "end": 108.133
+      },
+      {
+       "w": "had",
+       "start": 108.213,
+       "end": 108.373
+      },
+      {
+       "w": "treated",
+       "start": 108.413,
+       "end": 108.693
+      },
+      {
+       "w": "Hitler's",
+       "start": 108.773,
+       "end": 109.253
+      },
+      {
+       "w": "teeth.",
+       "start": 109.333,
+       "end": 109.973
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "bunker/vo/line15.mp3",
+   "start": 110.014,
+   "dur": 10.031,
+   "sentences": [
+    {
+     "text": "For decades, the teeth stayed locked in Moscow.",
+     "start": 110.014,
+     "end": 113.253,
+     "words": [
+      {
+       "w": "For",
+       "start": 110.014,
+       "end": 110.174
+      },
+      {
+       "w": "decades,",
+       "start": 110.254,
+       "end": 111.054
+      },
+      {
+       "w": "the",
+       "start": 111.134,
+       "end": 111.214
+      },
+      {
+       "w": "teeth",
+       "start": 111.294,
+       "end": 111.534
+      },
+      {
+       "w": "stayed",
+       "start": 111.614,
+       "end": 111.854
+      },
+      {
+       "w": "locked",
+       "start": 112.014,
+       "end": 112.334
+      },
+      {
+       "w": "in",
+       "start": 112.374,
+       "end": 112.414
+      },
+      {
+       "w": "Moscow.",
+       "start": 112.494,
+       "end": 113.253
+      }
+     ]
+    },
+    {
+     "text": "In 2017, French scientists finally got to examine them.",
+     "start": 113.333,
+     "end": 117.411,
+     "words": [
+      {
+       "w": "In",
+       "start": 113.333,
+       "end": 113.413
+      },
+      {
+       "w": "2017,",
+       "start": 113.533,
+       "end": 114.613
+      },
+      {
+       "w": "French",
+       "start": 114.693,
+       "end": 114.933
+      },
+      {
+       "w": "scientists",
+       "start": 115.013,
+       "end": 115.653
+      },
+      {
+       "w": "finally",
+       "start": 115.813,
+       "end": 116.213
+      },
+      {
+       "w": "got",
+       "start": 116.293,
+       "end": 116.373
+      },
+      {
+       "w": "to",
+       "start": 116.453,
+       "end": 116.533
+      },
+      {
+       "w": "examine",
+       "start": 116.613,
+       "end": 116.933
+      },
+      {
+       "w": "them.",
+       "start": 117.013,
+       "end": 117.411
+      }
+     ]
+    },
+    {
+     "text": "They were his.",
+     "start": 117.491,
+     "end": 118.401,
+     "words": [
+      {
+       "w": "They",
+       "start": 117.491,
+       "end": 117.571
+      },
+      {
+       "w": "were",
+       "start": 117.651,
+       "end": 117.731
+      },
+      {
+       "w": "his.",
+       "start": 117.931,
+       "end": 118.401
+      }
+     ]
+    },
+    {
+     "text": "Hitler never escaped.",
+     "start": 118.481,
+     "end": 120.081,
+     "words": [
+      {
+       "w": "Hitler",
+       "start": 118.481,
+       "end": 118.801
+      },
+      {
+       "w": "never",
+       "start": 118.961,
+       "end": 119.201
+      },
+      {
+       "w": "escaped.",
+       "start": 119.481,
+       "end": 120.081
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "bunker/vo/line16.mp3",
+   "start": 120.165,
+   "dur": 6.818,
+   "sentences": [
+    {
+     "text": "Follow.",
+     "start": 120.165,
+     "end": 120.725,
+     "words": [
+      {
+       "w": "Follow.",
+       "start": 120.165,
+       "end": 120.725
+      }
+     ]
+    },
+    {
+     "text": "Every story here is true.",
+     "start": 120.944,
+     "end": 122.784,
+     "words": [
+      {
+       "w": "Every",
+       "start": 120.944,
+       "end": 121.184
+      },
+      {
+       "w": "story",
+       "start": 121.344,
+       "end": 121.664
+      },
+      {
+       "w": "here",
+       "start": 121.744,
+       "end": 122.064
+      },
+      {
+       "w": "is",
+       "start": 122.144,
+       "end": 122.304
+      },
+      {
+       "w": "true.",
+       "start": 122.384,
+       "end": 122.784
+      }
+     ]
+    },
+    {
+     "text": "And when Stalin himself lay dying…",
+     "start": 122.998,
+     "end": 125.448,
+     "words": [
+      {
+       "w": "And",
+       "start": 122.998,
+       "end": 123.078
+      },
+      {
+       "w": "when",
+       "start": 123.158,
+       "end": 123.318
+      },
+      {
+       "w": "Stalin",
+       "start": 123.398,
+       "end": 123.798
+      },
+      {
+       "w": "himself",
+       "start": 123.958,
+       "end": 124.438
+      },
+      {
+       "w": "lay",
+       "start": 124.558,
+       "end": 124.678
+      },
+      {
+       "w": "dying…",
+       "start": 124.758,
+       "end": 125.448
+      }
+     ]
+    },
+    {
+     "text": "nobody opened the door.",
+     "start": 125.528,
+     "end": 127.048,
+     "words": [
+      {
+       "w": "nobody",
+       "start": 125.528,
+       "end": 125.928
+      },
+      {
+       "w": "opened",
+       "start": 126.008,
+       "end": 126.248
+      },
+      {
+       "w": "the",
+       "start": 126.288,
+       "end": 126.328
+      },
+      {
+       "w": "door.",
+       "start": 126.408,
+       "end": 127.048
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

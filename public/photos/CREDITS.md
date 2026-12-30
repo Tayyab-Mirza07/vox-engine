@@ -138,3 +138,8 @@ All real images are public domain; credits shown on screen. Each is used as an "
   Challenger breakup cabin.jpg, STS-51-L grey smoke on SRB.jpg, Challenger flight 51-l crew.jpg, Space Shuttle Challenger moving through fog.jpg [1982 rollout]).
 - `3d/` — our own Blender models (`scripts/challenger3d/film.py`, faceless figures) and `scripts/alive.py` photo clips. No AI images.
 - Voice: ElevenLabs "Justin Time". Music re-used from the Apollo 8 Short. Effects: shared set + earshot `ch-switch`, `ch-under`.
+
+## FINAL HOURS #19 — Bunker (Stalin hid the proof of Hitler's death)
+- Joseph Stalin, Yalta, February 1945: crop of the U.S. Army Signal Corps photo, Library of Congress, no known restrictions (same source as the Stalin episode).
+- Adolf Hitler, portrait: Bundesarchiv, Bild 183-H1216-0500-002 / CC BY-SA 3.0 DE (cropped above the badges, same source as the Hitler episode).
+- Both are shown toned and with a slow camera move (`scripts/alive.py`). All other scenes are our own 3D illustrations (`scripts/bunker3d/film.py`); the dental chart is an illustration, not a medical record.

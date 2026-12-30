@@ -1,0 +1,125 @@
+{
+ "title": "Stalin Knew Hitler Was Dead",
+ "gap": 0.12,
+ "tail": 1.2,
+ "lines": [
+  "Stalin had proof that Hitler was dead. And he hid it from the whole world.",
+  "The proof fit inside a small box. And the woman who could confirm it was locked away for years. Why?",
+  "Berlin, April 1945. Hitler is hiding in a bunker under his own garden. Soviet soldiers are only streets away.",
+  "Then comes the news that breaks him. Himmler, one of his most loyal men, is secretly talking to the enemy.",
+  "And Hitler's poison capsules came from Himmler's men. So are they even real? He has one tested.",
+  "On who? Your guess. A, a prisoner. B, a guard. C, his own dog.",
+  "It's C. Blondi, his German shepherd. The poison was real.",
+  "Only hours earlier, he had married Eva Braun. The marriage lasted less than two days.",
+  "April 30th. A door closes. They never come out alive. His men burn the bodies, so that nothing would be left to find.",
+  "But something was left. Soviet soldiers dig in the garden, and find a jaw, with strange gold bridges. They put it in a small box.",
+  "But whose teeth are these? One woman would know. Käthe Heusermann, the assistant of Hitler's dentist.",
+  "First, she has to describe his teeth from memory. Then, they open the box. Everything matches.",
+  "Case closed? No. That summer, Stalin tells the Americans that Hitler probably escaped, to Spain or Argentina.",
+  "Why would he lie? He never explained it. Some historians think a Hitler on the run was simply more useful to him.",
+  "But Käthe knew the truth. So she was taken to Moscow, and kept alone in a cell for six years. Then came the sentence: ten years. Part of her crime? She had treated Hitler's teeth.",
+  "For decades, the teeth stayed locked in Moscow. In 2017, French scientists finally got to examine them. They were his. Hitler never escaped.",
+  "Follow. Every story here is true. And when Stalin himself lay dying… nobody opened the door."
+ ],
+ "spoken": {
+  "1945.": "nineteen forty five",
+  "30th.": "thirtieth",
+  "2017,": "twenty seventeen",
+  "A,": "A",
+  "B,": "B",
+  "C,": "C"
+ },
+ "structure": {
+  "series": "FINAL HOURS #19",
+  "oneLiner": "Stalin had proof Hitler was dead, and hid it from the world.",
+  "hookCheck": {
+   "simple": "15 words, one idea, no date",
+   "stakes": "the end of the most hated man alive, and a lie told to the whole world",
+   "subject": "Stalin and Hitler are both named in the first 2 s and both faces are in frame 1",
+   "curiosity": "Why would the winner hide that he won? Still open at 0:04"
+  },
+  "bigQuestion": "Why did Stalin hide the proof, and lock up the woman who could confirm it?",
+  "loops": [
+   {
+    "opens": 0,
+    "question": "Why hide it? (master loop)",
+    "closes": 13
+   },
+   {
+    "opens": 1,
+    "question": "What was in the box, who was the woman?",
+    "closes": 10
+   },
+   {
+    "opens": 4,
+    "question": "Is the poison real?",
+    "closes": 6
+   },
+   {
+    "opens": 8,
+    "question": "Was anything left to find?",
+    "closes": 9
+   },
+   {
+    "opens": 10,
+    "question": "Whose teeth?",
+    "closes": 11
+   },
+   {
+    "opens": 12,
+    "question": "Did he escape after all?",
+    "closes": 15
+   },
+   {
+    "opens": 14,
+    "question": "What was her crime?",
+    "closes": 14
+   },
+   {
+    "opens": 16,
+    "question": "Who let Stalin die? (next Short)",
+    "closes": "Stalin Short"
+   }
+  ],
+  "quiz": {
+   "line": 5,
+   "question": "Who was the poison tested on?",
+   "options": [
+    "A prisoner",
+    "A guard",
+    "His own dog"
+   ],
+   "answer": "C"
+  },
+  "pinnedComment": "Quiz: how long were Hitler and Eva Braun married? A) under 2 days B) 2 weeks C) 2 years",
+  "skyscraper": {
+   "bigger": "most 'Hitler's last hours' videos stop at the bunker door; ours starts from what was hidden afterwards",
+   "character": "Käthe Heusermann, the dentist's assistant",
+   "countable": "one small box, seen three times"
+  },
+  "ladder": {
+   "reporter": "facts in order only from line 2 to 11",
+   "illusionist": "(1) 'it matches' leads to case closed, then Stalin says he escaped; (2) she tells the truth, and is the one punished",
+   "champion": "Käthe: teased in line 1, named in 10, pays the price in 14",
+   "architect": "peak = the door (line 8) with quiet before it; second peak = the ten-year sentence",
+   "translator": "dental record = teeth drawn from memory, box opened, tick by tick",
+   "maestro": "photo + headline frame 1, quiz, 'every story here is true'"
+  },
+  "direction": {
+   "story": "two faces -> box -> bunker shaking -> betrayal -> capsule -> QUIZ dog -> rings -> PEAK door, silence -> garden, spade -> box -> woman draws -> match -> the lie on the map -> cell -> lens on the teeth -> CTA",
+   "movement": "lamps swing with each shell, dust falls, door drags then slams, spade lifts, pencil moves; whips have 180-degree motion blur",
+   "light": "warm lamp against cold blue concrete",
+   "camera": "push-ins, two whips (map Berlin-Spain-Argentina)",
+   "sound": "distant shells, lamp creak, metal door, near silence, spade, fire, pencil, cell bolt"
+  },
+  "respect": "The deaths are never shown or described; the dog is only seen alive; no swastikas, flags, badges or party symbols; the burning is only smoke and embers over an empty garden; no jaw shown, only a gold bridge; no invented quotes.",
+  "sources": [
+   "Wikipedia: Hugo Blaschke; Blondi; Death of Adolf Hitler; Elena Rzhevskaya",
+   "Times of Israel / Tablet / VICE on Elena Rzhevskaya's memoir (the box, 8 May 1945)",
+   "US National Archives, Text Message blog 'Hunting Hitler' parts II and VII",
+   "Smithsonian Magazine excerpt of M. Beschloss (Stalin to Byrnes at Potsdam: Spain or Argentina); A. Hamby on motive",
+   "Charlier et al., Eur J Intern Med 54 (2018) e10-e12"
+  ],
+  "cta": "Stalin FINAL HOURS #14"
+ }
+}

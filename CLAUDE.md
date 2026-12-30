@@ -616,6 +616,15 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   ~2.5 h on 4 cores in 4 parallel workers; then `assemble.py <frames dir>`; always run `captions.py` after build-timings) + 5 NASA PD photos as
   alive clips. Faceless figures, no bodies, no crew faces in the 3D cabin shots; quotes carry the speaker (Ebeling, Boisjoly) on a card. Apollo 8 music re-used (trimmed); earshot
   `ch-switch`, `ch-under`; ~826 ElevenLabs credits, 0 for images; cover `CoverChallenger` (hero crew photo, "NASA WAS WARNED. / THEY LAUNCHED.").
+- `Bunker` — FINAL HOURS #19: the proof Stalin hid (topic picked because the Stalin and Hitler reels lead on Facebook; dictators first): hook "Stalin had proof that Hitler was dead. And he hid it
+  from the whole world." on both real faces side by side (poster "STALIN KNEW. / HE HID IT.", a black strip + HIDDEN stamp land on "hid") → master loop "why hide it?" → bunker, Himmler's secret talks → are his
+  capsules real? quiz "who did he test it on? A prisoner B guard C his own dog" (0:34, answer 0:42) → marriage under 2 days → a door closes, fire in the garden → a jaw with gold bridges in a small red box → Käthe
+  Heusermann, the dentist's assistant, describes the teeth from memory, they match → Stalin tells the Americans he escaped (Spain/Argentina) → one theory why → she gets six years alone, then ten years → 2017 French
+  scientists: his teeth → CTA Stalin FINAL HOURS #14; `src/bunker/Video.tsx`, `public/bunker/{vo,photos,3d,cta,music.mp3}`. **One Blender film on the Short's own timeline** (frame number = Short frame):
+  `scripts/bunker3d/film.py` (16 sets, reuses the helpers of challenger3d), `pv.sh` (preview strip), `render.sh DIR` (4 one-thread workers, rerun = resume), then `scripts/kaali3d/assemble.py`. Speed: `LITE=1` + 4 samples
+  looks the same as 12 after denoising and is 3x faster: test samples before every long render. Exact captions from ElevenLabs word times with the generic `scripts/word-times.py`. Map with 180° motion blur on the whips
+  (`MapScene`, own projection: `src/mapkit` skips countries far west). Deaths never shown, dog only alive, no remains (only the gold bridge), no emblems, Heusermann faceless; Kemper music; 2:08; 906 ElevenLabs credits, 0 for
+  images; cover `CoverBunker` (both faces).
 - `MH370b` — N VANISHED · MH370 PART 2, first Short in the **map style** (owner liked a moving-map MH370 reel, 28 Dec 2026; look only, own story):
   hook "MH370 vanished from air traffic radar. One hour later, it came back online." → master loop "why is a ship searching an empty ocean today?" →
   239 aboard, last words 1:19, off the screens 1:21 → military radar until 2:22 → 2:25 satellite unit logs back on, power cut and return, nobody knows how →
