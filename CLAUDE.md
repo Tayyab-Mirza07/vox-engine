@@ -640,6 +640,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   minutes, and `ENTRY=<out>/bundle scripts/mix.sh …` renders from that bundle.
   **Render the map style with `ENTRY=… scripts/render-parts.sh MH370b mh370b <frames>`** (one tab per process) and check it with `scripts/check-tiles.py`: the normal
   multi-tab render repeated a screen tile in half of the frames. Then `SKIP_VIDEO=1 scripts/mix.sh`.
+  Result (owner screenshot, 30 Dec 2026, YouTube): MH370 Part 2 had 633 views / 7 likes after 3 h 6 min, the fastest start so far (JFK: 530 in 3 h 40 min). Same screen: Challenger 18 views after 1 d 3 h,
+  Lincoln 4 after 2 d 3 h; channel 111 subs, 10.7K views / 246 h in 28 days. A sequel to a proven topic (Part 1: 2,060 views) in the map style; one video, so topic and style can't be separated yet → test with another sequel.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
