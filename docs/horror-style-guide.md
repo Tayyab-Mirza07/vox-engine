@@ -46,3 +46,13 @@ Brows and mouth corners: use the shape targets (`eyebrows-left-inner-up`, `mouth
 `scripts/kaali3d/faces.py OUT scale% samples <shot,…>` renders the cast proposed for #3: Naina (`n_calm n_fear n_cry`), Kamla the old night nurse
 (`k_kind k_wrong`), Number Eight (`g_still g_scream`), and `m0/2` + `m1/2` = a 3 s acting test. Quick strip: `SCRIPT=scripts/kaali3d/faces.py scripts/kaali3d/ft.sh 38 14 n_fear k_wrong`.
 Status: shown to the owner, waiting for approval before the film.
+
+## Ref C: "Paani hamesha thanda" by @andheriraatkahani (owner, 31 Dec 2026; watched without transcribing the voice)
+Style only, never copy story, characters, rule or lines. 78 s, a cut about every 2.6 s, 3D cartoon with carved, wrinkled faces.
+- Account: 32 posts, 680 followers. 3D reels 451K, 332K, 20.7K, 9.5K, 7.3K, 2.6K, 1.7K; all visible 2D reels under 5K. So a small account can break out,
+  but only about 2 of 7 3D reels did. Both big ones have a dead person's face in close-up (one caption: "MAR CHUKA HU!").
+- Hook: first frame is already the strange act (water poured over a dead face), first line = a family member's odd nightly habit; the rule comes by ~5 s.
+- The rule is broken out of pity. The dead are sad, not only scary. The big scare is at 63-70 % (0:50-0:56), about 8 dB louder than the speech, several faces in 1 s cuts.
+- After the scare a second, quiet twist with tears: the loved one is dead too. One object (the hands) is shown three times and explains it.
+- Captions in ROMAN Hindi, 2-4 words, white with one yellow word, big red words for screams. Last 3 s: a host with a candle asks for the follow.
+Use for us: scare at ~65 %, then an emotional twist; one object planted three times; test Roman captions on one Short.
