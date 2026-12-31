@@ -700,7 +700,7 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   happens next (light, third chair); scare at 0:50 (~65 %) = the pale girl on the third chair, then she is only sad ("I also picked up someone's phone"); morning: two empty chairs, two headsets; next girl Riya
   gets the same call → A/B card "Call uthao / Mat uthao"; `src/apnacall/` (`ApnaCall`, cover `ApnaCallThumb`), `public/apnacall/`; 1:18, 467 ElevenLabs credits (voices only). First Short with **Roman Hindi captions**
   (test) and the **A/B choice card** (from Ref D in the style guide; keep it in the top band, it covered the mouth lower down). `scripts/raatcall3d/`: `voices.py`, `textures.mjs`, `film.py`, `render.sh` (`K=50 N=4`, ~2 h),
-  `pv.sh`, `audio.sh`, `mixcheck.py`; `COVER=1 FRAMES=1640` renders the cover face. Same horror mix settings as `Lighthouse`.
+  `pv.sh`, `audio.sh`, `mixcheck.py`, `framecheck.py` (compares every rendered frame with the film: the multi-tab render broke 1 frame of 2,349, always run it);  `COVER=1 FRAMES=1640` renders the cover face. Same horror mix settings as `Lighthouse`.
 - **Horror style guide (owner's reference videos, 28 Dec 2026): `docs/horror-style-guide.md` — read it before every Kaali Laalten Short.** Speaking close-up faces with
   moving eyes/brows/tears (build one reusable Blender head rig first and show the owner stills), one rule in the first 3 s, a cut every 2–3 s, warm = living /
   blue = dead, the safe person is the twist, quiet ~2 s before a full-screen face scare, open ending "Part 1". Style only, never copy story or characters.

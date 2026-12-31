@@ -194,7 +194,12 @@ const SFX: Fx[] = [
 ];
 /** The music drops out before the phone, the blackout and before the scare (dead quiet), then comes back at dawn. */
 const MIXER = createMix(T.lines, END, {dips: [shots.RING, shots.OUT, J], musicGain: 0.85, musicUnderVoice: 0.6});
-const musicVol = (fr: number) => MIXER.music(fr) * (fr > J - 28 && fr < BACK ? 0 : 1);
+const WHISPER = Math.round(T.lines[9].sentences[0].start * 30); // Tara whispers here: the music steps right back until the scare
+const musicVol = (fr: number) => {
+  if (fr > J - 28 && fr < BACK) return 0;
+  const soft = fr < J ? interpolate(fr, [WHISPER - 14, WHISPER], [1, 0.33], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 1;
+  return MIXER.music(fr) * soft;
+};
 
 export const ApnaCall: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem = 'all'}) => {
   const play = (part: 'voice' | 'fx' | 'music') => stem === 'all' || stem === part;

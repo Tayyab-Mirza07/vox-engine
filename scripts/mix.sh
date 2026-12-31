@@ -11,7 +11,8 @@ mkdir -p out/stems/$NAME
 if [ "${SKIP_VIDEO:-0}" != 1 ]; then
   npx remotion render "$ENTRY" "$COMP" "out/$NAME-video.mp4" --muted --codec=h264 --crf=18 --browser-executable="$BROWSER" --log=error
 fi
-for st in voice fx music; do
+# STEMS=music re-renders only that stem
+for st in ${STEMS:-voice fx music}; do
   npx remotion render "$ENTRY" "$COMP" "out/stems/$NAME/$st.wav" --codec=wav --props="{\"stem\":\"$st\"}" --browser-executable="$BROWSER" --log=error
 done
 S=out/stems/$NAME
