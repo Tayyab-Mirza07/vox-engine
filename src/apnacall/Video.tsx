@@ -1,5 +1,6 @@
 import React, {useEffect, useState} from 'react';
 import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
+import '@fontsource/anton/latin-400.css';
 import '@fontsource/mukta/devanagari-800.css';
 import '@fontsource/mukta/latin-800.css';
 import '@fontsource/rozha-one/devanagari-400.css';
@@ -114,6 +115,32 @@ const Title: React.FC = () => {
   ) : null;
 };
 
+/** The viewer decides (owner's reference, 31 Dec 2026): two answers slam in on the last question, comment prompt under them. */
+const Choice: React.FC = () => {
+  const frame = useCurrentFrame();
+  const rows: [number, string, string, string, string][] = [
+    [wk(15, 1), 'A', 'CALL', 'UTHAO', '#ffb020'],
+    [wk(15, 3), 'B', 'MAT', 'UTHAO', '#3fe0c0'],
+  ];
+  const out = interpolate(frame, [wk(15, 8) - 4, wk(15, 8) + 6], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  if (frame < rows[0][0] || out <= 0) return null;
+  const c = interpolate(frame, [wk(15, 5), wk(15, 5) + 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <div style={{position: 'absolute', left: 90, right: 90, top: 880, opacity: out}}>
+      {rows.map(([a, k, w1, w2, col]) => {
+        const p = interpolate(frame - a, [0, 5, 9], [0, 1.06, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        return (
+          <div key={k} style={{display: 'flex', height: 124, marginBottom: 22, transform: `translateX(${(1 - Math.min(1, p)) * -900}px) scale(${p || 0.01})`, transformOrigin: '0 50%', boxShadow: '0 12px 30px rgba(0,0,0,0.6)', fontFamily: '"Anton", sans-serif', fontSize: 78, lineHeight: '124px'}}>
+            <div style={{width: 130, textAlign: 'center', background: col, color: '#0a0a0a'}}>{k}</div>
+            <div style={{flex: 1, paddingLeft: 36, background: 'rgba(8,8,10,0.92)', color: '#fff'}}>{w1} <span style={{color: col}}>{w2}</span></div>
+          </div>
+        );
+      })}
+      <div style={{opacity: c, textAlign: 'center', fontFamily: HIND, fontWeight: 800, fontSize: 52, color: '#fff', textShadow: '0 4px 16px #000'}}>A ya B? Comment karo</div>
+    </div>
+  );
+};
+
 type Fx = {at: number; file: string; vol: number; until?: number; loop?: boolean};
 const bed = (names: string[], file: string, vol: number): Fx[] => SH.filter(([, , n]) => names.includes(n)).map(([a, b]) => ({at: a, until: b, file, vol, loop: true}));
 const RAW = ['ku-sting', 'impact', 'lc-boom'];
@@ -163,6 +190,8 @@ const SFX: Fx[] = [
   {at: wk(13, 7) - 3, file: 'ku-boom', vol: 0.5},
   {at: at('h_call2'), file: 'lk-static', vol: 0.1, until: at('r_look'), loop: true},
   {at: at('r_look'), file: 'rc-ring', vol: 0.3, until: at('lantern') + 24, loop: true},
+  {at: wk(15, 1), file: 'hit', vol: 0.3},
+  {at: wk(15, 3), file: 'hit', vol: 0.3},
   {at: at('lantern') + 4, file: 'di-candle', vol: 0.3},
 ];
 /** The music drops out before the phone, the blackout and before the scare (dead quiet), then comes back at dawn. */
@@ -173,7 +202,7 @@ export const ApnaCall: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({s
   const play = (part: 'voice' | 'fx' | 'music') => stem === 'all' || stem === part;
   const [handle] = useState(() => delayRender('fonts'));
   useEffect(() => {
-    Promise.all(['800 60px "Mukta"', '400 60px "Rozha One"'].map((x) => document.fonts.load(x, 'Raat ki Call').catch(() => null)))
+    Promise.all(['800 60px "Mukta"', '400 60px "Rozha One"', '400 60px "Anton"'].map((x) => document.fonts.load(x, 'Raat ki Call').catch(() => null)))
       .then(() => document.fonts.ready)
       .then(() => continueRender(handle));
   }, [handle]);
@@ -184,6 +213,7 @@ export const ApnaCall: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({s
       <Scare />
       <Title />
       <Tag />
+      <Choice />
       <Captions />
       {play('voice') ? T.lines.map((line) => <Sequence key={line.index} from={f(line.start)}><Audio src={staticFile(line.file)} /></Sequence>) : null}
       {play('fx') ? CUTS.map((c, i) => <Sequence key={`cut${i}`} from={Math.max(0, c - 6)} durationInFrames={40}><Audio src={staticFile('sfx/whoosh2.wav')} volume={(fr) => MIXER.fx(0.07, c - 6 + fr)} /></Sequence>) : null}

@@ -56,3 +56,13 @@ Style only, never copy story, characters, rule or lines. 78 s, a cut about every
 - After the scare a second, quiet twist with tears: the loved one is dead too. One object (the hands) is shown three times and explains it.
 - Captions in ROMAN Hindi, 2-4 words, white with one yellow word, big red words for screams. Last 3 s: a host with a candle asks for the follow.
 Use for us: scare at ~65 %, then an emotional twist; one object planted three times; test Roman captions on one Short.
+
+## Ref D: "Phuppo ginti kar rahi hain" (owner, 31 Dec 2026; uploaded file, watched from frames + burned-in captions, voice not transcribed)
+Style only, never copy story, characters or lines (zombie family film, 98 s; the upload has a coloured frame round the picture).
+- Hook: starts in the middle of the action (an attack on the TV news), seen past the dinner table; the family does not believe it → 8 s of normal, funny family talk → then the street outside.
+- No narrator: the whole film is dialogue between 5 family members, each with an own voice. The camera is one of the children (POV): his hands hold the remote, the phone, reach for the shutter.
+- The monster is somebody the family loves. Transformation is shown in steps: bleeding hand → strange face → black face with shining eyes → crawls on all fours.
+- One child's game turns into the threat: hide and seek, the monster counts "ek… do… teen…" from ~0:67 on. The child tells the rule at "saat": "she always catches at nine". The viewer counts along.
+- Choice at the end: two big cards A (yellow) / B (green) with a verb, each over a picture of that option, then "A ya B? Comment karo". The scare is the very LAST frame ("Nau."), so the film loops.
+- Dark grey-green picture, but the faces and eyes stay readable; signs and packets in the set make the place feel real.
+Use for us: A/B card on the last question (first used in Raat ki Call); one story with a spoken countdown; one story told only in dialogue, POV with hands (needs a hand rig first); scare on the last frame as a test.
