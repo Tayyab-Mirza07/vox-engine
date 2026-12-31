@@ -642,6 +642,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   multi-tab render repeated a screen tile in half of the frames. Then `SKIP_VIDEO=1 scripts/mix.sh`.
   Result (owner screenshot, 30 Dec 2026, YouTube): MH370 Part 2 had 633 views / 7 likes after 3 h 6 min, the fastest start so far (JFK: 530 in 3 h 40 min). Same screen: Challenger 18 views after 1 d 3 h,
   Lincoln 4 after 2 d 3 h; channel 111 subs, 10.7K views / 246 h in 28 days. A sequel to a proven topic (Part 1: 2,060 views) in the map style; one video, so topic and style can't be separated yet → test with another sequel.
+  Update (owner screenshot, 31 Dec 2026, 23 h 7 min): 1.5K views, #1 of last 10, 90.4% APV (~1:54 of 2:06), 21 likes, 0 comments; channel 113 subs, 11.9K views / 272 h in 28 days.
+  "Viewed vs swiped away" still to collect. Plan: D.B. Cooper Part 2 is the next YouTube test of sequel + map style; Bunker (dictators) goes to Facebook first.
 - `DBCooper2` — ESCAPED · D.B. COOPER PART 2 (sequel to a 2K-view Short, picked after MH370 Part 2's fast start): hook "D.B. Cooper jumped in November. But his money seems to have
   reached the river months later." on the FBI sketch (poster "THE MONEY / CAME LATER.") → master loop "where was it, and who or what moved it?" → 1971 hijack, $200,000, jump → FBI search zone, nothing →
   1980 boy finds 3 bundles at the river, serials match → ~20 miles from the zone → peak: the river from the zone joins DOWNSTREAM of the money, it would have to float upstream → 2020 microscope test →
