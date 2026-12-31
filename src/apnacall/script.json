@@ -1,21 +1,23 @@
 {
- "title": "रात की कॉल (The Night Call) — Hindi horror short #4, channel Khaufzada, FICTION",
+ "title": "Raat ki Call (The Night Call) — Hindi horror short #4, channel Khaufzada, FICTION",
  "tail": 1.1,
  "lines": [
-  "अगर रात में तुम्हारे अपने ही नंबर से कॉल आए… तो मत उठाना।",
-  "इमरजेंसी हेल्पलाइन के दफ़्तर में, तारा की यह पहली अकेली रात थी।",
-  "ठीक तीन बजे, फ़ोन बजा। स्क्रीन पर नंबर… उसी का था।",
-  "नहीं उठाऊँगी। पर… किसी को सच में मदद चाहिए हुई, तो?",
-  "उसने कॉल उठा ली। उधर से… उसी की आवाज़ आई।",
-  "तारा, मैं तुम हूँ। पाँच मिनट बाद की। अभी बत्ती जाएगी।",
-  "और बत्ती चली गई।",
-  "अब तीसरी कुर्सी घूमेगी।",
-  "कुर्सी… अपने आप घूम गई।",
-  "वो कमरे में है। कुछ भी हो जाए, पीछे मत देखना।",
-  "क्यों? मेरे पीछे कौन है?",
-  "मैं।",
-  "सुबह तारा अपनी कुर्सी पर ही मिली। मुस्कुराती हुई। और वो… अपना ही नंबर मिला रही थी।",
-  "असली तारा कौन थी? जो फ़ोन पर थी, या जो पीछे खड़ी थी? कमेंट में बताओ। और खौफ़ज़दा को फ़ॉलो करो।"
+  "Agar raat ko tumhare apne hi number se call aaye… to mat uthana.",
+  "Helpline ke daftar mein, yeh Tara ki pehli raat thi. Teesri kursi khaali thi. Bas ek headset… jiski hari batti jal rahi thi.",
+  "Raat teen baje, phone baja. Number… uska apna tha.",
+  "Nahi uthaungi. Par… koi sach mein musibat mein hua, to?",
+  "Usne call utha li. Udhar koi ro raha tha… usi ki awaaz mein.",
+  "Tara, phone rakh do. Abhi batti jayegi.",
+  "Batti chali gayi.",
+  "Ab teesri kursi ghoomegi.",
+  "Kursi… apne aap ghoom gayi.",
+  "Tum… kahan se bol rahi ho?",
+  "Usi kursi se.",
+  "Maine bhi… kisi ki madad ke liye hi phone uthaya tha.",
+  "Subah, do kursiyan khaali thin. Do headset. Do hari battiyan.",
+  "Agli raat, Riya ka phone baja. Number… uska apna tha.",
+  "Please… mat uthana.",
+  "Riya call uthayegi, ya nahi? Comment mein batao. Aur Khaufzada ko follow karo."
  ],
  "speakers": [
   "narrator",
@@ -27,10 +29,12 @@
   "narrator",
   "caller",
   "narrator",
-  "caller",
   "tara",
   "caller",
+  "caller",
   "narrator",
+  "narrator",
+  "tara",
   "narrator"
  ],
  "structure": {
@@ -47,10 +51,15 @@
   "masterLoop": {
    "opens": 0,
    "question": "who is calling from her number?",
-   "closes": 11,
-   "twist": "the voice that protects her is the thing standing behind her"
+   "closes": 10,
+   "twist": "the crying voice was warning her: it is the last girl who picked up; now Tara is the one who warns the next"
   },
   "loops": [
+   {
+    "opens": 1,
+    "question": "whose headset is that?",
+    "closes": 10
+   },
    {
     "opens": 2,
     "question": "will she answer?",
@@ -58,7 +67,7 @@
    },
    {
     "opens": 5,
-    "question": "will the light really go out?",
+    "question": "will the light go out?",
     "closes": 6
    },
    {
@@ -68,12 +77,17 @@
    },
    {
     "opens": 9,
-    "question": "who is in the room?",
-    "closes": 11
+    "question": "where is the voice?",
+    "closes": 10
    },
    {
-    "opens": 12,
-    "question": "which one was the real Tara?",
+    "opens": 11,
+    "question": "what happened to Tara?",
+    "closes": 14
+   },
+   {
+    "opens": 15,
+    "question": "will Riya pick up?",
     "closes": null
    }
   ],
@@ -83,41 +97,64 @@
   },
   "ladder": {
    "reporter": "five minutes, clear order",
-   "illusionist": "lean: the caller is danger / snap: she tells the truth twice; lean: trust her / snap: she is the one behind",
-   "champion": "Tara breaks the rule only because someone may need help",
-   "architect": "two predictions with a small release each, quiet, scare",
-   "translator": "her own number large on the screen",
+   "illusionist": "lean: the caller is the danger / snap: she was begging Tara to hang up; lean: the monster in the chair / snap: she is a sad girl like Tara",
+   "champion": "Tara breaks the rule out of kindness; so did the girl before her",
+   "architect": "two predictions, quiet, scare at ~63 %, then a quiet sad twist",
+   "translator": "green light = someone is on the line",
    "maestro": "Kanika, black lantern, question ending"
   },
-  "jumpscare": "after line 11: 0.9 s dead quiet, then Tara's own face, wrong smile, full screen ~1 s, black",
+  "jumpscare": "after line 10 (~63 %): 0.9 s dead quiet, hard cut to the pale girl's full-screen scream ~1 s, black, then line 11 very quiet",
   "shots": {
-   "0": "dark office, one phone lights up: APNA NUMBER",
-   "1": "wide: rows of empty desks, one warm lamp; black lantern on a far desk",
-   "2": "clock 3:00; screen with TARA calling TARA",
-   "3": "close-up, eyes go from the screen to the rule on the wall",
-   "4": "headset light turns green; her face as she hears herself",
-   "5-6": "extreme close on the eyes, lamp dies, only blue screens",
-   "7-8": "low angle along the chairs, the third turns slowly towards us",
-   "9": "over her shoulder, dark glass wall ahead, a shape behind her is almost visible",
-   "10": "close-up, tears, breath held",
-   "11": "quiet, blurred second face beside hers",
-   "scare": "hard cut, full-screen face",
-   "12": "cold dawn, Tara from the front smiling, the screen dials her own number",
-   "13": "back to the first ringing phone (loop)"
+   "0": "ringing screen: TARA calling TARA, Tara's frightened face lit blue",
+   "1": "wide office, one warm lamp, the empty third chair, its headset with a green light; black lantern far behind",
+   "2": "clock 3:00, the screen again",
+   "3": "close-up, eyes go to the screen, kindness wins",
+   "4": "extreme close: she hears her own voice crying",
+   "5-6": "lamp dies, only blue screens and the green light",
+   "7-8": "low angle along the chairs, the third turns slowly, the green light stops on Tara",
+   "9": "close-up, tears, breath held",
+   "10": "the chair, dark, only the green light",
+   "scare": "full-screen pale face, headset on",
+   "11": "the same face, now calm, tears, looking at Tara",
+   "12": "cold dawn: two empty chairs, two headsets, two green lights",
+   "13": "a new girl, RIYA calling RIYA",
+   "14": "close on Tara, pale, headset on, crying, whispering",
+   "15": "back to the ringing screen (loop)"
   },
   "direction": {
-   "peak": "the quiet after \"main\"",
-   "light": "warm = the real Tara's lamp, cold blue = the caller",
+   "peak": "the quiet after \"usi kursi se\"",
+   "light": "warm = the living, cold blue = the line, green = someone on it",
    "camera": "slow push-in that never stops; no camera move in the last second",
    "signature": "the channel's black lantern on a far desk",
    "sound": "old office phone, tube-light buzz, chair squeak, everything out before the scare"
   },
-  "make": "Naina head rig re-dressed (new hair, clothes, headset); the second face is the same head with k_wrong-style smile, so one actor plays both. Headset, so no hands in frame.",
+  "make": "Naina head rig re-dressed for Tara; one pale girl's face (scream + tears) and Riya from the back or in a short close-up. Headsets, so no hands in frame.",
   "voices": {
    "narrator": "Kanika mSYK1wXyDo9la60dBOyK",
    "tara": "Kriti 49QFhMCjH5UKXIZ8gs7u",
-   "caller": "the same voice as Tara (phone filter); the last word without the filter, from behind",
+   "caller": "same voice as Tara (phone filter); line 11 without the filter",
    "model": "eleven_v4"
-  }
- }
+  },
+  "captions": "ROMAN Hindi (lines), white with one yellow word, red for the scare. voiceLines = the same words in Devanagari, only for the voice model's pronunciation.",
+  "object": "the green headset light, shown three times: one on the empty chair (1), turned to Tara (8), two lights in the morning (12)",
+  "original": "our own story; nothing taken from the owner's reference reels except pacing and caption style"
+ },
+ "voiceLines": [
+  "अगर रात को तुम्हारे अपने ही नंबर से कॉल आए… तो मत उठाना।",
+  "हेल्पलाइन के दफ़्तर में, यह तारा की पहली रात थी। तीसरी कुर्सी ख़ाली थी। बस एक हेडसेट… जिसकी हरी बत्ती जल रही थी।",
+  "रात तीन बजे, फ़ोन बजा। नंबर… उसका अपना था।",
+  "नहीं उठाऊँगी। पर… कोई सच में मुसीबत में हुआ, तो?",
+  "उसने कॉल उठा ली। उधर कोई रो रहा था… उसी की आवाज़ में।",
+  "तारा, फ़ोन रख दो। अभी बत्ती जाएगी।",
+  "बत्ती चली गई।",
+  "अब तीसरी कुर्सी घूमेगी।",
+  "कुर्सी… अपने आप घूम गई।",
+  "तुम… कहाँ से बोल रही हो?",
+  "उसी कुर्सी से।",
+  "मैंने भी… किसी की मदद के लिए ही फ़ोन उठाया था।",
+  "सुबह, दो कुर्सियाँ ख़ाली थीं। दो हेडसेट। दो हरी बत्तियाँ।",
+  "अगली रात, रिया का फ़ोन बजा। नंबर… उसका अपना था।",
+  "प्लीज़… मत उठाना।",
+  "रिया कॉल उठाएगी, या नहीं? कमेंट में बताओ। और ख़ौफ़ज़दा को फ़ॉलो करो।"
+ ]
 }
