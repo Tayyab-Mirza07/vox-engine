@@ -197,6 +197,7 @@ def pose(f):
     sc.view_settings.exposure = .45 if n in ('wide', 'dark', 'chair3', 'turn', 'turn2', 'r_back', 'lantern', 'two_led') else .15; DIV[1].hide_render = n in ('two_led', 'lantern'); [setattr(o, 'hide_render', n in ('screen', 'live', 'r_screen', 'h_call', 'r_back', 'r_ring')) for o in tree(CLK)]
     g2 = ledpos(HS2); lt(g2 + Vector((.0, -.05, .02)), g2 + Vector((0, 0, -.1)), (.05, 1, .28), .10, .03)
     if dawn or rn: g1 = ledpos(HS1); lt(g1 + Vector((.0, -.05, .02)), g1 + Vector((0, 0, -.1)), (.05, 1, .28), .10, .03)
+    [setattr(o, 'hide_render', False) for o in tree(SPIN[1].parent)]
     fk = 1 + .16 * math.sin(f * .9) * math.sin(f * .37 + 1); LFL.data.energy = (2.4 if not dawn else .8) * fk; LFM.scale = (1, 1, 1 + .03 * math.sin(f * 1.1))
     tq = max(0, f - TURN) / FPS; ang = -math.pi / 2 * (ease(0, 2.3, tq) + .05 * math.sin(min(1, max(0, tq - 1.9) / .9) * math.pi)) if f >= TURN and f < S[25][0] else (-1.35 if dawn else 0); SPIN[2].rotation_euler = (0, 0, ang + (.03 * math.sin(f * 2.6) if TURN - 26 < f < TURN else 0)); SPIN[1].rotation_euler = (0, 0, .9 if dawn else 0 if not rn else .5)
     hd = lambda q=1.: Vector((.006 * math.sin(t * 1.3 + a), .004 * math.sin(t * 1.9), .006 * math.sin(t * 1.6 + 1))) * q
@@ -214,7 +215,7 @@ def pose(f):
         c3 = Vector((DX, .02, .62))
         if n == 'chair3': look(Vector((.25, 1.05 - .14 * u, 1.42)) + hd(), (DX - .12, -.22, .76), 40, 5.6, (DX, -.1, .8)); lt(Vector((1.9, 1.1, 1.8)), c3, COLD, 34, .5); lt(Vector((.35, -.1, 1.5)), c3, WARM, 2.6, .3)
         elif n == 'turn': look(Vector((-.05 + .12 * u, 1.05, .36)) + hd(1.5), (DX - .02, .0, .66), 34, 5.6, c3); lt(Vector((2.2, .9, 1.5)), c3, COLD, 36, .5); lt(Vector((.3, -.6, 1.1)), c3, COLD, 9, .5)
-        elif n == 'turn2': look(Vector((.12 + .12 * u, .22, 1.02)) + hd(1.5), (DX, .0, .72), 35, 5.6, c3); lt(Vector((2.2, .7, 1.6)), c3, COLD, 34, .4); lt(Vector((.4, -.5, 1.2)), c3, COLD, 8., .5)
+        elif n == 'turn2': [setattr(o, 'hide_render', True) for o in tree(SPIN[1].parent)]; look(Vector((.12 + .12 * u, .22, 1.02)) + hd(1.5), (DX, .0, .72), 35, 5.6, c3); lt(Vector((2.2, .7, 1.6)), c3, COLD, 34, .4); lt(Vector((.4, -.5, 1.2)), c3, COLD, 8., .5)
         else:             # the chair faces us; at head height only a green light. The girl is there, almost not visible
             c = put(GH, (DX - .02, -.0, 1.20), -math.pi / 2); act(GH, f, STILL, (0, .02), (.28 - .30 * ease(we(10, -1), J - 4, f), 0, .06), blink=False, seed=4); z = ease(0, 1, u); gz = ease(ws(10, 0) - 6, J - 6, f); [setattr(q.data, 'energy', .25) for q in SCRL]; FILL.data.energy = 3; look(Vector((.12 + .40 * z, -.02, 1.19)) + hd(.6), (DX, -.0, 1.02 + .13 * z), 40, 4, c); lt(c + Vector((.45, .35, .25)), c, COLD, 3., .25); lt(c + Vector((.35, -.5, .1)), c, COLD, 1.6, .2); lt(c + Vector((-.10, .13, -.02)), c, (.05, 1, .28), .002 + .055 * gz, .02); LFL.data.energy = .2
     elif n in ('led', 'two_led'):
@@ -227,6 +228,7 @@ def pose(f):
     elif n in ('scare', 'g_sad'):
         c = put(GH, GP); hide(1); [setattr(o, 'hide_render', True) for o in tree(MON[2])]
         if n == 'scare': GH.paint(P0, lips=(.13, .09, .10), dark=1., blush=0, dead=1., veins=.5); act(GH, f, SCREAM, (0, .05, .05), (-.02, .03 * math.sin(f * 2.1), -.09 + .05 * math.sin(f * 1.6)), blink=False); c = eyew(GH); d = .43 - .07 * u; look(c + Vector((0, -d, -.03)), c + Vector((0, 0, -.014)), 40, 5, c + Vector((0, -.06, 0))); lt(c + Vector((-.25, -.6, -.45)), c, (.10, 1, .35), 1.9, .2); lt(c + Vector((.4, -.45, .4)), c, (.65, .85, 1), 5., .2); lt(c + Vector((.4, .5, .2)), c, COLD, 14, .3)
+        elif os.environ.get('COVER'): GH.paint(P0, lips=(.20, .10, .11), dark=.95, blush=0, dead=.6, veins=.35, tearful=.5); act(GH, f, mixx((FEAR, .55), (WRONG, .55)), (0, .03), (.10, .0, .10), blink=False, seed=7); fl(c, 0, .75, 1.2, 1.6); lt(c + Vector((-.5, -.5, -.2)), c, (.70, .85, 1), 3.5, .25); shoot(eyew(GH), Vector((0, -.86, -.02)), 60, (0, 0, -.05))
         else: GH.paint(P0, lips=(.26, .15, .15), dark=.65, blush=.06, tearful=.9); act(GH, f, mixx((SAD, .9), (KIND, .10)), (.02, .02), (.06, -.05 + .04 * math.sin(t * .8), .05), 'girl', .55, nerve=.4, seed=7); tears(GH, u); fl(c, 0, .62, .8, .8); lt(c + Vector((-.55, -.5, .35)), c, (.70, .82, 1), 3.2, .3); shoot(eyew(GH), Vector((.02, -.98 + .16 * u, .0)) + hd(.6), 66, (0, 0, -.025))
     elif n == 'h_call2': c = T(mixx((SAD, .9), (FEAR, .35)), (0, .03), (.05, .04 * math.sin(t), .04), 'caller', .60, nerve=.9, seed=8); TA.paint(P0, lips=(.24, .14, .14), dark=.75, blush=.04, tearful=1.); hide(1); tears(TA, u); fl(c, 0, .60, .8, 1.); lt(c + Vector((-.55, -.5, .35)), c, (.70, .82, 1), 3., .3); shoot(eyew(TA), Vector((-.01, -.90 + .13 * u, -.01)) + hd(.6), 66, (0, 0, -.025))
     elif n[0] == 'r':                                                # Riya

@@ -115,7 +115,7 @@ const Title: React.FC = () => {
   ) : null;
 };
 
-/** The viewer decides (owner's reference, 31 Dec 2026): two answers slam in on the last question, comment prompt under them. */
+/** The viewer decides (owner's reference, 31 Dec 2026): two answers slam in on the last question. */
 const Choice: React.FC = () => {
   const frame = useCurrentFrame();
   const rows: [number, string, string, string, string][] = [
@@ -124,9 +124,8 @@ const Choice: React.FC = () => {
   ];
   const out = interpolate(frame, [wk(15, 8) - 4, wk(15, 8) + 6], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   if (frame < rows[0][0] || out <= 0) return null;
-  const c = interpolate(frame, [wk(15, 5), wk(15, 5) + 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return (
-    <div style={{position: 'absolute', left: 90, right: 90, top: 880, opacity: out}}>
+    <div style={{position: 'absolute', left: 90, right: 90, top: 130, opacity: out}}>
       {rows.map(([a, k, w1, w2, col]) => {
         const p = interpolate(frame - a, [0, 5, 9], [0, 1.06, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
         return (
@@ -136,7 +135,6 @@ const Choice: React.FC = () => {
           </div>
         );
       })}
-      <div style={{opacity: c, textAlign: 'center', fontFamily: HIND, fontWeight: 800, fontSize: 52, color: '#fff', textShadow: '0 4px 16px #000'}}>A ya B? Comment karo</div>
     </div>
   );
 };
