@@ -25,7 +25,13 @@
   "He grew up to be the mayor of Stuttgart. And he became friends with the sons of Patton and Montgomery, the men his father had fought.",
   "Follow. Every story here is true. And when Hitler himself was gone… Stalin hid the proof."
  ],
- "spoken": {"14th.": "fourteenth", "1944.": "nineteen forty four", "A,": "A", "B,": "B", "C,": "C"},
+ "spoken": {
+  "14th.": "fourteenth",
+  "1944.": "nineteen forty four",
+  "A,": "A",
+  "B,": "B",
+  "C,": "C"
+ },
  "structure": {
   "status": "DRAFT 1 Jan 2027, waiting for the owner's OK before any voice is made",
   "series": "FINAL HOURS #20",
@@ -38,15 +44,52 @@
   },
   "bigQuestion": "Why did Hitler kill his own hero, and how did the truth get out?",
   "loops": [
-   {"opens": 1, "question": "What happened to the boy who knew? (master loop)", "closes": 18},
-   {"opens": 3, "question": "Why would Hitler want him dead?", "closes": 4},
-   {"opens": 6, "question": "What is the quieter way?", "closes": 8},
-   {"opens": 9, "question": "How long does he have?", "closes": 11},
-   {"opens": 12, "question": "Will the family stay silent?", "closes": 18},
-   {"opens": 13, "question": "What happened in the car?", "closes": 14},
-   {"opens": 20, "question": "Why did Stalin hide the proof? (Bunker Short)", "closes": "Bunker Short"}
+   {
+    "opens": 1,
+    "question": "What happened to the boy who knew? (master loop)",
+    "closes": 18
+   },
+   {
+    "opens": 3,
+    "question": "Why would Hitler want him dead?",
+    "closes": 4
+   },
+   {
+    "opens": 6,
+    "question": "What is the quieter way?",
+    "closes": 8
+   },
+   {
+    "opens": 9,
+    "question": "How long does he have?",
+    "closes": 11
+   },
+   {
+    "opens": 12,
+    "question": "Will the family stay silent?",
+    "closes": 18
+   },
+   {
+    "opens": 13,
+    "question": "What happened in the car?",
+    "closes": 14
+   },
+   {
+    "opens": 20,
+    "question": "Why did Stalin hide the proof? (Bunker Short)",
+    "closes": "Bunker Short"
+   }
   ],
-  "quiz": {"line": 10, "question": "How long did he say he had left?", "options": ["One day", "One hour", "Fifteen minutes"], "answer": "C"},
+  "quiz": {
+   "line": 10,
+   "question": "How long did he say he had left?",
+   "options": [
+    "One day",
+    "One hour",
+    "Fifteen minutes"
+   ],
+   "answer": "C"
+  },
   "pinnedComment": "Quiz: what did Hitler send to the funeral? A) nothing B) a huge wreath C) a medal",
   "skyscraper": {
    "bigger": "most videos tell the general's death; ours is the lie afterwards, and the boy who broke it",
@@ -76,7 +119,14 @@
    "winstonchurchill.org (Churchill, House of Commons, January 1942)",
    "Wikipedia: Manfred Rommel (mayor, Patton IV and David Montgomery)"
   ],
-  "verifyBeforeVoice": ["wording of Churchill's remark", "what the newspapers printed as the cause", "Manfred at the funeral", "20 minutes until the phone call", "open the primary pages: only search summaries were readable here"],
-  "cta": "Bunker FINAL HOURS #19"
+  "verifyBeforeVoice": [
+   "wording of Churchill's remark",
+   "what the newspapers printed as the cause",
+   "Manfred at the funeral",
+   "20 minutes until the phone call",
+   "open the primary pages: only search summaries were readable here"
+  ],
+  "cta": "Bunker FINAL HOURS #19",
+  "storyboard": "docs/storyboards/rommel.md"
  }
 }

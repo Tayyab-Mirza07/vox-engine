@@ -71,6 +71,8 @@ Remotion project that turns a script into vertical shorts for the owner's YouTub
 - **Motion blur on camera moves (owner, 29 Dec 2026):** from the next video on, every fast zoom in/out, pan and whip transition gets real motion blur like After
   Effects (180° shutter: blur along the direction of movement, radial on zooms), and none while the camera is slow or still, so text and captions stay sharp.
   MH370 Part 2 only has a soft overall blur on fast moves and stays as it is (owner: "abhi rehne do"). Test it on one zoom first and check the render time.
+- **Storyboard for every video (owner, 1 Jan 2027, Chronos and Khaufzada):** the script always comes with a shot-by-shot storyboard: picture, ONE camera move, sound and time per shot
+  (new picture every ~3-5 s), plus camera, light and limits. Save it as `docs/storyboards/<ep>.md` (example: `rommel.md`), show it to the owner with the script, and wait for the OK before voice and rendering.
 - Every script uses a strong hook, re-hooks (roughly every 40–60 s, e.g. a question or "what he did next…"),
   tension → release, a clear payoff, and ends with a CTA that sends viewers to earlier Shorts on the channel
   (show their thumbnails; stills taken from our own rendered videos). 5W1H covered. Record the structure in the episode's `script.json` (`structure` key).
