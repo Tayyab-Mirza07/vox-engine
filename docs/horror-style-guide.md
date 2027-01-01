@@ -66,3 +66,11 @@ Style only, never copy story, characters or lines (zombie family film, 98 s; the
 - Choice at the end: two big cards A (yellow) / B (green) with a verb, each over a picture of that option, then "A ya B? Comment karo". The scare is the very LAST frame ("Nau."), so the film loops.
 - Dark grey-green picture, but the faces and eyes stay readable; signs and packets in the set make the place feel real.
 Use for us: A/B card on the last question (first used in Raat ki Call); one story with a spoken countdown; one story told only in dialogue, POV with hands (needs a hand rig first); scare on the last frame as a test.
+
+## Ref: Kaagaz Lab "Sadak pe koi pada hai. Rukoge?" (owner, 1 Jan 2027; 197K subs with 27 videos, Shorts at 66M / 11M / 8.1M views)
+Formula only, never their stories, characters, logo or title layout.
+1. Title and first frame = a situation + one 1–2 word question to the viewer ("RUKOGE?", "KHEENCHOGE?", "GHAR JAOGE?").
+2. The two choices stay on screen the whole time; the wrong one is struck out when the story proves it.
+3. The viewer knows more than the characters: a family refuses to stop, while the phone beside the injured boy rings "Mummy" and his own mother is calling him from their car.
+4. A visible countdown (traffic light 52 → 21 → 02). 5. No narrator: dialogue only, a speaker name in its own colour in front of every caption.
+6. A cut about every 3 s, big-eyed faces close up, hands and phones in the foreground. 7. Flat cartoon shading with outlines. 8. About 2:10 long, one real fact card (they use true facts; ours is fiction, so no fact cards).
