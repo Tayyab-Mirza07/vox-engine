@@ -1,0 +1,82 @@
+{
+ "title": "Hitler Killed His Own Hero",
+ "gap": 0.12,
+ "tail": 1.2,
+ "lines": [
+  "Hitler forced his most famous general to die. Then he gave him a hero's funeral.",
+  "The whole country was told a lie. But one person in that house knew the truth: a fifteen-year-old boy.",
+  "The general was Erwin Rommel. The Desert Fox. Even Churchill had called him a great general.",
+  "So why would Hitler want him dead?",
+  "July 1944. A bomb goes off beside Hitler. He survives, and hunts down everyone behind it. Then, one name comes up. Rommel.",
+  "How much did he really know? Historians still argue. Hitler didn't wait for an answer.",
+  "But you can't hang a national hero. People would ask why. So Hitler needed a quieter way.",
+  "October 14th. Rommel is at home, healing from a real war wound. At noon, a dark car stops outside. Two generals step out.",
+  "They give him a choice. A trial for treason. Or poison, today. Choose the poison, and his family will be safe.",
+  "He goes upstairs to tell his wife. Then he tells his son, Manfred, how long he has left to live.",
+  "How long? Your guess. A, one day. B, one hour. C, fifteen minutes.",
+  "It's C. Fifteen minutes. The house is already surrounded.",
+  "And there's one more condition. If the family ever says a word, the deal is off.",
+  "He puts on his old Africa jacket. Manfred walks him to the car. The door closes.",
+  "About twenty minutes later, the phone rings. The Field Marshal is dead.",
+  "A doctor who saw the body later said he was made to write: heart attack. The public was told it was his war wounds.",
+  "Four days later, a state funeral. Flags, soldiers, and a huge wreath from Hitler. A speaker says: his heart belonged to the Führer.",
+  "And the boy who knew everything has to stand there, and stay silent.",
+  "Remember him? Six months later, Germany is collapsing, and Manfred is a prisoner of the Allies. Now, he tells them everything.",
+  "He grew up to be the mayor of Stuttgart. And he became friends with the sons of Patton and Montgomery, the men his father had fought.",
+  "Follow. Every story here is true. And when Hitler himself was gone… Stalin hid the proof."
+ ],
+ "spoken": {"14th.": "fourteenth", "1944.": "nineteen forty four", "A,": "A", "B,": "B", "C,": "C"},
+ "structure": {
+  "status": "DRAFT 1 Jan 2027, waiting for the owner's OK before any voice is made",
+  "series": "FINAL HOURS #20",
+  "oneLiner": "Hitler forced his most famous general to die, then gave him a hero's funeral.",
+  "hookCheck": {
+   "simple": "15 words, two short sentences, no date",
+   "stakes": "a man is forced to die by his own leader",
+   "subject": "Hitler is the first word; Hitler and Rommel both in frame 1",
+   "curiosity": "Why kill your own hero, and why honour him after? Still open at 0:04"
+  },
+  "bigQuestion": "Why did Hitler kill his own hero, and how did the truth get out?",
+  "loops": [
+   {"opens": 1, "question": "What happened to the boy who knew? (master loop)", "closes": 18},
+   {"opens": 3, "question": "Why would Hitler want him dead?", "closes": 4},
+   {"opens": 6, "question": "What is the quieter way?", "closes": 8},
+   {"opens": 9, "question": "How long does he have?", "closes": 11},
+   {"opens": 12, "question": "Will the family stay silent?", "closes": 18},
+   {"opens": 13, "question": "What happened in the car?", "closes": 14},
+   {"opens": 20, "question": "Why did Stalin hide the proof? (Bunker Short)", "closes": "Bunker Short"}
+  ],
+  "quiz": {"line": 10, "question": "How long did he say he had left?", "options": ["One day", "One hour", "Fifteen minutes"], "answer": "C"},
+  "pinnedComment": "Quiz: what did Hitler send to the funeral? A) nothing B) a huge wreath C) a medal",
+  "skyscraper": {
+   "bigger": "most videos tell the general's death; ours is the lie afterwards, and the boy who broke it",
+   "countable": "fifteen minutes left, then the phone at about twenty",
+   "character": "Manfred Rommel, 15"
+  },
+  "ladder": {
+   "reporter": "dates only where needed: July, 14 October, four days, six months",
+   "illusionist": "(1) a hero, then a suspect; (2) a murderer's wreath at the victim's funeral",
+   "champion": "Manfred: line 2, 10, 14, 18, and pays off in 19-20",
+   "architect": "peak = the car door and silence before the phone rings",
+   "translator": "no ranks, no plot names; treason offer explained as one choice",
+   "maestro": "faces + headline frame 1, quiz, 'every story here is true'"
+  },
+  "direction": {
+   "story": "two faces -> boy at the window -> desert -> bomb smoke -> name on a list -> dark car -> two hats on the table -> stairs -> QUIZ clock -> surrounded house -> jacket -> PEAK car door, silence, empty road -> phone -> typed false report -> funeral drums, wreath -> boy alone in the crowd -> Allied desk, lamp -> Stuttgart -> CTA",
+   "light": "grey autumn day outside, one warm lamp in the house; the house gets colder after the door closes",
+   "camera": "slow push-ins; one fast whip (desert to Berlin) with 180-degree motion blur",
+   "sound": "car on gravel, clock ticking from the quiz, door, 2 s near silence, old phone, drums, typewriter"
+  },
+  "respect": "The death and the poison are never shown; no swastikas, flags with symbols, armbands or badges; Rommel served Hitler for years and is not called a resistance hero; faceless figures for the generals, wife and son.",
+  "sources": [
+   "Manfred Rommel's account (The Rommel Papers), retold at eyewitnesstohistory.com, HistoryNet, rupertcolley.com",
+   "USHMM encyclopedia: Erwin Rommel (why Hitler chose a quiet way)",
+   "Planet Wissen: Rommels Tod; Juedische Allgemeine (Manfred's statement, April 1945)",
+   "HistoryNet: Rommel's Last Day (doctor's 1960 statement, witnesses' reliability)",
+   "winstonchurchill.org (Churchill, House of Commons, January 1942)",
+   "Wikipedia: Manfred Rommel (mayor, Patton IV and David Montgomery)"
+  ],
+  "verifyBeforeVoice": ["wording of Churchill's remark", "what the newspapers printed as the cause", "Manfred at the funeral", "20 minutes until the phone call", "open the primary pages: only search summaries were readable here"],
+  "cta": "Bunker FINAL HOURS #19"
+ }
+}
