@@ -1,5 +1,5 @@
 """Storyboard pictures of the cab story: blender-env/bin/python scripts/cab3d/scenes.py SCENE OUT.png [percent] [samples]   (SCENE = 1..8)"""
-import sys, os; N, OUT = sys.argv[1], sys.argv[2]; PC = int(sys.argv[3]) if len(sys.argv) > 3 else 50; SPP = int(sys.argv[4]) if len(sys.argv) > 4 else 10
+import sys, os; MAIN = __name__ == '__main__'; N, OUT = sys.argv[1:3] if MAIN else ('', ''); PC = int(sys.argv[3]) if MAIN and len(sys.argv) > 3 else 50; SPP = int(sys.argv[4]) if MAIN and len(sys.argv) > 4 else 10
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from cast import *; import random; HERE = os.path.dirname(os.path.abspath(__file__))
 def img(name, f, k=1.):
     m = bpy.data.materials.new(name); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.clear(); o = n.new('ShaderNodeOutputMaterial'); e = n.new('ShaderNodeEmission'); t = n.new('ShaderNodeTexImage'); t.image = bpy.data.images.load(f'{HERE}/tex/{f}'); l.new(t.outputs[0], e.inputs[0]); e.inputs[1].default_value = k; l.new(e.outputs[0], o.inputs[0]); return m
@@ -35,7 +35,7 @@ def lamp(p, q, c, w, size=.15, spot=0):
     d = bpy.data.lights.new('l', 'SPOT' if spot else 'AREA'); d.energy = w; d.color = c
     if spot: d.spot_size = spot; d.spot_blend = .25; d.shadow_soft_size = size
     else: d.size = size
-    o = bpy.data.objects.new('l', d); sc.collection.objects.link(o); o.location = p; o.rotation_euler = (Vector(q) - Vector(p)).to_track_quat('-Z', 'Y').to_euler(); return o
+    o = bpy.data.objects.new('l', d); sc.collection.objects.link(o); LAMPS.append(o); o.location = p; o.rotation_euler = (Vector(q) - Vector(p)).to_track_quat('-Z', 'Y').to_euler(); return o
 SOD, PHO, GRN, MOON, RED = (1, .42, .09), (.55, .80, 1), (.35, 1, .62), (.30, .48, 1), (1, .035, .02)
 def night(sgn=1, y=5.2, seed=5, lampx=.75):       # an empty road: bare trees, fog, one street lamp
     R = random.Random(seed); Y = lambda d: sgn * (y + d); [quad([(-9, Y(.6), a), (9, Y(.6), a), (9, Y(.6), b), (-9, Y(.6), b)], flat(f'sk{k}', c)) for k, (a, b, c) in enumerate([(-1, .6, (.004, .006, .010))] + [(.6 + i * .05, .65 + i * .05, tuple(np.array((.018, .026, .034)) * (.25 + .75 * math.exp(-((i * .05 - .40) / .33) ** 2)))) for i in range(36)] + [(2.4, 9, (.0045, .0065, .0085))])]; RN = flat('rain', (.050, .065, .080)); [quad([(x, Y(-2), z), (x + .005, Y(-2), z), (x + .005 - L * .12, Y(-2), z - L), (x - L * .12, Y(-2), z - L)], RN) for x, z, L in [(R.uniform(-3, 3), R.uniform(.5, 2.6), R.uniform(.08, .22)) for _ in range(260)]]
@@ -48,12 +48,14 @@ def night(sgn=1, y=5.2, seed=5, lampx=.75):       # an empty road: bare trees, f
 def s1():
     sana((.045, .0, 1.06), yaw=-.16, tilt=-.05, gaze=(.10, -.10), mouth=(.0095, .0055)); ghost((.325, .05, 1.055), yaw=-.30, tilt=-.14, pitch=.07, gaze=(-.30, .0)); driver((-.285, -.83, .985), yaw=.16, pitch=.10, gaze=(.80, .45)); lap(.035, KU); lap(.335, GDR); cabin(); night(lampx=-.55)
     lamp((-.045, -.27, .79), (.045, -.06, 1.06), PHO, .55, .07); lamp((-.14, -1.40, .66), (-.28, -.92, .98), (1, .30, .10), .62, .06); lamp((.10, -.62, 1.10), (.285, -.06, 1.06), (.60, .85, .90), .62, .03); lamp((.70, -.10, 1.34), (.33, .05, 1.10), MOON, .7, .05); lamp((-.1, 1.9, 1.75), (.1, .2, 1.1), MOON, 26, .4); look((-.075, -2.12, 1.14), (-.035, 0, 1.03), 45)
+STROKES = []
 def s2_old():       # the fogged window: a finger nobody sees writes UTAR
     cabin(front=False); lap(-.36, KU); sana((-.36, .0, 1.06), yaw=-.24, tilt=-.06, gaze=(-.95, .10), mouth=(.021, .019), brow=.030, phone=False); arm(empty((-.36, 0, 1.06)), [(.13, .02, -.29), (.17, -.14, -.46), (.02, -.20, -.34)], KU, SK1, (-.5, 0, 1), across=(.8, .5, .2))
     X = -.830; fog = flat('fog', (.050, .078, .090)); dk = flat('wr', (.0015, .002, .004)); quad([(X, -.86, 1.04), (X, .20, 1.04), (X, .20, 1.35), (X, -.86, 1.35)], fog); sdf(lambda Q: np.maximum(rbox(Q, (X, -.33, 1.195), (.016, .555, .185), .015), -rbox(Q, (X, -.33, 1.195), (.1, .520, .150), .05)), (X - .03, -.92, 1.0), (X + .03, .26, 1.46), .008, BODY, None, .005); box((-.83, -.30, .84), (.030, .60, .045), SEATB, .03, line=.005, res=.013); box((-.80, -.52, .90), (.012, .07, .016), toon.toon('hnd', (.45, .45, .52), rim=.8), .012, line=.003, res=.006)
     R = random.Random(2); [add([(X + .002, y + a * C_(t), z + a * S_(t)) for t in np.linspace(0, 6.283, 20, endpoint=False)], [tuple(range(20))], flat(f'fo{i}', (.056 + .008 * (i % 3), .086 + .008 * (i % 3), .098 + .008 * (i % 3))), None, 0) for i in range(26) for y, z, a in [(R.uniform(-.80, .14), R.uniform(1.09, 1.32), R.uniform(.015, .05))]]
     U = [[(0, 1), (.02, .25), (.25, 0), (.55, .10), (.62, 1)], [(.0, 1), (.7, .97)], [(.36, 1), (.33, 0)], [(.0, 0), (.33, 1), (.66, 0)], [(.14, .36), (.54, .40)], [(.05, 0), (.03, 1)], [(.03, 1), (.48, .92), (.50, .62), (.05, .52)], [(.18, .52), (.58, 0)]]; of = [0, .92, .92, 1.84, 1.84, 2.76, 2.76, 2.76]; H, W0 = .160, -.535
-    for st, o in zip(U, of): P = [(X + .010, W0 + (o + x) * .134, 1.125 + z * H) for x, z in st]; a = np.array(P); sdf(lambda Q: np.maximum(poly(Q, P, .0125, .012), np.abs(Q[..., 0] - X - .010) - .004), a.min(0) - .025, a.max(0) + .025, .0032, dk, None, 0)
+    STROKES.clear()
+    for st, o in zip(U, of): n_ = len(TRACK); P = [(X + .010, W0 + (o + x) * .134, 1.125 + z * H) for x, z in st]; a = np.array(P); sdf(lambda Q: np.maximum(poly(Q, P, .0125, .012), np.abs(Q[..., 0] - X - .010) - .004), a.min(0) - .025, a.max(0) + .025, .0032, dk, None, 0); STROKES.append(TRACK[n_:])
     for y, z, L in ((-.495, 1.125, .045), (-.365, 1.125, .060), (-.286, 1.125, .035), (-.085, 1.125, .050)): P = [(X + .010, y, z), (X + .010, y + .002, z - L)]; sdf(lambda Q: cap(Q, *P, .004, .006), (X, y - .02, z - L - .02), (X + .02, y + .02, z + .02), .0025, dk, None, 0)
     look((.66, -1.50, 1.17), (-.60, -.26, 1.06), 41)
 def s3():       # the phone under the seat
@@ -105,8 +107,8 @@ def s2():       # the fogged window: UTAR, and the hand that wrote it is still o
 def s4():       # click: only his eyes in the mirror
     cabin(front=True, rear=True); driver((-.285, -.83, .985), yaw=.50, pitch=-.20, tilt=0, gaze=(.1, .35), lid=.26, wheel=False); box((0, -1.42, .84), (.86, .10, .12), BODY, .06, line=.006, res=.014); night(-1, 6.0, 9, .9); C = (.10, -.62, 1.17); M = (.035, -1.36, 1.305); mirror(M, (.150, .047), C, (-.27, -.94, 1.012)); box((.035, -1.375, 1.41), (.012, .012, .06), BODY, .008, line=.003, res=.005)
     lamp((-.30, -1.34, .74), (-.27, -.94, 1.02), (1, .42, .16), .55, .05); lamp((-.02, -1.30, 1.22), (-.27, -.94, 1.02), RED, .8, .03); lamp((.3, -.5, 1.38), (.03, -1.36, 1.32), MOON, .25, .1); look(C, (.030, -1.36, 1.292), 57)
-globals()['s' + N]()
+if MAIN: globals()['s' + N]()
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs[0].default_value = (.010, .014, .022, 1); w.node_tree.nodes['Background'].inputs[1].default_value = .35
 sc.render.engine = 'CYCLES'; c = sc.cycles; c.device = 'CPU'; c.samples = SPP; c.use_denoising = True; c.max_bounces = 3; c.transparent_max_bounces = 40; c.use_adaptive_sampling = False; c.pixel_filter_type = 'BLACKMAN_HARRIS'; c.filter_width = 1.4
 sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = 1080, 1920, PC; sc.render.threads_mode = 'FIXED'; sc.render.threads = int(os.environ.get('THREADS', 2)); sc.view_settings.view_transform = 'Standard'; sc.view_settings.exposure = .45; sc.render.filepath = OUT
-import time; t = time.time(); bpy.ops.render.render(write_still=True); print('render', round(time.time() - t, 1))
+if MAIN: import time; t = time.time(); bpy.ops.render.render(write_still=True); print('render', round(time.time() - t, 1))

@@ -5,11 +5,34 @@ bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; import
 # ---------- colours ----------
 WARMK = Vector((-.15, -.80, -.45)).normalized()                    # the phone and the dashboard light the faces from below
 SK1 = toon.toon('sana', (.60, .315, .175), key=Vector((-.10, -.85, -.20)).normalized(), sh=(.46, .36, .58), rim=.9); SK2 = toon.toon('driver', (.42, .205, .105), key=Vector((.55, -.70, -.05)).normalized(), sh=(.36, .32, .58), rim=.7)
-GH = toon.toon('ghost', (.40, .45, .41), dirt=.62, wet=.35, rough=.45); HA = toon.toon('hair', (.020, .012, .020), rim=.55, rimc=(.35, .45, 1), ao=.2); GHA = toon.toon('ghair', (.012, .014, .016), rough=.62, wet=0, dirt=.5)
+GH = toon.toon('ghost', (.40, .45, .41), dirt=.62, wet=.35, rough=.45); HA = toon.toon('hair', (.020, .012, .020), rim=.55, rimc=(.35, .45, 1), ao=.2); GHA = toon.toon('ghair', (.010, .012, .014), rough=.55, wet=0, dirt=.5)
 KU = toon.toon('kurta', (.50, .035, .085), sh=(.38, .30, .60), rim=.8, key=Vector((-.10, -.85, -.10)).normalized()); DU = toon.toon('dup', (.80, .72, .60), sh=(.45, .42, .68), rim=.8); SH = toon.toon('shirt', (.035, .045, .065), rim=.6, key=Vector((.55, -.7, .1)).normalized()); CAPM = toon.toon('cap', (.28, .10, .05), rim=.6, key=Vector((.55, -.7, .25)).normalized())
 SEAT = toon.toon('seat', (.070, .055, .115), rim=.5, ao=.7); SEATB = toon.toon('seatb', (.11, .085, .17), rim=.5, ao=.7); BODY = toon.toon('body', (.050, .042, .080), rim=.35, ao=.7); ROOF = toon.toon('roof', (.115, .090, .150), key=Vector((0, -.3, -.95)).normalized(), rim=.1, ao=.8); GDR = toon.toon('gdress', (.040, .030, .034), dirt=.6, rough=.85); BK = flat('bk', (.0015, .001, .0015)); GREY = toon.toon('stub', (.20, .16, .15), rim=.1)
+# ---------- live faces: each group of face parts is built once per value, then only shown or hidden ----------
+ACTORS, ARMS, LAMPS = [], [], []
+class Actor:
+    def __init__(s, kind, root, head, F, groups, **v): s.kind, s.r, s.h, s.F, s.groups, s.v, s.cache, s.now = kind, root, head, F, groups, {}, {}, {}; s.rot, s.loc = tuple(head.rotation_euler), tuple(root.location); s.off = False; ACTORS.append(s); s.set(**v)
+    def set(s, **v):
+        q = dict(gaze=.07, lid=.16, brow=.006, w=.0015, h=.0022)
+        for k, x in v.items(): s.v[k] = tuple(round(y / q[k]) * q[k] for y in x) if k == 'gaze' else round(x / q[k]) * q[k] if k in q else x
+        for g, (keys, fn) in s.groups.items():
+            key = (g,) + tuple(s.v[k] for k in keys)
+            if key not in s.cache: n = len(TRACK); fn(**{k: s.v[k] for k in keys}); s.cache[key] = TRACK[n:]
+            if s.now.get(g) != key:
+                for o in s.cache.get(s.now.get(g), []): o.hide_render = True
+                for o in s.cache[key]: o.hide_render = s.off
+                s.now[g] = key
+    def parts(s):
+        out, todo = [], [s.r]
+        while todo: o = todo.pop(); out.append(o); todo += list(o.children)
+        return out
+    def hide(s, off=True):
+        if s.off == off: return
+        s.off = off; live = {id(o): k for k, q in s.cache.items() for o in q}
+        for o in s.parts(): k = live.get(id(o)) or next((k for k, q in s.cache.items() if o in q), None); o.hide_render = off or (k is not None and s.now[k[0]] != k)
 # ---------- the girl: Sana ----------
 def arm(r, P, m, skin, fing, R=(.050, .042, .030), spread=.016, L=.055, fr=1., across=(0, 0, 1)):
+    ARMS.append(r)
     """sleeve through shoulder, elbow, wrist + a simple hand; fing = direction of the fingers, across = knuckle line"""
     P = [np.array(p, float) for p in P]; a = np.array(P); sdf(lambda Q: su(cap(Q, P[0], P[1], R[0], R[1]), cap(Q, P[1], P[2], R[1], R[2]), .03), a.min(0) - .08, a.max(0) + .08, .0070, m, r, .004)
     f = np.array(fing, float); f /= np.linalg.norm(f); x = np.array(across, float); x /= np.linalg.norm(x); d = P[2] - P[1]; d /= np.linalg.norm(d); g = P[2] + d * .035
@@ -19,10 +42,14 @@ def sana(at, yaw=0., tilt=0., pitch=.03, gaze=(.55, .05), mouth=(.0175, .0125), 
     SK1, KU, DU, HA = pal['skin'], pal['kurta'], pal['dup'], pal['hair']
     r = empty(at); h = empty((0, 0, 0), r, (pitch, tilt, yaw)); skull = lambda Q: su(su(ell(Q, (0, .005, .030), (.112, .112, .118)), ell(Q, (0, -.022, -.052), (.083, .078, .078)), .05), ell(Q, (0, -.040, -.112), (.030, .030, .022)), .035)
     sk = lambda Q: su(su(skull(Q), ell(Q, (0, -.118, -.028), (.013, .016, .012)), .018), np.minimum(ell(Q, (.113, .012, -.015), (.014, .024, .032)), ell(Q, (-.113, .012, -.015), (.014, .024, .032))), .008); F = Face(sk, SK1, h)
-    for sd in (-1, 1):
-        F.eye(sd * .045, .008, .0270, .0262, gaze=gaze, iris=iris, ir=.58, low=.06, lash=BK, lid=lid); F.line([(sd * (.020 + .050 * u), .043 + .020 * glasses + .009 * S_(math.pi * u * .9) + brow * .6 * (1 - u)) for u in np.linspace(0, 1, 6)], [.0036, .0052, .0056, .0050, .0040, .0022], BK, .001); sdf(lambda Q: ell(Q, (sd * .112, -.004, -.056), (.008, .008, .010)), (sd * .112 - .02, -.03, -.08), (sd * .112 + .02, .02, -.03), .0015, toon.toon('gold', (.9, .55, .10), rim=.5), h, .0016)
-    if smile: F.line([(-.034, -.066), (-.018, -.078), (0, -.082), (.018, -.078), (.034, -.066)], [.0012, .0024, .0027, .0024, .0012], BK)
-    else: F.mouth(.002, -.078, *mouth)
+    for sd in (-1, 1): sdf(lambda Q: ell(Q, (sd * .112, -.004, -.056), (.008, .008, .010)), (sd * .112 - .02, -.03, -.08), (sd * .112 + .02, .02, -.03), .0015, toon.toon('gold', (.9, .55, .10), rim=.5), h, .0016)
+    def eyes(gaze, lid): [F.eye(sd * .045, .008, .0270, .0262, gaze=gaze, iris=iris, ir=.58, low=.06, lash=BK, lid=min(lid, .97)) for sd in (-1, 1)]
+    def brows(brow): [F.line([(sd * (.020 + .050 * u), .043 + .020 * glasses + .009 * S_(math.pi * u * .9) + brow * .6 * (1 - u)) for u in np.linspace(0, 1, 6)], [.0036, .0052, .0056, .0050, .0040, .0022], BK, .001) for sd in (-1, 1)]
+    def lips(w, h, smile):
+        if smile and h < .004: F.line([(-.034, -.066), (-.018, -.078), (0, -.082), (.018, -.078), (.034, -.066)], [.0012, .0024, .0027, .0024, .0012], BK)
+        elif h < .003: F.line([(-.018, -.080), (0, -.077), (.018, -.080)], [.0010, .0024, .0010], toon.toon('lipl', (.16, .04, .05), rim=0))
+        else: F.mouth(.002, -.078, max(w, .006), h)
+    act = Actor('sana', r, h, F, dict(eyes=(('gaze', 'lid'), eyes), brows=(('brow',), brows), lips=(('w', 'h', 'smile'), lips)), gaze=gaze, lid=lid, brow=brow, w=mouth[0], h=0 if smile else mouth[1], smile=smile)
     if glasses:
         for sd in (-1, 1): y = F.y(sd * .047, .010) - .028; w = [(sd * .047 + .043 * C_(a), y, .008 + .040 * S_(a)) for a in np.linspace(0, 2 * math.pi, 25)]; sdf(lambda Q: np.minimum.reduce([cap(Q, a, b, .0026) for a, b in zip(w, w[1:])]), (sd * .047 - .06, y - .01, -.05), (sd * .047 + .06, y + .01, .06), .0018, BK, h, 0)
         sdf(lambda Q: cap(Q, (-.006, y, .012), (.006, y, .012), .0026), (-.02, y - .01, 0), (.02, y + .01, .025), .0018, BK, h, 0)
@@ -44,10 +71,15 @@ def driver(at, yaw=0., tilt=.05, pitch=0., gaze=(.85, .25), lid=.34, mood='smirk
     SK2, SH, CAPM = skin or globals()['SK2'], shirt or globals()['SH'], cap_ or globals()['CAPM']
     r = empty(at); h = empty((0, 0, 0), r, (pitch, tilt, yaw)); skull = lambda Q: su(su(ell(Q, (0, .01, .030), (.100, .110, .112)), ell(Q, (0, -.018, -.075), (.073, .076, .085)), .05), ell(Q, (0, -.045, -.140), (.034, .030, .026)), .03)
     sk = lambda Q: su(su(skull(Q), cap(Q, (0, -.105, .012), (0, -.135, -.036), .0085, .0165), .016), np.minimum(ell(Q, (.100, .015, -.010), (.015, .026, .036)), ell(Q, (-.100, .015, -.010), (.015, .026, .036))), .008); F = Face(sk, SK2, h)
-    for sd in (-1, 1): F.eye(sd * .040, .010, .0215, .0190, gaze=gaze, lid=lid, iris=(.05, .03, .02), ir=.46 if mood != 'terror' else .30, tilt=-sd * .18, lidm=toon.toon('lid', (.25, .115, .07), rim=.1)); F.line([(sd * (.014 + .054 * u), (.046 + .018 * u) if mood == 'smirk' else (.058 + .010 * S_(math.pi * u)) if mood == 'kind' else (.074 - .022 * u)) for u in np.linspace(0, 1, 5)], [.0062, .0070, .0066, .0050, .0024], BK, .001); F.line([(sd * .030, -.022), (sd * .046, -.028), (sd * .060, -.020)], .0013, toon.toon('bag', (.17, .075, .05), rim=0))
-    if mood == 'terror': F.mouth(0, -.100, .026, .024)
-    elif mood == 'kind': F.line([(-.036, -.084), (-.018, -.096), (0, -.100), (.018, -.096), (.036, -.084)], [.0014, .0024, .0026, .0024, .0014], BK)
-    else: F.line([(-.034, -.096), (-.012, -.098), (.014, -.095), (.036, -.084), (.042, -.078)], [.0016, .0024, .0026, .0022, .0012], BK, .0); 
+    for sd in (-1, 1): F.line([(sd * .030, -.022), (sd * .046, -.028), (sd * .060, -.020)], .0013, toon.toon('bag', (.17, .075, .05), rim=0))
+    def eyes(gaze, lid, mood): [F.eye(sd * .040, .010, .0215, .0190, gaze=gaze, lid=min(lid, .97), iris=(.05, .03, .02), ir=.46 if mood != 'terror' else .30, tilt=-sd * .18 * (lid < .8), lidm=toon.toon('lid', (.25, .115, .07), rim=.1)) for sd in (-1, 1)]
+    def brows(mood): [F.line([(sd * (.014 + .054 * u), (.046 + .018 * u) if mood == 'smirk' else (.058 + .010 * S_(math.pi * u)) if mood in ('kind', 'blank') else (.074 - .022 * u)) for u in np.linspace(0, 1, 5)], [.0062, .0070, .0066, .0050, .0024], BK, .001) for sd in (-1, 1)]
+    def lips(w, h, mood):
+        if h >= .003: F.mouth(0, -.100, max(w, .008), h)
+        elif mood == 'kind': F.line([(-.036, -.084), (-.018, -.096), (0, -.100), (.018, -.096), (.036, -.084)], [.0014, .0024, .0026, .0024, .0014], BK)
+        elif mood == 'smirk': F.line([(-.034, -.096), (-.012, -.098), (.014, -.095), (.036, -.084), (.042, -.078)], [.0016, .0024, .0026, .0022, .0012], BK, .0)
+        else: F.line([(-.030, -.097), (0, -.096), (.030, -.097)], [.0014, .0025, .0014], BK, .0)
+    act = Actor('driver', r, h, F, dict(eyes=(('gaze', 'lid', 'mood'), eyes), brows=(('mood',), brows), lips=(('w', 'h', 'mood'), lips)), gaze=gaze, lid=lid, mood=mood, w=.026, h=.024 if mood == 'terror' else 0)
     for x in np.linspace(-.060, .060, 13) if stubble else ():
         for z in np.linspace(-.150, -.066, 8):
             X, Z = x + random.uniform(-.004, .004), z + random.uniform(-.005, .005)
@@ -65,22 +97,32 @@ def driver(at, yaw=0., tilt=.05, pitch=0., gaze=(.85, .25), lid=.34, mood='smirk
 def ghost(at, yaw=0., tilt=.1, pitch=.07, face='hidden', gaze=(-.55, 0), hand=True):
     op = face != 'hidden'
     r = empty(at); h = empty((0, 0, 0), r, (pitch, tilt, yaw)); sc_ = face == 'scare'; skull = lambda Q: su(su(ell(Q, (0, .005, .032), (.100, .106, .118)), ell(Q, (0, -.018, -.066 - .030 * sc_), (.064, .072, .092 + .030 * sc_)), .05), ell(Q, (0, -.040, -.132 - .062 * sc_), (.024, .027, .022)), .03); F = Face(lambda Q: su(skull(Q), ell(Q, (0, -.098, -.026), (.011, .012, .012)), .016), GH, h)
+    sk_ = next(o for o in TRACK[::-1] if o.data.materials and o.data.materials[0] == GH and o.parent == h); V = np.empty(len(sk_.data.vertices) * 3, 'f4'); sk_.data.vertices.foreach_get('co', V); V = V.reshape(-1, 3); A_ = np.ones(len(V))
+    for sd in (-1, 1): q = np.hypot((V[:, 0] - sd * .041) / .046, (V[:, 2] + .002) / .050); A_ *= np.where(V[:, 1] < 0, 1 - (.93 if face != 'kind' else .50) * np.clip(1.15 - q, 0, 1) ** .55 * (q < 1.15), 1)
+    A_ *= np.where(V[:, 1] < 0, 1 - .45 * np.exp(-((np.abs(V[:, 0]) - .055) / .016) ** 2 - ((V[:, 2] + .070) / .035) ** 2), 1); at_ = sk_.data.attributes.new('soc', 'FLOAT', 'POINT'); at_.data.foreach_set('value', (1 - A_).astype('f4'))      # darkness, so that a hand without this attribute stays pale
+    if 'soc' not in GH.node_tree.nodes:
+        n, l = GH.node_tree.nodes, GH.node_tree.links; t = n.new('ShaderNodeAttribute'); t.name = 'soc'; t.attribute_name = 'soc'; b = next(x for x in n if x.type == 'BSDF_PRINCIPLED'); c0 = b.inputs['Base Color'].links[0].from_socket; i_ = n.new('ShaderNodeMath'); i_.operation = 'SUBTRACT'; i_.inputs[0].default_value = 1; l.new(t.outputs['Fac'], i_.inputs[1]); x = n.new('ShaderNodeVectorMath'); x.operation = 'SCALE'; l.new(c0, x.inputs[0]); l.new(i_.outputs[0], x.inputs['Scale']); l.new(x.outputs[0], b.inputs['Base Color'])
     SOC = toon.toon('soc', (.030, .028, .034), dirt=.3); VN = toon.toon('vein', (.10, .12, .15), dirt=0); k_ = face == 'kind'
     for sd in (-1, 1) if op else (-1,):
-        [F.patch(sd * .041, -.002, a, a * 1.04, toon.toon(f'so{a}', tuple(np.array((.40, .45, .41)) * q), dirt=.3), .0008 + .0003 * n_) for n_, (a, q) in enumerate(((.043, .62), (.039, .36), (.035, .17), (.031, .07)) if not k_ else ((.033, .55),))]
-        F.eye(sd * .041, .002, .0225, .0205 if not sc_ else .0250, gaze=gaze, iris=(.55, .62, .60), ir=.52 if not sc_ else .24, white=(.72, .74, .68) if not sc_ else (.012, .010, .012), pu=.34, lid=.16 if not sc_ else 0, lidm=SOC, hl=.8 if not sc_ else 0)
+        0 and [F.patch(sd * .041, -.002, a, a * 1.04, toon.toon(f'so{a}', tuple(np.array((.40, .45, .41)) * q), dirt=.3), .0008 + .0003 * n_) for n_, (a, q) in enumerate(((.043, .62), (.039, .36), (.035, .17), (.031, .07)) if not k_ else ((.033, .55),))]
         for P in ([(.066, .034), (.074, .052), (.070, .070)], [(.060, -.034), (.066, -.056), (.058, -.078), (.062, -.092)], [(.022, .050), (.028, .070), (.022, .086)], [(.052, -.058), (.044, -.070)]): F.line([(sd * x, z) for x, z in P], [.0016, .0013, .0009, .0005][:len(P)], VN, -.0006)
     if sc_: F.mouth(0, -.124, .033, .064, dead=True); [F.line([(sd * .034, -.100), (sd * .050, -.078), (sd * .058, -.060)], [.0034, .0024, .0006], lit('cut', (.10, .008, .012), .3, .5), -.0004) for sd in (-1, 1)]
-    elif k_: F.line([(-.024, -.090), (-.008, -.088), (.008, -.087), (.024, -.092)], [.0012, .0026, .0026, .0012], lit('gl', (.07, .035, .05)))
-    else: F.line([(-.046, -.066), (-.030, -.084), (0, -.090), (.030, -.084), (.046, -.066)], [.0008, .0024, .0028, .0024, .0008], lit('gl', (.05, .012, .018)))
+    elif not k_: F.line([(-.046, -.066), (-.030, -.084), (0, -.090), (.030, -.084), (.046, -.066)], [.0008, .0024, .0028, .0024, .0008], lit('gl', (.05, .012, .018)))
+    def eyes(gaze, lid):
+        for sd in (-1, 1) if op else (-1,): F.eye(sd * .041, .002, .0225, .0205 if not sc_ else .0250, gaze=gaze, iris=(.55, .62, .60), ir=.52 if not sc_ else .24, white=(.72, .74, .68) if not sc_ else (.012, .010, .012), pu=.34, lid=min(lid, .97), lidm=SOC, hl=.8 if not sc_ else 0)
+    def lips(w, h):
+        if not k_: return
+        if h < .003: F.line([(-.024, -.090), (-.008, -.088), (.008, -.087), (.024, -.092)], [.0012, .0026, .0026, .0012], lit('gl', (.07, .035, .05)))
+        else: F.mouth(0, -.090, max(w, .008), h)
+    act = Actor('ghost', r, h, F, dict(eyes=(('gaze', 'lid'), eyes), lips=(('w', 'h'), lips)), gaze=gaze, lid=.16 if not sc_ else 0, w=.01, h=0)
     top = lambda Q: np.maximum(np.maximum(ell(Q, (0, .018, .040), (.122, .126, .130)), -(ell(Q, (0, -.125, -.040), (.098, .100, .150)) if op else ell(Q, (-.030, -.125, -.050), (.062, .100, .150)))), -.12 - Q[..., 2]); sdf(top, (-.16, -.15, -.15), (.16, .17, .20), .0042, GHA, h)
     R = random.Random(7)       # wet strands: a curtain over her face with a gap at one eye
-    for i in range(30):
-        u = i / 29; x0 = -.112 + .224 * u; gap = -.082 < x0 < -.004; 
+    for i in range(64):
+        u = (i + R.uniform(-.3, .3)) / 63; x0 = -.112 + .224 * u; gap = -.082 < x0 < -.004; 
         if gap and i % 4: continue
         if op and abs(x0) < (.072 if face == 'kind' else .066): continue
         if op: gap = False
-        L = R.uniform(.30, .52) if not gap else R.uniform(.10, .16); y0 = F.y(x0 * .85, .02) if abs(x0) < .09 else -.05; P = [(x0 * .35, -.045, .158), (x0 * .85, y0 - .014, .085), (x0 * 1.02, y0 - .016, -.01), (x0 * (1.05 + R.uniform(-.1, .1)), y0 - .010, -.12), (x0 * 1.05 + R.uniform(-.012, .012), y0 + .005, -.02 - L)]; w = R.uniform(.0065, .0105); a = np.array(P); sdf(lambda Q: poly(Q, P, [w * .7, w, w, w * .8, .0012], .01), a.min(0) - .016, a.max(0) + .016, .0032, GHA, h, .0014)
+        L = R.uniform(.30, .52) if not gap else R.uniform(.10, .16); y0 = F.y(x0 * .85, .02) if abs(x0) < .09 else -.05; P = [(x0 * .35, -.045, .158), (x0 * .85, y0 - .014, .085 + R.uniform(-.022, .022)), (x0 * 1.02 + R.uniform(-.004, .004), y0 - .016, -.01 + R.uniform(-.035, .035)), (x0 * (1.05 + R.uniform(-.1, .1)), y0 - .010, -.12 + R.uniform(-.05, .05)), (x0 * 1.05 + R.uniform(-.012, .012), y0 + .005, -.02 - L)]; w = R.uniform(.0030, .0060); a = np.array(P); sdf(lambda Q: poly(Q, P, [w * .8, w, w, w * .7, .0010], .01), a.min(0) - .012, a.max(0) + .012, .0026, GHA, h, .0006)
     for sd in (-1, 1): sdf(lambda Q: poly(Q, [(sd * .095, .03, .02), (sd * .118, .02, -.16), (sd * .105, .0, -.50)], [.045, .042, .008], .03) + .0035 * np.sin(Q[..., 0] * 170), (sd * .11 - .07, -.06, -.54), (sd * .11 + .07, .10, .08), .0055, GHA, h)
     sdf(lambda Q: su(su(ell(Q, (0, .05, -.44), (.125, .085, .22)), cap(Q, (-.120, .05, -.300), (.120, .05, -.300), .044), .05), cap(Q, (0, .03, -.12), (0, .04, -.27), .030, .05), .05), (-.22, -.08, -.70), (.22, .17, -.07), .0085, GDR, r, .004)
     sdf(lambda Q: np.maximum(np.abs(cap(Q, (0, .035, -.215), (0, .045, -.31), .060, .100)) - .007, np.abs(Q[..., 2] + .262 + .010 * np.sin(Q[..., 0] * 90)) - .046), (-.13, -.08, -.33), (.13, .17, -.19), .0055, toon.toon('coll', (.095, .080, .075), dirt=.7), r, .003)

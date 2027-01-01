@@ -2,6 +2,13 @@
 Every colour is an emission computed from the surface normal (two flat tones + a cold rim), so a frame needs few samples and never gets noisy.
 Ink lines = the same mesh pushed out along its normals, of which only the far side is drawn."""
 import bpy, math, numpy as np
+MATS, TRACK = {}, []      # materials are shared; TRACK lists every new mesh object (the film hides and shows face parts with it)
+def memo(fn):
+    def g(*a, **k):
+        q = (fn.__name__, tuple(tuple(x) if hasattr(x, '__len__') and not isinstance(x, str) else x for x in a), tuple(sorted((x, tuple(y) if hasattr(y, '__len__') else y) for x, y in k.items())))
+        if q not in MATS: MATS[q] = fn(*a, **k)
+        return MATS[q]
+    return g
 from skimage.measure import marching_cubes
 from mathutils import Vector
 S_, C_ = math.sin, math.cos
@@ -17,6 +24,7 @@ def poly(Q, P, r, k=.01):      # a smooth tube through points; r = number or one
     return d
 # ---------- materials ----------
 KEY, RIM = Vector((-.45, -.75, .55)).normalized(), Vector((.75, .45, .45)).normalized()
+@memo
 def toon(name, c, rim=0, rough=.62, wet=0., dirt=.45, grey=.22, **_):
     """a surface that only shows what real lamps give it: everything else stays black (the horror look). Old light arguments are ignored."""
     m = bpy.data.materials.new(name); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.clear(); o = n.new('ShaderNodeOutputMaterial'); b = n.new('ShaderNodeBsdfPrincipled'); l.new(b.outputs[0], o.inputs[0])
@@ -24,6 +32,7 @@ def toon(name, c, rim=0, rough=.62, wet=0., dirt=.45, grey=.22, **_):
     r = n.new('ShaderNodeValToRGB'); r.color_ramp.elements[0].position = .36; r.color_ramp.elements[1].position = .62; r.color_ramp.elements[0].color = (*(c * (1 - dirt)), 1); r.color_ramp.elements[1].color = (*c, 1); l.new(t.outputs[0], r.inputs[0]); l.new(r.outputs[0], b.inputs['Base Color'])
     b.inputs['Roughness'].default_value = rough; b.inputs['Specular IOR Level'].default_value = .25; b.inputs['Coat Weight'].default_value = wet; b.inputs['Coat Roughness'].default_value = .12; return m
 def lit(name, c, rough=.35, coat=0.): return toon(name, c, rough=rough, wet=coat, dirt=0, grey=0)
+@memo
 def flat(name, c, k=1.):
     m = bpy.data.materials.new(name); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.clear(); o = n.new('ShaderNodeOutputMaterial'); e = n.new('ShaderNodeEmission'); e.inputs[0].default_value = (*c, 1); e.inputs[1].default_value = k; l.new(e.outputs[0], o.inputs[0]); return m
 INK = None
@@ -36,13 +45,15 @@ def ink():
 # ---------- meshes ----------
 def add(v, f, m, parent=None, line=.0032):
     def mk(vv, mm, flip=False):
-        me = bpy.data.meshes.new('m'); me.from_pydata([tuple(p) for p in vv], [], [tuple(int(i) for i in q) for q in f]); me.update(); me.polygons.foreach_set('use_smooth', [True] * len(me.polygons)); me.materials.append(mm); o = bpy.data.objects.new('o', me); bpy.context.scene.collection.objects.link(o); o.parent = parent; return o
+        me = bpy.data.meshes.new('m'); me.from_pydata([tuple(p) for p in vv], [], [tuple(int(i) for i in q) for q in f]); me.update(); me.polygons.foreach_set('use_smooth', [True] * len(me.polygons)); me.materials.append(mm); o = bpy.data.objects.new('o', me); bpy.context.scene.collection.objects.link(o); o.parent = parent; TRACK.append(o); return o
     o = mk(v, m)
     if line:
         N = np.empty(len(v) * 3, 'f4'); o.data.vertices.foreach_get('normal', N); h = mk(np.asarray(v) + N.reshape(-1, 3) * line, ink()); h.visible_shadow = h.visible_diffuse = False; o['hull'] = h.name
     return o
 def sdf(fn, lo, hi, h, m, parent=None, line=.0032):
-    ax = [np.arange(a, b + h, h) for a, b in zip(lo, hi)]; Q = np.stack(np.meshgrid(*ax, indexing='ij'), -1); D = fn(Q); v, f, _, _ = marching_cubes(D, 0, spacing=(h,) * 3); v = v + np.array(lo); a, b, c = v[f[:, 0]], v[f[:, 1]], v[f[:, 2]]; f = f if np.einsum('ij,ij->', a, np.cross(b, c)) > 0 else f[:, ::-1]; return add(v, f, m, parent, line)
+    ax = [np.arange(a, b + h, h) for a, b in zip(lo, hi)]; Q = np.stack(np.meshgrid(*ax, indexing='ij'), -1); D = fn(Q)
+    if D.min() >= 0 or D.max() <= 0: return None      # nothing there (a mouth that is almost shut)
+    v, f, _, _ = marching_cubes(D, 0, spacing=(h,) * 3); v = v + np.array(lo); a, b, c = v[f[:, 0]], v[f[:, 1]], v[f[:, 2]]; f = f if np.einsum('ij,ij->', a, np.cross(b, c)) > 0 else f[:, ::-1]; return add(v, f, m, parent, line)
 def empty(p=(0, 0, 0), parent=None, r=(0, 0, 0)): o = bpy.data.objects.new('e', None); bpy.context.scene.collection.objects.link(o); o.location = p; o.rotation_euler = r; o.parent = parent; return o
 def box(c, h, m, r=.02, parent=None, line=.004, res=None): s = res or max(.006, max(h) / 34); return sdf(lambda Q: rbox(Q, c, h, r), np.array(c) - np.array(h) - .02, np.array(c) + np.array(h) + .02, s, m, parent, line)
 def quad(p, m): me = bpy.data.meshes.new('q'); me.from_pydata(p, [], [(0, 1, 2, 3)]); me.materials.append(m); o = bpy.data.objects.new('q', me); bpy.context.scene.collection.objects.link(o); return o

@@ -93,6 +93,7 @@ import {MH370c, MH370cThumb, T as mh370c} from './mh370c/Video';
 import {DBCooper2, T as dbcooper2} from './dbcooper2/Video';
 import {Kuan, KuanThumb, T as kuan} from './kuan/Video';
 import {Laash, LaashThumb, T as laash} from './laash/Video';
+import {Cab, CabThumb, T as cab} from './cab/Video';
 import {ApnaCall, ApnaCallThumb, T as apnacall} from './apnacall/Video';
 import {Lighthouse, LighthouseThumb, T as lighthouse} from './lighthouse/Video';
 import {Napoleon, T as napoleon} from './napoleon/Video';
@@ -213,6 +214,8 @@ const Root: React.FC = () => (
     <Composition id="Kuan" component={Kuan} durationInFrames={kuan.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="KuanThumb" component={KuanThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="LaashThumb" component={LaashThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
+    <Composition id="Cab" component={Cab} durationInFrames={cab.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="CabThumb" component={CabThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="ApnaCallThumb" component={ApnaCallThumb} durationInFrames={1} fps={FPS} width={W} height={H} />
     <Composition id="Laash" component={Laash} durationInFrames={laash.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="ApnaCall" component={ApnaCall} durationInFrames={apnacall.totalFrames} fps={FPS} width={W} height={H} />
