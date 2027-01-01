@@ -693,6 +693,9 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
 - **Horror channel renamed: "Khaufzada" (खौफ़ज़दा), owner's choice 29 Dec 2026** ("Kaali Laalten" is already used by other channels; wherever these notes say Kaali Laalten, read
   Khaufzada). Same lantern logo; brand files in `public/khaufzada/` (`scripts/kaali3d/title.mjs` writes the name). Owner still has to confirm the name/handle is free on YouTube, FB, IG.
   `Lighthouse`'s last line now says खौफ़ज़दा (fixed 29 Dec 2026, words cut from the #3 take, 0 credits).
+- **Khaufzada is in Hinglish (Roman Hindi) everywhere (owner, 1 Jan 2027):** channel description, banner, on-screen captions, covers, titles and post captions. Devanagari only in the TTS text.
+  #1–#3 were converted with `scripts/kaali3d/roman-captions.py` (word times unchanged). The owner wrote the handle as `Khofzada01`. Profile picture `public/khaufzada/profile-picture.jpg`; signs and handwriting inside
+  new 3D films must be Roman too.
 - `Laash` — Khaufzada #3 (FICTION), "आठवीं लाश": Naina's first night in a mortuary, rule "seven bodies; if you count eight, never count again"; the kind old nurse Kamla counts with her,
   the count becomes eight, the eighth sheet is empty, the phone says nurse Kamla died last night; scare = Kamla's real face; dawn: eight sheets, "who was under the eighth?"; `src/laash/`
   (`Laash`, cover `LaashThumb`), `public/laash/`; 1:14, 426 ElevenLabs credits (voices only). First Short with the **speaking head rig** (`scripts/kaali3d/{heads,faces}.py`: `naina()`, `kamla(dead)`,

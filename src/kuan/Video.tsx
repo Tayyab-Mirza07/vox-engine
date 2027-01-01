@@ -99,7 +99,7 @@ const Captions: React.FC = () => {
             const on = t >= w.start - 0.03 && t < w.end;
             const said = t >= w.end;
             return (
-              <span key={i} style={{fontFamily: HIND, fontWeight: 800, fontSize: 92, lineHeight: 1.25, color: on ? '#ffd23f' : '#fff', opacity: on || said ? 1 : 0.55, transform: `scale(${on ? 1.08 : 1})`, display: 'inline-block', WebkitTextStroke: '3px #000', paintOrder: 'stroke fill', textShadow: '0 6px 24px rgba(0,0,0,0.9)'}}>
+              <span key={i} style={{fontFamily: HIND, fontWeight: 800, fontSize: 84, lineHeight: 1.2, color: on ? '#ffd23f' : '#fff', opacity: on || said ? 1 : 0.55, transform: `scale(${on ? 1.08 : 1})`, display: 'inline-block', WebkitTextStroke: '3px #000', paintOrder: 'stroke fill', textShadow: '0 6px 24px rgba(0,0,0,0.9)'}}>
                 {w.w}
               </span>
             );
@@ -119,11 +119,11 @@ const Title: React.FC = () => {
     <>
       {o > 0 ? (
         <div style={{position: 'absolute', left: 40, right: 40, top: 230, textAlign: 'center', opacity: o}}>
-          <div style={{fontFamily: TITLE, fontSize: 150, lineHeight: 1.1, color: '#f3e7d0', textShadow: '0 10px 40px #000, 0 0 30px rgba(120,220,255,0.35)'}}>कुएँ वाली</div>
-          <div style={{fontFamily: TITLE, fontSize: 170, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 10px 40px #000'}}>आवाज़</div>
+          <div style={{fontFamily: TITLE, fontSize: 150, lineHeight: 1.1, color: '#f3e7d0', textShadow: '0 10px 40px #000, 0 0 30px rgba(120,220,255,0.35)'}}>Kuen Wali</div>
+          <div style={{fontFamily: TITLE, fontSize: 170, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 10px 40px #000'}}>Awaaz</div>
         </div>
       ) : null}
-      <div style={{position: 'absolute', right: 36, top: 40, fontFamily: HIND, fontWeight: 800, fontSize: 30, color: '#fff', background: 'rgba(0,0,0,0.55)', border: '2px solid rgba(255,255,255,0.4)', borderRadius: 10, padding: '2px 14px'}}>काल्पनिक कहानी · FICTION</div>
+      <div style={{position: 'absolute', right: 36, top: 40, fontFamily: HIND, fontWeight: 800, fontSize: 30, color: '#fff', background: 'rgba(0,0,0,0.55)', border: '2px solid rgba(255,255,255,0.4)', borderRadius: 10, padding: '2px 14px'}}>KAALPANIK KAHANI · FICTION</div>
     </>
   );
 };
@@ -166,7 +166,7 @@ export const Kuan: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({stem 
   const play = (part: 'voice' | 'fx' | 'music') => stem === 'all' || stem === part;
   const [handle] = useState(() => delayRender('fonts'));
   useEffect(() => {
-    Promise.all(['800 60px "Mukta"', '400 60px "Rozha One"'].map((x) => document.fonts.load(x, 'कुआँ').catch(() => null)))
+    Promise.all(['800 60px "Mukta"', '400 60px "Rozha One"'].map((x) => document.fonts.load(x, 'Kuen Wali Awaaz').catch(() => null)))
       .then(() => document.fonts.ready)
       .then(() => continueRender(handle));
   }, [handle]);
@@ -209,10 +209,10 @@ export const KuanThumb: React.FC = () => (
     <Img src={staticFile('kuan/3d/cover.png')} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
     <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0) 60%, rgba(0,0,0,0.92) 78%)'}} />
     <div style={{position: 'absolute', left: 40, right: 40, top: 1330, textAlign: 'center'}}>
-      <div style={{fontFamily: TITLE, fontSize: 150, lineHeight: 1.1, color: '#f3e7d0', textShadow: '0 10px 40px #000'}}>कुएँ वाली</div>
-      <div style={{fontFamily: TITLE, fontSize: 180, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 10px 40px #000'}}>आवाज़</div>
-      <div style={{fontFamily: HIND, fontWeight: 800, fontSize: 50, color: '#fff', marginTop: 18}}>रात 3 बजे… माँ की आवाज़ में</div>
+      <div style={{fontFamily: TITLE, fontSize: 150, lineHeight: 1.1, color: '#f3e7d0', textShadow: '0 10px 40px #000'}}>Kuen Wali</div>
+      <div style={{fontFamily: TITLE, fontSize: 180, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 10px 40px #000'}}>Awaaz</div>
+      <div style={{fontFamily: HIND, fontWeight: 800, fontSize: 50, color: '#fff', marginTop: 18}}>Raat 3 baje… maa ki awaaz mein</div>
     </div>
-    <div style={{position: 'absolute', right: 36, top: 40, fontFamily: HIND, fontWeight: 800, fontSize: 30, color: '#fff', background: 'rgba(0,0,0,0.55)', border: '2px solid rgba(255,255,255,0.4)', borderRadius: 10, padding: '2px 14px'}}>काल्पनिक कहानी · FICTION</div>
+    <div style={{position: 'absolute', right: 36, top: 40, fontFamily: HIND, fontWeight: 800, fontSize: 30, color: '#fff', background: 'rgba(0,0,0,0.55)', border: '2px solid rgba(255,255,255,0.4)', borderRadius: 10, padding: '2px 14px'}}>KAALPANIK KAHANI · FICTION</div>
   </AbsoluteFill>
 );

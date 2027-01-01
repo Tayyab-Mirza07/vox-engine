@@ -108,7 +108,7 @@ const Captions: React.FC = () => {
             const on = t >= w.start - 0.03 && t < w.end;
             const said = t >= w.end;
             return (
-              <span key={i} style={{fontFamily: HIND, fontWeight: 800, fontSize: 92, lineHeight: 1.25, color: on ? '#ffd23f' : '#fff', opacity: on || said ? 1 : 0.55, transform: `scale(${on ? 1.08 : 1})`, display: 'inline-block', WebkitTextStroke: '3px #000', paintOrder: 'stroke fill', textShadow: '0 6px 24px rgba(0,0,0,0.9)'}}>
+              <span key={i} style={{fontFamily: HIND, fontWeight: 800, fontSize: 84, lineHeight: 1.2, color: on ? '#ffd23f' : '#fff', opacity: on || said ? 1 : 0.55, transform: `scale(${on ? 1.08 : 1})`, display: 'inline-block', WebkitTextStroke: '3px #000', paintOrder: 'stroke fill', textShadow: '0 6px 24px rgba(0,0,0,0.9)'}}>
                 {w.w}
               </span>
             );
@@ -119,7 +119,7 @@ const Captions: React.FC = () => {
   return null;
 };
 
-const Tag: React.FC = () => <div style={{position: 'absolute', right: 36, top: 40, fontFamily: HIND, fontWeight: 800, fontSize: 30, color: '#fff', background: 'rgba(0,0,0,0.55)', border: '2px solid rgba(255,255,255,0.4)', borderRadius: 10, padding: '2px 14px'}}>काल्पनिक कहानी · FICTION</div>;
+const Tag: React.FC = () => <div style={{position: 'absolute', right: 36, top: 40, fontFamily: HIND, fontWeight: 800, fontSize: 30, color: '#fff', background: 'rgba(0,0,0,0.55)', border: '2px solid rgba(255,255,255,0.4)', borderRadius: 10, padding: '2px 14px'}}>KAALPANIK KAHANI · FICTION</div>;
 
 /** Frame-1 title (readable at frame 0), above the lamp room. */
 const Title: React.FC = () => {
@@ -127,8 +127,8 @@ const Title: React.FC = () => {
   const o = interpolate(frame, [SH[0][1] - 8, SH[0][1]], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return o > 0 ? (
     <div style={{position: 'absolute', left: 40, right: 40, top: 112, textAlign: 'center', opacity: o}}>
-      <div style={{fontFamily: TITLE, fontSize: 118, lineHeight: 1.12, color: '#f3e7d0', textShadow: '0 8px 34px #000'}}>आख़िरी</div>
-      <div style={{fontFamily: TITLE, fontSize: 168, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 8px 34px #000'}}>लाइटहाउस</div>
+      <div style={{fontFamily: TITLE, fontSize: 118, lineHeight: 1.12, color: '#f3e7d0', textShadow: '0 8px 34px #000'}}>Aakhri</div>
+      <div style={{fontFamily: TITLE, fontSize: 158, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 8px 34px #000'}}>Lighthouse</div>
     </div>
   ) : null;
 };
@@ -190,7 +190,7 @@ export const Lighthouse: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = (
   const play = (part: 'voice' | 'fx' | 'music') => stem === 'all' || stem === part;
   const [handle] = useState(() => delayRender('fonts'));
   useEffect(() => {
-    Promise.all(['800 60px "Mukta"', '400 60px "Rozha One"'].map((x) => document.fonts.load(x, 'आख़िरी').catch(() => null)))
+    Promise.all(['800 60px "Mukta"', '400 60px "Rozha One"'].map((x) => document.fonts.load(x, 'Aakhri Lighthouse').catch(() => null)))
       .then(() => document.fonts.ready)
       .then(() => continueRender(handle));
   }, [handle]);
@@ -223,9 +223,9 @@ export const LighthouseThumb: React.FC = () => (
     <Img src={staticFile('lighthouse/3d/cover.png')} style={{width: '100%', height: '100%', objectFit: 'cover', transform: 'translateY(-170px)'}} />
     <AbsoluteFill style={{background: 'linear-gradient(rgba(0,0,0,0) 58%, rgba(0,0,0,0.94) 76%, #000 90%)'}} />
     <div style={{position: 'absolute', left: 30, right: 30, top: 1310, textAlign: 'center'}}>
-      <div style={{fontFamily: TITLE, fontSize: 130, lineHeight: 1.12, color: '#f3e7d0', textShadow: '0 10px 40px #000'}}>आख़िरी</div>
-      <div style={{fontFamily: TITLE, fontSize: 196, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 10px 40px #000'}}>लाइटहाउस</div>
-      <div style={{fontFamily: HIND, fontWeight: 800, fontSize: 56, color: '#fff', marginTop: 14}}>रात 3 बजे दरवाज़ा मत खोलना</div>
+      <div style={{fontFamily: TITLE, fontSize: 130, lineHeight: 1.12, color: '#f3e7d0', textShadow: '0 10px 40px #000'}}>Aakhri</div>
+      <div style={{fontFamily: TITLE, fontSize: 184, lineHeight: 1.05, color: '#ff3b30', textShadow: '0 10px 40px #000'}}>Lighthouse</div>
+      <div style={{fontFamily: HIND, fontWeight: 800, fontSize: 56, color: '#fff', marginTop: 14}}>Raat 3 baje darwaza mat kholna</div>
     </div>
     <Tag />
   </AbsoluteFill>

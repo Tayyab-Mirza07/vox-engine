@@ -1,929 +1,929 @@
 {
- "total": 74.597,
- "lines": [
-  {
-   "index": 0,
-   "who": "narrator",
-   "file": "laash/vo/line0.mp3",
-   "start": 0.15,
-   "dur": 5.407,
-   "sentences": [
+  "total": 74.597,
+  "lines": [
     {
-     "text": "इस मुर्दाघर में सात लाशें हैं।",
-     "start": 0.15,
-     "end": 2.182,
-     "words": [
-      {
-       "w": "इस",
-       "start": 0.15,
-       "end": 0.472
-      },
-      {
-       "w": "मुर्दाघर",
-       "start": 0.472,
-       "end": 1.096
-      },
-      {
-       "w": "में",
-       "start": 1.096,
-       "end": 1.317
-      },
-      {
-       "w": "सात",
-       "start": 1.317,
-       "end": 1.639
-      },
-      {
-       "w": "लाशें",
-       "start": 1.639,
-       "end": 1.961
-      },
-      {
-       "w": "हैं।",
-       "start": 1.961,
-       "end": 2.182
-      }
-     ]
+      "index": 0,
+      "who": "narrator",
+      "file": "laash/vo/line0.mp3",
+      "start": 0.15,
+      "dur": 5.407,
+      "sentences": [
+        {
+          "text": "Is murdaghar mein saat laashein hain.",
+          "start": 0.15,
+          "end": 2.182,
+          "words": [
+            {
+              "w": "Is",
+              "start": 0.15,
+              "end": 0.472
+            },
+            {
+              "w": "murdaghar",
+              "start": 0.472,
+              "end": 1.096
+            },
+            {
+              "w": "mein",
+              "start": 1.096,
+              "end": 1.317
+            },
+            {
+              "w": "saat",
+              "start": 1.317,
+              "end": 1.639
+            },
+            {
+              "w": "laashein",
+              "start": 1.639,
+              "end": 1.961
+            },
+            {
+              "w": "hain.",
+              "start": 1.961,
+              "end": 2.182
+            }
+          ]
+        },
+        {
+          "text": "Agar aath niklein… to dobara mat ginna.",
+          "start": 2.491,
+          "end": 5.405,
+          "words": [
+            {
+              "w": "Agar",
+              "start": 2.491,
+              "end": 2.959
+            },
+            {
+              "w": "aath",
+              "start": 2.959,
+              "end": 3.316
+            },
+            {
+              "w": "niklein…",
+              "start": 3.316,
+              "end": 3.785
+            },
+            {
+              "w": "to",
+              "start": 4.125,
+              "end": 4.329
+            },
+            {
+              "w": "dobara",
+              "start": 4.329,
+              "end": 4.718
+            },
+            {
+              "w": "mat",
+              "start": 4.718,
+              "end": 5.015
+            },
+            {
+              "w": "ginna.",
+              "start": 5.015,
+              "end": 5.405
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "अगर आठ निकलें… तो दोबारा मत गिनना।",
-     "start": 2.491,
-     "end": 5.405,
-     "words": [
-      {
-       "w": "अगर",
-       "start": 2.491,
-       "end": 2.959
-      },
-      {
-       "w": "आठ",
-       "start": 2.959,
-       "end": 3.316
-      },
-      {
-       "w": "निकलें…",
-       "start": 3.316,
-       "end": 3.785
-      },
-      {
-       "w": "तो",
-       "start": 4.125,
-       "end": 4.329
-      },
-      {
-       "w": "दोबारा",
-       "start": 4.329,
-       "end": 4.718
-      },
-      {
-       "w": "मत",
-       "start": 4.718,
-       "end": 5.015
-      },
-      {
-       "w": "गिनना।",
-       "start": 5.015,
-       "end": 5.405
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 1,
-   "who": "narrator",
-   "file": "laash/vo/line1.mp3",
-   "start": 6.055,
-   "dur": 4.702,
-   "sentences": [
-    {
-     "text": "नैना की यहाँ पहली रात थी।",
-     "start": 6.055,
-     "end": 8.043,
-     "words": [
-      {
-       "w": "नैना",
-       "start": 6.055,
-       "end": 6.404
-      },
-      {
-       "w": "की",
-       "start": 6.404,
-       "end": 6.645
-      },
-      {
-       "w": "यहाँ",
-       "start": 6.645,
-       "end": 6.994
-      },
-      {
-       "w": "पहली",
-       "start": 6.994,
-       "end": 7.453
-      },
-      {
-       "w": "रात",
-       "start": 7.453,
-       "end": 7.803
-      },
-      {
-       "w": "थी।",
-       "start": 7.803,
-       "end": 8.043
-      }
-     ]
+      "index": 1,
+      "who": "narrator",
+      "file": "laash/vo/line1.mp3",
+      "start": 6.055,
+      "dur": 4.702,
+      "sentences": [
+        {
+          "text": "Naina ki yahan pehli raat thi.",
+          "start": 6.055,
+          "end": 8.043,
+          "words": [
+            {
+              "w": "Naina",
+              "start": 6.055,
+              "end": 6.404
+            },
+            {
+              "w": "ki",
+              "start": 6.404,
+              "end": 6.645
+            },
+            {
+              "w": "yahan",
+              "start": 6.645,
+              "end": 6.994
+            },
+            {
+              "w": "pehli",
+              "start": 6.994,
+              "end": 7.453
+            },
+            {
+              "w": "raat",
+              "start": 7.453,
+              "end": 7.803
+            },
+            {
+              "w": "thi.",
+              "start": 7.803,
+              "end": 8.043
+            }
+          ]
+        },
+        {
+          "text": "Saath mein thi boodhi nurse, Kamla.",
+          "start": 8.383,
+          "end": 10.614,
+          "words": [
+            {
+              "w": "Saath",
+              "start": 8.383,
+              "end": 8.742
+            },
+            {
+              "w": "mein",
+              "start": 8.742,
+              "end": 8.988
+            },
+            {
+              "w": "thi",
+              "start": 8.988,
+              "end": 9.235
+            },
+            {
+              "w": "boodhi",
+              "start": 9.235,
+              "end": 9.593
+            },
+            {
+              "w": "nurse,",
+              "start": 9.593,
+              "end": 10.064
+            },
+            {
+              "w": "Kamla.",
+              "start": 10.249,
+              "end": 10.614
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "साथ में थी बूढ़ी नर्स, कमला।",
-     "start": 8.383,
-     "end": 10.614,
-     "words": [
-      {
-       "w": "साथ",
-       "start": 8.383,
-       "end": 8.742
-      },
-      {
-       "w": "में",
-       "start": 8.742,
-       "end": 8.988
-      },
-      {
-       "w": "थी",
-       "start": 8.988,
-       "end": 9.235
-      },
-      {
-       "w": "बूढ़ी",
-       "start": 9.235,
-       "end": 9.593
-      },
-      {
-       "w": "नर्स,",
-       "start": 9.593,
-       "end": 10.064
-      },
-      {
-       "w": "कमला।",
-       "start": 10.249,
-       "end": 10.614
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 2,
-   "who": "kamla",
-   "file": "laash/vo/line2.mp3",
-   "start": 11.114,
-   "dur": 4.336,
-   "sentences": [
-    {
-     "text": "डर मत, बेटी।",
-     "start": 11.164,
-     "end": 12.252,
-     "words": [
-      {
-       "w": "डर",
-       "start": 11.164,
-       "end": 11.527
-      },
-      {
-       "w": "मत,",
-       "start": 11.527,
-       "end": 11.889
-      },
-      {
-       "w": "बेटी।",
-       "start": 11.889,
-       "end": 12.252
-      }
-     ]
+      "index": 2,
+      "who": "kamla",
+      "file": "laash/vo/line2.mp3",
+      "start": 11.114,
+      "dur": 4.336,
+      "sentences": [
+        {
+          "text": "Dar mat, beti.",
+          "start": 11.164,
+          "end": 12.252,
+          "words": [
+            {
+              "w": "Dar",
+              "start": 11.164,
+              "end": 11.527
+            },
+            {
+              "w": "mat,",
+              "start": 11.527,
+              "end": 11.889
+            },
+            {
+              "w": "beti.",
+              "start": 11.889,
+              "end": 12.252
+            }
+          ]
+        },
+        {
+          "text": "Main hoon na.",
+          "start": 12.552,
+          "end": 13.262,
+          "words": [
+            {
+              "w": "Main",
+              "start": 12.552,
+              "end": 12.788
+            },
+            {
+              "w": "hoon",
+              "start": 12.788,
+              "end": 13.025
+            },
+            {
+              "w": "na.",
+              "start": 13.025,
+              "end": 13.262
+            }
+          ]
+        },
+        {
+          "text": "Chal, saath mein ginte hain.",
+          "start": 13.562,
+          "end": 15.377,
+          "words": [
+            {
+              "w": "Chal,",
+              "start": 13.562,
+              "end": 13.766
+            },
+            {
+              "w": "saath",
+              "start": 14.066,
+              "end": 14.422
+            },
+            {
+              "w": "mein",
+              "start": 14.422,
+              "end": 14.666
+            },
+            {
+              "w": "ginte",
+              "start": 14.666,
+              "end": 15.133
+            },
+            {
+              "w": "hain.",
+              "start": 15.133,
+              "end": 15.377
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "मैं हूँ ना।",
-     "start": 12.552,
-     "end": 13.262,
-     "words": [
-      {
-       "w": "मैं",
-       "start": 12.552,
-       "end": 12.788
-      },
-      {
-       "w": "हूँ",
-       "start": 12.788,
-       "end": 13.025
-      },
-      {
-       "w": "ना।",
-       "start": 13.025,
-       "end": 13.262
-      }
-     ]
+      "index": 3,
+      "who": "naina",
+      "file": "laash/vo/line3.mp3",
+      "start": 15.927,
+      "dur": 6.844,
+      "sentences": [
+        {
+          "text": "Ek… do… teen… chaar… paanch… chhah… saat.",
+          "start": 15.977,
+          "end": 22.576,
+          "words": [
+            {
+              "w": "Ek…",
+              "start": 15.977,
+              "end": 16.639
+            },
+            {
+              "w": "do…",
+              "start": 16.991,
+              "end": 17.681
+            },
+            {
+              "w": "teen…",
+              "start": 18.041,
+              "end": 18.533
+            },
+            {
+              "w": "chaar…",
+              "start": 18.893,
+              "end": 19.58
+            },
+            {
+              "w": "paanch…",
+              "start": 19.94,
+              "end": 20.55
+            },
+            {
+              "w": "chhah…",
+              "start": 20.91,
+              "end": 21.715
+            },
+            {
+              "w": "saat.",
+              "start": 22.039,
+              "end": 22.576
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "चल, साथ में गिनते हैं।",
-     "start": 13.562,
-     "end": 15.377,
-     "words": [
-      {
-       "w": "चल,",
-       "start": 13.562,
-       "end": 13.766
-      },
-      {
-       "w": "साथ",
-       "start": 14.066,
-       "end": 14.422
-      },
-      {
-       "w": "में",
-       "start": 14.422,
-       "end": 14.666
-      },
-      {
-       "w": "गिनते",
-       "start": 14.666,
-       "end": 15.133
-      },
-      {
-       "w": "हैं।",
-       "start": 15.133,
-       "end": 15.377
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 3,
-   "who": "naina",
-   "file": "laash/vo/line3.mp3",
-   "start": 15.927,
-   "dur": 6.844,
-   "sentences": [
-    {
-     "text": "एक… दो… तीन… चार… पाँच… छह… सात।",
-     "start": 15.977,
-     "end": 22.576,
-     "words": [
-      {
-       "w": "एक…",
-       "start": 15.977,
-       "end": 16.639
-      },
-      {
-       "w": "दो…",
-       "start": 16.991,
-       "end": 17.681
-      },
-      {
-       "w": "तीन…",
-       "start": 18.041,
-       "end": 18.533
-      },
-      {
-       "w": "चार…",
-       "start": 18.893,
-       "end": 19.58
-      },
-      {
-       "w": "पाँच…",
-       "start": 19.94,
-       "end": 20.55
-      },
-      {
-       "w": "छह…",
-       "start": 20.91,
-       "end": 21.715
-      },
-      {
-       "w": "सात।",
-       "start": 22.039,
-       "end": 22.576
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 4,
-   "who": "narrator",
-   "file": "laash/vo/line4.mp3",
-   "start": 23.376,
-   "dur": 3.84,
-   "sentences": [
-    {
-     "text": "एक घंटे बाद, बत्ती झपकी।",
-     "start": 23.376,
-     "end": 25.559,
-     "words": [
-      {
-       "w": "एक",
-       "start": 23.376,
-       "end": 23.699
-      },
-      {
-       "w": "घंटे",
-       "start": 23.699,
-       "end": 24.023
-      },
-      {
-       "w": "बाद,",
-       "start": 24.023,
-       "end": 24.346
-      },
-      {
-       "w": "बत्ती",
-       "start": 24.796,
-       "end": 25.177
-      },
-      {
-       "w": "झपकी।",
-       "start": 25.177,
-       "end": 25.559
-      }
-     ]
+      "index": 4,
+      "who": "narrator",
+      "file": "laash/vo/line4.mp3",
+      "start": 23.376,
+      "dur": 3.84,
+      "sentences": [
+        {
+          "text": "Ek ghante baad, batti jhapki.",
+          "start": 23.376,
+          "end": 25.559,
+          "words": [
+            {
+              "w": "Ek",
+              "start": 23.376,
+              "end": 23.699
+            },
+            {
+              "w": "ghante",
+              "start": 23.699,
+              "end": 24.023
+            },
+            {
+              "w": "baad,",
+              "start": 24.023,
+              "end": 24.346
+            },
+            {
+              "w": "batti",
+              "start": 24.796,
+              "end": 25.177
+            },
+            {
+              "w": "jhapki.",
+              "start": 25.177,
+              "end": 25.559
+            }
+          ]
+        },
+        {
+          "text": "Naina ne phir gina.",
+          "start": 26.009,
+          "end": 27.055,
+          "words": [
+            {
+              "w": "Naina",
+              "start": 26.009,
+              "end": 26.293
+            },
+            {
+              "w": "ne",
+              "start": 26.293,
+              "end": 26.488
+            },
+            {
+              "w": "phir",
+              "start": 26.488,
+              "end": 26.771
+            },
+            {
+              "w": "gina.",
+              "start": 26.771,
+              "end": 27.055
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "नैना ने फिर गिना।",
-     "start": 26.009,
-     "end": 27.055,
-     "words": [
-      {
-       "w": "नैना",
-       "start": 26.009,
-       "end": 26.293
-      },
-      {
-       "w": "ने",
-       "start": 26.293,
-       "end": 26.488
-      },
-      {
-       "w": "फिर",
-       "start": 26.488,
-       "end": 26.771
-      },
-      {
-       "w": "गिना।",
-       "start": 26.771,
-       "end": 27.055
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 5,
-   "who": "naina",
-   "file": "laash/vo/line5.mp3",
-   "start": 27.705,
-   "dur": 6.478,
-   "sentences": [
-    {
-     "text": "पाँच… छह… सात… आठ?",
-     "start": 27.705,
-     "end": 31.819,
-     "words": [
-      {
-       "w": "पाँच…",
-       "start": 27.705,
-       "end": 28.34
-      },
-      {
-       "w": "छह…",
-       "start": 28.84,
-       "end": 29.531
-      },
-      {
-       "w": "सात…",
-       "start": 29.792,
-       "end": 30.661
-      },
-      {
-       "w": "आठ?",
-       "start": 31.116,
-       "end": 31.819
-      }
-     ]
+      "index": 5,
+      "who": "naina",
+      "file": "laash/vo/line5.mp3",
+      "start": 27.705,
+      "dur": 6.478,
+      "sentences": [
+        {
+          "text": "Paanch… chhah… saat… aath?",
+          "start": 27.705,
+          "end": 31.819,
+          "words": [
+            {
+              "w": "Paanch…",
+              "start": 27.705,
+              "end": 28.34
+            },
+            {
+              "w": "chhah…",
+              "start": 28.84,
+              "end": 29.531
+            },
+            {
+              "w": "saat…",
+              "start": 29.792,
+              "end": 30.661
+            },
+            {
+              "w": "aath?",
+              "start": 31.116,
+              "end": 31.819
+            }
+          ]
+        },
+        {
+          "text": "Amma, yahan aath hain!",
+          "start": 32.156,
+          "end": 33.982,
+          "words": [
+            {
+              "w": "Amma,",
+              "start": 32.156,
+              "end": 32.755
+            },
+            {
+              "w": "yahan",
+              "start": 32.755,
+              "end": 33.211
+            },
+            {
+              "w": "aath",
+              "start": 33.211,
+              "end": 33.668
+            },
+            {
+              "w": "hain!",
+              "start": 33.668,
+              "end": 33.982
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "अम्मा, यहाँ आठ हैं!",
-     "start": 32.156,
-     "end": 33.982,
-     "words": [
-      {
-       "w": "अम्मा,",
-       "start": 32.156,
-       "end": 32.755
-      },
-      {
-       "w": "यहाँ",
-       "start": 32.755,
-       "end": 33.211
-      },
-      {
-       "w": "आठ",
-       "start": 33.211,
-       "end": 33.668
-      },
-      {
-       "w": "हैं!",
-       "start": 33.668,
-       "end": 33.982
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 6,
-   "who": "kamla",
-   "file": "laash/vo/line6.mp3",
-   "start": 34.832,
-   "dur": 2.299,
-   "sentences": [
-    {
-     "text": "तो फिर से गिन, बेटी।",
-     "start": 34.832,
-     "end": 36.922,
-     "words": [
-      {
-       "w": "तो",
-       "start": 34.832,
-       "end": 35.081
-      },
-      {
-       "w": "फिर",
-       "start": 35.081,
-       "end": 35.443
-      },
-      {
-       "w": "से",
-       "start": 35.443,
-       "end": 35.692
-      },
-      {
-       "w": "गिन,",
-       "start": 35.692,
-       "end": 36.054
-      },
-      {
-       "w": "बेटी।",
-       "start": 36.392,
-       "end": 36.922
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 7,
-   "who": "narrator",
-   "file": "laash/vo/line7.mp3",
-   "start": 37.722,
-   "dur": 6.478,
-   "sentences": [
-    {
-     "text": "नैना ने दोबारा गिना।",
-     "start": 37.772,
-     "end": 39.53,
-     "words": [
-      {
-       "w": "नैना",
-       "start": 37.772,
-       "end": 38.164
-      },
-      {
-       "w": "ने",
-       "start": 38.164,
-       "end": 38.434
-      },
-      {
-       "w": "दोबारा",
-       "start": 38.718,
-       "end": 39.179
-      },
-      {
-       "w": "गिना।",
-       "start": 39.179,
-       "end": 39.53
-      }
-     ]
+      "index": 6,
+      "who": "kamla",
+      "file": "laash/vo/line6.mp3",
+      "start": 34.832,
+      "dur": 2.299,
+      "sentences": [
+        {
+          "text": "To phir se gin, beti.",
+          "start": 34.832,
+          "end": 36.922,
+          "words": [
+            {
+              "w": "To",
+              "start": 34.832,
+              "end": 35.081
+            },
+            {
+              "w": "phir",
+              "start": 35.081,
+              "end": 35.443
+            },
+            {
+              "w": "se",
+              "start": 35.443,
+              "end": 35.692
+            },
+            {
+              "w": "gin,",
+              "start": 35.692,
+              "end": 36.054
+            },
+            {
+              "w": "beti.",
+              "start": 36.392,
+              "end": 36.922
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "इस बार आठवीं चादर ख़ाली थी।",
-     "start": 39.93,
-     "end": 42.658,
-     "words": [
-      {
-       "w": "इस",
-       "start": 39.93,
-       "end": 40.288
-      },
-      {
-       "w": "बार",
-       "start": 40.288,
-       "end": 40.646
-      },
-      {
-       "w": "आठवीं",
-       "start": 41.046,
-       "end": 41.537
-      },
-      {
-       "w": "चादर",
-       "start": 41.537,
-       "end": 42.027
-      },
-      {
-       "w": "ख़ाली",
-       "start": 42.027,
-       "end": 42.401
-      },
-      {
-       "w": "थी।",
-       "start": 42.401,
-       "end": 42.658
-      }
-     ]
+      "index": 7,
+      "who": "narrator",
+      "file": "laash/vo/line7.mp3",
+      "start": 37.722,
+      "dur": 6.478,
+      "sentences": [
+        {
+          "text": "Naina ne dobara gina.",
+          "start": 37.772,
+          "end": 39.53,
+          "words": [
+            {
+              "w": "Naina",
+              "start": 37.772,
+              "end": 38.164
+            },
+            {
+              "w": "ne",
+              "start": 38.164,
+              "end": 38.434
+            },
+            {
+              "w": "dobara",
+              "start": 38.718,
+              "end": 39.179
+            },
+            {
+              "w": "gina.",
+              "start": 39.179,
+              "end": 39.53
+            }
+          ]
+        },
+        {
+          "text": "Is baar aathvi chadar khaali thi.",
+          "start": 39.93,
+          "end": 42.658,
+          "words": [
+            {
+              "w": "Is",
+              "start": 39.93,
+              "end": 40.288
+            },
+            {
+              "w": "baar",
+              "start": 40.288,
+              "end": 40.646
+            },
+            {
+              "w": "aathvi",
+              "start": 41.046,
+              "end": 41.537
+            },
+            {
+              "w": "chadar",
+              "start": 41.537,
+              "end": 42.027
+            },
+            {
+              "w": "khaali",
+              "start": 42.027,
+              "end": 42.401
+            },
+            {
+              "w": "thi.",
+              "start": 42.401,
+              "end": 42.658
+            }
+          ]
+        },
+        {
+          "text": "Tabhi phone baja.",
+          "start": 43.058,
+          "end": 44.055,
+          "words": [
+            {
+              "w": "Tabhi",
+              "start": 43.058,
+              "end": 43.39
+            },
+            {
+              "w": "phone",
+              "start": 43.39,
+              "end": 43.723
+            },
+            {
+              "w": "baja.",
+              "start": 43.723,
+              "end": 44.055
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "तभी फ़ोन बजा।",
-     "start": 43.058,
-     "end": 44.055,
-     "words": [
-      {
-       "w": "तभी",
-       "start": 43.058,
-       "end": 43.39
-      },
-      {
-       "w": "फ़ोन",
-       "start": 43.39,
-       "end": 43.723
-      },
-      {
-       "w": "बजा।",
-       "start": 43.723,
-       "end": 44.055
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 8,
-   "who": "phone",
-   "file": "laash/vo/line8.mp3",
-   "start": 45.705,
-   "dur": 5.094,
-   "sentences": [
-    {
-     "text": "नैना, आज तुम अकेली हो।",
-     "start": 45.755,
-     "end": 47.83,
-     "words": [
-      {
-       "w": "नैना,",
-       "start": 45.755,
-       "end": 46.344
-      },
-      {
-       "w": "आज",
-       "start": 46.769,
-       "end": 47.035
-      },
-      {
-       "w": "तुम",
-       "start": 47.035,
-       "end": 47.3
-      },
-      {
-       "w": "अकेली",
-       "start": 47.3,
-       "end": 47.647
-      },
-      {
-       "w": "हो।",
-       "start": 47.647,
-       "end": 47.83
-      }
-     ]
+      "index": 8,
+      "who": "phone",
+      "file": "laash/vo/line8.mp3",
+      "start": 45.705,
+      "dur": 5.094,
+      "sentences": [
+        {
+          "text": "Naina, aaj tum akeli ho.",
+          "start": 45.755,
+          "end": 47.83,
+          "words": [
+            {
+              "w": "Naina,",
+              "start": 45.755,
+              "end": 46.344
+            },
+            {
+              "w": "aaj",
+              "start": 46.769,
+              "end": 47.035
+            },
+            {
+              "w": "tum",
+              "start": 47.035,
+              "end": 47.3
+            },
+            {
+              "w": "akeli",
+              "start": 47.3,
+              "end": 47.647
+            },
+            {
+              "w": "ho.",
+              "start": 47.647,
+              "end": 47.83
+            }
+          ]
+        },
+        {
+          "text": "Nurse Kamla… kal raat guzar gayin.",
+          "start": 48.33,
+          "end": 50.667,
+          "words": [
+            {
+              "w": "Nurse",
+              "start": 48.33,
+              "end": 48.766
+            },
+            {
+              "w": "Kamla…",
+              "start": 48.766,
+              "end": 49.202
+            },
+            {
+              "w": "kal",
+              "start": 49.702,
+              "end": 49.926
+            },
+            {
+              "w": "raat",
+              "start": 49.926,
+              "end": 50.15
+            },
+            {
+              "w": "guzar",
+              "start": 50.15,
+              "end": 50.443
+            },
+            {
+              "w": "gayin.",
+              "start": 50.443,
+              "end": 50.667
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "नर्स कमला… कल रात गुज़र गईं।",
-     "start": 48.33,
-     "end": 50.667,
-     "words": [
-      {
-       "w": "नर्स",
-       "start": 48.33,
-       "end": 48.766
-      },
-      {
-       "w": "कमला…",
-       "start": 48.766,
-       "end": 49.202
-      },
-      {
-       "w": "कल",
-       "start": 49.702,
-       "end": 49.926
-      },
-      {
-       "w": "रात",
-       "start": 49.926,
-       "end": 50.15
-      },
-      {
-       "w": "गुज़र",
-       "start": 50.15,
-       "end": 50.443
-      },
-      {
-       "w": "गईं।",
-       "start": 50.443,
-       "end": 50.667
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 9,
-   "who": "naina",
-   "file": "laash/vo/line9.mp3",
-   "start": 51.717,
-   "dur": 2.299,
-   "sentences": [
-    {
-     "text": "तो… मेरे साथ कौन है?",
-     "start": 51.717,
-     "end": 53.793,
-     "words": [
-      {
-       "w": "तो…",
-       "start": 51.717,
-       "end": 52.385
-      },
-      {
-       "w": "मेरे",
-       "start": 52.643,
-       "end": 52.955
-      },
-      {
-       "w": "साथ",
-       "start": 52.955,
-       "end": 53.267
-      },
-      {
-       "w": "कौन",
-       "start": 53.267,
-       "end": 53.578
-      },
-      {
-       "w": "है?",
-       "start": 53.578,
-       "end": 53.793
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 10,
-   "who": "kamla",
-   "file": "laash/vo/line10.mp3",
-   "start": 55.243,
-   "dur": 3.318,
-   "sentences": [
-    {
-     "text": "गिनती पूरी हुई, बेटी?",
-     "start": 55.293,
-     "end": 58.485,
-     "words": [
-      {
-       "w": "गिनती",
-       "start": 55.293,
-       "end": 56.046
-      },
-      {
-       "w": "पूरी",
-       "start": 56.046,
-       "end": 56.619
-      },
-      {
-       "w": "हुई,",
-       "start": 56.619,
-       "end": 57.193
-      },
-      {
-       "w": "बेटी?",
-       "start": 57.523,
-       "end": 58.485
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "index": 11,
-   "who": "narrator",
-   "file": "laash/vo/line11.mp3",
-   "start": 61.535,
-   "dur": 4.441,
-   "sentences": [
-    {
-     "text": "सुबह कमरा ख़ाली मिला।",
-     "start": 61.535,
-     "end": 63.183,
-     "words": [
-      {
-       "w": "सुबह",
-       "start": 61.535,
-       "end": 62.003
-      },
-      {
-       "w": "कमरा",
-       "start": 62.003,
-       "end": 62.47
-      },
-      {
-       "w": "ख़ाली",
-       "start": 62.47,
-       "end": 62.827
-      },
-      {
-       "w": "मिला।",
-       "start": 62.827,
-       "end": 63.183
-      }
-     ]
+      "index": 9,
+      "who": "naina",
+      "file": "laash/vo/line9.mp3",
+      "start": 51.717,
+      "dur": 2.299,
+      "sentences": [
+        {
+          "text": "To… mere saath kaun hai?",
+          "start": 51.717,
+          "end": 53.793,
+          "words": [
+            {
+              "w": "To…",
+              "start": 51.717,
+              "end": 52.385
+            },
+            {
+              "w": "mere",
+              "start": 52.643,
+              "end": 52.955
+            },
+            {
+              "w": "saath",
+              "start": 52.955,
+              "end": 53.267
+            },
+            {
+              "w": "kaun",
+              "start": 53.267,
+              "end": 53.578
+            },
+            {
+              "w": "hai?",
+              "start": 53.578,
+              "end": 53.793
+            }
+          ]
+        }
+      ]
     },
     {
-     "text": "बस चादरें थीं… अब पूरी आठ।",
-     "start": 63.633,
-     "end": 65.774,
-     "words": [
-      {
-       "w": "बस",
-       "start": 63.633,
-       "end": 63.929
-      },
-      {
-       "w": "चादरें",
-       "start": 63.929,
-       "end": 64.317
-      },
-      {
-       "w": "थीं…",
-       "start": 64.317,
-       "end": 64.52
-      },
-      {
-       "w": "अब",
-       "start": 64.97,
-       "end": 65.238
-      },
-      {
-       "w": "पूरी",
-       "start": 65.238,
-       "end": 65.506
-      },
-      {
-       "w": "आठ।",
-       "start": 65.506,
-       "end": 65.774
-      }
-     ]
+      "index": 10,
+      "who": "kamla",
+      "file": "laash/vo/line10.mp3",
+      "start": 55.243,
+      "dur": 3.318,
+      "sentences": [
+        {
+          "text": "Ginti poori hui, beti?",
+          "start": 55.293,
+          "end": 58.485,
+          "words": [
+            {
+              "w": "Ginti",
+              "start": 55.293,
+              "end": 56.046
+            },
+            {
+              "w": "poori",
+              "start": 56.046,
+              "end": 56.619
+            },
+            {
+              "w": "hui,",
+              "start": 56.619,
+              "end": 57.193
+            },
+            {
+              "w": "beti?",
+              "start": 57.523,
+              "end": 58.485
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "who": "narrator",
+      "file": "laash/vo/line11.mp3",
+      "start": 61.535,
+      "dur": 4.441,
+      "sentences": [
+        {
+          "text": "Subah kamra khaali mila.",
+          "start": 61.535,
+          "end": 63.183,
+          "words": [
+            {
+              "w": "Subah",
+              "start": 61.535,
+              "end": 62.003
+            },
+            {
+              "w": "kamra",
+              "start": 62.003,
+              "end": 62.47
+            },
+            {
+              "w": "khaali",
+              "start": 62.47,
+              "end": 62.827
+            },
+            {
+              "w": "mila.",
+              "start": 62.827,
+              "end": 63.183
+            }
+          ]
+        },
+        {
+          "text": "Bas chadarein thin… ab poori aath.",
+          "start": 63.633,
+          "end": 65.774,
+          "words": [
+            {
+              "w": "Bas",
+              "start": 63.633,
+              "end": 63.929
+            },
+            {
+              "w": "chadarein",
+              "start": 63.929,
+              "end": 64.317
+            },
+            {
+              "w": "thin…",
+              "start": 64.317,
+              "end": 64.52
+            },
+            {
+              "w": "ab",
+              "start": 64.97,
+              "end": 65.238
+            },
+            {
+              "w": "poori",
+              "start": 65.238,
+              "end": 65.506
+            },
+            {
+              "w": "aath.",
+              "start": 65.506,
+              "end": 65.774
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "who": "narrator",
+      "file": "laash/vo/line12.mp3",
+      "start": 66.374,
+      "dur": 7.184,
+      "sentences": [
+        {
+          "text": "Aathvi chadar ke neeche kaun tha?",
+          "start": 66.374,
+          "end": 68.569,
+          "words": [
+            {
+              "w": "Aathvi",
+              "start": 66.374,
+              "end": 66.82
+            },
+            {
+              "w": "chadar",
+              "start": 66.82,
+              "end": 67.266
+            },
+            {
+              "w": "ke",
+              "start": 67.266,
+              "end": 67.499
+            },
+            {
+              "w": "neeche",
+              "start": 67.499,
+              "end": 67.839
+            },
+            {
+              "w": "kaun",
+              "start": 68.068,
+              "end": 68.365
+            },
+            {
+              "w": "tha?",
+              "start": 68.365,
+              "end": 68.569
+            }
+          ]
+        },
+        {
+          "text": "Kamla, ya Naina?",
+          "start": 68.929,
+          "end": 70.18,
+          "words": [
+            {
+              "w": "Kamla,",
+              "start": 68.929,
+              "end": 69.278
+            },
+            {
+              "w": "ya",
+              "start": 69.638,
+              "end": 69.859
+            },
+            {
+              "w": "Naina?",
+              "start": 69.859,
+              "end": 70.18
+            }
+          ]
+        },
+        {
+          "text": "Comment mein batao.",
+          "start": 70.54,
+          "end": 71.303,
+          "words": [
+            {
+              "w": "Comment",
+              "start": 70.54,
+              "end": 70.842
+            },
+            {
+              "w": "mein",
+              "start": 70.842,
+              "end": 71.001
+            },
+            {
+              "w": "batao.",
+              "start": 71.001,
+              "end": 71.303
+            }
+          ]
+        },
+        {
+          "text": "Aur Khaufzada ko follow karo.",
+          "start": 71.663,
+          "end": 73.397,
+          "words": [
+            {
+              "w": "Aur",
+              "start": 71.663,
+              "end": 71.971
+            },
+            {
+              "w": "Khaufzada",
+              "start": 71.971,
+              "end": 72.472
+            },
+            {
+              "w": "ko",
+              "start": 72.472,
+              "end": 72.684
+            },
+            {
+              "w": "follow",
+              "start": 72.684,
+              "end": 73.089
+            },
+            {
+              "w": "karo.",
+              "start": 73.089,
+              "end": 73.397
+            }
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "index": 12,
-   "who": "narrator",
-   "file": "laash/vo/line12.mp3",
-   "start": 66.374,
-   "dur": 7.184,
-   "sentences": [
-    {
-     "text": "आठवीं चादर के नीचे कौन था?",
-     "start": 66.374,
-     "end": 68.569,
-     "words": [
-      {
-       "w": "आठवीं",
-       "start": 66.374,
-       "end": 66.82
-      },
-      {
-       "w": "चादर",
-       "start": 66.82,
-       "end": 67.266
-      },
-      {
-       "w": "के",
-       "start": 67.266,
-       "end": 67.499
-      },
-      {
-       "w": "नीचे",
-       "start": 67.499,
-       "end": 67.839
-      },
-      {
-       "w": "कौन",
-       "start": 68.068,
-       "end": 68.365
-      },
-      {
-       "w": "था?",
-       "start": 68.365,
-       "end": 68.569
-      }
-     ]
-    },
-    {
-     "text": "कमला, या नैना?",
-     "start": 68.929,
-     "end": 70.18,
-     "words": [
-      {
-       "w": "कमला,",
-       "start": 68.929,
-       "end": 69.278
-      },
-      {
-       "w": "या",
-       "start": 69.638,
-       "end": 69.859
-      },
-      {
-       "w": "नैना?",
-       "start": 69.859,
-       "end": 70.18
-      }
-     ]
-    },
-    {
-     "text": "कमेंट में बताओ।",
-     "start": 70.54,
-     "end": 71.303,
-     "words": [
-      {
-       "w": "कमेंट",
-       "start": 70.54,
-       "end": 70.842
-      },
-      {
-       "w": "में",
-       "start": 70.842,
-       "end": 71.001
-      },
-      {
-       "w": "बताओ।",
-       "start": 71.001,
-       "end": 71.303
-      }
-     ]
-    },
-    {
-     "text": "और खौफ़ज़दा को फ़ॉलो करो।",
-     "start": 71.663,
-     "end": 73.397,
-     "words": [
-      {
-       "w": "और",
-       "start": 71.663,
-       "end": 71.971
-      },
-      {
-       "w": "खौफ़ज़दा",
-       "start": 71.971,
-       "end": 72.472
-      },
-      {
-       "w": "को",
-       "start": 72.472,
-       "end": 72.684
-      },
-      {
-       "w": "फ़ॉलो",
-       "start": 72.684,
-       "end": 73.089
-      },
-      {
-       "w": "करो।",
-       "start": 73.089,
-       "end": 73.397
-      }
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
