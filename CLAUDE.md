@@ -720,6 +720,7 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   `scripts/cab3d/` (own code): `toon.py` (materials, SDF shapes, `Face`), `cast.py` (`Actor`: every eye/brow/mouth shape is built once, then shown/hidden; lips follow the voice), `scenes.py` (sets), `voices.py`, `audio.sh`, `film.py` (31 shots;
   `DRY=1` lists the blink frames), `pv.sh DIR PERCENT SPP shot:pct,…` (preview strip), `render.sh DIR`, then `scripts/kaali3d/assemble.py`, `mixcheck.py`, `framecheck.py`.
   Speed: 50 %, 3 samples, 1 bounce, FAST denoiser looked the same as 10 samples / 3 bounces: 12 s instead of 45 s a frame (~1,850 frames = 80 min). No motion blur on a shaking scare face (it smears the eyes); check closed eyes for a light dot.
+  Owner feedback on the finished video (1 Jan 2027): storytelling perfect, but more drama than horror; visuals could be clearer and more engaging.
 - **Horror style guide (owner's reference videos, 28 Dec 2026): `docs/horror-style-guide.md` — read it before every Kaali Laalten Short.** Speaking close-up faces with
   moving eyes/brows/tears (build one reusable Blender head rig first and show the owner stills), one rule in the first 3 s, a cut every 2–3 s, warm = living /
   blue = dead, the safe person is the twist, quiet ~2 s before a full-screen face scare, open ending "Part 1". Style only, never copy story or characters.
