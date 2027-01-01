@@ -18,5 +18,5 @@ const work = async () => {
     await renderStill({composition: comp, serveUrl, frame, scale: Number(scale), imageFormat: 'jpeg', jpegQuality: 88, output: path.join(out, `s${String(k).padStart(3, '0')}.jpg`), puppeteerInstance: browser, browserExecutable: exe});
   }
 };
-await Promise.all([work(), work(), work()]);
+await Promise.all(Array.from({length: Number(process.env.TABS ?? 3)}, () => work()));
 await browser.close({silent: true});

@@ -104,7 +104,7 @@ export const Route: React.FC<{v: View; pts: LL[]; color?: string; w?: number; da
 };
 export type Hot = {name: string; color: string; op: number};
 export type Label = {t: string; p: LL; size?: number; sea?: boolean; op?: number; rot?: number; color?: string};
-const LABELS: Label[] = [
+export const LABELS: Label[] = [
   {t: 'THAILAND', p: [101, 15.5], size: 17}, {t: 'INDONESIA', p: [113.8, -1.2], size: 20}, {t: 'VIETNAM', p: [108.3, 13.8], size: 13}, {t: 'CHINA', p: [106, 33], size: 34},
   {t: 'INDIA', p: [78.5, 22], size: 26}, {t: 'AUSTRALIA', p: [134, -25], size: 36}, {t: 'MYANMAR', p: [96, 21], size: 15}, {t: 'CAMBODIA', p: [105, 12.6], size: 11}, {t: 'MADAGASCAR', p: [46.8, -19], size: 14}, {t: 'AFRICA', p: [28, -6], size: 40},
   {t: 'South China Sea', p: [112.6, 9.5], size: 23, sea: true, rot: -18}, {t: 'Indian Ocean', p: [78, -14], size: 40, sea: true}, {t: 'Andaman Sea', p: [95.6, 10.8], size: 16, sea: true, rot: -20}, {t: 'Bay of Bengal', p: [88, 14], size: 20, sea: true},

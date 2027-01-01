@@ -1,157 +1,152 @@
 {
-  "title": "Pieces of MH370",
-  "gap": 0.14,
-  "tail": 1.0,
-  "spoken": {
-    "2014.": "twenty fourteen",
-    "2014": "twenty fourteen",
-    "1:19": "one nineteen",
-    "2:22": "two twenty two",
-    "8:19": "eight nineteen",
-    "239": "two hundred and thirty nine",
-    "2026": "twenty twenty six",
-    "MH370": "M H three seventy",
-    "8": "eighth",
-    "AM": "A M",
-    "A": "A",
-    "1": "one",
-    "27": "twenty seven",
-    "2015": "twenty fifteen",
-    "2015,": "twenty fifteen,",
-    "2018": "twenty eighteen",
-    "2018,": "twenty eighteen,",
-    "370": "three seventy",
-    "370.": "three seventy.",
-    "2": "two",
-    "2,": "two,"
+ "title": "Pieces of MH370",
+ "gap": 0.14,
+ "tail": 1.0,
+ "spoken": {
+  "2014.": "twenty fourteen",
+  "2014": "twenty fourteen",
+  "1:19": "one nineteen",
+  "2:22": "two twenty two",
+  "8:19": "eight nineteen",
+  "239": "two hundred and thirty nine",
+  "2026": "twenty twenty six",
+  "MH370": "M H three seventy",
+  "8": "eighth",
+  "AM": "A M",
+  "A": "A",
+  "1": "one",
+  "27": "twenty seven",
+  "2015": "twenty fifteen",
+  "2015,": "twenty fifteen,",
+  "2018": "twenty eighteen",
+  "2018,": "twenty eighteen,",
+  "370": "three seventy",
+  "370.": "three seventy.",
+  "2": "two",
+  "2,": "two,"
+ },
+ "structure": {
+  "series": "N VANISHED · MH370 PART 3",
+  "status": "Recorded 1 Jan 2027 after owner approval. Facts re-checked the same day.",
+  "oneLiner": "Ships could not find MH370, but one man found a piece of it on a beach.",
+  "hook": "Ships couldn't find MH370. Then one man found a piece of it, on a beach.",
+  "hookCheck": {
+   "simple": "13 words, one idea",
+   "stakes": "the famous lost jet with 239 people",
+   "subject": "'MH370' is the 4th word; the broken panel on wet sand in frame 1",
+   "curiosity": "how did one man find what the ships could not, and why is the plane still missing?"
   },
-  "structure": {
-    "series": "N VANISHED · MH370 PART 3",
-    "status": "Script only, no voice recorded. Build only if D.B. Cooper Part 2 does well at 24 h (owner, 31 Dec 2026).",
-    "oneLiner": "Ships could not find MH370, but one man found a piece of it on a beach.",
-    "hook": "Ships couldn't find MH370. One man, searching beaches, found a piece of it.",
-    "hookCheck": {
-      "simple": "13 words, one idea",
-      "stakes": "the famous lost jet with 239 people",
-      "subject": "'MH370' is the 4th word; the broken panel on wet sand in frame 1",
-      "curiosity": "how did one man find what the ships could not, and why is the plane still missing?"
-    },
-    "bigQuestion": "If pieces keep turning up, why is the plane still missing?",
-    "loops": [
-      {
-        "opens": 1,
-        "question": "They have a spot on the map, so why is it still missing? (master loop)",
-        "closes": 16
-      },
-      {
-        "opens": 4,
-        "question": "Where are the other pieces?",
-        "closes": 6
-      },
-      {
-        "opens": 6,
-        "question": "Which two words?",
-        "closes": 7
-      },
-      {
-        "opens": 7,
-        "question": "Small plane or MH370?",
-        "closes": 8
-      },
-      {
-        "opens": 10,
-        "question": "How can pieces lead to a plane?",
-        "closes": 13
-      },
-      {
-        "opens": 14,
-        "question": "Did the ship find it there?",
-        "closes": 15
-      },
-      {
-        "opens": 17,
-        "question": "Will the new search find it?",
-        "closes": "open in real life, stated as such"
-      }
-    ],
-    "quiz": {
-      "line": 6,
-      "question": "What two words were on the piece?",
-      "options": [
-        "FLIGHT 370",
-        "NO STEP",
-        "EMERGENCY EXIT"
-      ],
-      "answer": "B"
-    },
-    "pinnedComment": "Quiz: how many pieces are confirmed for certain? A) 3 B) 10 C) 27. Answer before the end!",
-    "skyscraper": {
-      "bigger": "most MH370 Shorts show one wing piece; ours follows the pieces to the spot scientists picked",
-      "countable": "27 pieces fill in on the map, 3 of them turn red",
-      "character": "Blaine Gibson, then the broken wing part"
-    },
-    "ladder": {
-      "reporter": "facts in time order",
-      "illusionist": "(1) \"just a small plane\" -> almost certainly MH370; (2) science finds the spot -> no plane",
-      "champion": "239 people (2), the man with the panel (4-8), the sea keeping the rest (17)",
-      "architect": "release at \"No Step\" and the drift test, tension before \"No plane\"",
-      "translator": "drift study = message in a bottle; Mozambique = in East Africa",
-      "maestro": "same map look and narrator, 'every story here is true'"
-    },
-    "direction": {
-      "peak": "line 15, \"No plane.\": sound stops, sonar sweep passes over empty seabed",
-      "movement": "one map camera; whips to Reunion and Mozambique with motion blur; beach shots are slow",
-      "light": "near-black map, red = pieces of the plane, yellow = drift lines, blue = search",
-      "sound": "surf, boat engine, paper stamp per piece, sonar ping, hard quiet before line 15"
-    },
-    "shots": {
-      "0": "wet sand, wave pulls back, broken panel; poster ONE MAN / FOUND A PIECE.",
-      "1-3": "map: search strip off Australia, whip to Reunion",
-      "4-5": "faceless traveller from behind, small boat, map route",
-      "6-8": "sandbank; panel face down, turns on the answer; stamp ALMOST CERTAINLY",
-      "9-10": "27 dots along the African coast, 3 turn red",
-      "11-13": "bottle, then the cut wing part floating; drift arrow bends left",
-      "14-15": "ship over the area, sonar strip, empty floor",
-      "16-17": "area slides north, ship lamp in the dark",
-      "18": "Part 2 card"
-    },
-    "respect": "No crew or passenger named; nobody blamed for the loss. Gibson is alive: name only, no photo, no AI likeness, faceless figure. The accusations against him are not repeated. Personal belongings found on beaches are not shown.",
-    "checkBeforeVoice": [
-      "Read the ATSB/CSIRO pages directly (hosts blocked in this session; facts below come from search extracts)",
-      "Status of the current search on the recording day (lines 16-17)",
-      "\"exact spot\": covered area contained the CSIRO point 35.6S 92.8E"
-    ],
-    "cta": "MH370 Part 2",
-    "sources": [
-      "Malaysian MoT, Summary of Possible MH370 Debris, 30 Dec 2018, and 2018 report slides: 27 items, 3 confirmed (1, 10, 19), 7 almost certain",
-      "AP/Fox, SCMP, CNN, New York magazine, Mar 2016: Paluma sandbank near Vilankulo, boat operator spotted NO STEP, Gibson thought small plane",
-      "AP Sep 2016: Gibson was pointed there by oceanographers",
-      "CNN 2016/ATSB: almost certainly from MH370",
-      "CSIRO Apr 2017 and ATSB: real 777 flaperon cut to match, tests off Hobart, about 20 degrees left and faster than replicas; near 35S",
-      "Airline Ratings 2018: Ocean Infinity swept the CSIRO hotspot, no significant contacts",
-      "UWA Prof. Pattiaratchi: priority region 28-33S",
-      "AeroCorner/Particle Dec 2026: search resumed 6 Dec, contract to 30 Jun 2027"
-    ]
+  "bigQuestion": "What was down there, at the spot the pieces pointed to?",
+  "loops": [
+   {
+    "opens": 1,
+    "question": "What was at the spot? (master loop)",
+    "closes": 16
+   },
+   {
+    "opens": 4,
+    "question": "Where are the rest?",
+    "closes": 6
+   },
+   {
+    "opens": 6,
+    "question": "Which two words?",
+    "closes": 7
+   },
+   {
+    "opens": 7,
+    "question": "Small plane or MH370?",
+    "closes": 8
+   },
+   {
+    "opens": 10,
+    "question": "How can pieces lead to a plane?",
+    "closes": 14
+   },
+   {
+    "opens": 17,
+    "question": "Will the new search find it?",
+    "closes": "open in real life, stated as such"
+   }
+  ],
+  "quiz": {
+   "line": 6,
+   "question": "What two words were on the piece?",
+   "options": [
+    "FLIGHT 370",
+    "NO STEP",
+    "EMERGENCY EXIT"
+   ],
+   "answer": "B"
   },
-  "lines": [
-    "Ships couldn't find MH370. One man, searching beaches, found a piece of it.",
-    "Scientists even used the wreckage to point at one spot in the ocean. So why is the plane still missing?",
-    "March 2014. A jet with 239 people on board vanishes on its way to Beijing. Ships scan the ocean floor, far off Australia. Nothing.",
-    "Then, in July 2015, part of a wing washes up on an island near Africa. Thousands of miles away.",
-    "An American lawyer, Blaine Gibson, hears about it. If one piece floated that far, where are the others?",
-    "He asks ocean scientists where to look. Then he flies to Mozambique, in East Africa, and hires a boat.",
-    "On an empty sandbank, the boat's captain calls him over. A light, broken panel, with two words on it. Guess which. A, Flight 370. B, No Step. C, Emergency Exit.",
-    "B. No Step. A warning: don't stand here. Gibson thought it came from some small plane.",
-    "Investigators checked it. Their answer: almost certainly, MH370.",
-    "And he wasn't the only one. A teenager on holiday found a piece. So did villagers, and fishermen. The official list reached 27.",
-    "Only three are confirmed for certain. But how can broken pieces lead you to a plane?",
-    "Think of a message in a bottle. If you know how the bottle drifts, you can work out where it was thrown in.",
-    "So Australian scientists took a real wing part from the same kind of jet, cut it to match the broken one, and put it in the sea.",
-    "It drifted faster than they expected, and always a little to the left. Suddenly, the wing on that island made sense.",
-    "The currents pointed to one area, just north of where the ships had looked. In 2018, a new ship went there.",
-    "It scanned that exact spot. No plane.",
-    "The ocean gives you a direction. Not an address. Another scientist now says: look farther north.",
-    "This December, the search began again. The sea has given back pieces of MH370. It is still keeping the rest.",
-    "Now watch Part 2, and the signal that came after it vanished. Follow. Every story here is true."
-  ]
+  "pinnedComment": "Quiz: how many pieces are confirmed for certain? A) 3 B) 10 C) 27. Answer before the end!",
+  "skyscraper": {
+   "bigger": "most MH370 Shorts show one wing piece; ours follows the pieces to the spot scientists picked",
+   "countable": "27 pieces fill in on the map, 3 of them turn red",
+   "character": "Blaine Gibson, then the broken wing part"
+  },
+  "ladder": {
+   "reporter": "facts in time order",
+   "illusionist": "(1) \"a small plane\" -> \"He was wrong\"; (2) science finds the spot -> \"No plane.\"",
+   "champion": "239 people (2), Gibson with the panel (4-8), the sea keeping the rest (18)",
+   "architect": "release at \"No Step\" and the drift test, tension before \"No plane\"",
+   "translator": "drift study = message in a bottle; Mozambique = in East Africa",
+   "maestro": "same map look and narrator, 'every story here is true'"
+  },
+  "direction": {
+   "peak": "line 16, \"No plane.\": sound stops, sonar sweep over empty seabed",
+   "movement": "one map camera; whips to Reunion and Mozambique with motion blur; beach shots are slow",
+   "light": "near-black map, red = pieces of the plane, yellow = drift lines, blue = search",
+   "sound": "surf, boat engine, paper stamp per piece, sonar ping, hard quiet before line 15"
+  },
+  "shots": {
+   "0": "dawn beach, a riveted panel without any text (the two words are the quiz) + a man walks up",
+   "1": "map: pieces point to one spot; robot dives",
+   "2-3": "map: flight, whip to the search strip; wing part on a stony shore; line to Reunion",
+   "4-5": "man and the sea, map to Mozambique, small boat",
+   "6-8": "sandbank, panel under sand, the wave uncovers NO STEP; small plane crossed out, tail of a 777",
+   "9-10": "27 dots, 3 turn red",
+   "11-13": "bottle, wing part cut to match, into the sea, drift test from above",
+   "14-16": "map spot beside the searched strip; ship, robot, empty sea floor: NO PLANE",
+   "17": "map: direction, then farther north",
+   "18": "ship at dusk, a piece at the surface, down into the dark",
+   "19": "Part 2 card"
+  },
+  "respect": "No crew or passenger named; nobody blamed for the loss. Gibson is alive: name only, no photo, no AI likeness, faceless figure. The accusations against him are not repeated. Personal belongings found on beaches are not shown.",
+  "cta": "MH370 Part 2",
+  "sources": [
+   "Malaysian MoT, Summary of Possible MH370 Debris, 30 Dec 2018, and 2018 report slides: 27 items, 3 confirmed (1, 10, 19), 7 almost certain",
+   "AP/Fox, SCMP, CNN, New York magazine, Mar 2016: Paluma sandbank near Vilankulo, boat operator spotted NO STEP, Gibson thought small plane",
+   "AP Sep 2016: Gibson was pointed there by oceanographers",
+   "CNN 2016/ATSB: almost certainly from MH370",
+   "CSIRO Apr 2017 and ATSB: real 777 flaperon cut to match, tests off Hobart, about 20 degrees left and faster than replicas; near 35S",
+   "Airline Ratings 2018: Ocean Infinity swept the CSIRO hotspot, no significant contacts",
+   "UWA Prof. Pattiaratchi: priority region 28-33S",
+   "AeroCorner/Particle Dec 2026: search resumed 6 Dec, contract to 30 Jun 2027",
+   "1 Jan 2027: NBC/Inquirer Mar 2016 (Lotter, 18, beach near Xai Xai, kept the piece at home); Airline Ratings/Daily Beast 2018: CSIRO hotspots swept, nothing; CSIRO Apr 2017: real flaperon 20 deg left and faster than replicas; heise/mh370map Dec 2026: search resumed 6 Dec, no find announced"
+  ],
+  "lessonFromCooper2": "hook only opens the question; the answer (No plane) is hidden until line 16; one thing explained at a time"
+ },
+ "lines": [
+  "Ships couldn't find MH370. Then one man found a piece of it, on a beach.",
+  "Pieces like that one pointed to a single spot in the ocean. So what was down there?",
+  "March 2014. A jet with 239 people on board vanishes on its way to Beijing. Ships search the ocean, far off Australia. Nothing.",
+  "Then, July 2015. Part of a wing washes up on an island near Africa. Thousands of miles away.",
+  "An American lawyer, Blaine Gibson, has one question. If one piece floated that far, where are the rest?",
+  "He asks ocean scientists where to look. Then he flies to Mozambique, in East Africa, and hires a boat.",
+  "On an empty sandbank, the boatman calls him over. A broken panel, with two words on it. Guess. A, Flight 370. B, No Step. C, Emergency Exit.",
+  "It's B. No Step. It means, don't stand here. Gibson thought it came from a small plane.",
+  "He was wrong. Investigators said: almost certainly, MH370.",
+  "And he wasn't the only one. A teenager on holiday had found another. The list of possible pieces grew to 27. Three are confirmed for certain.",
+  "But how can broken pieces lead you to a plane?",
+  "Think of a message in a bottle. If you know how the bottle drifts, you can work out where it was thrown in.",
+  "So Australian scientists took the same wing part from another jet, cut it to match the broken one, and put it in the sea.",
+  "It drifted faster than their earlier copies, and always a little to the left.",
+  "Now the currents pointed to one spot. Just outside the area the ships had searched.",
+  "In 2018, a new ship went there. It sent robots down into the dark, and scanned that exact place.",
+  "No plane.",
+  "So was the ocean lying? No. It gives you a direction, not an address. Another scientist says: look farther north.",
+  "In December, a ship went back out to search. The sea has given us pieces of MH370. It is still keeping the rest.",
+  "Follow. Every story here is true. And the signal that came after it vanished? That's part two."
+ ]
 }
