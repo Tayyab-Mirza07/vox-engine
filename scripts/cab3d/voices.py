@@ -45,3 +45,4 @@ for i, (who, t, cap, KEEP) in enumerate(L):
 for x, y in zip(out, out[1:]): assert x['sentences'][-1]['end'] < y['start'], (x['index'], 'overlaps the next line')
 json.dump(dict(total=TOTAL, lines=out), open('src/cab/timings.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(dict(title='Cab mein akeli ho. UTROGI? - Hindi horror short #5, channel Khaufzada, FICTION', speakers=[x[0] for x in L], lines=[x[2].replace('*', '') for x in L], structure='docs/khaufzada-5-cab.md'), open('src/cab/script.json', 'w'), ensure_ascii=False, indent=1)
+# afterwards these quiet lines were raised by hand (dB, limiter 0.84): 1:+2  2:+5.5  4:+5.5  8:+2.5  11:+1.5  13:+6  (the music covered them)
