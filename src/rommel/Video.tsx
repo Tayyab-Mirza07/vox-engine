@@ -111,10 +111,11 @@ const Quiz: React.FC<{at: number; until: number; opts: [string, number, LucideIc
   const shown = frame >= reveal;
   return (
     <div style={{position: 'absolute', left: 70, right: 70, top: 300, opacity: out, transform: `scale(${e.s})`, transformOrigin: '50% 0'}}>
-      <div style={{display: 'flex', alignItems: 'center', gap: 18}}>
+      <div style={{position: 'absolute', left: -140, right: -140, top: -420, height: 1180, background: 'linear-gradient(180deg, rgba(8,9,14,0.86) 0%, rgba(8,9,14,0.86) 82%, rgba(8,9,14,0) 100%)'}} />
+      <div style={{display: 'flex', position: 'relative', alignItems: 'center', gap: 18}}>
         <div style={{fontFamily: F.mono, fontWeight: 800, fontSize: 30, letterSpacing: 4, color: '#fff', background: RED, padding: '6px 16px'}}>YOUR GUESS · COMMENT IT</div>
       </div>
-      <div style={{fontFamily: F.head, fontSize: 80, lineHeight: 1.02, color: PAPER_T, marginTop: 14, textShadow: '0 6px 24px rgba(0,0,0,0.9)'}}>{title}</div>
+      <div style={{position: 'relative', fontFamily: F.head, fontSize: 80, lineHeight: 1.02, color: PAPER_T, marginTop: 14, textShadow: '0 6px 24px rgba(0,0,0,0.9)'}}>{title}</div>
       {opts.map(([text, t, I], k) => {
         if (frame < t) return null;
         const eo = enter(frame, t, 10);
@@ -122,7 +123,7 @@ const Quiz: React.FC<{at: number; until: number; opts: [string, number, LucideIc
         const wrong = shown && k !== answer;
         const draw = Math.min(1, (frame - t) / 14);
         return (
-          <div key={k} style={{display: 'flex', alignItems: 'center', gap: 20, marginTop: 22, background: right ? HI : PAPER_T, border: `6px solid ${INK}`, boxShadow: `8px 8px 0 ${OVER}`, padding: '10px 20px', transform: `scale(${eo.s * (right ? 1.04 : 1)})`, transformOrigin: '0 50%', opacity: wrong ? 0.35 : 1}}>
+          <div key={k} style={{position: 'relative', display: 'flex', alignItems: 'center', gap: 20, marginTop: 22, background: right ? HI : PAPER_T, border: `6px solid ${INK}`, boxShadow: `8px 8px 0 ${OVER}`, padding: '10px 20px', transform: `scale(${eo.s * (right ? 1.04 : 1)})`, transformOrigin: '0 50%', opacity: wrong ? 0.35 : 1}}>
             <div style={{fontFamily: F.head, fontSize: 76, lineHeight: 1, color: '#fff', background: right ? RED : INK, width: 92, textAlign: 'center', padding: '4px 0'}}>{'ABC'[k]}</div>
             <div className="a8i" style={{['--off' as string]: `${80 * (1 - draw)}`, transform: animT('tilt', frame, t)} as React.CSSProperties}><I size={72} color={INK} strokeWidth={2.4} /></div>
             <div style={{fontFamily: F.sans, fontWeight: 800, fontSize: 50, color: INK, lineHeight: 1.05}}>{text}</div>
@@ -618,7 +619,7 @@ export const Rommel: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({ste
       <Head at={wk(17, 10) - 2} until={wk(18, 0) - 4} kick="HE KNEW EVERYTHING" lines={['SILENT']} size={220} />
       <Head at={wk(18, 2) + 2} until={at(18, 16)} kick="SIX MONTHS LATER" lines={['PRISONER', 'OF THE ALLIES']} size={140} />
       <Torn />
-      <Name at={wk(19, 4) - 2} until={at(19, 9)} name="MANFRED ROMMEL" sub="MAYOR OF STUTTGART · 1974–1996" top={1100} />
+      <Name at={wk(19, 4) - 2} until={at(19, 9)} name="MANFRED ROMMEL" sub="MAYOR OF STUTTGART · 1974–1996" top={300} />
       <Head at={wk(19, 11) - 2} until={at(20, 0)} kick="THE SONS OF ENEMIES" lines={['FRIENDS']} size={190} />
       <Sons />
       <Ending />
