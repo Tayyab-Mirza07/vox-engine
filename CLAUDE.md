@@ -643,7 +643,7 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Result (owner screenshot, 30 Dec 2026, YouTube): MH370 Part 2 had 633 views / 7 likes after 3 h 6 min, the fastest start so far (JFK: 530 in 3 h 40 min). Same screen: Challenger 18 views after 1 d 3 h,
   Lincoln 4 after 2 d 3 h; channel 111 subs, 10.7K views / 246 h in 28 days. A sequel to a proven topic (Part 1: 2,060 views) in the map style; one video, so topic and style can't be separated yet → test with another sequel.
   Update (owner screenshot, 31 Dec 2026, 23 h 7 min): 1.5K views, #1 of last 10, 90.4% APV (~1:54 of 2:06), 21 likes, 0 comments; channel 113 subs, 11.9K views / 272 h in 28 days.
-  "Viewed vs swiped away" still to collect. Plan: D.B. Cooper Part 2 is the next YouTube test of sequel + map style; Bunker (dictators) goes to Facebook first.
+  Viewed 78 % (owner, 1 Jan 2027). Plan: D.B. Cooper Part 2 is the next YouTube test of sequel + map style; Bunker (dictators) goes to Facebook first.
 - `DBCooper2` — ESCAPED · D.B. COOPER PART 2 (sequel to a 2K-view Short, picked after MH370 Part 2's fast start): hook "D.B. Cooper jumped in November. But his money seems to have
   reached the river months later." on the FBI sketch (poster "THE MONEY / CAME LATER.") → master loop "where was it, and who or what moved it?" → 1971 hijack, $200,000, jump → FBI search zone, nothing →
   1980 boy finds 3 bundles at the river, serials match → ~20 miles from the zone → peak: the river from the zone joins DOWNSTREAM of the money, it would have to float upstream → 2020 microscope test →
@@ -653,7 +653,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   **Real 180° motion blur:** `TerrainMap` draws fast frames up to 14× inside the open shutter and averages them; slow frames once, so text stays sharp (`least` = extra samples when only an object on the map is fast).
   Blender film on the Short's timeline: `scripts/dbcooper2/film.py` (jump from the rear stairs, sand, microscope, algae, forest, stranger, night river; fast rain/lightning shots need the odd frames rendered too); the notes are cut out of the FBI photo (`bills.py`); `render.sh DIR`, then `scripts/kaali3d/assemble.py`. Mix `MUSIC_GAIN=0.66 MUSIC_THRESHOLD=0.022 MUSIC_RATIO=7`; cover `CoverDBCooper2`.
   Result (owner screenshot, 1 Jan 2027, 20 h 5 min, YouTube): 51 views, 61.5% APV (~1:13 of 1:59), 1 like, 6 of last 10; channel 112 subs, 12.0K views / 274 h in 28 days. Same format as MH370 Part 2 (1.5K in 23 h), so
-  "sequel + map style" alone is not a formula. By the rule set before the upload (<300 views) no Alcatraz Part 3 now. "Viewed vs swiped away" still to collect; look again at 48 h (Apollo 8 was flat for 20 h, then pushed).
+  "sequel + map style" alone is not a formula. By the rule set before the upload (<300 views) no Alcatraz Part 3 now. Look again at 48 h (Apollo 8 was flat for 20 h, then pushed).
+  Viewed (not swiped away), owner, 1 Jan 2027: Cooper 2 84 % (only ~50 views), MH370 Part 2 78 %. So the hook held; Cooper lost viewers later (61.5% vs 90.4% APV). Check the middle of the script (several places, dates and a river explanation) next time.
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
