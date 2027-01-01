@@ -143,3 +143,11 @@ All real images are public domain; credits shown on screen. Each is used as an "
 - Joseph Stalin, Yalta, February 1945: crop of the U.S. Army Signal Corps photo, Library of Congress, no known restrictions (same source as the Stalin episode).
 - Adolf Hitler, portrait: Bundesarchiv, Bild 183-H1216-0500-002 / CC BY-SA 3.0 DE (cropped above the badges, same source as the Hitler episode).
 - Both are shown toned and with a slow camera move (`scripts/alive.py`). All other scenes are our own 3D illustrations (`scripts/bunker3d/film.py`); the dental chart is an illustration, not a medical record.
+
+## FINAL HOURS #20 — Rommel (`public/rommel/`)
+- Erwin Rommel, portrait: Bundesarchiv, Bild 146-1977-018-13A / CC BY-SA 3.0 DE, via Wikimedia Commons. Cropped at the collar (no badges or medals), dust spots
+  retouched, toned, slow camera move (`scripts/alive.py`); also used on the drawn newspaper, the hero poster and the cover.
+- Adolf Hitler, portrait: Bundesarchiv, Bild 183-H1216-0500-002 / CC BY-SA 3.0 DE (cropped above the badges, same source as the Hitler episode).
+- Everything else is our own 3D illustration (`scripts/rommel3d/film.py`: faceless figures, no emblems). The newspaper, the list of suspects and the medical
+  report are drawings, not real documents. The death is not shown. CTA still: our own Bunker cover.
+- Voice: ElevenLabs "Justin Time". Music re-used from the Stalin Short. Effects: shared set + `rm-*` (made with earshot and ffmpeg).

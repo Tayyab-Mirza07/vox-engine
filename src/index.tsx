@@ -88,6 +88,7 @@ import {Diana, T as diana} from './diana/Video';
 import {Elvis, T as elvis} from './elvis/Video';
 import {Challenger, T as challenger} from './challenger/Video';
 import {Bunker, T as bunker} from './bunker/Video';
+import {Rommel, T as rommel} from './rommel/Video';
 import {MH370b, MH370bThumb, T as mh370b} from './mh370b/Video';
 import {MH370c, MH370cThumb, T as mh370c} from './mh370c/Video';
 import {DBCooper2, T as dbcooper2} from './dbcooper2/Video';
@@ -205,6 +206,7 @@ const Root: React.FC = () => (
     <Composition id="Diana" component={Diana} durationInFrames={diana.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Challenger" component={Challenger} durationInFrames={challenger.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="Bunker" component={Bunker} durationInFrames={bunker.totalFrames} fps={FPS} width={W} height={H} />
+    <Composition id="Rommel" component={Rommel} durationInFrames={rommel.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="MH370b" component={MH370b} durationInFrames={mh370b.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="DBCooper2" component={DBCooper2} durationInFrames={dbcooper2.totalFrames} fps={FPS} width={W} height={H} />
     <Composition id="MH370c" component={MH370c} durationInFrames={mh370c.totalFrames} fps={FPS} width={W} height={H} />

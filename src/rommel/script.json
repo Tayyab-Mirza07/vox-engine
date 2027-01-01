@@ -33,7 +33,7 @@
   "C,": "C"
  },
  "structure": {
-  "status": "DRAFT 1 Jan 2027, waiting for the owner's OK before any voice is made",
+  "status": "approved by the owner 1 Jan 2027; voice, film and edit made the same day",
   "series": "FINAL HOURS #20",
   "oneLiner": "Hitler forced his most famous general to die, then gave him a hero's funeral.",
   "hookCheck": {
@@ -119,7 +119,7 @@
    "winstonchurchill.org (Churchill, House of Commons, January 1942)",
    "Wikipedia: Manfred Rommel (mayor, Patton IV and David Montgomery)"
   ],
-  "verifyBeforeVoice": [
+  "checkedFacts": [
    "wording of Churchill's remark",
    "what the newspapers printed as the cause",
    "Manfred at the funeral",
