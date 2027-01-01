@@ -644,6 +644,11 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   Lincoln 4 after 2 d 3 h; channel 111 subs, 10.7K views / 246 h in 28 days. A sequel to a proven topic (Part 1: 2,060 views) in the map style; one video, so topic and style can't be separated yet → test with another sequel.
   Update (owner screenshot, 31 Dec 2026, 23 h 7 min): 1.5K views, #1 of last 10, 90.4% APV (~1:54 of 2:06), 21 likes, 0 comments; channel 113 subs, 11.9K views / 272 h in 28 days.
   Viewed 78 % (owner, 1 Jan 2027). Plan: D.B. Cooper Part 2 is the next YouTube test of sequel + map style; Bunker (dictators) goes to Facebook first.
+- `MH370c` — N VANISHED · MH370 PART 3: hook "ships couldn't find MH370. Then one man, on his own, found a piece." (poster "ONE MAN / FOUND A PIECE.") → master loop "the pieces pointed at ONE SPOT: what was down there?" → 239 aboard,
+  July 2015 wing part on Réunion → Blaine Gibson, an American lawyer, follows the currents → Mozambique → quiz "which two words? A FLIGHT 370 B NO STEP C EMERGENCY EXIT" → B → not a small plane, a Boeing 777 → a teenager's piece, up to 27 pieces (only 3
+  confirmed for certain) → message in a bottle → Australian scientists float a real wing part, one spot → 2018 ship scans it: nothing → was the ocean lying? wider area → Dec 2026 search → CTA Part 2; `src/mh370c/Video.tsx`,
+  `public/mh370c/{vo,3d,props,music.mp3}`, film `scripts/mh370c/film.py` (half of the film is Blender, half the map kit). 2:20, voice 1,973 ElevenLabs credits (more than twice the usual), images 0; cover `MH370cThumb`.
+  Render + mix took 14 min with `render-parts.sh` from a prebuilt bundle.
 - `DBCooper2` — ESCAPED · D.B. COOPER PART 2 (sequel to a 2K-view Short, picked after MH370 Part 2's fast start): hook "D.B. Cooper jumped in November. But his money seems to have
   reached the river months later." on the FBI sketch (poster "THE MONEY / CAME LATER.") → master loop "where was it, and who or what moved it?" → 1971 hijack, $200,000, jump → FBI search zone, nothing →
   1980 boy finds 3 bundles at the river, serials match → ~20 miles from the zone → peak: the river from the zone joins DOWNSTREAM of the money, it would have to float upstream → 2020 microscope test →
@@ -707,6 +712,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   gets the same call → A/B card "Call uthao / Mat uthao"; `src/apnacall/` (`ApnaCall`, cover `ApnaCallThumb`), `public/apnacall/`; 1:18, 467 ElevenLabs credits (voices only). First Short with **Roman Hindi captions**
   (test) and the **A/B choice card** (from Ref D in the style guide; keep it in the top band, it covered the mouth lower down). `scripts/raatcall3d/`: `voices.py`, `textures.mjs`, `film.py`, `render.sh` (`K=50 N=4`, ~2 h),
   `pv.sh`, `audio.sh`, `mixcheck.py`, `framecheck.py` (compares every rendered frame with the film: the multi-tab render broke 1 frame of 2,349, always run it);  `COVER=1 FRAMES=1640` renders the cover face. Same horror mix settings as `Lighthouse`.
+- `Cab` — Khaufzada #5 (FICTION, planned), "Cab mein akeli ho. UTROGI?": script `docs/khaufzada-5-cab.md`, owner approved the **cartoon look** (1 Jan 2027): cel shading + ink outlines, `scripts/cab3d/toon.py` (own code, ~70 s per full-size picture,
+  0 credits). Owner wants to approve **pictures of the scenes first**, then voices and video.
 - **Horror style guide (owner's reference videos, 28 Dec 2026): `docs/horror-style-guide.md` — read it before every Kaali Laalten Short.** Speaking close-up faces with
   moving eyes/brows/tears (build one reusable Blender head rig first and show the owner stills), one rule in the first 3 s, a cut every 2–3 s, warm = living /
   blue = dead, the safe person is the twist, quiet ~2 s before a full-screen face scare, open ending "Part 1". Style only, never copy story or characters.
