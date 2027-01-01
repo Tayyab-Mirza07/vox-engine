@@ -70,7 +70,7 @@ const Top: React.FC = () => {
   };
   const red = (x: React.ReactNode) => <span style={{color: C.red}}>{x}</span>;
   const snap = at('map14') + 12;
-  if (frame < at('whip')) return big(<>CAB MEIN AKELI HO. {red('UTROGI?')}</>, 0, 92, at('whip'));
+  if (frame < at('whip')) return big(<>CAB MEIN AKELI HO. {red('UTROGI?')}</>, 0, 86, at('whip'));
   if (frame >= wk(2, 4) - 2 && frame < at('window')) return big('GHAR · 9 MINUTE', wk(2, 4) - 2, 72, at('window'));
   if (frame >= at('map6') + 6 && frame < snap) return big('GHAR · 6 MINUTE', at('map6') + 6, 72);
   if (frame >= snap && frame < at('floor')) return big(<>GHAR · {red('14 MINUTE')}</>, snap, 84, at('floor'));
@@ -126,7 +126,7 @@ const Captions: React.FC = () => {
       const next = parts[i + 1]?.[0].start ?? 1e9;
       if (t < p[0].start - 0.08 || t > Math.min(p.at(-1)!.end + 0.3, next - 0.08)) continue;
       return (
-        <div style={{position: 'absolute', top: 1392, left: 80, right: 80, textAlign: 'center', fontFamily: TEXT, fontWeight: 800}}>
+        <div style={{position: 'absolute', top: l.index === 10 ? 1470 : 1392, left: 80, right: 80, textAlign: 'center', fontFamily: TEXT, fontWeight: 800}}>
           <div style={{color: C.dim, fontSize: 35, letterSpacing: 7, textShadow: SH_}}>{l.who}</div>
           <div style={{fontSize: 76, lineHeight: 1.1, marginTop: 4, textShadow: SH_}}>
             {p.map((w, k) => (
