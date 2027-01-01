@@ -713,7 +713,7 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   (test) and the **A/B choice card** (from Ref D in the style guide; keep it in the top band, it covered the mouth lower down). `scripts/raatcall3d/`: `voices.py`, `textures.mjs`, `film.py`, `render.sh` (`K=50 N=4`, ~2 h),
   `pv.sh`, `audio.sh`, `mixcheck.py`, `framecheck.py` (compares every rendered frame with the film: the multi-tab render broke 1 frame of 2,349, always run it);  `COVER=1 FRAMES=1640` renders the cover face. Same horror mix settings as `Lighthouse`.
 - `Cab` — Khaufzada #5 (FICTION, planned), "Cab mein akeli ho. UTROGI?": script `docs/khaufzada-5-cab.md`, owner approved the **cartoon look** (1 Jan 2027): cel shading + ink outlines, `scripts/cab3d/toon.py` (own code, ~70 s per full-size picture,
-  0 credits). Owner wants to approve **pictures of the scenes first**, then voices and video.
+  0 credits). Owner wants to approve **pictures of the scenes first** (`docs/img/khaufzada-5/`, sent 1 Jan 2027), then voices and video. `cast.py` (characters with pose/expression parameters), `scenes.py N OUT` (8 sets), `board.sh DIR PERCENT SPP n…`, `ui.cjs DIR` (buttons, captions).
 - **Horror style guide (owner's reference videos, 28 Dec 2026): `docs/horror-style-guide.md` — read it before every Kaali Laalten Short.** Speaking close-up faces with
   moving eyes/brows/tears (build one reusable Blender head rig first and show the owner stills), one rule in the first 3 s, a cut every 2–3 s, warm = living /
   blue = dead, the safe person is the twist, quiet ~2 s before a full-screen face scare, open ending "Part 1". Style only, never copy story or characters.

@@ -43,7 +43,7 @@ def add(v, f, m, parent=None, line=.0032):
         me = bpy.data.meshes.new('m'); me.from_pydata([tuple(p) for p in vv], [], [tuple(int(i) for i in q) for q in f]); me.update(); me.polygons.foreach_set('use_smooth', [True] * len(me.polygons)); me.materials.append(mm); o = bpy.data.objects.new('o', me); bpy.context.scene.collection.objects.link(o); o.parent = parent; return o
     o = mk(v, m)
     if line:
-        N = np.empty(len(v) * 3, 'f4'); o.data.vertices.foreach_get('normal', N); h = mk(np.asarray(v) + N.reshape(-1, 3) * line, ink()); h.visible_shadow = h.visible_diffuse = False
+        N = np.empty(len(v) * 3, 'f4'); o.data.vertices.foreach_get('normal', N); h = mk(np.asarray(v) + N.reshape(-1, 3) * line, ink()); h.visible_shadow = h.visible_diffuse = False; o['hull'] = h.name
     return o
 def sdf(fn, lo, hi, h, m, parent=None, line=.0032):
     ax = [np.arange(a, b + h, h) for a, b in zip(lo, hi)]; Q = np.stack(np.meshgrid(*ax, indexing='ij'), -1); D = fn(Q); v, f, _, _ = marching_cubes(D, 0, spacing=(h,) * 3); v = v + np.array(lo); a, b, c = v[f[:, 0]], v[f[:, 1]], v[f[:, 2]]; f = f if np.einsum('ij,ij->', a, np.cross(b, c)) > 0 else f[:, ::-1]; return add(v, f, m, parent, line)
@@ -67,6 +67,7 @@ class Face:
             if amount > 0: sdf(lambda Q: np.maximum(L(Q, .0045), -sg * (Q[..., 2] - z - (Q[..., 0] - x) * tilt) + sg * 0 + rz * (1 - 2 * amount)), (x - .06, y - .04, z - .06), (x + .06, y + .04, z + .06), .0018, lidm or s.skin, s.p, .0016)
         if lash: a = np.linspace(.12, 1.75, 9) if x > 0 else np.linspace(math.pi - 1.75, math.pi - .12, 9); top = rz * (1 - 2 * lid) if lid else rz; q = [(x + (rx + .002) * C_(t), y - .012 - .006 * S_(t), z + min(top + (rx * C_(t)) * tilt, rz * S_(t)) + .002) for t in a]; o = 0 if x > 0 else -1; d = 1 if x > 0 else -1; e = q[o]; sdf(lambda Q: su(poly(Q, q, .0032, .002), cap(Q, e, (e[0] + d * .012, e[1] + .002, e[2] + .010), .0030, .0008), .003), (x - .07, y - .05, z - .06), (x + .07, y + .04, z + .07), .0016, lash, s.p, 0)
     def line(s, P, r, m, lift=.0, res=.0016, ln=0.): q = [(x, s.y(x, z) - lift, z) for x, z in P]; a = np.array(q); return sdf(lambda Q: poly(Q, q, r, .004), a.min(0) - .02, a.max(0) + .02, res, m, s.p, ln)
+    def patch(s, x, z, w, h, m, lift=.0012): y = s.y(x, z); sdf(lambda Q: np.maximum((np.hypot((Q[..., 0] - x) / w, (Q[..., 2] - z) / h) - 1) * min(w, h), np.abs(s.fn(Q)) - lift), (x - w - .01, y - .02, z - h - .01), (x + w + .01, y + .07, z + h + .01), .0016, m, s.p, 0)
     def mouth(s, x, z, w, h, teeth=True, skew=0.):
         y = s.y(x, z); f = lambda Q, k=0.: np.hypot((Q[..., 0] - x) / (w + k), (Q[..., 2] - z - skew * (Q[..., 0] - x)) / (h + k)) - 1; sh = lambda Q, d: np.abs(s.fn(Q)) - d
         lo, hi = (x - w - .01, y - .012, z - h - .012), (x + w + .01, y + .035, z + h + .012); K = lambda m, g, d: sdf(lambda Q: np.maximum(g(Q) * min(w, h), sh(Q, d)), lo, hi, .0013, m, s.p, 0)
