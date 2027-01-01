@@ -68,7 +68,7 @@ Waqt andazan hai (total 2:20); asli waqt voice banne ke baad lagega. Shot ka mat
 | Shot | Tasveer | Camera | Awaaz |
 |---|---|---|---|
 | 16 | Mez par do topiyan, samne khaali kursi | Mez ke gird orbit | Kamre ki khamoshi |
-| 17 | Do cards: TRIAL | POISON, phir FAMILY SAFE | Left card se right card tak whip pan (motion blur) | Whoosh, stamp |
+| 17 | Do cards: TRIAL aur POISON, phir FAMILY SAFE | Left card se right card tak whip pan (motion blur) | Whoosh, stamp |
 
 **10. (0:58)** He goes upstairs to tell his wife. Then he tells his son, Manfred, how long he has left to live.
 
