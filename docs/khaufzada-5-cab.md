@@ -18,4 +18,4 @@ The viewer is led to fear the girl in the mirror; the danger is the driver. Coun
 End card: TUM KAB UTARTE? A) "Aap dono" sunte hi  B) Phone milne par  C) Signal par. Then FOLLOW KHAUFZADA.
 Loops: kaun baithi hai? (1 -> 7) · rona kiska hai? (2 -> 5) · raasta kyun badla? (4 -> 6) · Neha kahan hai? (5 -> 8) · last line = first line.
 Rules: no violence shown, what the driver did is never said or shown, no real app name or logo, FICTION tag on screen, signs in Roman script.
-Look: flat cartoon shading with outlines (test one still first). Voices: Sana, driver, Ammi, Papa, Neha, driver 2.
+Look: cartoon figures with ink lines, lit only by small lamps in the dark (second version, 1 Jan 2027). Voices: Sana, driver, Ammi, Papa, Neha, driver 2.

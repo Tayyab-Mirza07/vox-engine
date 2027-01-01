@@ -1,4 +1,4 @@
-"""Khaufzada cartoon look: cel shading and ink outlines in Blender/Cycles on the CPU (own code, no downloaded models).
+"""Khaufzada cartoon look: ink outlines and real lamps in Blender/Cycles on the CPU (own code, no downloaded models).
 Every colour is an emission computed from the surface normal (two flat tones + a cold rim), so a frame needs few samples and never gets noisy.
 Ink lines = the same mesh pushed out along its normals, of which only the far side is drawn."""
 import bpy, math, numpy as np
@@ -17,17 +17,13 @@ def poly(Q, P, r, k=.01):      # a smooth tube through points; r = number or one
     return d
 # ---------- materials ----------
 KEY, RIM = Vector((-.45, -.75, .55)).normalized(), Vector((.75, .45, .45)).normalized()
-def toon(name, c, sh=(.40, .36, .62), key=KEY, rim=.55, rimc=(.35, .62, 1.0), tint=(1, .93, .80), ao=.55, glow=0., rd=RIM, soft=.10, at=.02):
-    m = bpy.data.materials.new(name); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.clear(); o = n.new('ShaderNodeOutputMaterial'); e = n.new('ShaderNodeEmission'); l.new(e.outputs[0], o.inputs[0])
-    g = n.new('ShaderNodeNewGeometry')
-    def dot(v, a, b):
-        q = n.new('ShaderNodeVectorMath'); q.operation = 'DOT_PRODUCT'; q.inputs[1].default_value = v; l.new(g.outputs['Normal'], q.inputs[0]); r = n.new('ShaderNodeMapRange'); r.interpolation_type = 'SMOOTHSTEP'
-        r.inputs[1].default_value, r.inputs[2].default_value, r.inputs[3].default_value, r.inputs[4].default_value = a, b, 0, 1; l.new(q.outputs['Value'], r.inputs[0]); return r.outputs[0]
-    c = np.array(c, float); x = n.new('ShaderNodeMix'); x.data_type = 'RGBA'; l.new(dot(key, at - soft, at + soft), x.inputs[0]); x.inputs[6].default_value = (*(c * np.array(sh)), 1); x.inputs[7].default_value = (*(c * np.array(tint)), 1)
-    a = n.new('ShaderNodeAmbientOcclusion'); a.samples = 4; a.inputs['Distance'].default_value = .16; r = n.new('ShaderNodeMapRange'); r.inputs[1].default_value = .15; r.inputs[2].default_value = .75; r.inputs[3].default_value = 1 - ao; r.inputs[4].default_value = 1; l.new(a.outputs['AO'], r.inputs[0])
-    s = n.new('ShaderNodeVectorMath'); s.operation = 'SCALE'; l.new(x.outputs[2], s.inputs[0]); l.new(r.outputs[0], s.inputs['Scale'])
-    q = n.new('ShaderNodeVectorMath'); q.operation = 'SCALE'; q.inputs[0].default_value = tuple(np.array(rimc) * rim * (.25 + c)); l.new(dot(rd, .50, .62), q.inputs['Scale']); t = n.new('ShaderNodeVectorMath'); l.new(s.outputs[0], t.inputs[0]); l.new(q.outputs[0], t.inputs[1])
-    l.new(t.outputs[0], e.inputs[0]); e.inputs[1].default_value = 1 + glow; return m
+def toon(name, c, rim=0, rough=.62, wet=0., dirt=.45, grey=.22, **_):
+    """a surface that only shows what real lamps give it: everything else stays black (the horror look). Old light arguments are ignored."""
+    m = bpy.data.materials.new(name); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.clear(); o = n.new('ShaderNodeOutputMaterial'); b = n.new('ShaderNodeBsdfPrincipled'); l.new(b.outputs[0], o.inputs[0])
+    c = np.array(c, float); g = c.mean(); c = c * (1 - grey) + g * grey; tc = n.new('ShaderNodeTexCoord'); t = n.new('ShaderNodeTexNoise'); t.inputs['Scale'].default_value = 16; t.inputs['Detail'].default_value = 8; t.inputs['Roughness'].default_value = .68; l.new(tc.outputs['Object'], t.inputs['Vector'])
+    r = n.new('ShaderNodeValToRGB'); r.color_ramp.elements[0].position = .36; r.color_ramp.elements[1].position = .62; r.color_ramp.elements[0].color = (*(c * (1 - dirt)), 1); r.color_ramp.elements[1].color = (*c, 1); l.new(t.outputs[0], r.inputs[0]); l.new(r.outputs[0], b.inputs['Base Color'])
+    b.inputs['Roughness'].default_value = rough; b.inputs['Specular IOR Level'].default_value = .25; b.inputs['Coat Weight'].default_value = wet; b.inputs['Coat Roughness'].default_value = .12; return m
+def lit(name, c, rough=.35, coat=0.): return toon(name, c, rough=rough, wet=coat, dirt=0, grey=0)
 def flat(name, c, k=1.):
     m = bpy.data.materials.new(name); m.use_nodes = True; n, l = m.node_tree.nodes, m.node_tree.links; n.clear(); o = n.new('ShaderNodeOutputMaterial'); e = n.new('ShaderNodeEmission'); e.inputs[0].default_value = (*c, 1); e.inputs[1].default_value = k; l.new(e.outputs[0], o.inputs[0]); return m
 INK = None
@@ -35,7 +31,7 @@ def ink():
     global INK
     if INK is None:
         INK = bpy.data.materials.new('ink'); INK.use_nodes = True; n, l = INK.node_tree.nodes, INK.node_tree.links; n.clear(); o = n.new('ShaderNodeOutputMaterial'); g = n.new('ShaderNodeNewGeometry'); x = n.new('ShaderNodeMixShader')
-        t = n.new('ShaderNodeBsdfTransparent'); e = n.new('ShaderNodeEmission'); e.inputs[0].default_value = (.010, .007, .018, 1); l.new(g.outputs['Backfacing'], x.inputs[0]); l.new(t.outputs[0], x.inputs[1]); l.new(e.outputs[0], x.inputs[2]); l.new(x.outputs[0], o.inputs[0])
+        t = n.new('ShaderNodeBsdfTransparent'); e = n.new('ShaderNodeEmission'); e.inputs[0].default_value = (.0006, .0005, .0009, 1); l.new(g.outputs['Backfacing'], x.inputs[0]); l.new(t.outputs[0], x.inputs[1]); l.new(e.outputs[0], x.inputs[2]); l.new(x.outputs[0], o.inputs[0])
     return INK
 # ---------- meshes ----------
 def add(v, f, m, parent=None, line=.0032):
@@ -58,19 +54,23 @@ class Face:
         s.fn, s.m, s.p, s.skin = skull, skin, parent, skin; sdf(skull, (-.17, -.19, -.22), (.17, .17, .19), .0042, skin, parent)
     def y(s, x, z):
         t = np.linspace(-.19, 0, 380); d = s.fn(np.stack([np.full_like(t, x), t, np.full_like(t, z)], -1)); i = np.argmax(d < 0); return float(t[i])
-    def eye(s, x, z, rx, rz, gaze=(0, 0), lid=0., low=0., iris=(.16, .07, .03), ir=.60, white=(.98, .97, .94), lash=None, tilt=0., lidm=None, pu=.55):
-        y = s.y(x, z) + .012; W = flat('w', white); ry = .020; L = lambda Q, k=0.: ell(Q, (x, y, z), (rx + k, ry + k, rz + k)); sdf(L, (x - .06, y - .04, z - .06), (x + .06, y + .04, z + .06), .0016, W, s.p, .0016)
+    def eye(s, x, z, rx, rz, gaze=(0, 0), lid=0., low=0., iris=(.16, .07, .03), ir=.60, white=(.98, .97, .94), lash=None, tilt=0., lidm=None, pu=.55, hl=.35):
+        y = s.y(x, z) + .012; W = lit('w', white, .2, .8); ry = .020; L = lambda Q, k=0.: ell(Q, (x, y, z), (rx + k, ry + k, rz + k)); sdf(L, (x - .06, y - .04, z - .06), (x + .06, y + .04, z + .06), .0016, W, s.p, .0016)
         r = rx * ir; cx, cz = x + gaze[0] * (rx - r * .75), z + gaze[1] * (rz - r * .75); inside = lambda Q: L(Q, .0008)
-        for k, (q, col, lift) in enumerate(((1., iris, .0014), (pu, (.008, .006, .012), .0024))): sdf(lambda Q: np.maximum(np.maximum(np.hypot(Q[..., 0] - cx, Q[..., 2] - cz) - r * q, L(Q, lift)), Q[..., 1] - y), (x - .05, y - .035, z - .05), (x + .05, y + .01, z + .05), .0011, flat(f'i{k}', col), s.p, 0)
-        sdf(lambda Q: ell(Q, (cx - r * .32, y - ry - .003, cz + r * .38), (r * .26, .0025, r * .30)), (cx - .03, y - .035, cz - .03), (cx + .03, y, cz + .03), .0010, flat('hl', (1, 1, 1), 1.3), s.p, 0)
+        for k, (q, col, lift) in enumerate(((1., iris, .0014), (pu, (.008, .006, .012), .0024))): sdf(lambda Q: np.maximum(np.maximum(np.hypot(Q[..., 0] - cx, Q[..., 2] - cz) - r * q, L(Q, lift)), Q[..., 1] - y), (x - .05, y - .035, z - .05), (x + .05, y + .01, z + .05), .0011, lit(f'i{k}', col, .2, .8), s.p, 0)
+        sdf(lambda Q: ell(Q, (cx - r * .32, y - ry - .003, cz + r * .38), (r * .26, .0025, r * .30)), (cx - .03, y - .035, cz - .03), (cx + .03, y, cz + .03), .0010, flat('hl', (1, 1, 1), hl), s.p, 0)
         for amount, sg in ((lid, 1), (low, -1)):
             if amount > 0: sdf(lambda Q: np.maximum(L(Q, .0045), -sg * (Q[..., 2] - z - (Q[..., 0] - x) * tilt) + sg * 0 + rz * (1 - 2 * amount)), (x - .06, y - .04, z - .06), (x + .06, y + .04, z + .06), .0018, lidm or s.skin, s.p, .0016)
         if lash: a = np.linspace(.12, 1.75, 9) if x > 0 else np.linspace(math.pi - 1.75, math.pi - .12, 9); top = rz * (1 - 2 * lid) if lid else rz; q = [(x + (rx + .002) * C_(t), y - .012 - .006 * S_(t), z + min(top + (rx * C_(t)) * tilt, rz * S_(t)) + .002) for t in a]; o = 0 if x > 0 else -1; d = 1 if x > 0 else -1; e = q[o]; sdf(lambda Q: su(poly(Q, q, .0032, .002), cap(Q, e, (e[0] + d * .012, e[1] + .002, e[2] + .010), .0030, .0008), .003), (x - .07, y - .05, z - .06), (x + .07, y + .04, z + .07), .0016, lash, s.p, 0)
     def line(s, P, r, m, lift=.0, res=.0016, ln=0.): q = [(x, s.y(x, z) - lift, z) for x, z in P]; a = np.array(q); return sdf(lambda Q: poly(Q, q, r, .004), a.min(0) - .02, a.max(0) + .02, res, m, s.p, ln)
     def patch(s, x, z, w, h, m, lift=.0012): y = s.y(x, z); sdf(lambda Q: np.maximum((np.hypot((Q[..., 0] - x) / w, (Q[..., 2] - z) / h) - 1) * min(w, h), np.abs(s.fn(Q)) - lift), (x - w - .01, y - .02, z - h - .01), (x + w + .01, y + .07, z + h + .01), .0016, m, s.p, 0)
-    def mouth(s, x, z, w, h, teeth=True, skew=0.):
+    def mouth(s, x, z, w, h, teeth=True, skew=0., dead=False):
         y = s.y(x, z); f = lambda Q, k=0.: np.hypot((Q[..., 0] - x) / (w + k), (Q[..., 2] - z - skew * (Q[..., 0] - x)) / (h + k)) - 1; sh = lambda Q, d: np.abs(s.fn(Q)) - d
         lo, hi = (x - w - .01, y - .012, z - h - .012), (x + w + .01, y + .035, z + h + .012); K = lambda m, g, d: sdf(lambda Q: np.maximum(g(Q) * min(w, h), sh(Q, d)), lo, hi, .0013, m, s.p, 0)
-        K(flat('lip', (.03, .008, .012)), lambda Q: f(Q, .003), .0012); K(flat('in', (.20, .018, .030)), f, .0020)
-        if teeth: K(flat('te', (.95, .93, .88)), lambda Q: np.maximum(f(Q, -.002), (z + h * .42 - Q[..., 2]) / min(w, h)), .0027)
-        K(flat('to', (.62, .13, .14)), lambda Q: np.maximum(f(Q, -.002), np.hypot((Q[..., 0] - x) / (w * .75), (Q[..., 2] - z + h * 1.05) / (h * .75)) - 1), .0025)
+        K(lit('lip', (.03, .008, .012)), lambda Q: f(Q, .003), .0012); K(lit('in', (.10, .010, .014) if not dead else (.006, .002, .003), .6), f, .0020)
+        if dead:
+            for i in range(9):
+                for up in (1, -1): u = (i - 4) / 4.4; tx = x + w * .80 * u; tz = z + up * h * (.93 * math.sqrt(1 - .62 * u * u) - .04); q = .0055 + .0016 * S_(i * 5.1 + up); K(lit(f'tt{i}{up}', (.36 - .04 * (i % 3), .31 - .04 * (i % 3), .20), .5), lambda Q: np.maximum(np.hypot((Q[..., 0] - tx) / q, (Q[..., 2] - tz) / (.0125 + .004 * S_(i * 3.7))) - 1, f(Q, -.001)), .0030)
+            return
+        if teeth: K(lit('te', (.95, .93, .88)), lambda Q: np.maximum(f(Q, -.002), (z + h * .42 - Q[..., 2]) / min(w, h)), .0027)
+        K(lit('to', (.34, .07, .08)), lambda Q: np.maximum(f(Q, -.002), np.hypot((Q[..., 0] - x) / (w * .75), (Q[..., 2] - z + h * 1.05) / (h * .75)) - 1), .0025)
