@@ -703,7 +703,7 @@ export const MH370cThumb: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>
     <Img src={staticFile('mh370c/props/cover.png')} style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'contrast(1.08) saturate(1.1)'}} />
     {/* the whole jet, only a memory in the sky above the one piece */}
-    <Img src={staticFile(P('jet-34.png'))} style={{position: 'absolute', left: 90, top: 290, width: 940, transform: 'rotate(-6deg)', opacity: 0.62, filter: 'sepia(0.35) brightness(1.15) blur(1.5px)', WebkitMaskImage: 'linear-gradient(100deg, rgba(0,0,0,0.05) 12%, #000 62%)'}} />
+    <Img src={staticFile(P('jet-34.png'))} style={{position: 'absolute', left: 150, top: 118, width: 820, transform: 'rotate(-8deg)', opacity: 0.66, filter: 'sepia(0.35) brightness(1.15) blur(1.5px)', WebkitMaskImage: 'linear-gradient(100deg, rgba(0,0,0,0.05) 12%, #000 62%)'}} />
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(6,8,12,0.55) 0%, rgba(6,8,12,0) 22%, rgba(6,8,12,0) 52%, rgba(6,8,12,0.95) 76%)'}} />
     <div style={{position: 'absolute', left: 60, top: 90, fontFamily: F.head, fontSize: 150, lineHeight: 1, color: '#fff', background: RED, padding: '6px 30px 12px'}}>MH370</div>
     <div style={{position: 'absolute', right: 60, top: 120, fontFamily: F.mono, fontWeight: 800, fontSize: 44, letterSpacing: 4, background: PAPER_T, color: INK, padding: '10px 22px'}}>PART 3</div>
