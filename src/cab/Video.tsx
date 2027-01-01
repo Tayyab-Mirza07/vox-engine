@@ -30,7 +30,12 @@ const TEXT = '"Mukta", sans-serif';
 const SH_ = '0 0 26px #000, 0 0 9px #000, 0 4px 0 #000';
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-const Film: React.FC = () => <OffthreadVideo src={staticFile('cab/3d/film.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
+const Film: React.FC = () => {
+  const frame = useCurrentFrame();
+  // while the lock is down, crop the strip under the door panel
+  const k = frame >= at('lock') ? interpolate(frame, [at('lock') + 12, at('lock') + 18, at('handle') - 0.5, at('handle')], [1, 1.06, 1.06, 1], clamp) : 1;
+  return <OffthreadVideo src={staticFile('cab/3d/film.mp4')} muted style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${k})`, transformOrigin: '50% 0%'}} />;
+};
 const QUIET = ['off', 'still', 'scare', 'lock', 'whip'];
 const CUTS = SH.slice(1).filter(([, , n]) => !QUIET.includes(n) && n !== 'card').map((s) => s[0]);
 
