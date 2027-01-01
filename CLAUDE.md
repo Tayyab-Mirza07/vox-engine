@@ -652,6 +652,8 @@ Scripts use a strong hook, re-hooks, 5W1H and tension/release; narration should 
   **Real terrain map (reusable):** `src/mapkit/terrain.tsx` (`TerrainMap`) + `scripts/dbcooper2/{tiles,water,bake}.py`: open elevation tiles (AWS Terrain Tiles) + OSM/Overture water → hillshade images at 4 scales.
   **Real 180° motion blur:** `TerrainMap` draws fast frames up to 14× inside the open shutter and averages them; slow frames once, so text stays sharp (`least` = extra samples when only an object on the map is fast).
   Blender film on the Short's timeline: `scripts/dbcooper2/film.py` (jump from the rear stairs, sand, microscope, algae, forest, stranger, night river; fast rain/lightning shots need the odd frames rendered too); the notes are cut out of the FBI photo (`bills.py`); `render.sh DIR`, then `scripts/kaali3d/assemble.py`. Mix `MUSIC_GAIN=0.66 MUSIC_THRESHOLD=0.022 MUSIC_RATIO=7`; cover `CoverDBCooper2`.
+  Result (owner screenshot, 1 Jan 2027, 20 h 5 min, YouTube): 51 views, 61.5% APV (~1:13 of 1:59), 1 like, 6 of last 10; channel 112 subs, 12.0K views / 274 h in 28 days. Same format as MH370 Part 2 (1.5K in 23 h), so
+  "sequel + map style" alone is not a formula. By the rule set before the upload (<300 views) no Alcatraz Part 3 now. "Viewed vs swiped away" still to collect; look again at 48 h (Apollo 8 was flat for 20 h, then pushed).
 - `Aquiry` — UNEXPLAINED EARTH #1, first **long 16:9 video** (1920×1080, 7:33): "The Lost Cities of the Amazon" (Orellana 1542 →
   Fawcett 1925 → Meggers → terra preta → LiDAR → Pärssinen et al. 2026 *Nature* Aquiry results); `src/aquiry/{gfx,scenes,Video}.tsx`,
   `public/aquiry/{vo,photos,music.mp3}`. Pure motion graphics (d3-geo globe/maps, procedural parallax jungle, LiDAR sweep, glowing
