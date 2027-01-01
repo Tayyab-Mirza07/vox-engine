@@ -1,0 +1,2399 @@
+{
+ "total": 143.736,
+ "lines": [
+  {
+   "index": 0,
+   "file": "rommel/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.773,
+   "sentences": [
+    {
+     "text": "Hitler forced his most famous general to die.",
+     "start": 0.41,
+     "end": 3.593,
+     "words": [
+      {
+       "w": "Hitler",
+       "start": 0.41,
+       "end": 0.81
+      },
+      {
+       "w": "forced",
+       "start": 0.89,
+       "end": 1.13
+      },
+      {
+       "w": "his",
+       "start": 1.21,
+       "end": 1.37
+      },
+      {
+       "w": "most",
+       "start": 1.53,
+       "end": 1.69
+      },
+      {
+       "w": "famous",
+       "start": 1.77,
+       "end": 2.09
+      },
+      {
+       "w": "general",
+       "start": 2.25,
+       "end": 2.57
+      },
+      {
+       "w": "to",
+       "start": 2.65,
+       "end": 2.81
+      },
+      {
+       "w": "die.",
+       "start": 2.89,
+       "end": 3.593
+      }
+     ]
+    },
+    {
+     "text": "Then he gave him a hero's funeral.",
+     "start": 3.873,
+     "end": 6.073,
+     "words": [
+      {
+       "w": "Then",
+       "start": 3.873,
+       "end": 4.153
+      },
+      {
+       "w": "he",
+       "start": 4.233,
+       "end": 4.313
+      },
+      {
+       "w": "gave",
+       "start": 4.353,
+       "end": 4.553
+      },
+      {
+       "w": "him",
+       "start": 4.593,
+       "end": 4.633
+      },
+      {
+       "w": "a",
+       "start": 4.793,
+       "end": 4.833
+      },
+      {
+       "w": "hero's",
+       "start": 4.873,
+       "end": 5.353
+      },
+      {
+       "w": "funeral.",
+       "start": 5.433,
+       "end": 6.073
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "rommel/vo/line1.mp3",
+   "start": 6.143,
+   "dur": 6.896,
+   "sentences": [
+    {
+     "text": "The whole country was told a lie.",
+     "start": 6.143,
+     "end": 8.553,
+     "words": [
+      {
+       "w": "The",
+       "start": 6.143,
+       "end": 6.303
+      },
+      {
+       "w": "whole",
+       "start": 6.383,
+       "end": 6.623
+      },
+      {
+       "w": "country",
+       "start": 6.783,
+       "end": 7.263
+      },
+      {
+       "w": "was",
+       "start": 7.383,
+       "end": 7.503
+      },
+      {
+       "w": "told",
+       "start": 7.543,
+       "end": 7.743
+      },
+      {
+       "w": "a",
+       "start": 7.823,
+       "end": 7.903
+      },
+      {
+       "w": "lie.",
+       "start": 7.983,
+       "end": 8.553
+      }
+     ]
+    },
+    {
+     "text": "But one person in that house knew the truth: a fifteen-year-old boy.",
+     "start": 8.686,
+     "end": 13.093,
+     "words": [
+      {
+       "w": "But",
+       "start": 8.686,
+       "end": 8.846
+      },
+      {
+       "w": "one",
+       "start": 9.006,
+       "end": 9.166
+      },
+      {
+       "w": "person",
+       "start": 9.246,
+       "end": 9.566
+      },
+      {
+       "w": "in",
+       "start": 9.606,
+       "end": 9.646
+      },
+      {
+       "w": "that",
+       "start": 9.726,
+       "end": 9.886
+      },
+      {
+       "w": "house",
+       "start": 9.966,
+       "end": 10.206
+      },
+      {
+       "w": "knew",
+       "start": 10.366,
+       "end": 10.526
+      },
+      {
+       "w": "the",
+       "start": 10.566,
+       "end": 10.606
+      },
+      {
+       "w": "truth:",
+       "start": 10.686,
+       "end": 11.333
+      },
+      {
+       "w": "a",
+       "start": 11.413,
+       "end": 11.493
+      },
+      {
+       "w": "fifteen-year-old",
+       "start": 11.573,
+       "end": 12.373
+      },
+      {
+       "w": "boy.",
+       "start": 12.453,
+       "end": 13.093
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "rommel/vo/line2.mp3",
+   "start": 13.159,
+   "dur": 6.348,
+   "sentences": [
+    {
+     "text": "The general was Erwin Rommel.",
+     "start": 13.159,
+     "end": 15.207,
+     "words": [
+      {
+       "w": "The",
+       "start": 13.159,
+       "end": 13.319
+      },
+      {
+       "w": "general",
+       "start": 13.399,
+       "end": 13.799
+      },
+      {
+       "w": "was",
+       "start": 13.959,
+       "end": 14.119
+      },
+      {
+       "w": "Erwin",
+       "start": 14.279,
+       "end": 14.599
+      },
+      {
+       "w": "Rommel.",
+       "start": 14.679,
+       "end": 15.207
+      }
+     ]
+    },
+    {
+     "text": "The Desert Fox.",
+     "start": 15.326,
+     "end": 16.674,
+     "words": [
+      {
+       "w": "The",
+       "start": 15.326,
+       "end": 15.406
+      },
+      {
+       "w": "Desert",
+       "start": 15.566,
+       "end": 15.886
+      },
+      {
+       "w": "Fox.",
+       "start": 16.046,
+       "end": 16.674
+      }
+     ]
+    },
+    {
+     "text": "Even Churchill had called him a great general.",
+     "start": 16.82,
+     "end": 19.54,
+     "words": [
+      {
+       "w": "Even",
+       "start": 16.82,
+       "end": 17.06
+      },
+      {
+       "w": "Churchill",
+       "start": 17.14,
+       "end": 17.62
+      },
+      {
+       "w": "had",
+       "start": 17.7,
+       "end": 17.78
+      },
+      {
+       "w": "called",
+       "start": 17.86,
+       "end": 18.02
+      },
+      {
+       "w": "him",
+       "start": 18.1,
+       "end": 18.18
+      },
+      {
+       "w": "a",
+       "start": 18.22,
+       "end": 18.26
+      },
+      {
+       "w": "great",
+       "start": 18.42,
+       "end": 18.74
+      },
+      {
+       "w": "general.",
+       "start": 18.82,
+       "end": 19.54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "rommel/vo/line3.mp3",
+   "start": 19.627,
+   "dur": 2.586,
+   "sentences": [
+    {
+     "text": "So why would Hitler want him dead?",
+     "start": 19.787,
+     "end": 22.187,
+     "words": [
+      {
+       "w": "So",
+       "start": 19.787,
+       "end": 20.027
+      },
+      {
+       "w": "why",
+       "start": 20.267,
+       "end": 20.427
+      },
+      {
+       "w": "would",
+       "start": 20.507,
+       "end": 20.667
+      },
+      {
+       "w": "Hitler",
+       "start": 20.747,
+       "end": 21.067
+      },
+      {
+       "w": "want",
+       "start": 21.147,
+       "end": 21.227
+      },
+      {
+       "w": "him",
+       "start": 21.307,
+       "end": 21.467
+      },
+      {
+       "w": "dead?",
+       "start": 21.547,
+       "end": 22.187
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "rommel/vo/line4.mp3",
+   "start": 22.333,
+   "dur": 9.979,
+   "sentences": [
+    {
+     "text": "July 1944.",
+     "start": 22.333,
+     "end": 24.382,
+     "words": [
+      {
+       "w": "July",
+       "start": 22.333,
+       "end": 22.813
+      },
+      {
+       "w": "1944.",
+       "start": 23.133,
+       "end": 24.382
+      }
+     ]
+    },
+    {
+     "text": "A bomb goes off beside Hitler.",
+     "start": 24.523,
+     "end": 26.363,
+     "words": [
+      {
+       "w": "A",
+       "start": 24.523,
+       "end": 24.603
+      },
+      {
+       "w": "bomb",
+       "start": 24.683,
+       "end": 24.923
+      },
+      {
+       "w": "goes",
+       "start": 25.003,
+       "end": 25.163
+      },
+      {
+       "w": "off",
+       "start": 25.243,
+       "end": 25.403
+      },
+      {
+       "w": "beside",
+       "start": 25.483,
+       "end": 25.883
+      },
+      {
+       "w": "Hitler.",
+       "start": 25.963,
+       "end": 26.363
+      }
+     ]
+    },
+    {
+     "text": "He survives, and hunts down everyone behind it.",
+     "start": 26.55,
+     "end": 29.35,
+     "words": [
+      {
+       "w": "He",
+       "start": 26.55,
+       "end": 26.63
+      },
+      {
+       "w": "survives,",
+       "start": 26.71,
+       "end": 27.43
+      },
+      {
+       "w": "and",
+       "start": 27.47,
+       "end": 27.51
+      },
+      {
+       "w": "hunts",
+       "start": 27.59,
+       "end": 27.83
+      },
+      {
+       "w": "down",
+       "start": 27.91,
+       "end": 28.15
+      },
+      {
+       "w": "everyone",
+       "start": 28.31,
+       "end": 28.71
+      },
+      {
+       "w": "behind",
+       "start": 28.79,
+       "end": 29.11
+      },
+      {
+       "w": "it.",
+       "start": 29.19,
+       "end": 29.35
+      }
+     ]
+    },
+    {
+     "text": "Then, one name comes up.",
+     "start": 29.589,
+     "end": 31.461,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 29.589,
+       "end": 30.109
+      },
+      {
+       "w": "one",
+       "start": 30.309,
+       "end": 30.469
+      },
+      {
+       "w": "name",
+       "start": 30.549,
+       "end": 30.789
+      },
+      {
+       "w": "comes",
+       "start": 30.869,
+       "end": 31.109
+      },
+      {
+       "w": "up.",
+       "start": 31.229,
+       "end": 31.461
+      }
+     ]
+    },
+    {
+     "text": "Rommel.",
+     "start": 31.649,
+     "end": 32.369,
+     "words": [
+      {
+       "w": "Rommel.",
+       "start": 31.649,
+       "end": 32.369
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "rommel/vo/line5.mp3",
+   "start": 32.432,
+   "dur": 5.616,
+   "sentences": [
+    {
+     "text": "How much did he really know?",
+     "start": 32.432,
+     "end": 34.112,
+     "words": [
+      {
+       "w": "How",
+       "start": 32.432,
+       "end": 32.672
+      },
+      {
+       "w": "much",
+       "start": 32.752,
+       "end": 32.912
+      },
+      {
+       "w": "did",
+       "start": 32.992,
+       "end": 33.072
+      },
+      {
+       "w": "he",
+       "start": 33.152,
+       "end": 33.392
+      },
+      {
+       "w": "really",
+       "start": 33.472,
+       "end": 33.792
+      },
+      {
+       "w": "know?",
+       "start": 33.912,
+       "end": 34.112
+      }
+     ]
+    },
+    {
+     "text": "Historians still argue.",
+     "start": 34.292,
+     "end": 35.892,
+     "words": [
+      {
+       "w": "Historians",
+       "start": 34.292,
+       "end": 35.012
+      },
+      {
+       "w": "still",
+       "start": 35.172,
+       "end": 35.332
+      },
+      {
+       "w": "argue.",
+       "start": 35.412,
+       "end": 35.892
+      }
+     ]
+    },
+    {
+     "text": "Hitler didn't wait for an answer.",
+     "start": 36.111,
+     "end": 38.111,
+     "words": [
+      {
+       "w": "Hitler",
+       "start": 36.111,
+       "end": 36.431
+      },
+      {
+       "w": "didn't",
+       "start": 36.591,
+       "end": 36.831
+      },
+      {
+       "w": "wait",
+       "start": 36.911,
+       "end": 37.071
+      },
+      {
+       "w": "for",
+       "start": 37.151,
+       "end": 37.231
+      },
+      {
+       "w": "an",
+       "start": 37.271,
+       "end": 37.311
+      },
+      {
+       "w": "answer.",
+       "start": 37.391,
+       "end": 38.111
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "rommel/vo/line6.mp3",
+   "start": 38.168,
+   "dur": 6.296,
+   "sentences": [
+    {
+     "text": "But you can't hang a national hero.",
+     "start": 38.168,
+     "end": 40.496,
+     "words": [
+      {
+       "w": "But",
+       "start": 38.168,
+       "end": 38.328
+      },
+      {
+       "w": "you",
+       "start": 38.408,
+       "end": 38.488
+      },
+      {
+       "w": "can't",
+       "start": 38.568,
+       "end": 38.808
+      },
+      {
+       "w": "hang",
+       "start": 38.968,
+       "end": 39.208
+      },
+      {
+       "w": "a",
+       "start": 39.288,
+       "end": 39.328
+      },
+      {
+       "w": "national",
+       "start": 39.368,
+       "end": 39.768
+      },
+      {
+       "w": "hero.",
+       "start": 39.848,
+       "end": 40.496
+      }
+     ]
+    },
+    {
+     "text": "People would ask why.",
+     "start": 40.615,
+     "end": 41.84,
+     "words": [
+      {
+       "w": "People",
+       "start": 40.615,
+       "end": 40.855
+      },
+      {
+       "w": "would",
+       "start": 40.935,
+       "end": 41.015
+      },
+      {
+       "w": "ask",
+       "start": 41.135,
+       "end": 41.255
+      },
+      {
+       "w": "why.",
+       "start": 41.335,
+       "end": 41.84
+      }
+     ]
+    },
+    {
+     "text": "So Hitler needed a quieter way.",
+     "start": 42.014,
+     "end": 44.494,
+     "words": [
+      {
+       "w": "So",
+       "start": 42.014,
+       "end": 42.254
+      },
+      {
+       "w": "Hitler",
+       "start": 42.494,
+       "end": 42.814
+      },
+      {
+       "w": "needed",
+       "start": 42.974,
+       "end": 43.134
+      },
+      {
+       "w": "a",
+       "start": 43.214,
+       "end": 43.294
+      },
+      {
+       "w": "quieter",
+       "start": 43.374,
+       "end": 43.854
+      },
+      {
+       "w": "way.",
+       "start": 43.934,
+       "end": 44.494
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "rommel/vo/line7.mp3",
+   "start": 44.584,
+   "dur": 9.3,
+   "sentences": [
+    {
+     "text": "October 14th.",
+     "start": 44.584,
+     "end": 45.864,
+     "words": [
+      {
+       "w": "October",
+       "start": 44.584,
+       "end": 45.064
+      },
+      {
+       "w": "14th.",
+       "start": 45.144,
+       "end": 45.864
+      }
+     ]
+    },
+    {
+     "text": "Rommel is at home, healing from a real war wound.",
+     "start": 46.11,
+     "end": 49.349,
+     "words": [
+      {
+       "w": "Rommel",
+       "start": 46.11,
+       "end": 46.43
+      },
+      {
+       "w": "is",
+       "start": 46.51,
+       "end": 46.59
+      },
+      {
+       "w": "at",
+       "start": 46.67,
+       "end": 46.75
+      },
+      {
+       "w": "home,",
+       "start": 46.83,
+       "end": 47.39
+      },
+      {
+       "w": "healing",
+       "start": 47.47,
+       "end": 47.79
+      },
+      {
+       "w": "from",
+       "start": 47.87,
+       "end": 47.95
+      },
+      {
+       "w": "a",
+       "start": 48.03,
+       "end": 48.11
+      },
+      {
+       "w": "real",
+       "start": 48.27,
+       "end": 48.51
+      },
+      {
+       "w": "war",
+       "start": 48.59,
+       "end": 48.83
+      },
+      {
+       "w": "wound.",
+       "start": 48.91,
+       "end": 49.349
+      }
+     ]
+    },
+    {
+     "text": "At noon, a dark car stops outside.",
+     "start": 49.44,
+     "end": 52.08,
+     "words": [
+      {
+       "w": "At",
+       "start": 49.44,
+       "end": 49.6
+      },
+      {
+       "w": "noon,",
+       "start": 49.68,
+       "end": 50.24
+      },
+      {
+       "w": "a",
+       "start": 50.32,
+       "end": 50.4
+      },
+      {
+       "w": "dark",
+       "start": 50.48,
+       "end": 50.72
+      },
+      {
+       "w": "car",
+       "start": 50.8,
+       "end": 51.04
+      },
+      {
+       "w": "stops",
+       "start": 51.12,
+       "end": 51.44
+      },
+      {
+       "w": "outside.",
+       "start": 51.72,
+       "end": 52.08
+      }
+     ]
+    },
+    {
+     "text": "Two generals step out.",
+     "start": 52.32,
+     "end": 53.92,
+     "words": [
+      {
+       "w": "Two",
+       "start": 52.32,
+       "end": 52.48
+      },
+      {
+       "w": "generals",
+       "start": 52.56,
+       "end": 53.04
+      },
+      {
+       "w": "step",
+       "start": 53.16,
+       "end": 53.28
+      },
+      {
+       "w": "out.",
+       "start": 53.36,
+       "end": 53.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "rommel/vo/line8.mp3",
+   "start": 54.003,
+   "dur": 7.68,
+   "sentences": [
+    {
+     "text": "They give him a choice.",
+     "start": 54.003,
+     "end": 55.334,
+     "words": [
+      {
+       "w": "They",
+       "start": 54.003,
+       "end": 54.243
+      },
+      {
+       "w": "give",
+       "start": 54.323,
+       "end": 54.403
+      },
+      {
+       "w": "him",
+       "start": 54.443,
+       "end": 54.483
+      },
+      {
+       "w": "a",
+       "start": 54.563,
+       "end": 54.643
+      },
+      {
+       "w": "choice.",
+       "start": 54.723,
+       "end": 55.334
+      }
+     ]
+    },
+    {
+     "text": "A trial for treason.",
+     "start": 55.472,
+     "end": 56.9,
+     "words": [
+      {
+       "w": "A",
+       "start": 55.472,
+       "end": 55.552
+      },
+      {
+       "w": "trial",
+       "start": 55.632,
+       "end": 55.952
+      },
+      {
+       "w": "for",
+       "start": 56.032,
+       "end": 56.112
+      },
+      {
+       "w": "treason.",
+       "start": 56.272,
+       "end": 56.9
+      }
+     ]
+    },
+    {
+     "text": "Or poison, today.",
+     "start": 57.003,
+     "end": 58.695,
+     "words": [
+      {
+       "w": "Or",
+       "start": 57.003,
+       "end": 57.243
+      },
+      {
+       "w": "poison,",
+       "start": 57.563,
+       "end": 58.123
+      },
+      {
+       "w": "today.",
+       "start": 58.203,
+       "end": 58.695
+      }
+     ]
+    },
+    {
+     "text": "Choose the poison, and his family will be safe.",
+     "start": 58.867,
+     "end": 61.747,
+     "words": [
+      {
+       "w": "Choose",
+       "start": 58.867,
+       "end": 59.107
+      },
+      {
+       "w": "the",
+       "start": 59.147,
+       "end": 59.187
+      },
+      {
+       "w": "poison,",
+       "start": 59.267,
+       "end": 59.907
+      },
+      {
+       "w": "and",
+       "start": 59.947,
+       "end": 59.987
+      },
+      {
+       "w": "his",
+       "start": 60.067,
+       "end": 60.227
+      },
+      {
+       "w": "family",
+       "start": 60.307,
+       "end": 60.707
+      },
+      {
+       "w": "will",
+       "start": 60.787,
+       "end": 60.867
+      },
+      {
+       "w": "be",
+       "start": 60.907,
+       "end": 60.947
+      },
+      {
+       "w": "safe.",
+       "start": 61.107,
+       "end": 61.747
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "rommel/vo/line9.mp3",
+   "start": 61.803,
+   "dur": 6.06,
+   "sentences": [
+    {
+     "text": "He goes upstairs to tell his wife.",
+     "start": 61.963,
+     "end": 64.093,
+     "words": [
+      {
+       "w": "He",
+       "start": 61.963,
+       "end": 62.043
+      },
+      {
+       "w": "goes",
+       "start": 62.123,
+       "end": 62.283
+      },
+      {
+       "w": "upstairs",
+       "start": 62.363,
+       "end": 62.923
+      },
+      {
+       "w": "to",
+       "start": 63.003,
+       "end": 63.083
+      },
+      {
+       "w": "tell",
+       "start": 63.163,
+       "end": 63.243
+      },
+      {
+       "w": "his",
+       "start": 63.323,
+       "end": 63.403
+      },
+      {
+       "w": "wife.",
+       "start": 63.483,
+       "end": 64.093
+      }
+     ]
+    },
+    {
+     "text": "Then he tells his son, Manfred, how long he has left to live.",
+     "start": 64.251,
+     "end": 67.931,
+     "words": [
+      {
+       "w": "Then",
+       "start": 64.251,
+       "end": 64.411
+      },
+      {
+       "w": "he",
+       "start": 64.491,
+       "end": 64.571
+      },
+      {
+       "w": "tells",
+       "start": 64.611,
+       "end": 64.811
+      },
+      {
+       "w": "his",
+       "start": 64.891,
+       "end": 65.051
+      },
+      {
+       "w": "son,",
+       "start": 65.171,
+       "end": 65.331
+      },
+      {
+       "w": "Manfred,",
+       "start": 65.371,
+       "end": 66.091
+      },
+      {
+       "w": "how",
+       "start": 66.211,
+       "end": 66.331
+      },
+      {
+       "w": "long",
+       "start": 66.451,
+       "end": 66.571
+      },
+      {
+       "w": "he",
+       "start": 66.651,
+       "end": 66.731
+      },
+      {
+       "w": "has",
+       "start": 66.811,
+       "end": 66.971
+      },
+      {
+       "w": "left",
+       "start": 67.091,
+       "end": 67.211
+      },
+      {
+       "w": "to",
+       "start": 67.291,
+       "end": 67.371
+      },
+      {
+       "w": "live.",
+       "start": 67.531,
+       "end": 67.931
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "rommel/vo/line10.mp3",
+   "start": 67.984,
+   "dur": 7.758,
+   "sentences": [
+    {
+     "text": "How long?",
+     "start": 67.984,
+     "end": 68.704,
+     "words": [
+      {
+       "w": "How",
+       "start": 67.984,
+       "end": 68.224
+      },
+      {
+       "w": "long?",
+       "start": 68.304,
+       "end": 68.704
+      }
+     ]
+    },
+    {
+     "text": "Your guess.",
+     "start": 68.932,
+     "end": 69.636,
+     "words": [
+      {
+       "w": "Your",
+       "start": 68.932,
+       "end": 69.012
+      },
+      {
+       "w": "guess.",
+       "start": 69.092,
+       "end": 69.636
+      }
+     ]
+    },
+    {
+     "text": "A, one day.",
+     "start": 69.786,
+     "end": 71.097,
+     "words": [
+      {
+       "w": "A,",
+       "start": 69.786,
+       "end": 70.245
+      },
+      {
+       "w": "one",
+       "start": 70.428,
+       "end": 70.588
+      },
+      {
+       "w": "day.",
+       "start": 70.668,
+       "end": 71.097
+      }
+     ]
+    },
+    {
+     "text": "B, one hour.",
+     "start": 71.292,
+     "end": 72.731,
+     "words": [
+      {
+       "w": "B,",
+       "start": 71.292,
+       "end": 71.78
+      },
+      {
+       "w": "one",
+       "start": 71.98,
+       "end": 72.14
+      },
+      {
+       "w": "hour.",
+       "start": 72.22,
+       "end": 72.731
+      }
+     ]
+    },
+    {
+     "text": "C, fifteen minutes.",
+     "start": 72.953,
+     "end": 74.774,
+     "words": [
+      {
+       "w": "C,",
+       "start": 72.953,
+       "end": 73.448
+      },
+      {
+       "w": "fifteen",
+       "start": 73.574,
+       "end": 73.974
+      },
+      {
+       "w": "minutes.",
+       "start": 74.054,
+       "end": 74.774
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "rommel/vo/line11.mp3",
+   "start": 75.862,
+   "dur": 4.153,
+   "sentences": [
+    {
+     "text": "It's C. Fifteen minutes.",
+     "start": 75.862,
+     "end": 77.938,
+     "words": [
+      {
+       "w": "It's",
+       "start": 75.862,
+       "end": 76.102
+      },
+      {
+       "w": "C.",
+       "start": 76.182,
+       "end": 76.582
+      },
+      {
+       "w": "Fifteen",
+       "start": 76.842,
+       "end": 77.242
+      },
+      {
+       "w": "minutes.",
+       "start": 77.322,
+       "end": 77.938
+      }
+     ]
+    },
+    {
+     "text": "The house is already surrounded.",
+     "start": 78.052,
+     "end": 80.052,
+     "words": [
+      {
+       "w": "The",
+       "start": 78.052,
+       "end": 78.132
+      },
+      {
+       "w": "house",
+       "start": 78.252,
+       "end": 78.372
+      },
+      {
+       "w": "is",
+       "start": 78.452,
+       "end": 78.612
+      },
+      {
+       "w": "already",
+       "start": 78.692,
+       "end": 79.092
+      },
+      {
+       "w": "surrounded.",
+       "start": 79.172,
+       "end": 80.052
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "rommel/vo/line12.mp3",
+   "start": 80.136,
+   "dur": 5.512,
+   "sentences": [
+    {
+     "text": "And there's one more condition.",
+     "start": 80.136,
+     "end": 81.816,
+     "words": [
+      {
+       "w": "And",
+       "start": 80.136,
+       "end": 80.376
+      },
+      {
+       "w": "there's",
+       "start": 80.416,
+       "end": 80.696
+      },
+      {
+       "w": "one",
+       "start": 80.776,
+       "end": 80.936
+      },
+      {
+       "w": "more",
+       "start": 81.016,
+       "end": 81.176
+      },
+      {
+       "w": "condition.",
+       "start": 81.256,
+       "end": 81.816
+      }
+     ]
+    },
+    {
+     "text": "If the family ever says a word, the deal is off.",
+     "start": 82.082,
+     "end": 85.682,
+     "words": [
+      {
+       "w": "If",
+       "start": 82.082,
+       "end": 82.162
+      },
+      {
+       "w": "the",
+       "start": 82.242,
+       "end": 82.322
+      },
+      {
+       "w": "family",
+       "start": 82.402,
+       "end": 82.882
+      },
+      {
+       "w": "ever",
+       "start": 83.002,
+       "end": 83.122
+      },
+      {
+       "w": "says",
+       "start": 83.202,
+       "end": 83.442
+      },
+      {
+       "w": "a",
+       "start": 83.482,
+       "end": 83.522
+      },
+      {
+       "w": "word,",
+       "start": 83.602,
+       "end": 84.242
+      },
+      {
+       "w": "the",
+       "start": 84.322,
+       "end": 84.402
+      },
+      {
+       "w": "deal",
+       "start": 84.482,
+       "end": 84.722
+      },
+      {
+       "w": "is",
+       "start": 84.802,
+       "end": 85.042
+      },
+      {
+       "w": "off.",
+       "start": 85.122,
+       "end": 85.682
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "rommel/vo/line13.mp3",
+   "start": 85.768,
+   "dur": 7.367,
+   "sentences": [
+    {
+     "text": "He puts on his old Africa jacket.",
+     "start": 86.008,
+     "end": 88.088,
+     "words": [
+      {
+       "w": "He",
+       "start": 86.008,
+       "end": 86.088
+      },
+      {
+       "w": "puts",
+       "start": 86.208,
+       "end": 86.328
+      },
+      {
+       "w": "on",
+       "start": 86.408,
+       "end": 86.488
+      },
+      {
+       "w": "his",
+       "start": 86.568,
+       "end": 86.728
+      },
+      {
+       "w": "old",
+       "start": 86.808,
+       "end": 87.048
+      },
+      {
+       "w": "Africa",
+       "start": 87.128,
+       "end": 87.528
+      },
+      {
+       "w": "jacket.",
+       "start": 87.608,
+       "end": 88.088
+      }
+     ]
+    },
+    {
+     "text": "Manfred walks him to the car.",
+     "start": 88.326,
+     "end": 89.987,
+     "words": [
+      {
+       "w": "Manfred",
+       "start": 88.326,
+       "end": 88.726
+      },
+      {
+       "w": "walks",
+       "start": 88.806,
+       "end": 89.046
+      },
+      {
+       "w": "him",
+       "start": 89.126,
+       "end": 89.206
+      },
+      {
+       "w": "to",
+       "start": 89.246,
+       "end": 89.286
+      },
+      {
+       "w": "the",
+       "start": 89.366,
+       "end": 89.446
+      },
+      {
+       "w": "car.",
+       "start": 89.606,
+       "end": 89.987
+      }
+     ]
+    },
+    {
+     "text": "The door closes.",
+     "start": 90.067,
+     "end": 91.267,
+     "words": [
+      {
+       "w": "The",
+       "start": 90.067,
+       "end": 90.147
+      },
+      {
+       "w": "door",
+       "start": 90.267,
+       "end": 90.387
+      },
+      {
+       "w": "closes.",
+       "start": 90.467,
+       "end": 91.267
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "rommel/vo/line14.mp3",
+   "start": 93.254,
+   "dur": 4.545,
+   "sentences": [
+    {
+     "text": "About twenty minutes later, the phone rings.",
+     "start": 93.254,
+     "end": 95.874,
+     "words": [
+      {
+       "w": "About",
+       "start": 93.254,
+       "end": 93.574
+      },
+      {
+       "w": "twenty",
+       "start": 93.734,
+       "end": 93.894
+      },
+      {
+       "w": "minutes",
+       "start": 94.054,
+       "end": 94.214
+      },
+      {
+       "w": "later,",
+       "start": 94.294,
+       "end": 94.854
+      },
+      {
+       "w": "the",
+       "start": 94.934,
+       "end": 95.014
+      },
+      {
+       "w": "phone",
+       "start": 95.094,
+       "end": 95.254
+      },
+      {
+       "w": "rings.",
+       "start": 95.334,
+       "end": 95.874
+      }
+     ]
+    },
+    {
+     "text": "The Field Marshal is dead.",
+     "start": 95.995,
+     "end": 97.835,
+     "words": [
+      {
+       "w": "The",
+       "start": 95.995,
+       "end": 96.075
+      },
+      {
+       "w": "Field",
+       "start": 96.155,
+       "end": 96.395
+      },
+      {
+       "w": "Marshal",
+       "start": 96.475,
+       "end": 96.875
+      },
+      {
+       "w": "is",
+       "start": 96.955,
+       "end": 97.115
+      },
+      {
+       "w": "dead.",
+       "start": 97.195,
+       "end": 97.835
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "rommel/vo/line15.mp3",
+   "start": 97.919,
+   "dur": 7.001,
+   "sentences": [
+    {
+     "text": "A doctor who saw the body later said he was made to write: heart attack.",
+     "start": 97.919,
+     "end": 102.119,
+     "words": [
+      {
+       "w": "A",
+       "start": 97.919,
+       "end": 97.999
+      },
+      {
+       "w": "doctor",
+       "start": 98.079,
+       "end": 98.399
+      },
+      {
+       "w": "who",
+       "start": 98.519,
+       "end": 98.639
+      },
+      {
+       "w": "saw",
+       "start": 98.679,
+       "end": 98.879
+      },
+      {
+       "w": "the",
+       "start": 98.919,
+       "end": 98.959
+      },
+      {
+       "w": "body",
+       "start": 99.039,
+       "end": 99.359
+      },
+      {
+       "w": "later",
+       "start": 99.519,
+       "end": 99.759
+      },
+      {
+       "w": "said",
+       "start": 99.839,
+       "end": 99.999
+      },
+      {
+       "w": "he",
+       "start": 100.079,
+       "end": 100.159
+      },
+      {
+       "w": "was",
+       "start": 100.239,
+       "end": 100.399
+      },
+      {
+       "w": "made",
+       "start": 100.519,
+       "end": 100.639
+      },
+      {
+       "w": "to",
+       "start": 100.679,
+       "end": 100.719
+      },
+      {
+       "w": "write:",
+       "start": 100.799,
+       "end": 101.284
+      },
+      {
+       "w": "heart",
+       "start": 101.364,
+       "end": 101.524
+      },
+      {
+       "w": "attack.",
+       "start": 101.604,
+       "end": 102.119
+      }
+     ]
+    },
+    {
+     "text": "The public was told it was his war wounds.",
+     "start": 102.248,
+     "end": 104.968,
+     "words": [
+      {
+       "w": "The",
+       "start": 102.248,
+       "end": 102.328
+      },
+      {
+       "w": "public",
+       "start": 102.408,
+       "end": 102.728
+      },
+      {
+       "w": "was",
+       "start": 102.808,
+       "end": 102.888
+      },
+      {
+       "w": "told",
+       "start": 102.968,
+       "end": 103.208
+      },
+      {
+       "w": "it",
+       "start": 103.368,
+       "end": 103.448
+      },
+      {
+       "w": "was",
+       "start": 103.528,
+       "end": 103.608
+      },
+      {
+       "w": "his",
+       "start": 103.688,
+       "end": 103.848
+      },
+      {
+       "w": "war",
+       "start": 103.928,
+       "end": 104.168
+      },
+      {
+       "w": "wounds.",
+       "start": 104.248,
+       "end": 104.968
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "rommel/vo/line16.mp3",
+   "start": 105.04,
+   "dur": 9.352,
+   "sentences": [
+    {
+     "text": "Four days later, a state funeral.",
+     "start": 105.04,
+     "end": 107.356,
+     "words": [
+      {
+       "w": "Four",
+       "start": 105.04,
+       "end": 105.28
+      },
+      {
+       "w": "days",
+       "start": 105.36,
+       "end": 105.52
+      },
+      {
+       "w": "later,",
+       "start": 105.6,
+       "end": 106.187
+      },
+      {
+       "w": "a",
+       "start": 106.267,
+       "end": 106.347
+      },
+      {
+       "w": "state",
+       "start": 106.507,
+       "end": 106.667
+      },
+      {
+       "w": "funeral.",
+       "start": 106.747,
+       "end": 107.356
+      }
+     ]
+    },
+    {
+     "text": "Flags, soldiers, and a huge wreath from Hitler.",
+     "start": 107.493,
+     "end": 110.899,
+     "words": [
+      {
+       "w": "Flags,",
+       "start": 107.493,
+       "end": 108.293
+      },
+      {
+       "w": "soldiers,",
+       "start": 108.453,
+       "end": 109.093
+      },
+      {
+       "w": "and",
+       "start": 109.133,
+       "end": 109.173
+      },
+      {
+       "w": "a",
+       "start": 109.253,
+       "end": 109.373
+      },
+      {
+       "w": "huge",
+       "start": 109.493,
+       "end": 109.813
+      },
+      {
+       "w": "wreath",
+       "start": 109.893,
+       "end": 110.133
+      },
+      {
+       "w": "from",
+       "start": 110.213,
+       "end": 110.293
+      },
+      {
+       "w": "Hitler.",
+       "start": 110.373,
+       "end": 110.899
+      }
+     ]
+    },
+    {
+     "text": "A speaker says: his heart belonged to the Führer.",
+     "start": 111.002,
+     "end": 114.426,
+     "words": [
+      {
+       "w": "A",
+       "start": 111.002,
+       "end": 111.082
+      },
+      {
+       "w": "speaker",
+       "start": 111.282,
+       "end": 111.482
+      },
+      {
+       "w": "says:",
+       "start": 111.562,
+       "end": 112.071
+      },
+      {
+       "w": "his",
+       "start": 112.186,
+       "end": 112.346
+      },
+      {
+       "w": "heart",
+       "start": 112.426,
+       "end": 112.746
+      },
+      {
+       "w": "belonged",
+       "start": 112.866,
+       "end": 113.306
+      },
+      {
+       "w": "to",
+       "start": 113.386,
+       "end": 113.466
+      },
+      {
+       "w": "the",
+       "start": 113.506,
+       "end": 113.546
+      },
+      {
+       "w": "Führer.",
+       "start": 113.706,
+       "end": 114.426
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "rommel/vo/line17.mp3",
+   "start": 114.512,
+   "dur": 4.415,
+   "sentences": [
+    {
+     "text": "And the boy who knew everything has to stand there, and stay silent.",
+     "start": 114.512,
+     "end": 118.964,
+     "words": [
+      {
+       "w": "And",
+       "start": 114.512,
+       "end": 114.672
+      },
+      {
+       "w": "the",
+       "start": 114.712,
+       "end": 114.752
+      },
+      {
+       "w": "boy",
+       "start": 114.832,
+       "end": 115.072
+      },
+      {
+       "w": "who",
+       "start": 115.152,
+       "end": 115.232
+      },
+      {
+       "w": "knew",
+       "start": 115.312,
+       "end": 115.472
+      },
+      {
+       "w": "everything",
+       "start": 115.632,
+       "end": 116.192
+      },
+      {
+       "w": "has",
+       "start": 116.272,
+       "end": 116.432
+      },
+      {
+       "w": "to",
+       "start": 116.512,
+       "end": 116.592
+      },
+      {
+       "w": "stand",
+       "start": 116.752,
+       "end": 117.072
+      },
+      {
+       "w": "there,",
+       "start": 117.232,
+       "end": 117.604
+      },
+      {
+       "w": "and",
+       "start": 117.684,
+       "end": 117.764
+      },
+      {
+       "w": "stay",
+       "start": 117.844,
+       "end": 118.084
+      },
+      {
+       "w": "silent.",
+       "start": 118.244,
+       "end": 118.964
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "rommel/vo/line18.mp3",
+   "start": 119.047,
+   "dur": 8.777,
+   "sentences": [
+    {
+     "text": "Remember him?",
+     "start": 119.047,
+     "end": 119.904,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 119.047,
+       "end": 119.447
+      },
+      {
+       "w": "him?",
+       "start": 119.527,
+       "end": 119.904
+      }
+     ]
+    },
+    {
+     "text": "Six months later, Germany is collapsing, and Manfred is a prisoner of the Allies.",
+     "start": 120.134,
+     "end": 125.393,
+     "words": [
+      {
+       "w": "Six",
+       "start": 120.134,
+       "end": 120.294
+      },
+      {
+       "w": "months",
+       "start": 120.374,
+       "end": 120.614
+      },
+      {
+       "w": "later,",
+       "start": 120.694,
+       "end": 121.254
+      },
+      {
+       "w": "Germany",
+       "start": 121.334,
+       "end": 121.734
+      },
+      {
+       "w": "is",
+       "start": 121.814,
+       "end": 121.894
+      },
+      {
+       "w": "collapsing,",
+       "start": 121.974,
+       "end": 122.934
+      },
+      {
+       "w": "and",
+       "start": 123.014,
+       "end": 123.094
+      },
+      {
+       "w": "Manfred",
+       "start": 123.174,
+       "end": 123.654
+      },
+      {
+       "w": "is",
+       "start": 123.734,
+       "end": 123.814
+      },
+      {
+       "w": "a",
+       "start": 123.894,
+       "end": 123.974
+      },
+      {
+       "w": "prisoner",
+       "start": 124.054,
+       "end": 124.454
+      },
+      {
+       "w": "of",
+       "start": 124.494,
+       "end": 124.534
+      },
+      {
+       "w": "the",
+       "start": 124.614,
+       "end": 124.654
+      },
+      {
+       "w": "Allies.",
+       "start": 124.694,
+       "end": 125.393
+      }
+     ]
+    },
+    {
+     "text": "Now, he tells them everything.",
+     "start": 125.62,
+     "end": 127.86,
+     "words": [
+      {
+       "w": "Now,",
+       "start": 125.62,
+       "end": 126.06
+      },
+      {
+       "w": "he",
+       "start": 126.18,
+       "end": 126.26
+      },
+      {
+       "w": "tells",
+       "start": 126.34,
+       "end": 126.58
+      },
+      {
+       "w": "them",
+       "start": 126.66,
+       "end": 126.74
+      },
+      {
+       "w": "everything.",
+       "start": 126.98,
+       "end": 127.86
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "rommel/vo/line19.mp3",
+   "start": 127.944,
+   "dur": 7.811,
+   "sentences": [
+    {
+     "text": "He grew up to be the mayor of Stuttgart.",
+     "start": 128.104,
+     "end": 130.671,
+     "words": [
+      {
+       "w": "He",
+       "start": 128.104,
+       "end": 128.264
+      },
+      {
+       "w": "grew",
+       "start": 128.304,
+       "end": 128.504
+      },
+      {
+       "w": "up",
+       "start": 128.584,
+       "end": 128.744
+      },
+      {
+       "w": "to",
+       "start": 128.784,
+       "end": 128.824
+      },
+      {
+       "w": "be",
+       "start": 128.904,
+       "end": 128.984
+      },
+      {
+       "w": "the",
+       "start": 129.104,
+       "end": 129.224
+      },
+      {
+       "w": "mayor",
+       "start": 129.304,
+       "end": 129.544
+      },
+      {
+       "w": "of",
+       "start": 129.624,
+       "end": 129.704
+      },
+      {
+       "w": "Stuttgart.",
+       "start": 129.784,
+       "end": 130.671
+      }
+     ]
+    },
+    {
+     "text": "And he became friends with the sons of Patton and Montgomery, the men his father had fought.",
+     "start": 130.777,
+     "end": 135.791,
+     "words": [
+      {
+       "w": "And",
+       "start": 130.777,
+       "end": 130.884
+      },
+      {
+       "w": "he",
+       "start": 130.964,
+       "end": 131.044
+      },
+      {
+       "w": "became",
+       "start": 131.124,
+       "end": 131.444
+      },
+      {
+       "w": "friends",
+       "start": 131.524,
+       "end": 131.764
+      },
+      {
+       "w": "with",
+       "start": 131.844,
+       "end": 131.924
+      },
+      {
+       "w": "the",
+       "start": 132.004,
+       "end": 132.084
+      },
+      {
+       "w": "sons",
+       "start": 132.164,
+       "end": 132.404
+      },
+      {
+       "w": "of",
+       "start": 132.484,
+       "end": 132.564
+      },
+      {
+       "w": "Patton",
+       "start": 132.644,
+       "end": 132.964
+      },
+      {
+       "w": "and",
+       "start": 133.044,
+       "end": 133.124
+      },
+      {
+       "w": "Montgomery,",
+       "start": 133.244,
+       "end": 133.991
+      },
+      {
+       "w": "the",
+       "start": 134.031,
+       "end": 134.111
+      },
+      {
+       "w": "men",
+       "start": 134.191,
+       "end": 134.351
+      },
+      {
+       "w": "his",
+       "start": 134.431,
+       "end": 134.671
+      },
+      {
+       "w": "father",
+       "start": 134.831,
+       "end": 134.991
+      },
+      {
+       "w": "had",
+       "start": 135.071,
+       "end": 135.231
+      },
+      {
+       "w": "fought.",
+       "start": 135.271,
+       "end": 135.791
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "rommel/vo/line20.mp3",
+   "start": 135.874,
+   "dur": 6.661,
+   "sentences": [
+    {
+     "text": "Follow.",
+     "start": 135.874,
+     "end": 136.519,
+     "words": [
+      {
+       "w": "Follow.",
+       "start": 135.874,
+       "end": 136.519
+      }
+     ]
+    },
+    {
+     "text": "Every story here is true.",
+     "start": 136.67,
+     "end": 138.575,
+     "words": [
+      {
+       "w": "Every",
+       "start": 136.67,
+       "end": 136.91
+      },
+      {
+       "w": "story",
+       "start": 136.99,
+       "end": 137.31
+      },
+      {
+       "w": "here",
+       "start": 137.47,
+       "end": 137.71
+      },
+      {
+       "w": "is",
+       "start": 137.79,
+       "end": 137.95
+      },
+      {
+       "w": "true.",
+       "start": 138.03,
+       "end": 138.575
+      }
+     ]
+    },
+    {
+     "text": "And when Hitler himself was gone…",
+     "start": 138.646,
+     "end": 140.882,
+     "words": [
+      {
+       "w": "And",
+       "start": 138.646,
+       "end": 138.806
+      },
+      {
+       "w": "when",
+       "start": 138.886,
+       "end": 138.966
+      },
+      {
+       "w": "Hitler",
+       "start": 139.046,
+       "end": 139.286
+      },
+      {
+       "w": "himself",
+       "start": 139.366,
+       "end": 139.926
+      },
+      {
+       "w": "was",
+       "start": 140.046,
+       "end": 140.166
+      },
+      {
+       "w": "gone…",
+       "start": 140.366,
+       "end": 140.882
+      }
+     ]
+    },
+    {
+     "text": "Stalin hid the proof.",
+     "start": 140.962,
+     "end": 142.562,
+     "words": [
+      {
+       "w": "Stalin",
+       "start": 140.962,
+       "end": 141.442
+      },
+      {
+       "w": "hid",
+       "start": 141.522,
+       "end": 141.682
+      },
+      {
+       "w": "the",
+       "start": 141.762,
+       "end": 141.842
+      },
+      {
+       "w": "proof.",
+       "start": 141.922,
+       "end": 142.562
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
