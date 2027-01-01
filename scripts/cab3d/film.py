@@ -59,6 +59,7 @@ def act(a, f, name=None, d=(0, 0, 0), gaze=None, seed=1, H=None, WD=None, nerve=
     g = random.Random(seed); b = 0.; bl = 0.
     while blink and b < t + 1: b += g.uniform(1.7, 3.8); bl = max(bl, 1 - abs(t - b) / .085)
     base = a.v['lid0'] if 'lid0' in a.v else a.v.setdefault('lid0', a.v['lid']); H = H or dict(sana=.0165, driver=.0155, ghost=.0130)[a.kind]; WD = WD or dict(sana=.0165, driver=.024, ghost=.0150)[a.kind]; v = dict(lid=max(lid if lid is not None else base, .97 if bl > .45 else .48 if bl > .05 else 0))
+    if os.environ.get('DRY'): (v['lid'] > .4 and not a.off) and print('BLINK', NAME, f, a.kind); return
     if name: v.update(h=H * k ** .8 if k > .10 else 0, w=WD * (1.10 - .45 * var[f]))
     if gaze: v['gaze'] = gaze
     v.update(kw); a.set(**v)
@@ -185,7 +186,7 @@ def shot(n):
         go(lambda: K.update(k=knobset())); k = K['k']; z0 = k.location.z
         def p(f):
             i = f - A
-            if n == 'lock': dn = ease(14, 17, i); k.location.z = z0 + .004 * math.sin(max(0, i - 17) * 1.4) * math.exp(-max(0, i - 17) / 4) * (i > 17) - .055 * dn; s = ease(12, 18, i) + .05 * math.sin(min(1, max(0, (i - 18) / 9)) * math.pi); power(1, .2 + 1.2 * dn); cam(f, (-.40, -.62 + .03 * s, 1.17), (-.79, -.30, 1.10 - .055 * s), 36 + 36 * s, .05 * s, 1 + 2.5 * math.exp(-max(0, i - 15) / 5) * (i > 14))
+            if n == 'lock': dn = ease(14, 17, i); k.location.z = z0 + .004 * math.sin(max(0, i - 17) * 1.4) * math.exp(-max(0, i - 17) / 4) * (i > 17) - .055 * dn; s = ease(12, 18, i) + .05 * math.sin(min(1, max(0, (i - 18) / 9)) * math.pi); power(1, .2 + 1.2 * dn); cam(f, (-.40, -.62 + .03 * s, 1.17), (-.79, -.30, 1.10 - .032 * s), 36 + 36 * s, .05 * s, 1 + 2.5 * math.exp(-max(0, i - 15) / 5) * (i > 14))
             else: up = ease(8, 10, i); k.location.z = z0 - .055 * (1 - up) + .012 * math.sin(max(0, i - 10) * 1.1) * math.exp(-max(0, i - 10) / 5) * (i > 10); s = ease(14, 24, i); power(0, 1 + 1.5 * up); power(1, 1 - .9 * up); cam(f, (-.52 + .32 * s, -.52 - .30 * s, 1.15), (-.785, -.30, 1.09), 66 - 30 * s, .05 * (1 - s), 1.5)
         return p
     if n == 'signal':
@@ -232,4 +233,5 @@ def shot(n):
 sc.render.resolution_percentage = PC; sc.cycles.samples = SPP; sc.render.use_persistent_data = True; sc.cycles.use_denoising = True; c = sc.cycles; c.max_bounces = int(os.environ.get('MB', 1)); c.denoising_quality = os.environ.get('DQ', 'FAST'); c.denoising_prefilter = os.environ.get('DP', 'FAST'); c.denoising_input_passes = os.environ.get('DI', 'RGB_ALBEDO_NORMAL'); sc.render.threads = int(os.environ.get('THREADS', 1)); sc.render.image_settings.file_format = 'PNG'
 bpy.app.handlers.render_pre.append(lambda *a: [setattr(m.cycles, 'emission_sampling', 'NONE') for m in bpy.data.materials if m.cycles.emission_sampling != 'NONE'])      # ink, sky and eye glints are no lamps (sampling them took 40 s a frame)
 t0 = time.time(); pose = shot(NAME); print('built', NAME, round(time.time() - t0, 1), flush=True); os.makedirs(OUTD, exist_ok=True)
+if os.environ.get('DRY'): [pose(f) for f in FR]; sys.exit()      # only lists the frames with (half) closed eyes
 for f in FR: t0 = time.time(); world(f); pose(f); t1 = time.time(); sc.cycles.seed = 0; sc.render.filepath = f'{OUTD}/{f:04d}.png'; bpy.ops.render.render(write_still=True); print('FRAME', f, NAME, round(t1 - t0, 1), round(time.time() - t1, 1), flush=True)
