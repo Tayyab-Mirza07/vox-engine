@@ -343,13 +343,14 @@ const TheMap: React.FC = () => {
 };
 
 /* ------------------------------------------------------------------ scenes */
-/** Small plane? No: the tail of a big jet. */
+/** Small plane? No: a piece from the tail of a big jet. */
 const Planes: React.FC = () => {
   const frame = useCurrentFrame();
   const wrong = wk(8, 2) - 1;
   const big = wk(8, 3) - 4;
   const sure = wk(8, 5) - 2;
-  const s1 = pop(frame, wk(7, 13) - 4, 13);
+  const s1 = pop(frame, X.planes, 14);
+  const fly = clampI(frame, X.planes, wk(7, 13) + 6, 1, 0, Easing.out(Easing.cubic));
   const mv = clampI(frame, big, big + 13, 0, 1, Easing.bezier(0.5, 0, 0.1, 1));
   const z = 1.0 + 0.9 * clampI(frame, big + 6, sure + 10, 0, 1, Easing.inOut(Easing.cubic)) + 0.0006 * Math.max(0, frame - sure);
   const st = clampI(frame, sure, sure + 7);
@@ -360,7 +361,7 @@ const Planes: React.FC = () => {
         {Array.from({length: 14}, (_, i) => <line key={i} x1={i * 90 - 40} x2={i * 90 - 40} y1={0} y2={1920} stroke="#fff" strokeOpacity={0.04} />)}
         {Array.from({length: 22}, (_, i) => <line key={i} y1={i * 90} y2={i * 90} x1={0} x2={1080} stroke="#fff" strokeOpacity={0.04} />)}
         {mv < 1 ? (
-          <g transform={`translate(${540 - 1100 * mv} ${820 + 8 * Math.sin(frame / 12)}) rotate(${-8 + 3 * Math.sin(frame / 19)}) scale(${1.15 * s1})`}>
+          <g transform={`translate(${540 - 1100 * mv - 260 * fly} ${820 + 620 * fly + 8 * Math.sin(frame / 12)}) rotate(${-8 + 26 * fly + 3 * Math.sin(frame / 19)}) scale(${1.15 * s1})`}>
             <g opacity={0.45} transform="translate(26 40)" fill="#000"><path d="M-22 -210 Q0 -240 22 -210 L30 -60 L12 240 L-12 240 L-30 -60Z" /><rect x={-330} y={-120} width={660} height={84} rx={26} /><rect x={-118} y={196} width={236} height={50} rx={18} /></g>
             <path d="M-22 -210 Q0 -240 22 -210 L30 -60 L12 240 L-12 240 L-30 -60Z" fill="#e7ebef" stroke="#2b313c" strokeWidth={4} />
             <rect x={-330} y={-120} width={660} height={84} rx={26} fill="#f4f6f8" stroke="#2b313c" strokeWidth={4} /><rect x={-118} y={196} width={236} height={50} rx={18} fill="#f4f6f8" stroke="#2b313c" strokeWidth={4} />
@@ -593,7 +594,7 @@ const SFX: Fx[] = [
   {at: wk(5, 1), file: 'a8-swell', vol: 0.2, until: wk(5, 7)}, {at: wk(5, 11) + 4, file: 'hit', vol: 0.3}, {at: X.O1, file: 'di-moto', vol: 0.16, until: X.N1}, {at: X.O1, file: 'an-river', vol: 0.2, until: X.N1},
   {at: X.N1, file: 'lc-waves', vol: 0.3, until: X.P1}, {at: X.P1, file: 'lc-waves', vol: 0.24, until: X.planes}, {at: wk(6, 17), file: 'hit', vol: 0.3}, {at: wk(6, 18), file: 'pop', vol: 0.4}, {at: wk(6, 21), file: 'pop', vol: 0.4}, {at: wk(6, 24), file: 'pop', vol: 0.4}, {at: f(word(6, 26).end) + 2, file: 'di-tick', vol: 0.34, until: REVEAL - 2},
   {at: X.P2 - 14, file: 'a8-splash', vol: 0.34}, {at: REVEAL, file: 'chime', vol: 0.42}, {at: wk(7, 2), file: 'm2-low', vol: 0.35},
-  {at: wk(7, 13), file: 'ct-flyby', vol: 0.14, until: wk(8, 2) - 2}, {at: wk(8, 2), file: 'hit', vol: 0.5, shake: 6}, {at: wk(8, 3) - 4, file: 'whoosh', vol: 0.3}, {at: wk(8, 5) + 3, file: 'az-stamp', vol: 0.55, shake: 5}, {at: wk(8, 7), file: 'm2-low', vol: 0.5},
+  {at: X.planes, file: 'ct-flyby', vol: 0.14, until: wk(8, 2) - 2}, {at: wk(8, 2), file: 'hit', vol: 0.5, shake: 6}, {at: wk(8, 3) - 4, file: 'whoosh', vol: 0.3}, {at: wk(8, 5) + 3, file: 'az-stamp', vol: 0.55, shake: 5}, {at: wk(8, 7), file: 'm2-low', vol: 0.5},
   {at: X.T1, file: 'lc-waves', vol: 0.26, until: X.map5}, {at: X.map5 + 4, file: 'ticks-fast', vol: 0.3, until: wk(9, 20) + 8}, ...[0, 1, 2].map((j) => ({at: wk(9, 21) + j * 8, file: 'az-stamp', vol: 0.4, shake: 3})), {at: wk(10, 4), file: 'riser', vol: 0.18, until: X.L1},
   {at: X.L1, file: 'an-river', vol: 0.24, until: X.map6}, {at: X.L1 + 6, file: 'jg-clink', vol: 0.2}, {at: wk(11, 21), file: 'a8-splash', vol: 0.32}, {at: wk(11, 21) + 1, file: 'hit', vol: 0.25},
   {at: wk(12, 11) - 12, file: 'sc-saw', vol: 0.22, until: X.D1}, {at: X.F1, file: 'la-hum', vol: 0.14, until: X.D1}, {at: X.D1 + 10, file: 'sc-splash', vol: 0.42, shake: 3}, {at: X.D1, file: 'lc-waves', vol: 0.22, until: X.map7}, {at: wk(13, 13), file: 'pop', vol: 0.35},
@@ -701,6 +702,8 @@ export const MH370c: React.FC<{stem?: 'all' | 'voice' | 'fx' | 'music'}> = ({ste
 export const MH370cThumb: React.FC = () => (
   <AbsoluteFill style={{background: '#000'}}>
     <Img src={staticFile('mh370c/props/cover.png')} style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'contrast(1.08) saturate(1.1)'}} />
+    {/* the whole jet, only a memory in the sky above the one piece */}
+    <Img src={staticFile(P('jet-34.png'))} style={{position: 'absolute', left: 90, top: 290, width: 940, transform: 'rotate(-6deg)', opacity: 0.62, filter: 'sepia(0.35) brightness(1.15) blur(1.5px)', WebkitMaskImage: 'linear-gradient(100deg, rgba(0,0,0,0.05) 12%, #000 62%)'}} />
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(6,8,12,0.55) 0%, rgba(6,8,12,0) 22%, rgba(6,8,12,0) 52%, rgba(6,8,12,0.95) 76%)'}} />
     <div style={{position: 'absolute', left: 60, top: 90, fontFamily: F.head, fontSize: 150, lineHeight: 1, color: '#fff', background: RED, padding: '6px 30px 12px'}}>MH370</div>
     <div style={{position: 'absolute', right: 60, top: 120, fontFamily: F.mono, fontWeight: 800, fontSize: 44, letterSpacing: 4, background: PAPER_T, color: INK, padding: '10px 22px'}}>PART 3</div>
