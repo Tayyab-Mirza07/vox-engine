@@ -1,0 +1,99 @@
+{
+ "title": "The World Stopped Looking. 72 Days Later, 16 Came Down Alive",
+ "gap": 0.1,
+ "tail": 1.0,
+ "lines": [
+  "A plane crashed high in the Andes. Within ten days, the world stopped looking.",
+  "Seventy-two days later, sixteen people came down alive. And their rescue began with a note, tied to a rock. How?",
+  "Friday the 13th, October 1972. A Uruguayan Air Force plane carries a young rugby team, their friends and family from Uruguay to Chile, across the Andes. Forty-five people on board.",
+  "In thick cloud, the co-pilot believes they are already past the mountains. They are not. A wing hits a ridge, the tail tears away, and the cabin slides down a glacier, nearly 12,000 feet up.",
+  "Thirty-three are still alive that first night. No heat. No winter clothes. Far below freezing. How do you survive up here?",
+  "They tear the covers off the seats for blankets. But snow is everywhere, and there is no fire. Here is your guess. How did they get drinking water? A, a radio battery. B, metal trays in the sun. C, body heat. Comment your answer.",
+  "The answer is B. They bent thin metal from the seats into trays. The sun melted the snow, and it dripped into bottles.",
+  "On day eleven, they got a small radio working, and heard the news. The search had been called off. The world thought they were dead. So what now?",
+  "The little food they had ran out. They made a pact: if I die, use my body so the others can live. It was the hardest choice of their lives.",
+  "Then, one night in late October, an avalanche buried the plane while they slept. Eight more died. No one was coming. So they decided to walk out.",
+  "December 12th. Three of them set off. One turned back to save food. Nando Parrado, who had lost his mother and sister on the mountain, and Roberto Canessa, a medical student, kept going.",
+  "Parrado climbed to the top of the mountain ahead, hoping to see the green fields of Chile. He saw only snow-covered peaks, in every direction. Would they ever get out?",
+  "After more than a week of walking, they reached a river and a green valley. And on the far side, a man on a horse.",
+  "The river was too loud to shout across. So the man, a Chilean herdsman named Sergio Catalán, wrapped paper and a pencil around a rock and threw it over. Remember the note? Parrado wrote: I come from a plane that fell in the mountains. Fourteen friends are still up there.",
+  "Catalán rode about ten hours for help. On December 22nd, helicopters reached the glacier, with Parrado on board to guide them. The last eight were lifted out the next day, two days before Christmas.",
+  "Sixteen survived seventy-two days on the mountain. Roberto Canessa became a heart doctor for children.",
+  "Another man once crossed frozen mountains to save his men. Follow, every story here is true, and watch how Shackleton did it."
+ ],
+ "tts": [
+  "A plane crashed high in the Andes. [serious] Within ten days... the world stopped looking.",
+  "Seventy-two days later, sixteen people came down alive. And their rescue began with a note... tied to a rock. [curious] How?",
+  "Friday the thirteenth, October nineteen seventy-two. A Uruguayan Air Force plane carries a young rugby team, their friends and family from Uruguay to Chile, across the Andes. Forty-five people on board.",
+  "In thick cloud, the co-pilot believes they are already past the mountains. [serious] They are not. A wing hits a ridge, the tail tears away, and the cabin slides down a glacier... nearly twelve thousand feet up.",
+  "Thirty-three are still alive that first night. No heat. No winter clothes. Far below freezing. [curious] How do you survive up here?",
+  "They tear the covers off the seats for blankets. But snow is everywhere, and there is no fire. Here is your guess. How did they get drinking water? A... a radio battery. B... metal trays in the sun. C... body heat. Comment your answer.",
+  "The answer is B. They bent thin metal from the seats into trays. The sun melted the snow, and it dripped into bottles.",
+  "On day eleven, they got a small radio working, and heard the news. [serious] The search had been called off. The world thought they were dead. So what now?",
+  "The little food they had ran out. [softly] They made a pact: if I die, use my body so the others can live. It was the hardest choice of their lives.",
+  "Then, one night in late October, an avalanche buried the plane while they slept. [softly] Eight more died. [serious] No one was coming. So they decided to walk out.",
+  "December twelfth. Three of them set off. One turned back to save food. Nando Parrado, who had lost his mother and sister on the mountain, and Roberto Canessa, a medical student, kept going.",
+  "Parrado climbed to the top of the mountain ahead, hoping to see the green fields of Chile. He saw only snow-covered peaks... in every direction. [curious] Would they ever get out?",
+  "After more than a week of walking, they reached a river and a green valley. And on the far side... a man on a horse.",
+  "The river was too loud to shout across. So the man, a Chilean herdsman named Sergio Catalán, wrapped paper and a pencil around a rock and threw it over. Remember the note? Parrado wrote: I come from a plane that fell in the mountains. Fourteen friends are still up there.",
+  "Catalán rode about ten hours for help. On December twenty-second, helicopters reached the glacier, with Parrado on board to guide them. [warmly] The last eight were lifted out the next day... two days before Christmas.",
+  "Sixteen survived seventy-two days on the mountain. [warmly] Roberto Canessa became a heart doctor for children.",
+  "Another man once crossed frozen mountains to save his men. Follow, every story here is true, and watch how Shackleton did it."
+ ],
+ "spoken": {
+  "13th,": "thirteenth",
+  "1972.": "nineteen seventy two",
+  "12,000": "twelve thousand",
+  "12th.": "twelfth",
+  "22nd,": "twenty second"
+ },
+ "structure": {
+  "series": "SURVIVED #5 · The Andes (13 Oct – 23 Dec 1972)",
+  "oneLiner": "A plane crashed in the Andes, the world stopped looking, and 72 days later 16 people came down alive.",
+  "hook": "A plane crashed high in the Andes. Within ten days, the world stopped looking.",
+  "hookCheck": {
+   "simple": "one idea, 14 everyday words, no date or name first",
+   "stakes": "45 lives on a glacier, and the search is over",
+   "subject": "'Andes' spoken in the first 2 s; frame 1 = the wrecked cabin on a snowy glacier + SEARCH CALLED OFF.",
+   "curiosityGap": "how did anyone survive, and how did a note tied to a rock save them? (master loop, closes at line 13)"
+  },
+  "bigQuestion": "How did 16 people survive 72 days after the world gave up?",
+  "loops": [
+   {"opens": 1, "question": "How did a note tied to a rock save them? (master loop)", "closes": 13},
+   {"opens": 3, "question": "Who survived the crash?", "closes": 4},
+   {"opens": 4, "question": "How do you survive up here?", "closes": 6},
+   {"opens": 5, "question": "Quiz: how did they get water?", "closes": 6},
+   {"opens": 7, "question": "The search is off. What now?", "closes": 9},
+   {"opens": 9, "question": "Can they walk out?", "closes": 12},
+   {"opens": 11, "question": "Would they ever get out?", "closes": 12},
+   {"opens": 12, "question": "Will the man on the horse help?", "closes": 14},
+   {"opens": 16, "question": "How did Shackleton do it? (next Short)", "closes": null}
+  ],
+  "quiz": {"line": 5, "question": "How did they get drinking water?", "options": ["A radio battery", "Metal trays in the sun", "Body heat"], "answer": "B"},
+  "pinnedComment": "🧩 Quiz: how many days were they on the mountain? A) 12 B) 72 C) 172. Answer before the end 👇",
+  "rehooks": [4, 7, 9, 11, 13],
+  "payoff": "Line 13-14: the herdsman's rock with paper and pencil, Parrado's note, helicopters 22-23 Dec.",
+  "cta": "Shackleton SURVIVED #1 (another man who crossed frozen mountains to save his men).",
+  "fiveW1H": {
+   "who": "Uruguayan rugby team, friends and family; Nando Parrado, Roberto Canessa; herdsman Sergio Catalán",
+   "what": "plane crash, 72 days on a glacier, walk out, rescue",
+   "when": "13 Oct 1972 – 22/23 Dec 1972",
+   "where": "the Andes on the Argentina–Chile border",
+   "why": "co-pilot believed they had passed the mountains in cloud",
+   "how": "seat covers, solar water trays, the pact, the trek west, the note over the river"
+  },
+  "factNotes": [
+   "Crash 13 Oct 1972, Uruguayan Air Force Flight 571, 45 aboard, rugby team (Old Christians) + friends/family, Montevideo -> Santiago (History.com, Wikipedia).",
+   "Co-pilot believed they had passed Curicó in cloud and descended; wing hit a ridge, tail sheared; fuselage slid down a glacier at ~3,570 m / 11,700 ft.",
+   "33 alive after the crash (12 died at once).",
+   "Official search called off after ~8 days; survivors heard it on a transistor radio on day 11 (most sources; some say day 10).",
+   "Avalanche in late October (commonly 29 Oct) killed eight; date not spoken exactly.",
+   "Solar water trays from seat metal; pact allowing use of their bodies if they died; mentioned in one line, nothing shown.",
+   "12 Dec trek: Parrado, Canessa, Vizintín; Vizintín returned after three days so the others had more food.",
+   "20 Dec they saw herdsman Sergio Catalán across a river; next day he threw paper and a pencil wrapped around a stone; Parrado's note: 'I come from a plane that fell in the mountains… 14 hurt friends at the crash site'; he rode ~10 hours for help.",
+   "22 Dec helicopters (Parrado aboard) took six; the remaining eight on 23 Dec; 16 survivors in all.",
+   "Roberto Canessa became a paediatric cardiologist."
+  ],
+  "respect": "The dead are never named or shown; the pact is one spoken line over snow, nothing shown. Survivors are alive: no photos available, no AI likeness, figures only from behind or far away."
+ }
+}

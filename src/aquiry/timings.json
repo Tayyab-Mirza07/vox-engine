@@ -1,0 +1,6341 @@
+{
+ "total": 452.606,
+ "lines": [
+  {
+   "index": 0,
+   "file": "aquiry/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 8.438,
+   "sentences": [
+    {
+     "text": "Under the Amazon rainforest, hidden beneath one of the thickest canopies on Earth, scientists have found the ruins of a lost civilization.",
+     "start": 0.25,
+     "end": 8.688,
+     "words": [
+      {
+       "w": "Under",
+       "start": 0.25,
+       "end": 0.637
+      },
+      {
+       "w": "the",
+       "start": 0.637,
+       "end": 0.904
+      },
+      {
+       "w": "Amazon",
+       "start": 0.904,
+       "end": 1.351
+      },
+      {
+       "w": "rainforest,",
+       "start": 1.351,
+       "end": 2.035
+      },
+      {
+       "w": "hidden",
+       "start": 2.193,
+       "end": 2.548
+      },
+      {
+       "w": "beneath",
+       "start": 2.548,
+       "end": 2.95
+      },
+      {
+       "w": "one",
+       "start": 2.95,
+       "end": 3.163
+      },
+      {
+       "w": "of",
+       "start": 3.163,
+       "end": 3.328
+      },
+      {
+       "w": "the",
+       "start": 3.328,
+       "end": 3.541
+      },
+      {
+       "w": "thickest",
+       "start": 3.541,
+       "end": 3.99
+      },
+      {
+       "w": "canopies",
+       "start": 3.99,
+       "end": 4.44
+      },
+      {
+       "w": "on",
+       "start": 4.44,
+       "end": 4.605
+      },
+      {
+       "w": "Earth,",
+       "start": 4.605,
+       "end": 4.913
+      },
+      {
+       "w": "scientists",
+       "start": 5.333,
+       "end": 5.982
+      },
+      {
+       "w": "have",
+       "start": 5.982,
+       "end": 6.292
+      },
+      {
+       "w": "found",
+       "start": 6.292,
+       "end": 6.658
+      },
+      {
+       "w": "the",
+       "start": 6.658,
+       "end": 6.912
+      },
+      {
+       "w": "ruins",
+       "start": 6.912,
+       "end": 7.278
+      },
+      {
+       "w": "of",
+       "start": 7.278,
+       "end": 7.476
+      },
+      {
+       "w": "a",
+       "start": 7.476,
+       "end": 7.616
+      },
+      {
+       "w": "lost",
+       "start": 7.616,
+       "end": 7.927
+      },
+      {
+       "w": "civilization.",
+       "start": 7.927,
+       "end": 8.688
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "aquiry/vo/line1.mp3",
+   "start": 9.638,
+   "dur": 7.784,
+   "sentences": [
+    {
+     "text": "Tens of thousands of giant earthworks.",
+     "start": 9.638,
+     "end": 12.416,
+     "words": [
+      {
+       "w": "Tens",
+       "start": 9.638,
+       "end": 10.01
+      },
+      {
+       "w": "of",
+       "start": 10.01,
+       "end": 10.247
+      },
+      {
+       "w": "thousands",
+       "start": 10.247,
+       "end": 10.959
+      },
+      {
+       "w": "of",
+       "start": 10.959,
+       "end": 11.196
+      },
+      {
+       "w": "giant",
+       "start": 11.196,
+       "end": 11.637
+      },
+      {
+       "w": "earthworks.",
+       "start": 11.637,
+       "end": 12.416
+      }
+     ]
+    },
+    {
+     "text": "Perfect circles.",
+     "start": 12.874,
+     "end": 13.96,
+     "words": [
+      {
+       "w": "Perfect",
+       "start": 12.874,
+       "end": 13.417
+      },
+      {
+       "w": "circles.",
+       "start": 13.417,
+       "end": 13.96
+      }
+     ]
+    },
+    {
+     "text": "Squares.",
+     "start": 14.275,
+     "end": 14.967,
+     "words": [
+      {
+       "w": "Squares.",
+       "start": 14.275,
+       "end": 14.967
+      }
+     ]
+    },
+    {
+     "text": "Roads running straight through the jungle.",
+     "start": 15.391,
+     "end": 17.422,
+     "words": [
+      {
+       "w": "Roads",
+       "start": 15.391,
+       "end": 15.684
+      },
+      {
+       "w": "running",
+       "start": 15.684,
+       "end": 16.068
+      },
+      {
+       "w": "straight",
+       "start": 16.068,
+       "end": 16.497
+      },
+      {
+       "w": "through",
+       "start": 16.497,
+       "end": 16.88
+      },
+      {
+       "w": "the",
+       "start": 16.88,
+       "end": 17.084
+      },
+      {
+       "w": "jungle.",
+       "start": 17.084,
+       "end": 17.422
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "aquiry/vo/line2.mp3",
+   "start": 18.372,
+   "dur": 8.229,
+   "sentences": [
+    {
+     "text": "Researchers estimate it may have been home to as many as 3 million people.",
+     "start": 18.372,
+     "end": 22.799,
+     "words": [
+      {
+       "w": "Researchers",
+       "start": 18.372,
+       "end": 19.023
+      },
+      {
+       "w": "estimate",
+       "start": 19.023,
+       "end": 19.518
+      },
+      {
+       "w": "it",
+       "start": 19.518,
+       "end": 19.7
+      },
+      {
+       "w": "may",
+       "start": 19.7,
+       "end": 19.934
+      },
+      {
+       "w": "have",
+       "start": 19.934,
+       "end": 20.221
+      },
+      {
+       "w": "been",
+       "start": 20.221,
+       "end": 20.507
+      },
+      {
+       "w": "home",
+       "start": 20.507,
+       "end": 20.794
+      },
+      {
+       "w": "to",
+       "start": 20.794,
+       "end": 20.976
+      },
+      {
+       "w": "as",
+       "start": 20.976,
+       "end": 21.158
+      },
+      {
+       "w": "many",
+       "start": 21.158,
+       "end": 21.445
+      },
+      {
+       "w": "as",
+       "start": 21.445,
+       "end": 21.627
+      },
+      {
+       "w": "3",
+       "start": 21.627,
+       "end": 21.966
+      },
+      {
+       "w": "million",
+       "start": 21.966,
+       "end": 22.408
+      },
+      {
+       "w": "people.",
+       "start": 22.408,
+       "end": 22.799
+      }
+     ]
+    },
+    {
+     "text": "And then, around 850 AD, it vanished.",
+     "start": 23.297,
+     "end": 26.601,
+     "words": [
+      {
+       "w": "And",
+       "start": 23.297,
+       "end": 23.545
+      },
+      {
+       "w": "then,",
+       "start": 23.545,
+       "end": 23.849
+      },
+      {
+       "w": "around",
+       "start": 24.015,
+       "end": 24.404
+      },
+      {
+       "w": "850",
+       "start": 24.404,
+       "end": 25.363
+      },
+      {
+       "w": "AD,",
+       "start": 25.363,
+       "end": 25.544
+      },
+      {
+       "w": "it",
+       "start": 25.932,
+       "end": 26.112
+      },
+      {
+       "w": "vanished.",
+       "start": 26.112,
+       "end": 26.601
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "aquiry/vo/line3.mp3",
+   "start": 27.551,
+   "dur": 9.822,
+   "sentences": [
+    {
+     "text": "For almost 500 years, anyone who claimed there were great cities in the Amazon was called a liar.",
+     "start": 27.551,
+     "end": 33.746,
+     "words": [
+      {
+       "w": "For",
+       "start": 27.551,
+       "end": 27.833
+      },
+      {
+       "w": "almost",
+       "start": 27.833,
+       "end": 28.304
+      },
+      {
+       "w": "500",
+       "start": 28.304,
+       "end": 29.088
+      },
+      {
+       "w": "years,",
+       "start": 29.088,
+       "end": 29.496
+      },
+      {
+       "w": "anyone",
+       "start": 29.812,
+       "end": 30.172
+      },
+      {
+       "w": "who",
+       "start": 30.172,
+       "end": 30.388
+      },
+      {
+       "w": "claimed",
+       "start": 30.388,
+       "end": 30.795
+      },
+      {
+       "w": "there",
+       "start": 30.795,
+       "end": 31.107
+      },
+      {
+       "w": "were",
+       "start": 31.107,
+       "end": 31.371
+      },
+      {
+       "w": "great",
+       "start": 31.371,
+       "end": 31.683
+      },
+      {
+       "w": "cities",
+       "start": 31.683,
+       "end": 32.043
+      },
+      {
+       "w": "in",
+       "start": 32.043,
+       "end": 32.211
+      },
+      {
+       "w": "the",
+       "start": 32.211,
+       "end": 32.427
+      },
+      {
+       "w": "Amazon",
+       "start": 32.427,
+       "end": 32.786
+      },
+      {
+       "w": "was",
+       "start": 32.786,
+       "end": 33.002
+      },
+      {
+       "w": "called",
+       "start": 33.002,
+       "end": 33.362
+      },
+      {
+       "w": "a",
+       "start": 33.362,
+       "end": 33.482
+      },
+      {
+       "w": "liar.",
+       "start": 33.482,
+       "end": 33.746
+      }
+     ]
+    },
+    {
+     "text": "Or a fool.",
+     "start": 34.204,
+     "end": 34.961,
+     "words": [
+      {
+       "w": "Or",
+       "start": 34.204,
+       "end": 34.435
+      },
+      {
+       "w": "a",
+       "start": 34.435,
+       "end": 34.599
+      },
+      {
+       "w": "fool.",
+       "start": 34.599,
+       "end": 34.961
+      }
+     ]
+    },
+    {
+     "text": "Or they simply disappeared.",
+     "start": 35.391,
+     "end": 37.373,
+     "words": [
+      {
+       "w": "Or",
+       "start": 35.391,
+       "end": 35.63
+      },
+      {
+       "w": "they",
+       "start": 35.63,
+       "end": 36.006
+      },
+      {
+       "w": "simply",
+       "start": 36.006,
+       "end": 36.519
+      },
+      {
+       "w": "disappeared.",
+       "start": 36.519,
+       "end": 37.373
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "aquiry/vo/line4.mp3",
+   "start": 38.323,
+   "dur": 6.766,
+   "sentences": [
+    {
+     "text": "This is the story of the lost cities of the Amazon.",
+     "start": 38.323,
+     "end": 41.399,
+     "words": [
+      {
+       "w": "This",
+       "start": 38.323,
+       "end": 38.622
+      },
+      {
+       "w": "is",
+       "start": 38.622,
+       "end": 38.813
+      },
+      {
+       "w": "the",
+       "start": 38.813,
+       "end": 39.058
+      },
+      {
+       "w": "story",
+       "start": 39.058,
+       "end": 39.412
+      },
+      {
+       "w": "of",
+       "start": 39.412,
+       "end": 39.602
+      },
+      {
+       "w": "the",
+       "start": 39.602,
+       "end": 39.847
+      },
+      {
+       "w": "lost",
+       "start": 39.847,
+       "end": 40.147
+      },
+      {
+       "w": "cities",
+       "start": 40.147,
+       "end": 40.555
+      },
+      {
+       "w": "of",
+       "start": 40.555,
+       "end": 40.746
+      },
+      {
+       "w": "the",
+       "start": 40.746,
+       "end": 40.991
+      },
+      {
+       "w": "Amazon.",
+       "start": 40.991,
+       "end": 41.399
+      }
+     ]
+    },
+    {
+     "text": "And how a laser finally proved the liars right.",
+     "start": 41.904,
+     "end": 45.088,
+     "words": [
+      {
+       "w": "And",
+       "start": 41.904,
+       "end": 42.182
+      },
+      {
+       "w": "how",
+       "start": 42.182,
+       "end": 42.46
+      },
+      {
+       "w": "a",
+       "start": 42.46,
+       "end": 42.615
+      },
+      {
+       "w": "laser",
+       "start": 42.615,
+       "end": 43.017
+      },
+      {
+       "w": "finally",
+       "start": 43.017,
+       "end": 43.542
+      },
+      {
+       "w": "proved",
+       "start": 43.542,
+       "end": 44.006
+      },
+      {
+       "w": "the",
+       "start": 44.006,
+       "end": 44.284
+      },
+      {
+       "w": "liars",
+       "start": 44.284,
+       "end": 44.686
+      },
+      {
+       "w": "right.",
+       "start": 44.686,
+       "end": 45.088
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "aquiry/vo/line5.mp3",
+   "start": 46.038,
+   "dur": 9.091,
+   "sentences": [
+    {
+     "text": "The year is 1542.",
+     "start": 46.038,
+     "end": 48.089,
+     "words": [
+      {
+       "w": "The",
+       "start": 46.038,
+       "end": 46.346
+      },
+      {
+       "w": "year",
+       "start": 46.346,
+       "end": 46.722
+      },
+      {
+       "w": "is",
+       "start": 46.722,
+       "end": 46.961
+      },
+      {
+       "w": "1542.",
+       "start": 46.961,
+       "end": 48.089
+      }
+     ]
+    },
+    {
+     "text": "A Spanish expedition led by Francisco de Orellana is drifting down a river no European has ever seen.",
+     "start": 48.596,
+     "end": 55.129,
+     "words": [
+      {
+       "w": "A",
+       "start": 48.596,
+       "end": 48.745
+      },
+      {
+       "w": "Spanish",
+       "start": 48.745,
+       "end": 49.249
+      },
+      {
+       "w": "expedition",
+       "start": 49.249,
+       "end": 49.932
+      },
+      {
+       "w": "led",
+       "start": 49.932,
+       "end": 50.2
+      },
+      {
+       "w": "by",
+       "start": 50.2,
+       "end": 50.408
+      },
+      {
+       "w": "Francisco",
+       "start": 50.408,
+       "end": 51.031
+      },
+      {
+       "w": "de",
+       "start": 51.031,
+       "end": 51.239
+      },
+      {
+       "w": "Orellana",
+       "start": 51.239,
+       "end": 51.803
+      },
+      {
+       "w": "is",
+       "start": 51.803,
+       "end": 52.011
+      },
+      {
+       "w": "drifting",
+       "start": 52.011,
+       "end": 52.575
+      },
+      {
+       "w": "down",
+       "start": 52.575,
+       "end": 52.902
+      },
+      {
+       "w": "a",
+       "start": 52.902,
+       "end": 53.05
+      },
+      {
+       "w": "river",
+       "start": 53.05,
+       "end": 53.436
+      },
+      {
+       "w": "no",
+       "start": 53.436,
+       "end": 53.644
+      },
+      {
+       "w": "European",
+       "start": 53.644,
+       "end": 54.208
+      },
+      {
+       "w": "has",
+       "start": 54.208,
+       "end": 54.476
+      },
+      {
+       "w": "ever",
+       "start": 54.476,
+       "end": 54.802
+      },
+      {
+       "w": "seen.",
+       "start": 54.802,
+       "end": 55.129
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "aquiry/vo/line6.mp3",
+   "start": 56.079,
+   "dur": 7.941,
+   "sentences": [
+    {
+     "text": "They are starving, lost, and fighting for their lives.",
+     "start": 56.079,
+     "end": 59.635,
+     "words": [
+      {
+       "w": "They",
+       "start": 56.079,
+       "end": 56.373
+      },
+      {
+       "w": "are",
+       "start": 56.373,
+       "end": 56.614
+      },
+      {
+       "w": "starving,",
+       "start": 56.614,
+       "end": 57.123
+      },
+      {
+       "w": "lost,",
+       "start": 57.343,
+       "end": 57.652
+      },
+      {
+       "w": "and",
+       "start": 57.652,
+       "end": 57.936
+      },
+      {
+       "w": "fighting",
+       "start": 57.936,
+       "end": 58.534
+      },
+      {
+       "w": "for",
+       "start": 58.534,
+       "end": 58.817
+      },
+      {
+       "w": "their",
+       "start": 58.817,
+       "end": 59.226
+      },
+      {
+       "w": "lives.",
+       "start": 59.226,
+       "end": 59.635
+      }
+     ]
+    },
+    {
+     "text": "They become the first Europeans to travel the full length of the Amazon.",
+     "start": 60.196,
+     "end": 64.02,
+     "words": [
+      {
+       "w": "They",
+       "start": 60.196,
+       "end": 60.464
+      },
+      {
+       "w": "become",
+       "start": 60.464,
+       "end": 60.829
+      },
+      {
+       "w": "the",
+       "start": 60.829,
+       "end": 61.049
+      },
+      {
+       "w": "first",
+       "start": 61.049,
+       "end": 61.365
+      },
+      {
+       "w": "Europeans",
+       "start": 61.365,
+       "end": 61.877
+      },
+      {
+       "w": "to",
+       "start": 61.877,
+       "end": 62.047
+      },
+      {
+       "w": "travel",
+       "start": 62.047,
+       "end": 62.413
+      },
+      {
+       "w": "the",
+       "start": 62.413,
+       "end": 62.632
+      },
+      {
+       "w": "full",
+       "start": 62.632,
+       "end": 62.9
+      },
+      {
+       "w": "length",
+       "start": 62.9,
+       "end": 63.265
+      },
+      {
+       "w": "of",
+       "start": 63.265,
+       "end": 63.436
+      },
+      {
+       "w": "the",
+       "start": 63.436,
+       "end": 63.655
+      },
+      {
+       "w": "Amazon.",
+       "start": 63.655,
+       "end": 64.02
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "aquiry/vo/line7.mp3",
+   "start": 64.97,
+   "dur": 6.296,
+   "sentences": [
+    {
+     "text": "A friar on board, Gaspar de Carvajal, keeps a diary.",
+     "start": 64.97,
+     "end": 68.667,
+     "words": [
+      {
+       "w": "A",
+       "start": 64.97,
+       "end": 65.12
+      },
+      {
+       "w": "friar",
+       "start": 65.12,
+       "end": 65.51
+      },
+      {
+       "w": "on",
+       "start": 65.51,
+       "end": 65.72
+      },
+      {
+       "w": "board,",
+       "start": 65.72,
+       "end": 66.11
+      },
+      {
+       "w": "Gaspar",
+       "start": 66.341,
+       "end": 66.808
+      },
+      {
+       "w": "de",
+       "start": 66.808,
+       "end": 67.026
+      },
+      {
+       "w": "Carvajal,",
+       "start": 67.026,
+       "end": 67.618
+      },
+      {
+       "w": "keeps",
+       "start": 67.801,
+       "end": 68.164
+      },
+      {
+       "w": "a",
+       "start": 68.164,
+       "end": 68.304
+      },
+      {
+       "w": "diary.",
+       "start": 68.304,
+       "end": 68.667
+      }
+     ]
+    },
+    {
+     "text": "And what he writes is astonishing.",
+     "start": 69.09,
+     "end": 71.266,
+     "words": [
+      {
+       "w": "And",
+       "start": 69.09,
+       "end": 69.354
+      },
+      {
+       "w": "what",
+       "start": 69.354,
+       "end": 69.678
+      },
+      {
+       "w": "he",
+       "start": 69.678,
+       "end": 69.884
+      },
+      {
+       "w": "writes",
+       "start": 69.884,
+       "end": 70.325
+      },
+      {
+       "w": "is",
+       "start": 70.325,
+       "end": 70.531
+      },
+      {
+       "w": "astonishing.",
+       "start": 70.531,
+       "end": 71.266
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "aquiry/vo/line8.mp3",
+   "start": 72.216,
+   "dur": 9.012,
+   "sentences": [
+    {
+     "text": "He describes villages so close together, they were less than a crossbow shot apart.",
+     "start": 72.216,
+     "end": 76.744,
+     "words": [
+      {
+       "w": "He",
+       "start": 72.216,
+       "end": 72.394
+      },
+      {
+       "w": "describes",
+       "start": 72.394,
+       "end": 72.928
+      },
+      {
+       "w": "villages",
+       "start": 72.928,
+       "end": 73.412
+      },
+      {
+       "w": "so",
+       "start": 73.412,
+       "end": 73.59
+      },
+      {
+       "w": "close",
+       "start": 73.59,
+       "end": 73.92
+      },
+      {
+       "w": "together,",
+       "start": 73.92,
+       "end": 74.404
+      },
+      {
+       "w": "they",
+       "start": 74.404,
+       "end": 74.684
+      },
+      {
+       "w": "were",
+       "start": 74.684,
+       "end": 74.964
+      },
+      {
+       "w": "less",
+       "start": 74.964,
+       "end": 75.243
+      },
+      {
+       "w": "than",
+       "start": 75.243,
+       "end": 75.523
+      },
+      {
+       "w": "a",
+       "start": 75.523,
+       "end": 75.65
+      },
+      {
+       "w": "crossbow",
+       "start": 75.65,
+       "end": 76.134
+      },
+      {
+       "w": "shot",
+       "start": 76.134,
+       "end": 76.414
+      },
+      {
+       "w": "apart.",
+       "start": 76.414,
+       "end": 76.744
+      }
+     ]
+    },
+    {
+     "text": "Roads leading inland.",
+     "start": 77.266,
+     "end": 78.527,
+     "words": [
+      {
+       "w": "Roads",
+       "start": 77.266,
+       "end": 77.63
+      },
+      {
+       "w": "leading",
+       "start": 77.63,
+       "end": 78.106
+      },
+      {
+       "w": "inland.",
+       "start": 78.106,
+       "end": 78.527
+      }
+     ]
+    },
+    {
+     "text": "Huge populations along the riverbanks.",
+     "start": 78.873,
+     "end": 81.228,
+     "words": [
+      {
+       "w": "Huge",
+       "start": 78.873,
+       "end": 79.193
+      },
+      {
+       "w": "populations",
+       "start": 79.193,
+       "end": 79.92
+      },
+      {
+       "w": "along",
+       "start": 79.92,
+       "end": 80.298
+      },
+      {
+       "w": "the",
+       "start": 80.298,
+       "end": 80.559
+      },
+      {
+       "w": "riverbanks.",
+       "start": 80.559,
+       "end": 81.228
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "aquiry/vo/line9.mp3",
+   "start": 82.178,
+   "dur": 7.602,
+   "sentences": [
+    {
+     "text": "He even writes about fierce warrior women who fought the Spanish.",
+     "start": 82.178,
+     "end": 85.787,
+     "words": [
+      {
+       "w": "He",
+       "start": 82.178,
+       "end": 82.357
+      },
+      {
+       "w": "even",
+       "start": 82.357,
+       "end": 82.639
+      },
+      {
+       "w": "writes",
+       "start": 82.639,
+       "end": 83.023
+      },
+      {
+       "w": "about",
+       "start": 83.023,
+       "end": 83.355
+      },
+      {
+       "w": "fierce",
+       "start": 83.355,
+       "end": 83.739
+      },
+      {
+       "w": "warrior",
+       "start": 83.739,
+       "end": 84.174
+      },
+      {
+       "w": "women",
+       "start": 84.174,
+       "end": 84.507
+      },
+      {
+       "w": "who",
+       "start": 84.507,
+       "end": 84.737
+      },
+      {
+       "w": "fought",
+       "start": 84.737,
+       "end": 85.121
+      },
+      {
+       "w": "the",
+       "start": 85.121,
+       "end": 85.352
+      },
+      {
+       "w": "Spanish.",
+       "start": 85.352,
+       "end": 85.787
+      }
+     ]
+    },
+    {
+     "text": "That legend would give the river its name.",
+     "start": 86.304,
+     "end": 88.456,
+     "words": [
+      {
+       "w": "That",
+       "start": 86.304,
+       "end": 86.561
+      },
+      {
+       "w": "legend",
+       "start": 86.561,
+       "end": 86.912
+      },
+      {
+       "w": "would",
+       "start": 86.912,
+       "end": 87.216
+      },
+      {
+       "w": "give",
+       "start": 87.216,
+       "end": 87.473
+      },
+      {
+       "w": "the",
+       "start": 87.473,
+       "end": 87.684
+      },
+      {
+       "w": "river",
+       "start": 87.684,
+       "end": 87.988
+      },
+      {
+       "w": "its",
+       "start": 87.988,
+       "end": 88.198
+      },
+      {
+       "w": "name.",
+       "start": 88.198,
+       "end": 88.456
+      }
+     ]
+    },
+    {
+     "text": "The Amazon.",
+     "start": 88.879,
+     "end": 89.78,
+     "words": [
+      {
+       "w": "The",
+       "start": 88.879,
+       "end": 89.217
+      },
+      {
+       "w": "Amazon.",
+       "start": 89.217,
+       "end": 89.78
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "aquiry/vo/line10.mp3",
+   "start": 90.73,
+   "dur": 9.064,
+   "sentences": [
+    {
+     "text": "But when later Europeans came back, the cities were gone.",
+     "start": 90.73,
+     "end": 94.108,
+     "words": [
+      {
+       "w": "But",
+       "start": 90.73,
+       "end": 90.977
+      },
+      {
+       "w": "when",
+       "start": 90.977,
+       "end": 91.279
+      },
+      {
+       "w": "later",
+       "start": 91.279,
+       "end": 91.636
+      },
+      {
+       "w": "Europeans",
+       "start": 91.636,
+       "end": 92.213
+      },
+      {
+       "w": "came",
+       "start": 92.213,
+       "end": 92.515
+      },
+      {
+       "w": "back,",
+       "start": 92.515,
+       "end": 92.817
+      },
+      {
+       "w": "the",
+       "start": 93.052,
+       "end": 93.259
+      },
+      {
+       "w": "cities",
+       "start": 93.259,
+       "end": 93.603
+      },
+      {
+       "w": "were",
+       "start": 93.603,
+       "end": 93.855
+      },
+      {
+       "w": "gone.",
+       "start": 93.855,
+       "end": 94.108
+      }
+     ]
+    },
+    {
+     "text": "Only forest.",
+     "start": 94.603,
+     "end": 95.5,
+     "words": [
+      {
+       "w": "Only",
+       "start": 94.603,
+       "end": 94.982
+      },
+      {
+       "w": "forest.",
+       "start": 94.982,
+       "end": 95.5
+      }
+     ]
+    },
+    {
+     "text": "So for centuries, Carvajal's diary was treated like a fantasy.",
+     "start": 95.993,
+     "end": 99.794,
+     "words": [
+      {
+       "w": "So",
+       "start": 95.993,
+       "end": 96.204
+      },
+      {
+       "w": "for",
+       "start": 96.204,
+       "end": 96.474
+      },
+      {
+       "w": "centuries,",
+       "start": 96.474,
+       "end": 97.105
+      },
+      {
+       "w": "Carvajal's",
+       "start": 97.264,
+       "end": 97.835
+      },
+      {
+       "w": "diary",
+       "start": 97.835,
+       "end": 98.189
+      },
+      {
+       "w": "was",
+       "start": 98.189,
+       "end": 98.434
+      },
+      {
+       "w": "treated",
+       "start": 98.434,
+       "end": 98.896
+      },
+      {
+       "w": "like",
+       "start": 98.896,
+       "end": 99.195
+      },
+      {
+       "w": "a",
+       "start": 99.195,
+       "end": 99.332
+      },
+      {
+       "w": "fantasy.",
+       "start": 99.332,
+       "end": 99.794
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "aquiry/vo/line11.mp3",
+   "start": 100.744,
+   "dur": 13.296,
+   "sentences": [
+    {
+     "text": "So what happened?",
+     "start": 100.744,
+     "end": 101.968,
+     "words": [
+      {
+       "w": "So",
+       "start": 100.744,
+       "end": 100.976
+      },
+      {
+       "w": "what",
+       "start": 100.976,
+       "end": 101.339
+      },
+      {
+       "w": "happened?",
+       "start": 101.339,
+       "end": 101.968
+      }
+     ]
+    },
+    {
+     "text": "Today, many historians believe the answer arrived with the Europeans themselves.",
+     "start": 102.457,
+     "end": 107.143,
+     "words": [
+      {
+       "w": "Today,",
+       "start": 102.457,
+       "end": 102.913
+      },
+      {
+       "w": "many",
+       "start": 103.118,
+       "end": 103.402
+      },
+      {
+       "w": "historians",
+       "start": 103.402,
+       "end": 103.995
+      },
+      {
+       "w": "believe",
+       "start": 103.995,
+       "end": 104.434
+      },
+      {
+       "w": "the",
+       "start": 104.434,
+       "end": 104.666
+      },
+      {
+       "w": "answer",
+       "start": 104.666,
+       "end": 105.053
+      },
+      {
+       "w": "arrived",
+       "start": 105.053,
+       "end": 105.491
+      },
+      {
+       "w": "with",
+       "start": 105.491,
+       "end": 105.775
+      },
+      {
+       "w": "the",
+       "start": 105.775,
+       "end": 106.007
+      },
+      {
+       "w": "Europeans",
+       "start": 106.007,
+       "end": 106.549
+      },
+      {
+       "w": "themselves.",
+       "start": 106.549,
+       "end": 107.143
+      }
+     ]
+    },
+    {
+     "text": "Smallpox, measles and flu spread far ahead of the explorers, along the rivers and trading paths.",
+     "start": 107.672,
+     "end": 114.04,
+     "words": [
+      {
+       "w": "Smallpox,",
+       "start": 107.672,
+       "end": 108.266
+      },
+      {
+       "w": "measles",
+       "start": 108.266,
+       "end": 108.796
+      },
+      {
+       "w": "and",
+       "start": 108.796,
+       "end": 109.077
+      },
+      {
+       "w": "flu",
+       "start": 109.077,
+       "end": 109.358
+      },
+      {
+       "w": "spread",
+       "start": 109.358,
+       "end": 109.826
+      },
+      {
+       "w": "far",
+       "start": 109.826,
+       "end": 110.107
+      },
+      {
+       "w": "ahead",
+       "start": 110.107,
+       "end": 110.513
+      },
+      {
+       "w": "of",
+       "start": 110.513,
+       "end": 110.732
+      },
+      {
+       "w": "the",
+       "start": 110.732,
+       "end": 111.013
+      },
+      {
+       "w": "explorers,",
+       "start": 111.013,
+       "end": 111.668
+      },
+      {
+       "w": "along",
+       "start": 111.668,
+       "end": 112.074
+      },
+      {
+       "w": "the",
+       "start": 112.074,
+       "end": 112.355
+      },
+      {
+       "w": "rivers",
+       "start": 112.355,
+       "end": 112.823
+      },
+      {
+       "w": "and",
+       "start": 112.823,
+       "end": 113.104
+      },
+      {
+       "w": "trading",
+       "start": 113.104,
+       "end": 113.635
+      },
+      {
+       "w": "paths.",
+       "start": 113.635,
+       "end": 114.04
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "aquiry/vo/line12.mp3",
+   "start": 114.99,
+   "dur": 5.93,
+   "sentences": [
+    {
+     "text": "Whole communities may have collapsed before any outsider ever saw them.",
+     "start": 114.99,
+     "end": 119.395,
+     "words": [
+      {
+       "w": "Whole",
+       "start": 114.99,
+       "end": 115.365
+      },
+      {
+       "w": "communities",
+       "start": 115.365,
+       "end": 116.084
+      },
+      {
+       "w": "may",
+       "start": 116.084,
+       "end": 116.343
+      },
+      {
+       "w": "have",
+       "start": 116.343,
+       "end": 116.66
+      },
+      {
+       "w": "collapsed",
+       "start": 116.66,
+       "end": 117.264
+      },
+      {
+       "w": "before",
+       "start": 117.264,
+       "end": 117.696
+      },
+      {
+       "w": "any",
+       "start": 117.696,
+       "end": 117.955
+      },
+      {
+       "w": "outsider",
+       "start": 117.955,
+       "end": 118.502
+      },
+      {
+       "w": "ever",
+       "start": 118.502,
+       "end": 118.819
+      },
+      {
+       "w": "saw",
+       "start": 118.819,
+       "end": 119.078
+      },
+      {
+       "w": "them.",
+       "start": 119.078,
+       "end": 119.395
+      }
+     ]
+    },
+    {
+     "text": "And the forest moved in.",
+     "start": 119.395,
+     "end": 120.92,
+     "words": [
+      {
+       "w": "And",
+       "start": 119.395,
+       "end": 119.654
+      },
+      {
+       "w": "the",
+       "start": 119.654,
+       "end": 119.913
+      },
+      {
+       "w": "forest",
+       "start": 119.913,
+       "end": 120.344
+      },
+      {
+       "w": "moved",
+       "start": 120.344,
+       "end": 120.719
+      },
+      {
+       "w": "in.",
+       "start": 120.719,
+       "end": 120.92
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "aquiry/vo/line13.mp3",
+   "start": 121.87,
+   "dur": 8.229,
+   "sentences": [
+    {
+     "text": "Then, in the early 1900s, a British explorer became obsessed with those old stories.",
+     "start": 121.87,
+     "end": 127.656,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 121.87,
+       "end": 122.357
+      },
+      {
+       "w": "in",
+       "start": 122.524,
+       "end": 122.696
+      },
+      {
+       "w": "the",
+       "start": 122.696,
+       "end": 122.917
+      },
+      {
+       "w": "early",
+       "start": 122.917,
+       "end": 123.237
+      },
+      {
+       "w": "1900s,",
+       "start": 123.237,
+       "end": 124.098
+      },
+      {
+       "w": "a",
+       "start": 124.265,
+       "end": 124.4
+      },
+      {
+       "w": "British",
+       "start": 124.4,
+       "end": 124.862
+      },
+      {
+       "w": "explorer",
+       "start": 124.862,
+       "end": 125.377
+      },
+      {
+       "w": "became",
+       "start": 125.377,
+       "end": 125.784
+      },
+      {
+       "w": "obsessed",
+       "start": 125.784,
+       "end": 126.3
+      },
+      {
+       "w": "with",
+       "start": 126.3,
+       "end": 126.598
+      },
+      {
+       "w": "those",
+       "start": 126.598,
+       "end": 126.951
+      },
+      {
+       "w": "old",
+       "start": 126.951,
+       "end": 127.195
+      },
+      {
+       "w": "stories.",
+       "start": 127.195,
+       "end": 127.656
+      }
+     ]
+    },
+    {
+     "text": "His name was Percy Fawcett.",
+     "start": 128.221,
+     "end": 130.099,
+     "words": [
+      {
+       "w": "His",
+       "start": 128.221,
+       "end": 128.507
+      },
+      {
+       "w": "name",
+       "start": 128.507,
+       "end": 128.857
+      },
+      {
+       "w": "was",
+       "start": 128.857,
+       "end": 129.144
+      },
+      {
+       "w": "Percy",
+       "start": 129.144,
+       "end": 129.558
+      },
+      {
+       "w": "Fawcett.",
+       "start": 129.558,
+       "end": 130.099
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "aquiry/vo/line14.mp3",
+   "start": 131.049,
+   "dur": 10.815,
+   "sentences": [
+    {
+     "text": "Fawcett had mapped huge parts of the South American wilderness.",
+     "start": 131.049,
+     "end": 134.49,
+     "words": [
+      {
+       "w": "Fawcett",
+       "start": 131.049,
+       "end": 131.479
+      },
+      {
+       "w": "had",
+       "start": 131.479,
+       "end": 131.707
+      },
+      {
+       "w": "mapped",
+       "start": 131.707,
+       "end": 132.086
+      },
+      {
+       "w": "huge",
+       "start": 132.086,
+       "end": 132.364
+      },
+      {
+       "w": "parts",
+       "start": 132.364,
+       "end": 132.693
+      },
+      {
+       "w": "of",
+       "start": 132.693,
+       "end": 132.87
+      },
+      {
+       "w": "the",
+       "start": 132.87,
+       "end": 133.098
+      },
+      {
+       "w": "South",
+       "start": 133.098,
+       "end": 133.427
+      },
+      {
+       "w": "American",
+       "start": 133.427,
+       "end": 133.908
+      },
+      {
+       "w": "wilderness.",
+       "start": 133.908,
+       "end": 134.49
+      }
+     ]
+    },
+    {
+     "text": "And he was convinced that somewhere in the jungle, there was a great lost city.",
+     "start": 134.838,
+     "end": 139.24,
+     "words": [
+      {
+       "w": "And",
+       "start": 134.838,
+       "end": 135.048
+      },
+      {
+       "w": "he",
+       "start": 135.048,
+       "end": 135.211
+      },
+      {
+       "w": "was",
+       "start": 135.211,
+       "end": 135.42
+      },
+      {
+       "w": "convinced",
+       "start": 135.42,
+       "end": 135.91
+      },
+      {
+       "w": "that",
+       "start": 135.91,
+       "end": 136.166
+      },
+      {
+       "w": "somewhere",
+       "start": 136.166,
+       "end": 136.656
+      },
+      {
+       "w": "in",
+       "start": 136.656,
+       "end": 136.819
+      },
+      {
+       "w": "the",
+       "start": 136.819,
+       "end": 137.029
+      },
+      {
+       "w": "jungle,",
+       "start": 137.029,
+       "end": 137.378
+      },
+      {
+       "w": "there",
+       "start": 137.556,
+       "end": 137.909
+      },
+      {
+       "w": "was",
+       "start": 137.909,
+       "end": 138.153
+      },
+      {
+       "w": "a",
+       "start": 138.153,
+       "end": 138.289
+      },
+      {
+       "w": "great",
+       "start": 138.289,
+       "end": 138.642
+      },
+      {
+       "w": "lost",
+       "start": 138.642,
+       "end": 138.941
+      },
+      {
+       "w": "city.",
+       "start": 138.941,
+       "end": 139.24
+      }
+     ]
+    },
+    {
+     "text": "He called it, simply, Z.",
+     "start": 139.791,
+     "end": 141.863,
+     "words": [
+      {
+       "w": "He",
+       "start": 139.791,
+       "end": 139.915
+      },
+      {
+       "w": "called",
+       "start": 139.915,
+       "end": 140.182
+      },
+      {
+       "w": "it,",
+       "start": 140.182,
+       "end": 140.307
+      },
+      {
+       "w": "simply,",
+       "start": 140.505,
+       "end": 140.972
+      },
+      {
+       "w": "Z.",
+       "start": 141.364,
+       "end": 141.863
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "aquiry/vo/line15.mp3",
+   "start": 142.813,
+   "dur": 13.61,
+   "sentences": [
+    {
+     "text": "He had read about a mysterious Portuguese document from 1753, describing a ruined stone city deep in the Brazilian interior.",
+     "start": 142.813,
+     "end": 151.083,
+     "words": [
+      {
+       "w": "He",
+       "start": 142.813,
+       "end": 142.998
+      },
+      {
+       "w": "had",
+       "start": 142.998,
+       "end": 143.236
+      },
+      {
+       "w": "read",
+       "start": 143.236,
+       "end": 143.526
+      },
+      {
+       "w": "about",
+       "start": 143.526,
+       "end": 143.87
+      },
+      {
+       "w": "a",
+       "start": 143.87,
+       "end": 144.002
+      },
+      {
+       "w": "mysterious",
+       "start": 144.002,
+       "end": 144.609
+      },
+      {
+       "w": "Portuguese",
+       "start": 144.609,
+       "end": 145.216
+      },
+      {
+       "w": "document",
+       "start": 145.216,
+       "end": 145.718
+      },
+      {
+       "w": "from",
+       "start": 145.718,
+       "end": 146.009
+      },
+      {
+       "w": "1753,",
+       "start": 146.009,
+       "end": 147.091
+      },
+      {
+       "w": "describing",
+       "start": 147.364,
+       "end": 148.003
+      },
+      {
+       "w": "a",
+       "start": 148.003,
+       "end": 148.141
+      },
+      {
+       "w": "ruined",
+       "start": 148.141,
+       "end": 148.558
+      },
+      {
+       "w": "stone",
+       "start": 148.558,
+       "end": 148.918
+      },
+      {
+       "w": "city",
+       "start": 148.918,
+       "end": 149.224
+      },
+      {
+       "w": "deep",
+       "start": 149.224,
+       "end": 149.529
+      },
+      {
+       "w": "in",
+       "start": 149.529,
+       "end": 149.723
+      },
+      {
+       "w": "the",
+       "start": 149.723,
+       "end": 149.973
+      },
+      {
+       "w": "Brazilian",
+       "start": 149.973,
+       "end": 150.555
+      },
+      {
+       "w": "interior.",
+       "start": 150.555,
+       "end": 151.083
+      }
+     ]
+    },
+    {
+     "text": "Arches, statues, strange writing.",
+     "start": 151.634,
+     "end": 154.357,
+     "words": [
+      {
+       "w": "Arches,",
+       "start": 151.634,
+       "end": 152.253
+      },
+      {
+       "w": "statues,",
+       "start": 152.253,
+       "end": 152.954
+      },
+      {
+       "w": "strange",
+       "start": 152.954,
+       "end": 153.655
+      },
+      {
+       "w": "writing.",
+       "start": 153.655,
+       "end": 154.357
+      }
+     ]
+    },
+    {
+     "text": "He believed every word.",
+     "start": 154.883,
+     "end": 156.423,
+     "words": [
+      {
+       "w": "He",
+       "start": 154.883,
+       "end": 155.098
+      },
+      {
+       "w": "believed",
+       "start": 155.098,
+       "end": 155.684
+      },
+      {
+       "w": "every",
+       "start": 155.684,
+       "end": 156.084
+      },
+      {
+       "w": "word.",
+       "start": 156.084,
+       "end": 156.423
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "aquiry/vo/line16.mp3",
+   "start": 157.373,
+   "dur": 8.176,
+   "sentences": [
+    {
+     "text": "In April 1925, he set out into the Mato Grosso region of Brazil, with his son Jack, and Jack's best friend, Raleigh Rimell.",
+     "start": 157.373,
+     "end": 165.55,
+     "words": [
+      {
+       "w": "In",
+       "start": 157.373,
+       "end": 157.574
+      },
+      {
+       "w": "April",
+       "start": 157.574,
+       "end": 157.946
+      },
+      {
+       "w": "1925,",
+       "start": 157.946,
+       "end": 159.062
+      },
+      {
+       "w": "he",
+       "start": 159.37,
+       "end": 159.549
+      },
+      {
+       "w": "set",
+       "start": 159.549,
+       "end": 159.779
+      },
+      {
+       "w": "out",
+       "start": 159.779,
+       "end": 160.009
+      },
+      {
+       "w": "into",
+       "start": 160.009,
+       "end": 160.29
+      },
+      {
+       "w": "the",
+       "start": 160.29,
+       "end": 160.52
+      },
+      {
+       "w": "Mato",
+       "start": 160.52,
+       "end": 160.802
+      },
+      {
+       "w": "Grosso",
+       "start": 160.802,
+       "end": 161.185
+      },
+      {
+       "w": "region",
+       "start": 161.185,
+       "end": 161.568
+      },
+      {
+       "w": "of",
+       "start": 161.568,
+       "end": 161.747
+      },
+      {
+       "w": "Brazil,",
+       "start": 161.747,
+       "end": 162.131
+      },
+      {
+       "w": "with",
+       "start": 162.131,
+       "end": 162.397
+      },
+      {
+       "w": "his",
+       "start": 162.397,
+       "end": 162.615
+      },
+      {
+       "w": "son",
+       "start": 162.615,
+       "end": 162.832
+      },
+      {
+       "w": "Jack,",
+       "start": 162.832,
+       "end": 163.098
+      },
+      {
+       "w": "and",
+       "start": 163.316,
+       "end": 163.55
+      },
+      {
+       "w": "Jack's",
+       "start": 163.55,
+       "end": 163.887
+      },
+      {
+       "w": "best",
+       "start": 163.887,
+       "end": 164.172
+      },
+      {
+       "w": "friend,",
+       "start": 164.172,
+       "end": 164.56
+      },
+      {
+       "w": "Raleigh",
+       "start": 164.726,
+       "end": 165.164
+      },
+      {
+       "w": "Rimell.",
+       "start": 165.164,
+       "end": 165.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "aquiry/vo/line17.mp3",
+   "start": 166.5,
+   "dur": 8.725,
+   "sentences": [
+    {
+     "text": "At the end of May, he sent his wife a final letter from a place called Dead Horse Camp.",
+     "start": 166.5,
+     "end": 171.533,
+     "words": [
+      {
+       "w": "At",
+       "start": 166.5,
+       "end": 166.668
+      },
+      {
+       "w": "the",
+       "start": 166.668,
+       "end": 166.884
+      },
+      {
+       "w": "end",
+       "start": 166.884,
+       "end": 167.101
+      },
+      {
+       "w": "of",
+       "start": 167.101,
+       "end": 167.269
+      },
+      {
+       "w": "May,",
+       "start": 167.269,
+       "end": 167.485
+      },
+      {
+       "w": "he",
+       "start": 167.709,
+       "end": 167.887
+      },
+      {
+       "w": "sent",
+       "start": 167.887,
+       "end": 168.168
+      },
+      {
+       "w": "his",
+       "start": 168.168,
+       "end": 168.397
+      },
+      {
+       "w": "wife",
+       "start": 168.397,
+       "end": 168.678
+      },
+      {
+       "w": "a",
+       "start": 168.678,
+       "end": 168.805
+      },
+      {
+       "w": "final",
+       "start": 168.805,
+       "end": 169.137
+      },
+      {
+       "w": "letter",
+       "start": 169.137,
+       "end": 169.519
+      },
+      {
+       "w": "from",
+       "start": 169.519,
+       "end": 169.799
+      },
+      {
+       "w": "a",
+       "start": 169.799,
+       "end": 169.927
+      },
+      {
+       "w": "place",
+       "start": 169.927,
+       "end": 170.258
+      },
+      {
+       "w": "called",
+       "start": 170.258,
+       "end": 170.641
+      },
+      {
+       "w": "Dead",
+       "start": 170.641,
+       "end": 170.921
+      },
+      {
+       "w": "Horse",
+       "start": 170.921,
+       "end": 171.252
+      },
+      {
+       "w": "Camp.",
+       "start": 171.252,
+       "end": 171.533
+      }
+     ]
+    },
+    {
+     "text": "He told her not to worry if she didn't hear from them for a while.",
+     "start": 172.17,
+     "end": 175.224,
+     "words": [
+      {
+       "w": "He",
+       "start": 172.17,
+       "end": 172.317
+      },
+      {
+       "w": "told",
+       "start": 172.317,
+       "end": 172.549
+      },
+      {
+       "w": "her",
+       "start": 172.549,
+       "end": 172.739
+      },
+      {
+       "w": "not",
+       "start": 172.739,
+       "end": 172.928
+      },
+      {
+       "w": "to",
+       "start": 172.928,
+       "end": 173.076
+      },
+      {
+       "w": "worry",
+       "start": 173.076,
+       "end": 173.35
+      },
+      {
+       "w": "if",
+       "start": 173.35,
+       "end": 173.497
+      },
+      {
+       "w": "she",
+       "start": 173.497,
+       "end": 173.687
+      },
+      {
+       "w": "didn't",
+       "start": 173.687,
+       "end": 173.961
+      },
+      {
+       "w": "hear",
+       "start": 173.961,
+       "end": 174.192
+      },
+      {
+       "w": "from",
+       "start": 174.192,
+       "end": 174.424
+      },
+      {
+       "w": "them",
+       "start": 174.424,
+       "end": 174.656
+      },
+      {
+       "w": "for",
+       "start": 174.656,
+       "end": 174.845
+      },
+      {
+       "w": "a",
+       "start": 174.845,
+       "end": 174.951
+      },
+      {
+       "w": "while.",
+       "start": 174.951,
+       "end": 175.224
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "aquiry/vo/line18.mp3",
+   "start": 176.174,
+   "dur": 6.139,
+   "sentences": [
+    {
+     "text": "She never heard from them again.",
+     "start": 176.174,
+     "end": 177.907,
+     "words": [
+      {
+       "w": "She",
+       "start": 176.174,
+       "end": 176.397
+      },
+      {
+       "w": "never",
+       "start": 176.397,
+       "end": 176.719
+      },
+      {
+       "w": "heard",
+       "start": 176.719,
+       "end": 177.041
+      },
+      {
+       "w": "from",
+       "start": 177.041,
+       "end": 177.313
+      },
+      {
+       "w": "them",
+       "start": 177.313,
+       "end": 177.585
+      },
+      {
+       "w": "again.",
+       "start": 177.585,
+       "end": 177.907
+      }
+     ]
+    },
+    {
+     "text": "Dozens of people went looking for them.",
+     "start": 178.547,
+     "end": 180.382,
+     "words": [
+      {
+       "w": "Dozens",
+       "start": 178.547,
+       "end": 178.871
+      },
+      {
+       "w": "of",
+       "start": 178.871,
+       "end": 179.022
+      },
+      {
+       "w": "people",
+       "start": 179.022,
+       "end": 179.346
+      },
+      {
+       "w": "went",
+       "start": 179.346,
+       "end": 179.583
+      },
+      {
+       "w": "looking",
+       "start": 179.583,
+       "end": 179.95
+      },
+      {
+       "w": "for",
+       "start": 179.95,
+       "end": 180.145
+      },
+      {
+       "w": "them.",
+       "start": 180.145,
+       "end": 180.382
+      }
+     ]
+    },
+    {
+     "text": "Some never came back either.",
+     "start": 180.879,
+     "end": 182.313,
+     "words": [
+      {
+       "w": "Some",
+       "start": 180.879,
+       "end": 181.138
+      },
+      {
+       "w": "never",
+       "start": 181.138,
+       "end": 181.443
+      },
+      {
+       "w": "came",
+       "start": 181.443,
+       "end": 181.702
+      },
+      {
+       "w": "back",
+       "start": 181.702,
+       "end": 181.961
+      },
+      {
+       "w": "either.",
+       "start": 181.961,
+       "end": 182.313
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "aquiry/vo/line19.mp3",
+   "start": 183.263,
+   "dur": 4.31,
+   "sentences": [
+    {
+     "text": "To this day, no one knows exactly what happened to Percy Fawcett.",
+     "start": 183.263,
+     "end": 187.573,
+     "words": [
+      {
+       "w": "To",
+       "start": 183.263,
+       "end": 183.466
+      },
+      {
+       "w": "this",
+       "start": 183.466,
+       "end": 183.785
+      },
+      {
+       "w": "day,",
+       "start": 183.785,
+       "end": 184.046
+      },
+      {
+       "w": "no",
+       "start": 184.345,
+       "end": 184.545
+      },
+      {
+       "w": "one",
+       "start": 184.545,
+       "end": 184.802
+      },
+      {
+       "w": "knows",
+       "start": 184.802,
+       "end": 185.173
+      },
+      {
+       "w": "exactly",
+       "start": 185.173,
+       "end": 185.659
+      },
+      {
+       "w": "what",
+       "start": 185.659,
+       "end": 185.973
+      },
+      {
+       "w": "happened",
+       "start": 185.973,
+       "end": 186.516
+      },
+      {
+       "w": "to",
+       "start": 186.516,
+       "end": 186.716
+      },
+      {
+       "w": "Percy",
+       "start": 186.716,
+       "end": 187.088
+      },
+      {
+       "w": "Fawcett.",
+       "start": 187.088,
+       "end": 187.573
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "aquiry/vo/line20.mp3",
+   "start": 188.523,
+   "dur": 6.792,
+   "sentences": [
+    {
+     "text": "After Fawcett, the scientists had their answer.",
+     "start": 188.523,
+     "end": 191.374,
+     "words": [
+      {
+       "w": "After",
+       "start": 188.523,
+       "end": 188.892
+      },
+      {
+       "w": "Fawcett,",
+       "start": 188.892,
+       "end": 189.374
+      },
+      {
+       "w": "the",
+       "start": 189.669,
+       "end": 189.891
+      },
+      {
+       "w": "scientists",
+       "start": 189.891,
+       "end": 190.46
+      },
+      {
+       "w": "had",
+       "start": 190.46,
+       "end": 190.682
+      },
+      {
+       "w": "their",
+       "start": 190.682,
+       "end": 191.004
+      },
+      {
+       "w": "answer.",
+       "start": 191.004,
+       "end": 191.374
+      }
+     ]
+    },
+    {
+     "text": "The Amazon, they said, was a counterfeit paradise.",
+     "start": 191.941,
+     "end": 195.315,
+     "words": [
+      {
+       "w": "The",
+       "start": 191.941,
+       "end": 192.233
+      },
+      {
+       "w": "Amazon,",
+       "start": 192.233,
+       "end": 192.72
+      },
+      {
+       "w": "they",
+       "start": 192.72,
+       "end": 193.009
+      },
+      {
+       "w": "said,",
+       "start": 193.009,
+       "end": 193.299
+      },
+      {
+       "w": "was",
+       "start": 193.585,
+       "end": 193.853
+      },
+      {
+       "w": "a",
+       "start": 193.853,
+       "end": 194.002
+      },
+      {
+       "w": "counterfeit",
+       "start": 194.002,
+       "end": 194.748
+      },
+      {
+       "w": "paradise.",
+       "start": 194.748,
+       "end": 195.315
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "aquiry/vo/line21.mp3",
+   "start": 196.265,
+   "dur": 12.173,
+   "sentences": [
+    {
+     "text": "In 1971, an influential archaeologist argued that the rainforest's poor soil could only ever support small, simple villages.",
+     "start": 196.265,
+     "end": 205.174,
+     "words": [
+      {
+       "w": "In",
+       "start": 196.265,
+       "end": 196.476
+      },
+      {
+       "w": "1971,",
+       "start": 196.476,
+       "end": 197.649
+      },
+      {
+       "w": "an",
+       "start": 197.91,
+       "end": 198.12
+      },
+      {
+       "w": "influential",
+       "start": 198.12,
+       "end": 198.866
+      },
+      {
+       "w": "archaeologist",
+       "start": 198.866,
+       "end": 199.732
+      },
+      {
+       "w": "argued",
+       "start": 199.732,
+       "end": 200.18
+      },
+      {
+       "w": "that",
+       "start": 200.18,
+       "end": 200.509
+      },
+      {
+       "w": "the",
+       "start": 200.509,
+       "end": 200.777
+      },
+      {
+       "w": "rainforest's",
+       "start": 200.777,
+       "end": 201.524
+      },
+      {
+       "w": "poor",
+       "start": 201.524,
+       "end": 201.852
+      },
+      {
+       "w": "soil",
+       "start": 201.852,
+       "end": 202.181
+      },
+      {
+       "w": "could",
+       "start": 202.181,
+       "end": 202.569
+      },
+      {
+       "w": "only",
+       "start": 202.569,
+       "end": 202.898
+      },
+      {
+       "w": "ever",
+       "start": 202.898,
+       "end": 203.226
+      },
+      {
+       "w": "support",
+       "start": 203.226,
+       "end": 203.734
+      },
+      {
+       "w": "small,",
+       "start": 203.734,
+       "end": 204.122
+      },
+      {
+       "w": "simple",
+       "start": 204.122,
+       "end": 204.586
+      },
+      {
+       "w": "villages.",
+       "start": 204.586,
+       "end": 205.174
+      }
+     ]
+    },
+    {
+     "text": "Never cities.",
+     "start": 205.615,
+     "end": 206.553,
+     "words": [
+      {
+       "w": "Never",
+       "start": 205.615,
+       "end": 206.051
+      },
+      {
+       "w": "cities.",
+       "start": 206.051,
+       "end": 206.553
+      }
+     ]
+    },
+    {
+     "text": "Never millions of people.",
+     "start": 206.869,
+     "end": 208.438,
+     "words": [
+      {
+       "w": "Never",
+       "start": 206.869,
+       "end": 207.247
+      },
+      {
+       "w": "millions",
+       "start": 207.247,
+       "end": 207.799
+      },
+      {
+       "w": "of",
+       "start": 207.799,
+       "end": 208.002
+      },
+      {
+       "w": "people.",
+       "start": 208.002,
+       "end": 208.438
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "file": "aquiry/vo/line22.mp3",
+   "start": 209.388,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "For decades, that became the accepted story.",
+     "start": 209.388,
+     "end": 212.114,
+     "words": [
+      {
+       "w": "For",
+       "start": 209.388,
+       "end": 209.677
+      },
+      {
+       "w": "decades,",
+       "start": 209.677,
+       "end": 210.221
+      },
+      {
+       "w": "that",
+       "start": 210.395,
+       "end": 210.677
+      },
+      {
+       "w": "became",
+       "start": 210.677,
+       "end": 211.062
+      },
+      {
+       "w": "the",
+       "start": 211.062,
+       "end": 211.293
+      },
+      {
+       "w": "accepted",
+       "start": 211.293,
+       "end": 211.78
+      },
+      {
+       "w": "story.",
+       "start": 211.78,
+       "end": 212.114
+      }
+     ]
+    },
+    {
+     "text": "The Amazon was wild.",
+     "start": 212.674,
+     "end": 214.172,
+     "words": [
+      {
+       "w": "The",
+       "start": 212.674,
+       "end": 212.981
+      },
+      {
+       "w": "Amazon",
+       "start": 212.981,
+       "end": 213.491
+      },
+      {
+       "w": "was",
+       "start": 213.491,
+       "end": 213.798
+      },
+      {
+       "w": "wild.",
+       "start": 213.798,
+       "end": 214.172
+      }
+     ]
+    },
+    {
+     "text": "Empty.",
+     "start": 214.563,
+     "end": 215.064,
+     "words": [
+      {
+       "w": "Empty.",
+       "start": 214.563,
+       "end": 215.064
+      }
+     ]
+    },
+    {
+     "text": "Untouched by history.",
+     "start": 215.541,
+     "end": 216.886,
+     "words": [
+      {
+       "w": "Untouched",
+       "start": 215.541,
+       "end": 216.169
+      },
+      {
+       "w": "by",
+       "start": 216.169,
+       "end": 216.378
+      },
+      {
+       "w": "history.",
+       "start": 216.378,
+       "end": 216.886
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "file": "aquiry/vo/line23.mp3",
+   "start": 217.836,
+   "dur": 4.127,
+   "sentences": [
+    {
+     "text": "But there was one problem.",
+     "start": 217.836,
+     "end": 219.26,
+     "words": [
+      {
+       "w": "But",
+       "start": 217.836,
+       "end": 218.06
+      },
+      {
+       "w": "there",
+       "start": 218.06,
+       "end": 218.385
+      },
+      {
+       "w": "was",
+       "start": 218.385,
+       "end": 218.61
+      },
+      {
+       "w": "one",
+       "start": 218.61,
+       "end": 218.835
+      },
+      {
+       "w": "problem.",
+       "start": 218.835,
+       "end": 219.26
+      }
+     ]
+    },
+    {
+     "text": "Nobody could actually see the ground.",
+     "start": 219.775,
+     "end": 221.963,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 219.775,
+       "end": 220.186
+      },
+      {
+       "w": "could",
+       "start": 220.186,
+       "end": 220.541
+      },
+      {
+       "w": "actually",
+       "start": 220.541,
+       "end": 221.061
+      },
+      {
+       "w": "see",
+       "start": 221.061,
+       "end": 221.307
+      },
+      {
+       "w": "the",
+       "start": 221.307,
+       "end": 221.553
+      },
+      {
+       "w": "ground.",
+       "start": 221.553,
+       "end": 221.963
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "file": "aquiry/vo/line24.mp3",
+   "start": 222.913,
+   "dur": 10.475,
+   "sentences": [
+    {
+     "text": "And then there was the soil.",
+     "start": 222.913,
+     "end": 224.599,
+     "words": [
+      {
+       "w": "And",
+       "start": 222.913,
+       "end": 223.158
+      },
+      {
+       "w": "then",
+       "start": 223.158,
+       "end": 223.457
+      },
+      {
+       "w": "there",
+       "start": 223.457,
+       "end": 223.81
+      },
+      {
+       "w": "was",
+       "start": 223.81,
+       "end": 224.055
+      },
+      {
+       "w": "the",
+       "start": 224.055,
+       "end": 224.3
+      },
+      {
+       "w": "soil.",
+       "start": 224.3,
+       "end": 224.599
+      }
+     ]
+    },
+    {
+     "text": "All across the Amazon, archaeologists kept finding patches of strangely rich, black earth.",
+     "start": 225.181,
+     "end": 231.059,
+     "words": [
+      {
+       "w": "All",
+       "start": 225.181,
+       "end": 225.428
+      },
+      {
+       "w": "across",
+       "start": 225.428,
+       "end": 225.84
+      },
+      {
+       "w": "the",
+       "start": 225.84,
+       "end": 226.087
+      },
+      {
+       "w": "Amazon,",
+       "start": 226.087,
+       "end": 226.499
+      },
+      {
+       "w": "archaeologists",
+       "start": 226.743,
+       "end": 227.645
+      },
+      {
+       "w": "kept",
+       "start": 227.645,
+       "end": 227.965
+      },
+      {
+       "w": "finding",
+       "start": 227.965,
+       "end": 228.459
+      },
+      {
+       "w": "patches",
+       "start": 228.459,
+       "end": 228.954
+      },
+      {
+       "w": "of",
+       "start": 228.954,
+       "end": 229.157
+      },
+      {
+       "w": "strangely",
+       "start": 229.157,
+       "end": 229.768
+      },
+      {
+       "w": "rich,",
+       "start": 229.768,
+       "end": 230.089
+      },
+      {
+       "w": "black",
+       "start": 230.252,
+       "end": 230.656
+      },
+      {
+       "w": "earth.",
+       "start": 230.656,
+       "end": 231.059
+      }
+     ]
+    },
+    {
+     "text": "Locals call it terra preta.",
+     "start": 231.528,
+     "end": 233.388,
+     "words": [
+      {
+       "w": "Locals",
+       "start": 231.528,
+       "end": 232.001
+      },
+      {
+       "w": "call",
+       "start": 232.001,
+       "end": 232.347
+      },
+      {
+       "w": "it",
+       "start": 232.347,
+       "end": 232.568
+      },
+      {
+       "w": "terra",
+       "start": 232.568,
+       "end": 232.978
+      },
+      {
+       "w": "preta.",
+       "start": 232.978,
+       "end": 233.388
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "file": "aquiry/vo/line25.mp3",
+   "start": 234.338,
+   "dur": 9.587,
+   "sentences": [
+    {
+     "text": "It isn't natural.",
+     "start": 234.338,
+     "end": 235.561,
+     "words": [
+      {
+       "w": "It",
+       "start": 234.338,
+       "end": 234.583
+      },
+      {
+       "w": "isn't",
+       "start": 234.583,
+       "end": 234.967
+      },
+      {
+       "w": "natural.",
+       "start": 234.967,
+       "end": 235.561
+      }
+     ]
+    },
+    {
+     "text": "It was made by people, over centuries, from charcoal, pottery, bones and waste.",
+     "start": 235.972,
+     "end": 241.467,
+     "words": [
+      {
+       "w": "It",
+       "start": 235.972,
+       "end": 236.138
+      },
+      {
+       "w": "was",
+       "start": 236.138,
+       "end": 236.352
+      },
+      {
+       "w": "made",
+       "start": 236.352,
+       "end": 236.613
+      },
+      {
+       "w": "by",
+       "start": 236.613,
+       "end": 236.778
+      },
+      {
+       "w": "people,",
+       "start": 236.778,
+       "end": 237.134
+      },
+      {
+       "w": "over",
+       "start": 237.355,
+       "end": 237.709
+      },
+      {
+       "w": "centuries,",
+       "start": 237.709,
+       "end": 238.384
+      },
+      {
+       "w": "from",
+       "start": 238.54,
+       "end": 238.84
+      },
+      {
+       "w": "charcoal,",
+       "start": 238.84,
+       "end": 239.36
+      },
+      {
+       "w": "pottery,",
+       "start": 239.545,
+       "end": 240.287
+      },
+      {
+       "w": "bones",
+       "start": 240.287,
+       "end": 240.725
+      },
+      {
+       "w": "and",
+       "start": 240.725,
+       "end": 241.029
+      },
+      {
+       "w": "waste.",
+       "start": 241.029,
+       "end": 241.467
+      }
+     ]
+    },
+    {
+     "text": "And some of these patches are huge.",
+     "start": 241.932,
+     "end": 243.925,
+     "words": [
+      {
+       "w": "And",
+       "start": 241.932,
+       "end": 242.165
+      },
+      {
+       "w": "some",
+       "start": 242.165,
+       "end": 242.45
+      },
+      {
+       "w": "of",
+       "start": 242.45,
+       "end": 242.631
+      },
+      {
+       "w": "these",
+       "start": 242.631,
+       "end": 242.967
+      },
+      {
+       "w": "patches",
+       "start": 242.967,
+       "end": 243.407
+      },
+      {
+       "w": "are",
+       "start": 243.407,
+       "end": 243.64
+      },
+      {
+       "w": "huge.",
+       "start": 243.64,
+       "end": 243.925
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "file": "aquiry/vo/line26.mp3",
+   "start": 244.875,
+   "dur": 8.647,
+   "sentences": [
+    {
+     "text": "You don't make that much fertile soil with a few small villages.",
+     "start": 244.875,
+     "end": 248.314,
+     "words": [
+      {
+       "w": "You",
+       "start": 244.875,
+       "end": 245.099
+      },
+      {
+       "w": "don't",
+       "start": 245.099,
+       "end": 245.373
+      },
+      {
+       "w": "make",
+       "start": 245.373,
+       "end": 245.647
+      },
+      {
+       "w": "that",
+       "start": 245.647,
+       "end": 245.922
+      },
+      {
+       "w": "much",
+       "start": 245.922,
+       "end": 246.196
+      },
+      {
+       "w": "fertile",
+       "start": 246.196,
+       "end": 246.619
+      },
+      {
+       "w": "soil",
+       "start": 246.619,
+       "end": 246.894
+      },
+      {
+       "w": "with",
+       "start": 246.894,
+       "end": 247.168
+      },
+      {
+       "w": "a",
+       "start": 247.168,
+       "end": 247.292
+      },
+      {
+       "w": "few",
+       "start": 247.292,
+       "end": 247.517
+      },
+      {
+       "w": "small",
+       "start": 247.517,
+       "end": 247.841
+      },
+      {
+       "w": "villages.",
+       "start": 247.841,
+       "end": 248.314
+      }
+     ]
+    },
+    {
+     "text": "You make it with a lot of people, living in one place, for a very long time.",
+     "start": 248.73,
+     "end": 253.521,
+     "words": [
+      {
+       "w": "You",
+       "start": 248.73,
+       "end": 248.941
+      },
+      {
+       "w": "make",
+       "start": 248.941,
+       "end": 249.199
+      },
+      {
+       "w": "it",
+       "start": 249.199,
+       "end": 249.363
+      },
+      {
+       "w": "with",
+       "start": 249.363,
+       "end": 249.621
+      },
+      {
+       "w": "a",
+       "start": 249.621,
+       "end": 249.738
+      },
+      {
+       "w": "lot",
+       "start": 249.738,
+       "end": 249.949
+      },
+      {
+       "w": "of",
+       "start": 249.949,
+       "end": 250.113
+      },
+      {
+       "w": "people,",
+       "start": 250.113,
+       "end": 250.465
+      },
+      {
+       "w": "living",
+       "start": 250.692,
+       "end": 251.102
+      },
+      {
+       "w": "in",
+       "start": 251.102,
+       "end": 251.294
+      },
+      {
+       "w": "one",
+       "start": 251.294,
+       "end": 251.54
+      },
+      {
+       "w": "place,",
+       "start": 251.54,
+       "end": 251.895
+      },
+      {
+       "w": "for",
+       "start": 252.071,
+       "end": 252.349
+      },
+      {
+       "w": "a",
+       "start": 252.349,
+       "end": 252.503
+      },
+      {
+       "w": "very",
+       "start": 252.503,
+       "end": 252.843
+      },
+      {
+       "w": "long",
+       "start": 252.843,
+       "end": 253.182
+      },
+      {
+       "w": "time.",
+       "start": 253.182,
+       "end": 253.521
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "file": "aquiry/vo/line27.mp3",
+   "start": 254.471,
+   "dur": 3.396,
+   "sentences": [
+    {
+     "text": "Then came a new technology.",
+     "start": 254.471,
+     "end": 256.118,
+     "words": [
+      {
+       "w": "Then",
+       "start": 254.471,
+       "end": 254.778
+      },
+      {
+       "w": "came",
+       "start": 254.778,
+       "end": 255.085
+      },
+      {
+       "w": "a",
+       "start": 255.085,
+       "end": 255.225
+      },
+      {
+       "w": "new",
+       "start": 255.225,
+       "end": 255.476
+      },
+      {
+       "w": "technology.",
+       "start": 255.476,
+       "end": 256.118
+      }
+     ]
+    },
+    {
+     "text": "It's called LiDAR.",
+     "start": 256.582,
+     "end": 257.867,
+     "words": [
+      {
+       "w": "It's",
+       "start": 256.582,
+       "end": 256.895
+      },
+      {
+       "w": "called",
+       "start": 256.895,
+       "end": 257.416
+      },
+      {
+       "w": "LiDAR.",
+       "start": 257.416,
+       "end": 257.867
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "file": "aquiry/vo/line28.mp3",
+   "start": 258.817,
+   "dur": 10.684,
+   "sentences": [
+    {
+     "text": "A plane flies over the forest, firing hundreds of thousands of laser pulses every second.",
+     "start": 258.817,
+     "end": 264.36,
+     "words": [
+      {
+       "w": "A",
+       "start": 258.817,
+       "end": 258.953
+      },
+      {
+       "w": "plane",
+       "start": 258.953,
+       "end": 259.306
+      },
+      {
+       "w": "flies",
+       "start": 259.306,
+       "end": 259.66
+      },
+      {
+       "w": "over",
+       "start": 259.66,
+       "end": 259.958
+      },
+      {
+       "w": "the",
+       "start": 259.958,
+       "end": 260.203
+      },
+      {
+       "w": "forest,",
+       "start": 260.203,
+       "end": 260.61
+      },
+      {
+       "w": "firing",
+       "start": 260.784,
+       "end": 261.213
+      },
+      {
+       "w": "hundreds",
+       "start": 261.213,
+       "end": 261.757
+      },
+      {
+       "w": "of",
+       "start": 261.757,
+       "end": 261.957
+      },
+      {
+       "w": "thousands",
+       "start": 261.957,
+       "end": 262.558
+      },
+      {
+       "w": "of",
+       "start": 262.558,
+       "end": 262.758
+      },
+      {
+       "w": "laser",
+       "start": 262.758,
+       "end": 263.13
+      },
+      {
+       "w": "pulses",
+       "start": 263.13,
+       "end": 263.559
+      },
+      {
+       "w": "every",
+       "start": 263.559,
+       "end": 263.931
+      },
+      {
+       "w": "second.",
+       "start": 263.931,
+       "end": 264.36
+      }
+     ]
+    },
+    {
+     "text": "A few of them slip through tiny gaps in the leaves, hit the ground, and bounce back.",
+     "start": 264.821,
+     "end": 269.501,
+     "words": [
+      {
+       "w": "A",
+       "start": 264.821,
+       "end": 264.94
+      },
+      {
+       "w": "few",
+       "start": 264.94,
+       "end": 265.153
+      },
+      {
+       "w": "of",
+       "start": 265.153,
+       "end": 265.319
+      },
+      {
+       "w": "them",
+       "start": 265.319,
+       "end": 265.579
+      },
+      {
+       "w": "slip",
+       "start": 265.579,
+       "end": 265.84
+      },
+      {
+       "w": "through",
+       "start": 265.84,
+       "end": 266.243
+      },
+      {
+       "w": "tiny",
+       "start": 266.243,
+       "end": 266.504
+      },
+      {
+       "w": "gaps",
+       "start": 266.504,
+       "end": 266.764
+      },
+      {
+       "w": "in",
+       "start": 266.764,
+       "end": 266.93
+      },
+      {
+       "w": "the",
+       "start": 266.93,
+       "end": 267.144
+      },
+      {
+       "w": "leaves,",
+       "start": 267.144,
+       "end": 267.499
+      },
+      {
+       "w": "hit",
+       "start": 267.764,
+       "end": 267.947
+      },
+      {
+       "w": "the",
+       "start": 267.947,
+       "end": 268.13
+      },
+      {
+       "w": "ground,",
+       "start": 268.13,
+       "end": 268.435
+      },
+      {
+       "w": "and",
+       "start": 268.699,
+       "end": 268.905
+      },
+      {
+       "w": "bounce",
+       "start": 268.905,
+       "end": 269.249
+      },
+      {
+       "w": "back.",
+       "start": 269.249,
+       "end": 269.501
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "file": "aquiry/vo/line29.mp3",
+   "start": 270.451,
+   "dur": 6.217,
+   "sentences": [
+    {
+     "text": "A computer then removes every tree.",
+     "start": 270.451,
+     "end": 272.796,
+     "words": [
+      {
+       "w": "A",
+       "start": 270.451,
+       "end": 270.606
+      },
+      {
+       "w": "computer",
+       "start": 270.606,
+       "end": 271.192
+      },
+      {
+       "w": "then",
+       "start": 271.192,
+       "end": 271.531
+      },
+      {
+       "w": "removes",
+       "start": 271.531,
+       "end": 272.056
+      },
+      {
+       "w": "every",
+       "start": 272.056,
+       "end": 272.457
+      },
+      {
+       "w": "tree.",
+       "start": 272.457,
+       "end": 272.796
+      }
+     ]
+    },
+    {
+     "text": "And for the first time, you can see the shape of the land underneath.",
+     "start": 273.222,
+     "end": 276.669,
+     "words": [
+      {
+       "w": "And",
+       "start": 273.222,
+       "end": 273.422
+      },
+      {
+       "w": "for",
+       "start": 273.422,
+       "end": 273.622
+      },
+      {
+       "w": "the",
+       "start": 273.622,
+       "end": 273.822
+      },
+      {
+       "w": "first",
+       "start": 273.822,
+       "end": 274.11
+      },
+      {
+       "w": "time,",
+       "start": 274.11,
+       "end": 274.355
+      },
+      {
+       "w": "you",
+       "start": 274.519,
+       "end": 274.714
+      },
+      {
+       "w": "can",
+       "start": 274.714,
+       "end": 274.91
+      },
+      {
+       "w": "see",
+       "start": 274.91,
+       "end": 275.105
+      },
+      {
+       "w": "the",
+       "start": 275.105,
+       "end": 275.301
+      },
+      {
+       "w": "shape",
+       "start": 275.301,
+       "end": 275.583
+      },
+      {
+       "w": "of",
+       "start": 275.583,
+       "end": 275.735
+      },
+      {
+       "w": "the",
+       "start": 275.735,
+       "end": 275.93
+      },
+      {
+       "w": "land",
+       "start": 275.93,
+       "end": 276.169
+      },
+      {
+       "w": "underneath.",
+       "start": 276.169,
+       "end": 276.669
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "file": "aquiry/vo/line30.mp3",
+   "start": 277.619,
+   "dur": 13.531,
+   "sentences": [
+    {
+     "text": "In 2022, scientists used it over the Bolivian Amazon.",
+     "start": 277.619,
+     "end": 281.554,
+     "words": [
+      {
+       "w": "In",
+       "start": 277.619,
+       "end": 277.821
+      },
+      {
+       "w": "2022,",
+       "start": 277.821,
+       "end": 278.775
+      },
+      {
+       "w": "scientists",
+       "start": 278.964,
+       "end": 279.591
+      },
+      {
+       "w": "used",
+       "start": 279.591,
+       "end": 279.891
+      },
+      {
+       "w": "it",
+       "start": 279.891,
+       "end": 280.082
+      },
+      {
+       "w": "over",
+       "start": 280.082,
+       "end": 280.381
+      },
+      {
+       "w": "the",
+       "start": 280.381,
+       "end": 280.627
+      },
+      {
+       "w": "Bolivian",
+       "start": 280.627,
+       "end": 281.145
+      },
+      {
+       "w": "Amazon.",
+       "start": 281.145,
+       "end": 281.554
+      }
+     ]
+    },
+    {
+     "text": "Under the trees, they found the remains of large settlements, platforms and pyramids, linked by causeways running for kilometers, dead straight.",
+     "start": 282.15,
+     "end": 291.15,
+     "words": [
+      {
+       "w": "Under",
+       "start": 282.15,
+       "end": 282.482
+      },
+      {
+       "w": "the",
+       "start": 282.482,
+       "end": 282.712
+      },
+      {
+       "w": "trees,",
+       "start": 282.712,
+       "end": 283.043
+      },
+      {
+       "w": "they",
+       "start": 283.199,
+       "end": 283.459
+      },
+      {
+       "w": "found",
+       "start": 283.459,
+       "end": 283.768
+      },
+      {
+       "w": "the",
+       "start": 283.768,
+       "end": 283.981
+      },
+      {
+       "w": "remains",
+       "start": 283.981,
+       "end": 284.384
+      },
+      {
+       "w": "of",
+       "start": 284.384,
+       "end": 284.55
+      },
+      {
+       "w": "large",
+       "start": 284.55,
+       "end": 284.858
+      },
+      {
+       "w": "settlements,",
+       "start": 284.858,
+       "end": 285.451
+      },
+      {
+       "w": "platforms",
+       "start": 285.65,
+       "end": 286.342
+      },
+      {
+       "w": "and",
+       "start": 286.342,
+       "end": 286.639
+      },
+      {
+       "w": "pyramids,",
+       "start": 286.639,
+       "end": 287.265
+      },
+      {
+       "w": "linked",
+       "start": 287.597,
+       "end": 287.999
+      },
+      {
+       "w": "by",
+       "start": 287.999,
+       "end": 288.186
+      },
+      {
+       "w": "causeways",
+       "start": 288.186,
+       "end": 288.748
+      },
+      {
+       "w": "running",
+       "start": 288.748,
+       "end": 289.203
+      },
+      {
+       "w": "for",
+       "start": 289.203,
+       "end": 289.444
+      },
+      {
+       "w": "kilometers,",
+       "start": 289.444,
+       "end": 290.059
+      },
+      {
+       "w": "dead",
+       "start": 290.415,
+       "end": 290.684
+      },
+      {
+       "w": "straight.",
+       "start": 290.684,
+       "end": 291.15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "file": "aquiry/vo/line31.mp3",
+   "start": 292.1,
+   "dur": 10.867,
+   "sentences": [
+    {
+     "text": "In 2024, they did it again, in the Upano valley of Ecuador.",
+     "start": 292.1,
+     "end": 296.477,
+     "words": [
+      {
+       "w": "In",
+       "start": 292.1,
+       "end": 292.301
+      },
+      {
+       "w": "2024,",
+       "start": 292.301,
+       "end": 293.305
+      },
+      {
+       "w": "they",
+       "start": 293.471,
+       "end": 293.742
+      },
+      {
+       "w": "did",
+       "start": 293.742,
+       "end": 293.963
+      },
+      {
+       "w": "it",
+       "start": 293.963,
+       "end": 294.135
+      },
+      {
+       "w": "again,",
+       "start": 294.135,
+       "end": 294.454
+      },
+      {
+       "w": "in",
+       "start": 294.774,
+       "end": 294.95
+      },
+      {
+       "w": "the",
+       "start": 294.95,
+       "end": 295.175
+      },
+      {
+       "w": "Upano",
+       "start": 295.175,
+       "end": 295.501
+      },
+      {
+       "w": "valley",
+       "start": 295.501,
+       "end": 295.876
+      },
+      {
+       "w": "of",
+       "start": 295.876,
+       "end": 296.052
+      },
+      {
+       "w": "Ecuador.",
+       "start": 296.052,
+       "end": 296.477
+      }
+     ]
+    },
+    {
+     "text": "They found a network of earthen platforms, plazas and roads, more than two thousand years old.",
+     "start": 297.035,
+     "end": 302.967,
+     "words": [
+      {
+       "w": "They",
+       "start": 297.035,
+       "end": 297.311
+      },
+      {
+       "w": "found",
+       "start": 297.311,
+       "end": 297.638
+      },
+      {
+       "w": "a",
+       "start": 297.638,
+       "end": 297.763
+      },
+      {
+       "w": "network",
+       "start": 297.763,
+       "end": 298.19
+      },
+      {
+       "w": "of",
+       "start": 298.19,
+       "end": 298.366
+      },
+      {
+       "w": "earthen",
+       "start": 298.366,
+       "end": 298.793
+      },
+      {
+       "w": "platforms,",
+       "start": 298.793,
+       "end": 299.321
+      },
+      {
+       "w": "plazas",
+       "start": 299.52,
+       "end": 300.046
+      },
+      {
+       "w": "and",
+       "start": 300.046,
+       "end": 300.362
+      },
+      {
+       "w": "roads,",
+       "start": 300.362,
+       "end": 300.819
+      },
+      {
+       "w": "more",
+       "start": 300.981,
+       "end": 301.284
+      },
+      {
+       "w": "than",
+       "start": 301.284,
+       "end": 301.588
+      },
+      {
+       "w": "two",
+       "start": 301.588,
+       "end": 301.836
+      },
+      {
+       "w": "thousand",
+       "start": 301.836,
+       "end": 302.36
+      },
+      {
+       "w": "years",
+       "start": 302.36,
+       "end": 302.719
+      },
+      {
+       "w": "old.",
+       "start": 302.719,
+       "end": 302.967
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "file": "aquiry/vo/line32.mp3",
+   "start": 303.917,
+   "dur": 3.683,
+   "sentences": [
+    {
+     "text": "The old diary was starting to look a lot less like a fantasy.",
+     "start": 303.917,
+     "end": 307.6,
+     "words": [
+      {
+       "w": "The",
+       "start": 303.917,
+       "end": 304.162
+      },
+      {
+       "w": "old",
+       "start": 304.162,
+       "end": 304.408
+      },
+      {
+       "w": "diary",
+       "start": 304.408,
+       "end": 304.763
+      },
+      {
+       "w": "was",
+       "start": 304.763,
+       "end": 305.008
+      },
+      {
+       "w": "starting",
+       "start": 305.008,
+       "end": 305.527
+      },
+      {
+       "w": "to",
+       "start": 305.527,
+       "end": 305.718
+      },
+      {
+       "w": "look",
+       "start": 305.718,
+       "end": 306.018
+      },
+      {
+       "w": "a",
+       "start": 306.018,
+       "end": 306.154
+      },
+      {
+       "w": "lot",
+       "start": 306.154,
+       "end": 306.4
+      },
+      {
+       "w": "less",
+       "start": 306.4,
+       "end": 306.7
+      },
+      {
+       "w": "like",
+       "start": 306.7,
+       "end": 307
+      },
+      {
+       "w": "a",
+       "start": 307,
+       "end": 307.136
+      },
+      {
+       "w": "fantasy.",
+       "start": 307.136,
+       "end": 307.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "file": "aquiry/vo/line33.mp3",
+   "start": 308.55,
+   "dur": 5.016,
+   "sentences": [
+    {
+     "text": "And then, in July 2026, came the biggest discovery of all.",
+     "start": 308.55,
+     "end": 313.566,
+     "words": [
+      {
+       "w": "And",
+       "start": 308.55,
+       "end": 308.818
+      },
+      {
+       "w": "then,",
+       "start": 308.818,
+       "end": 309.146
+      },
+      {
+       "w": "in",
+       "start": 309.398,
+       "end": 309.619
+      },
+      {
+       "w": "July",
+       "start": 309.619,
+       "end": 309.966
+      },
+      {
+       "w": "2026,",
+       "start": 309.966,
+       "end": 311.006
+      },
+      {
+       "w": "came",
+       "start": 311.006,
+       "end": 311.387
+      },
+      {
+       "w": "the",
+       "start": 311.387,
+       "end": 311.698
+      },
+      {
+       "w": "biggest",
+       "start": 311.698,
+       "end": 312.286
+      },
+      {
+       "w": "discovery",
+       "start": 312.286,
+       "end": 313.012
+      },
+      {
+       "w": "of",
+       "start": 313.012,
+       "end": 313.254
+      },
+      {
+       "w": "all.",
+       "start": 313.254,
+       "end": 313.566
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "file": "aquiry/vo/line34.mp3",
+   "start": 314.516,
+   "dur": 8.803,
+   "sentences": [
+    {
+     "text": "A team led by Finnish archaeologist Martti Pärssinen scanned around 4,500 square kilometers of rainforest in western Brazil.",
+     "start": 314.516,
+     "end": 323.319,
+     "words": [
+      {
+       "w": "A",
+       "start": 314.516,
+       "end": 314.662
+      },
+      {
+       "w": "team",
+       "start": 314.662,
+       "end": 314.985
+      },
+      {
+       "w": "led",
+       "start": 314.985,
+       "end": 315.249
+      },
+      {
+       "w": "by",
+       "start": 315.249,
+       "end": 315.455
+      },
+      {
+       "w": "Finnish",
+       "start": 315.455,
+       "end": 315.954
+      },
+      {
+       "w": "archaeologist",
+       "start": 315.954,
+       "end": 316.805
+      },
+      {
+       "w": "Martti",
+       "start": 316.805,
+       "end": 317.245
+      },
+      {
+       "w": "Pärssinen",
+       "start": 317.245,
+       "end": 317.802
+      },
+      {
+       "w": "scanned",
+       "start": 317.802,
+       "end": 318.301
+      },
+      {
+       "w": "around",
+       "start": 318.301,
+       "end": 318.741
+      },
+      {
+       "w": "4,500",
+       "start": 318.741,
+       "end": 320.179
+      },
+      {
+       "w": "square",
+       "start": 320.179,
+       "end": 320.619
+      },
+      {
+       "w": "kilometers",
+       "start": 320.619,
+       "end": 321.294
+      },
+      {
+       "w": "of",
+       "start": 321.294,
+       "end": 321.5
+      },
+      {
+       "w": "rainforest",
+       "start": 321.5,
+       "end": 322.175
+      },
+      {
+       "w": "in",
+       "start": 322.175,
+       "end": 322.38
+      },
+      {
+       "w": "western",
+       "start": 322.38,
+       "end": 322.879
+      },
+      {
+       "w": "Brazil.",
+       "start": 322.879,
+       "end": 323.319
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "file": "aquiry/vo/line35.mp3",
+   "start": 324.269,
+   "dur": 10.136,
+   "sentences": [
+    {
+     "text": "In that area alone, they found 432 earthworks.",
+     "start": 324.269,
+     "end": 328.45,
+     "words": [
+      {
+       "w": "In",
+       "start": 324.269,
+       "end": 324.5
+      },
+      {
+       "w": "that",
+       "start": 324.5,
+       "end": 324.864
+      },
+      {
+       "w": "area",
+       "start": 324.864,
+       "end": 325.228
+      },
+      {
+       "w": "alone,",
+       "start": 325.228,
+       "end": 325.657
+      },
+      {
+       "w": "they",
+       "start": 325.82,
+       "end": 326.141
+      },
+      {
+       "w": "found",
+       "start": 326.141,
+       "end": 326.521
+      },
+      {
+       "w": "432",
+       "start": 326.521,
+       "end": 327.778
+      },
+      {
+       "w": "earthworks.",
+       "start": 327.778,
+       "end": 328.45
+      }
+     ]
+    },
+    {
+     "text": "Only 36 had ever been recorded.",
+     "start": 328.925,
+     "end": 331.256,
+     "words": [
+      {
+       "w": "Only",
+       "start": 328.925,
+       "end": 329.238
+      },
+      {
+       "w": "36",
+       "start": 329.238,
+       "end": 329.835
+      },
+      {
+       "w": "had",
+       "start": 329.835,
+       "end": 330.091
+      },
+      {
+       "w": "ever",
+       "start": 330.091,
+       "end": 330.403
+      },
+      {
+       "w": "been",
+       "start": 330.403,
+       "end": 330.716
+      },
+      {
+       "w": "recorded.",
+       "start": 330.716,
+       "end": 331.256
+      }
+     ]
+    },
+    {
+     "text": "Satellites had missed almost 80% of them.",
+     "start": 331.761,
+     "end": 334.404,
+     "words": [
+      {
+       "w": "Satellites",
+       "start": 331.761,
+       "end": 332.319
+      },
+      {
+       "w": "had",
+       "start": 332.319,
+       "end": 332.537
+      },
+      {
+       "w": "missed",
+       "start": 332.537,
+       "end": 332.901
+      },
+      {
+       "w": "almost",
+       "start": 332.901,
+       "end": 333.265
+      },
+      {
+       "w": "80%",
+       "start": 333.265,
+       "end": 333.968
+      },
+      {
+       "w": "of",
+       "start": 333.968,
+       "end": 334.138
+      },
+      {
+       "w": "them.",
+       "start": 334.138,
+       "end": 334.404
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "file": "aquiry/vo/line36.mp3",
+   "start": 335.354,
+   "dur": 8.202,
+   "sentences": [
+    {
+     "text": "They believe the wider region could hold 24,000 to 30,000 of these structures, spread across an area bigger than many countries.",
+     "start": 335.354,
+     "end": 343.557,
+     "words": [
+      {
+       "w": "They",
+       "start": 335.354,
+       "end": 335.62
+      },
+      {
+       "w": "believe",
+       "start": 335.62,
+       "end": 336.031
+      },
+      {
+       "w": "the",
+       "start": 336.031,
+       "end": 336.248
+      },
+      {
+       "w": "wider",
+       "start": 336.248,
+       "end": 336.562
+      },
+      {
+       "w": "region",
+       "start": 336.562,
+       "end": 336.925
+      },
+      {
+       "w": "could",
+       "start": 336.925,
+       "end": 337.239
+      },
+      {
+       "w": "hold",
+       "start": 337.239,
+       "end": 337.504
+      },
+      {
+       "w": "24,000",
+       "start": 337.504,
+       "end": 338.446
+      },
+      {
+       "w": "to",
+       "start": 338.446,
+       "end": 338.615
+      },
+      {
+       "w": "30,000",
+       "start": 338.615,
+       "end": 339.364
+      },
+      {
+       "w": "of",
+       "start": 339.364,
+       "end": 339.533
+      },
+      {
+       "w": "these",
+       "start": 339.533,
+       "end": 339.847
+      },
+      {
+       "w": "structures,",
+       "start": 339.847,
+       "end": 340.403
+      },
+      {
+       "w": "spread",
+       "start": 340.657,
+       "end": 341.067
+      },
+      {
+       "w": "across",
+       "start": 341.067,
+       "end": 341.477
+      },
+      {
+       "w": "an",
+       "start": 341.477,
+       "end": 341.669
+      },
+      {
+       "w": "area",
+       "start": 341.669,
+       "end": 341.97
+      },
+      {
+       "w": "bigger",
+       "start": 341.97,
+       "end": 342.38
+      },
+      {
+       "w": "than",
+       "start": 342.38,
+       "end": 342.681
+      },
+      {
+       "w": "many",
+       "start": 342.681,
+       "end": 342.982
+      },
+      {
+       "w": "countries.",
+       "start": 342.982,
+       "end": 343.557
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "file": "aquiry/vo/line37.mp3",
+   "start": 344.507,
+   "dur": 13.375,
+   "sentences": [
+    {
+     "text": "What were they for?",
+     "start": 344.507,
+     "end": 345.397,
+     "words": [
+      {
+       "w": "What",
+       "start": 344.507,
+       "end": 344.74
+      },
+      {
+       "w": "were",
+       "start": 344.74,
+       "end": 344.973
+      },
+      {
+       "w": "they",
+       "start": 344.973,
+       "end": 345.206
+      },
+      {
+       "w": "for?",
+       "start": 345.206,
+       "end": 345.397
+      }
+     ]
+    },
+    {
+     "text": "Many are deep ditches dug in perfect geometric shapes, some hundreds of meters across.",
+     "start": 345.961,
+     "end": 351.647,
+     "words": [
+      {
+       "w": "Many",
+       "start": 345.961,
+       "end": 346.042
+      },
+      {
+       "w": "are",
+       "start": 346.042,
+       "end": 346.108
+      },
+      {
+       "w": "deep",
+       "start": 346.108,
+       "end": 346.189
+      },
+      {
+       "w": "ditches",
+       "start": 346.189,
+       "end": 346.314
+      },
+      {
+       "w": "dug",
+       "start": 346.314,
+       "end": 346.381
+      },
+      {
+       "w": "in",
+       "start": 346.381,
+       "end": 346.432
+      },
+      {
+       "w": "perfect",
+       "start": 346.432,
+       "end": 346.558
+      },
+      {
+       "w": "geometric",
+       "start": 346.558,
+       "end": 346.712
+      },
+      {
+       "w": "shapes,",
+       "start": 346.712,
+       "end": 346.823
+      },
+      {
+       "w": "some",
+       "start": 346.981,
+       "end": 347.747
+      },
+      {
+       "w": "hundreds",
+       "start": 347.747,
+       "end": 349.07
+      },
+      {
+       "w": "of",
+       "start": 349.07,
+       "end": 349.558
+      },
+      {
+       "w": "meters",
+       "start": 349.558,
+       "end": 350.603
+      },
+      {
+       "w": "across.",
+       "start": 350.603,
+       "end": 351.647
+      }
+     ]
+    },
+    {
+     "text": "They may have been ceremonial places, or gathering grounds.",
+     "start": 352.133,
+     "end": 355.442,
+     "words": [
+      {
+       "w": "They",
+       "start": 352.133,
+       "end": 352.424
+      },
+      {
+       "w": "may",
+       "start": 352.424,
+       "end": 352.663
+      },
+      {
+       "w": "have",
+       "start": 352.663,
+       "end": 352.954
+      },
+      {
+       "w": "been",
+       "start": 352.954,
+       "end": 353.245
+      },
+      {
+       "w": "ceremonial",
+       "start": 353.245,
+       "end": 353.854
+      },
+      {
+       "w": "places,",
+       "start": 353.854,
+       "end": 354.251
+      },
+      {
+       "w": "or",
+       "start": 354.251,
+       "end": 354.436
+      },
+      {
+       "w": "gathering",
+       "start": 354.436,
+       "end": 354.992
+      },
+      {
+       "w": "grounds.",
+       "start": 354.992,
+       "end": 355.442
+      }
+     ]
+    },
+    {
+     "text": "Even now, researchers aren't sure.",
+     "start": 355.867,
+     "end": 357.882,
+     "words": [
+      {
+       "w": "Even",
+       "start": 355.867,
+       "end": 356.188
+      },
+      {
+       "w": "now,",
+       "start": 356.188,
+       "end": 356.451
+      },
+      {
+       "w": "researchers",
+       "start": 356.451,
+       "end": 357.181
+      },
+      {
+       "w": "aren't",
+       "start": 357.181,
+       "end": 357.56
+      },
+      {
+       "w": "sure.",
+       "start": 357.56,
+       "end": 357.882
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "file": "aquiry/vo/line38.mp3",
+   "start": 358.832,
+   "dur": 8.829,
+   "sentences": [
+    {
+     "text": "They named the people who built them the Aquiry civilization.",
+     "start": 358.832,
+     "end": 362.046,
+     "words": [
+      {
+       "w": "They",
+       "start": 358.832,
+       "end": 359.099
+      },
+      {
+       "w": "named",
+       "start": 359.099,
+       "end": 359.416
+      },
+      {
+       "w": "the",
+       "start": 359.416,
+       "end": 359.635
+      },
+      {
+       "w": "people",
+       "start": 359.635,
+       "end": 360
+      },
+      {
+       "w": "who",
+       "start": 360,
+       "end": 360.22
+      },
+      {
+       "w": "built",
+       "start": 360.22,
+       "end": 360.536
+      },
+      {
+       "w": "them",
+       "start": 360.536,
+       "end": 360.804
+      },
+      {
+       "w": "the",
+       "start": 360.804,
+       "end": 361.023
+      },
+      {
+       "w": "Aquiry",
+       "start": 361.023,
+       "end": 361.388
+      },
+      {
+       "w": "civilization.",
+       "start": 361.388,
+       "end": 362.046
+      }
+     ]
+    },
+    {
+     "text": "Building began around 600 BC, and lasted for more than a thousand years.",
+     "start": 362.671,
+     "end": 367.661,
+     "words": [
+      {
+       "w": "Building",
+       "start": 362.671,
+       "end": 363.248
+      },
+      {
+       "w": "began",
+       "start": 363.248,
+       "end": 363.643
+      },
+      {
+       "w": "around",
+       "start": 363.643,
+       "end": 364.098
+      },
+      {
+       "w": "600",
+       "start": 364.098,
+       "end": 364.797
+      },
+      {
+       "w": "BC,",
+       "start": 364.797,
+       "end": 365.01
+      },
+      {
+       "w": "and",
+       "start": 365.223,
+       "end": 365.462
+      },
+      {
+       "w": "lasted",
+       "start": 365.462,
+       "end": 365.859
+      },
+      {
+       "w": "for",
+       "start": 365.859,
+       "end": 366.098
+      },
+      {
+       "w": "more",
+       "start": 366.098,
+       "end": 366.389
+      },
+      {
+       "w": "than",
+       "start": 366.389,
+       "end": 366.681
+      },
+      {
+       "w": "a",
+       "start": 366.681,
+       "end": 366.813
+      },
+      {
+       "w": "thousand",
+       "start": 366.813,
+       "end": 367.317
+      },
+      {
+       "w": "years.",
+       "start": 367.317,
+       "end": 367.661
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "file": "aquiry/vo/line39.mp3",
+   "start": 368.611,
+   "dur": 10.527,
+   "sentences": [
+    {
+     "text": "Based on how many workers it would take to build and maintain these sites, the researchers estimate the Aquiry may have numbered between one and a quarter million, and 3 million people.",
+     "start": 368.611,
+     "end": 379.138,
+     "words": [
+      {
+       "w": "Based",
+       "start": 368.611,
+       "end": 368.913
+      },
+      {
+       "w": "on",
+       "start": 368.913,
+       "end": 369.075
+      },
+      {
+       "w": "how",
+       "start": 369.075,
+       "end": 369.284
+      },
+      {
+       "w": "many",
+       "start": 369.284,
+       "end": 369.539
+      },
+      {
+       "w": "workers",
+       "start": 369.539,
+       "end": 369.933
+      },
+      {
+       "w": "it",
+       "start": 369.933,
+       "end": 370.096
+      },
+      {
+       "w": "would",
+       "start": 370.096,
+       "end": 370.397
+      },
+      {
+       "w": "take",
+       "start": 370.397,
+       "end": 370.652
+      },
+      {
+       "w": "to",
+       "start": 370.652,
+       "end": 370.815
+      },
+      {
+       "w": "build",
+       "start": 370.815,
+       "end": 371.116
+      },
+      {
+       "w": "and",
+       "start": 371.116,
+       "end": 371.325
+      },
+      {
+       "w": "maintain",
+       "start": 371.325,
+       "end": 371.766
+      },
+      {
+       "w": "these",
+       "start": 371.766,
+       "end": 372.067
+      },
+      {
+       "w": "sites,",
+       "start": 372.067,
+       "end": 372.369
+      },
+      {
+       "w": "the",
+       "start": 372.667,
+       "end": 372.898
+      },
+      {
+       "w": "researchers",
+       "start": 372.898,
+       "end": 373.538
+      },
+      {
+       "w": "estimate",
+       "start": 373.538,
+       "end": 374.025
+      },
+      {
+       "w": "the",
+       "start": 374.025,
+       "end": 374.255
+      },
+      {
+       "w": "Aquiry",
+       "start": 374.255,
+       "end": 374.639
+      },
+      {
+       "w": "may",
+       "start": 374.639,
+       "end": 374.87
+      },
+      {
+       "w": "have",
+       "start": 374.87,
+       "end": 375.151
+      },
+      {
+       "w": "numbered",
+       "start": 375.151,
+       "end": 375.638
+      },
+      {
+       "w": "between",
+       "start": 375.638,
+       "end": 376.073
+      },
+      {
+       "w": "one",
+       "start": 376.073,
+       "end": 376.304
+      },
+      {
+       "w": "and",
+       "start": 376.304,
+       "end": 376.534
+      },
+      {
+       "w": "a",
+       "start": 376.534,
+       "end": 376.662
+      },
+      {
+       "w": "quarter",
+       "start": 376.662,
+       "end": 377.098
+      },
+      {
+       "w": "million,",
+       "start": 377.098,
+       "end": 377.533
+      },
+      {
+       "w": "and",
+       "start": 377.691,
+       "end": 377.932
+      },
+      {
+       "w": "3",
+       "start": 377.932,
+       "end": 378.28
+      },
+      {
+       "w": "million",
+       "start": 378.28,
+       "end": 378.736
+      },
+      {
+       "w": "people.",
+       "start": 378.736,
+       "end": 379.138
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "file": "aquiry/vo/line40.mp3",
+   "start": 380.088,
+   "dur": 3.997,
+   "sentences": [
+    {
+     "text": "And then, around 850 AD, the building stopped.",
+     "start": 380.088,
+     "end": 384.085,
+     "words": [
+      {
+       "w": "And",
+       "start": 380.088,
+       "end": 380.366
+      },
+      {
+       "w": "then,",
+       "start": 380.366,
+       "end": 380.705
+      },
+      {
+       "w": "around",
+       "start": 380.918,
+       "end": 381.325
+      },
+      {
+       "w": "850",
+       "start": 381.325,
+       "end": 382.329
+      },
+      {
+       "w": "AD,",
+       "start": 382.329,
+       "end": 382.518
+      },
+      {
+       "w": "the",
+       "start": 383.002,
+       "end": 383.219
+      },
+      {
+       "w": "building",
+       "start": 383.219,
+       "end": 383.676
+      },
+      {
+       "w": "stopped.",
+       "start": 383.676,
+       "end": 384.085
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "file": "aquiry/vo/line41.mp3",
+   "start": 385.035,
+   "dur": 13.453,
+   "sentences": [
+    {
+     "text": "Why?",
+     "start": 385.035,
+     "end": 385.429,
+     "words": [
+      {
+       "w": "Why?",
+       "start": 385.035,
+       "end": 385.429
+      }
+     ]
+    },
+    {
+     "text": "Nobody knows.",
+     "start": 385.923,
+     "end": 386.824,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 385.923,
+       "end": 386.406
+      },
+      {
+       "w": "knows.",
+       "start": 386.406,
+       "end": 386.824
+      }
+     ]
+    },
+    {
+     "text": "Some researchers wonder if it was connected to the droughts that may have helped bring down the Maya around the same time.",
+     "start": 387.261,
+     "end": 393.137,
+     "words": [
+      {
+       "w": "Some",
+       "start": 387.261,
+       "end": 387.504
+      },
+      {
+       "w": "researchers",
+       "start": 387.504,
+       "end": 388.056
+      },
+      {
+       "w": "wonder",
+       "start": 388.056,
+       "end": 388.387
+      },
+      {
+       "w": "if",
+       "start": 388.387,
+       "end": 388.542
+      },
+      {
+       "w": "it",
+       "start": 388.542,
+       "end": 388.696
+      },
+      {
+       "w": "was",
+       "start": 388.696,
+       "end": 388.895
+      },
+      {
+       "w": "connected",
+       "start": 388.895,
+       "end": 389.359
+      },
+      {
+       "w": "to",
+       "start": 389.359,
+       "end": 389.514
+      },
+      {
+       "w": "the",
+       "start": 389.514,
+       "end": 389.713
+      },
+      {
+       "w": "droughts",
+       "start": 389.713,
+       "end": 390.132
+      },
+      {
+       "w": "that",
+       "start": 390.132,
+       "end": 390.375
+      },
+      {
+       "w": "may",
+       "start": 390.375,
+       "end": 390.574
+      },
+      {
+       "w": "have",
+       "start": 390.574,
+       "end": 390.817
+      },
+      {
+       "w": "helped",
+       "start": 390.817,
+       "end": 391.149
+      },
+      {
+       "w": "bring",
+       "start": 391.149,
+       "end": 391.436
+      },
+      {
+       "w": "down",
+       "start": 391.436,
+       "end": 391.679
+      },
+      {
+       "w": "the",
+       "start": 391.679,
+       "end": 391.878
+      },
+      {
+       "w": "Maya",
+       "start": 391.878,
+       "end": 392.121
+      },
+      {
+       "w": "around",
+       "start": 392.121,
+       "end": 392.452
+      },
+      {
+       "w": "the",
+       "start": 392.452,
+       "end": 392.651
+      },
+      {
+       "w": "same",
+       "start": 392.651,
+       "end": 392.894
+      },
+      {
+       "w": "time.",
+       "start": 392.894,
+       "end": 393.137
+      }
+     ]
+    },
+    {
+     "text": "Others suspect war, or disease.",
+     "start": 393.626,
+     "end": 395.944,
+     "words": [
+      {
+       "w": "Others",
+       "start": 393.626,
+       "end": 394.119
+      },
+      {
+       "w": "suspect",
+       "start": 394.119,
+       "end": 394.678
+      },
+      {
+       "w": "war,",
+       "start": 394.678,
+       "end": 394.974
+      },
+      {
+       "w": "or",
+       "start": 395.16,
+       "end": 395.389
+      },
+      {
+       "w": "disease.",
+       "start": 395.389,
+       "end": 395.944
+      }
+     ]
+    },
+    {
+     "text": "The truth is, it's still a mystery.",
+     "start": 396.412,
+     "end": 398.488,
+     "words": [
+      {
+       "w": "The",
+       "start": 396.412,
+       "end": 396.647
+      },
+      {
+       "w": "truth",
+       "start": 396.647,
+       "end": 396.988
+      },
+      {
+       "w": "is,",
+       "start": 396.988,
+       "end": 397.171
+      },
+      {
+       "w": "it's",
+       "start": 397.392,
+       "end": 397.616
+      },
+      {
+       "w": "still",
+       "start": 397.616,
+       "end": 397.94
+      },
+      {
+       "w": "a",
+       "start": 397.94,
+       "end": 398.065
+      },
+      {
+       "w": "mystery.",
+       "start": 398.065,
+       "end": 398.488
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "file": "aquiry/vo/line42.mp3",
+   "start": 399.438,
+   "dur": 12.539,
+   "sentences": [
+    {
+     "text": "What we do know is what happened next.",
+     "start": 399.438,
+     "end": 401.649,
+     "words": [
+      {
+       "w": "What",
+       "start": 399.438,
+       "end": 399.728
+      },
+      {
+       "w": "we",
+       "start": 399.728,
+       "end": 399.912
+      },
+      {
+       "w": "do",
+       "start": 399.912,
+       "end": 400.096
+      },
+      {
+       "w": "know",
+       "start": 400.096,
+       "end": 400.386
+      },
+      {
+       "w": "is",
+       "start": 400.386,
+       "end": 400.57
+      },
+      {
+       "w": "what",
+       "start": 400.57,
+       "end": 400.859
+      },
+      {
+       "w": "happened",
+       "start": 400.859,
+       "end": 401.359
+      },
+      {
+       "w": "next.",
+       "start": 401.359,
+       "end": 401.649
+      }
+     ]
+    },
+    {
+     "text": "The jungle grew back.",
+     "start": 402.235,
+     "end": 403.536,
+     "words": [
+      {
+       "w": "The",
+       "start": 402.235,
+       "end": 402.489
+      },
+      {
+       "w": "jungle",
+       "start": 402.489,
+       "end": 402.913
+      },
+      {
+       "w": "grew",
+       "start": 402.913,
+       "end": 403.225
+      },
+      {
+       "w": "back.",
+       "start": 403.225,
+       "end": 403.536
+      }
+     ]
+    },
+    {
+     "text": "Over the roads.",
+     "start": 404.108,
+     "end": 405.044,
+     "words": [
+      {
+       "w": "Over",
+       "start": 404.108,
+       "end": 404.42
+      },
+      {
+       "w": "the",
+       "start": 404.42,
+       "end": 404.675
+      },
+      {
+       "w": "roads.",
+       "start": 404.675,
+       "end": 405.044
+      }
+     ]
+    },
+    {
+     "text": "Over the plazas.",
+     "start": 405.318,
+     "end": 406.394,
+     "words": [
+      {
+       "w": "Over",
+       "start": 405.318,
+       "end": 405.656
+      },
+      {
+       "w": "the",
+       "start": 405.656,
+       "end": 405.933
+      },
+      {
+       "w": "plazas.",
+       "start": 405.933,
+       "end": 406.394
+      }
+     ]
+    },
+    {
+     "text": "Over everything.",
+     "start": 406.837,
+     "end": 407.867,
+     "words": [
+      {
+       "w": "Over",
+       "start": 406.837,
+       "end": 407.171
+      },
+      {
+       "w": "everything.",
+       "start": 407.171,
+       "end": 407.867
+      }
+     ]
+    },
+    {
+     "text": "So completely, that the world forgot they had ever existed.",
+     "start": 408.338,
+     "end": 411.977,
+     "words": [
+      {
+       "w": "So",
+       "start": 408.338,
+       "end": 408.572
+      },
+      {
+       "w": "completely,",
+       "start": 408.572,
+       "end": 409.342
+      },
+      {
+       "w": "that",
+       "start": 409.634,
+       "end": 409.902
+      },
+      {
+       "w": "the",
+       "start": 409.902,
+       "end": 410.122
+      },
+      {
+       "w": "world",
+       "start": 410.122,
+       "end": 410.439
+      },
+      {
+       "w": "forgot",
+       "start": 410.439,
+       "end": 410.805
+      },
+      {
+       "w": "they",
+       "start": 410.805,
+       "end": 411.074
+      },
+      {
+       "w": "had",
+       "start": 411.074,
+       "end": 411.293
+      },
+      {
+       "w": "ever",
+       "start": 411.293,
+       "end": 411.562
+      },
+      {
+       "w": "existed.",
+       "start": 411.562,
+       "end": 411.977
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "file": "aquiry/vo/line43.mp3",
+   "start": 412.927,
+   "dur": 13.009,
+   "sentences": [
+    {
+     "text": "Carvajal wasn't lying.",
+     "start": 412.927,
+     "end": 414.361,
+     "words": [
+      {
+       "w": "Carvajal",
+       "start": 412.927,
+       "end": 413.532
+      },
+      {
+       "w": "wasn't",
+       "start": 413.532,
+       "end": 413.947
+      },
+      {
+       "w": "lying.",
+       "start": 413.947,
+       "end": 414.361
+      }
+     ]
+    },
+    {
+     "text": "Fawcett wasn't entirely wrong.",
+     "start": 414.865,
+     "end": 416.926,
+     "words": [
+      {
+       "w": "Fawcett",
+       "start": 414.865,
+       "end": 415.431
+      },
+      {
+       "w": "wasn't",
+       "start": 415.431,
+       "end": 415.863
+      },
+      {
+       "w": "entirely",
+       "start": 415.863,
+       "end": 416.494
+      },
+      {
+       "w": "wrong.",
+       "start": 416.494,
+       "end": 416.926
+      }
+     ]
+    },
+    {
+     "text": "The Amazon was never an empty wilderness.",
+     "start": 417.388,
+     "end": 419.926,
+     "words": [
+      {
+       "w": "The",
+       "start": 417.388,
+       "end": 417.644
+      },
+      {
+       "w": "Amazon",
+       "start": 417.644,
+       "end": 418.072
+      },
+      {
+       "w": "was",
+       "start": 418.072,
+       "end": 418.329
+      },
+      {
+       "w": "never",
+       "start": 418.329,
+       "end": 418.7
+      },
+      {
+       "w": "an",
+       "start": 418.7,
+       "end": 418.899
+      },
+      {
+       "w": "empty",
+       "start": 418.899,
+       "end": 419.27
+      },
+      {
+       "w": "wilderness.",
+       "start": 419.27,
+       "end": 419.926
+      }
+     ]
+    },
+    {
+     "text": "In many places, it may be the overgrown garden of people we are only now beginning to meet.",
+     "start": 420.397,
+     "end": 425.936,
+     "words": [
+      {
+       "w": "In",
+       "start": 420.397,
+       "end": 420.592
+      },
+      {
+       "w": "many",
+       "start": 420.592,
+       "end": 420.9
+      },
+      {
+       "w": "places,",
+       "start": 420.9,
+       "end": 421.319
+      },
+      {
+       "w": "it",
+       "start": 421.543,
+       "end": 421.73
+      },
+      {
+       "w": "may",
+       "start": 421.73,
+       "end": 421.969
+      },
+      {
+       "w": "be",
+       "start": 421.969,
+       "end": 422.156
+      },
+      {
+       "w": "the",
+       "start": 422.156,
+       "end": 422.395
+      },
+      {
+       "w": "overgrown",
+       "start": 422.395,
+       "end": 422.954
+      },
+      {
+       "w": "garden",
+       "start": 422.954,
+       "end": 423.354
+      },
+      {
+       "w": "of",
+       "start": 423.354,
+       "end": 423.54
+      },
+      {
+       "w": "people",
+       "start": 423.54,
+       "end": 423.939
+      },
+      {
+       "w": "we",
+       "start": 423.939,
+       "end": 424.126
+      },
+      {
+       "w": "are",
+       "start": 424.126,
+       "end": 424.365
+      },
+      {
+       "w": "only",
+       "start": 424.365,
+       "end": 424.658
+      },
+      {
+       "w": "now",
+       "start": 424.658,
+       "end": 424.898
+      },
+      {
+       "w": "beginning",
+       "start": 424.898,
+       "end": 425.457
+      },
+      {
+       "w": "to",
+       "start": 425.457,
+       "end": 425.643
+      },
+      {
+       "w": "meet.",
+       "start": 425.643,
+       "end": 425.936
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "file": "aquiry/vo/line44.mp3",
+   "start": 426.886,
+   "dur": 6.531,
+   "sentences": [
+    {
+     "text": "As Pärssinen himself put it, we can no longer speak of the Amazon rainforest as a pristine wilderness.",
+     "start": 426.886,
+     "end": 433.417,
+     "words": [
+      {
+       "w": "As",
+       "start": 426.886,
+       "end": 427.075
+      },
+      {
+       "w": "Pärssinen",
+       "start": 427.075,
+       "end": 427.588
+      },
+      {
+       "w": "himself",
+       "start": 427.588,
+       "end": 428.046
+      },
+      {
+       "w": "put",
+       "start": 428.046,
+       "end": 428.289
+      },
+      {
+       "w": "it,",
+       "start": 428.289,
+       "end": 428.478
+      },
+      {
+       "w": "we",
+       "start": 428.866,
+       "end": 429.067
+      },
+      {
+       "w": "can",
+       "start": 429.067,
+       "end": 429.324
+      },
+      {
+       "w": "no",
+       "start": 429.324,
+       "end": 429.525
+      },
+      {
+       "w": "longer",
+       "start": 429.525,
+       "end": 429.954
+      },
+      {
+       "w": "speak",
+       "start": 429.954,
+       "end": 430.326
+      },
+      {
+       "w": "of",
+       "start": 430.326,
+       "end": 430.526
+      },
+      {
+       "w": "the",
+       "start": 430.526,
+       "end": 430.784
+      },
+      {
+       "w": "Amazon",
+       "start": 430.784,
+       "end": 431.213
+      },
+      {
+       "w": "rainforest",
+       "start": 431.213,
+       "end": 431.871
+      },
+      {
+       "w": "as",
+       "start": 431.871,
+       "end": 432.072
+      },
+      {
+       "w": "a",
+       "start": 432.072,
+       "end": 432.215
+      },
+      {
+       "w": "pristine",
+       "start": 432.215,
+       "end": 432.758
+      },
+      {
+       "w": "wilderness.",
+       "start": 432.758,
+       "end": 433.417
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "file": "aquiry/vo/line45.mp3",
+   "start": 434.367,
+   "dur": 7.34,
+   "sentences": [
+    {
+     "text": "And if a laser can find thirty thousand lost structures in one corner of the Amazon, what else is still hiding under the trees?",
+     "start": 434.367,
+     "end": 441.707,
+     "words": [
+      {
+       "w": "And",
+       "start": 434.367,
+       "end": 434.603
+      },
+      {
+       "w": "if",
+       "start": 434.603,
+       "end": 434.787
+      },
+      {
+       "w": "a",
+       "start": 434.787,
+       "end": 434.918
+      },
+      {
+       "w": "laser",
+       "start": 434.918,
+       "end": 435.26
+      },
+      {
+       "w": "can",
+       "start": 435.26,
+       "end": 435.496
+      },
+      {
+       "w": "find",
+       "start": 435.496,
+       "end": 435.785
+      },
+      {
+       "w": "thirty",
+       "start": 435.785,
+       "end": 436.179
+      },
+      {
+       "w": "thousand",
+       "start": 436.179,
+       "end": 436.678
+      },
+      {
+       "w": "lost",
+       "start": 436.678,
+       "end": 436.967
+      },
+      {
+       "w": "structures",
+       "start": 436.967,
+       "end": 437.572
+      },
+      {
+       "w": "in",
+       "start": 437.572,
+       "end": 437.756
+      },
+      {
+       "w": "one",
+       "start": 437.756,
+       "end": 437.992
+      },
+      {
+       "w": "corner",
+       "start": 437.992,
+       "end": 438.386
+      },
+      {
+       "w": "of",
+       "start": 438.386,
+       "end": 438.57
+      },
+      {
+       "w": "the",
+       "start": 438.57,
+       "end": 438.806
+      },
+      {
+       "w": "Amazon,",
+       "start": 438.806,
+       "end": 439.2
+      },
+      {
+       "w": "what",
+       "start": 439.68,
+       "end": 439.922
+      },
+      {
+       "w": "else",
+       "start": 439.922,
+       "end": 440.164
+      },
+      {
+       "w": "is",
+       "start": 440.164,
+       "end": 440.319
+      },
+      {
+       "w": "still",
+       "start": 440.319,
+       "end": 440.605
+      },
+      {
+       "w": "hiding",
+       "start": 440.605,
+       "end": 440.936
+      },
+      {
+       "w": "under",
+       "start": 440.936,
+       "end": 441.222
+      },
+      {
+       "w": "the",
+       "start": 441.222,
+       "end": 441.42
+      },
+      {
+       "w": "trees?",
+       "start": 441.42,
+       "end": 441.707
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "file": "aquiry/vo/line46.mp3",
+   "start": 442.657,
+   "dur": 6.949,
+   "sentences": [
+    {
+     "text": "Tell me what you think ended the Aquiry, in the comments.",
+     "start": 442.657,
+     "end": 445.499,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 442.657,
+       "end": 442.911
+      },
+      {
+       "w": "me",
+       "start": 442.911,
+       "end": 443.073
+      },
+      {
+       "w": "what",
+       "start": 443.073,
+       "end": 443.327
+      },
+      {
+       "w": "you",
+       "start": 443.327,
+       "end": 443.535
+      },
+      {
+       "w": "think",
+       "start": 443.535,
+       "end": 443.835
+      },
+      {
+       "w": "ended",
+       "start": 443.835,
+       "end": 444.136
+      },
+      {
+       "w": "the",
+       "start": 444.136,
+       "end": 444.344
+      },
+      {
+       "w": "Aquiry,",
+       "start": 444.344,
+       "end": 444.691
+      },
+      {
+       "w": "in",
+       "start": 444.691,
+       "end": 444.852
+      },
+      {
+       "w": "the",
+       "start": 444.852,
+       "end": 445.06
+      },
+      {
+       "w": "comments.",
+       "start": 445.06,
+       "end": 445.499
+      }
+     ]
+    },
+    {
+     "text": "And subscribe, for more mysteries the Earth is still hiding.",
+     "start": 445.924,
+     "end": 449.606,
+     "words": [
+      {
+       "w": "And",
+       "start": 445.924,
+       "end": 446.182
+      },
+      {
+       "w": "subscribe,",
+       "start": 446.182,
+       "end": 446.787
+      },
+      {
+       "w": "for",
+       "start": 446.787,
+       "end": 447.045
+      },
+      {
+       "w": "more",
+       "start": 447.045,
+       "end": 447.362
+      },
+      {
+       "w": "mysteries",
+       "start": 447.362,
+       "end": 447.966
+      },
+      {
+       "w": "the",
+       "start": 447.966,
+       "end": 448.225
+      },
+      {
+       "w": "Earth",
+       "start": 448.225,
+       "end": 448.599
+      },
+      {
+       "w": "is",
+       "start": 448.599,
+       "end": 448.8
+      },
+      {
+       "w": "still",
+       "start": 448.8,
+       "end": 449.174
+      },
+      {
+       "w": "hiding.",
+       "start": 449.174,
+       "end": 449.606
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

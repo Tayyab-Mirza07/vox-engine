@@ -1,0 +1,1871 @@
+{
+ "total": 124.915,
+ "lines": [
+  {
+   "index": 0,
+   "file": "vaujour/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.695,
+   "sentences": [
+    {
+     "text": "His wife secretly learned to fly a helicopter.",
+     "start": 0.25,
+     "end": 2.896,
+     "words": [
+      {
+       "w": "His",
+       "start": 0.25,
+       "end": 0.488
+      },
+      {
+       "w": "wife",
+       "start": 0.488,
+       "end": 0.779
+      },
+      {
+       "w": "secretly",
+       "start": 0.779,
+       "end": 1.282
+      },
+      {
+       "w": "learned",
+       "start": 1.282,
+       "end": 1.732
+      },
+      {
+       "w": "to",
+       "start": 1.732,
+       "end": 1.917
+      },
+      {
+       "w": "fly",
+       "start": 1.917,
+       "end": 2.155
+      },
+      {
+       "w": "a",
+       "start": 2.155,
+       "end": 2.287
+      },
+      {
+       "w": "helicopter.",
+       "start": 2.287,
+       "end": 2.896
+      }
+     ]
+    },
+    {
+     "text": "Just to pluck him off the roof of a Paris prison.",
+     "start": 3.246,
+     "end": 5.945,
+     "words": [
+      {
+       "w": "Just",
+       "start": 3.246,
+       "end": 3.519
+      },
+      {
+       "w": "to",
+       "start": 3.519,
+       "end": 3.692
+      },
+      {
+       "w": "pluck",
+       "start": 3.692,
+       "end": 4.014
+      },
+      {
+       "w": "him",
+       "start": 4.014,
+       "end": 4.237
+      },
+      {
+       "w": "off",
+       "start": 4.237,
+       "end": 4.459
+      },
+      {
+       "w": "the",
+       "start": 4.459,
+       "end": 4.682
+      },
+      {
+       "w": "roof",
+       "start": 4.682,
+       "end": 4.954
+      },
+      {
+       "w": "of",
+       "start": 4.954,
+       "end": 5.128
+      },
+      {
+       "w": "a",
+       "start": 5.128,
+       "end": 5.252
+      },
+      {
+       "w": "Paris",
+       "start": 5.252,
+       "end": 5.573
+      },
+      {
+       "w": "prison.",
+       "start": 5.573,
+       "end": 5.945
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "vaujour/vo/line1.mp3",
+   "start": 6.695,
+   "dur": 7.184,
+   "sentences": [
+    {
+     "text": "May 26th, 1986.",
+     "start": 6.695,
+     "end": 9.115,
+     "words": [
+      {
+       "w": "May",
+       "start": 6.695,
+       "end": 7.002
+      },
+      {
+       "w": "26th,",
+       "start": 7.002,
+       "end": 7.854
+      },
+      {
+       "w": "1986.",
+       "start": 7.854,
+       "end": 9.115
+      }
+     ]
+    },
+    {
+     "text": "La Santé prison, Paris.",
+     "start": 9.572,
+     "end": 11.417,
+     "words": [
+      {
+       "w": "La",
+       "start": 9.572,
+       "end": 9.787
+      },
+      {
+       "w": "Santé",
+       "start": 9.787,
+       "end": 10.124
+      },
+      {
+       "w": "prison,",
+       "start": 10.124,
+       "end": 10.585
+      },
+      {
+       "w": "Paris.",
+       "start": 10.908,
+       "end": 11.417
+      }
+     ]
+    },
+    {
+     "text": "One of the toughest jails in France.",
+     "start": 11.842,
+     "end": 13.878,
+     "words": [
+      {
+       "w": "One",
+       "start": 11.842,
+       "end": 12.074
+      },
+      {
+       "w": "of",
+       "start": 12.074,
+       "end": 12.255
+      },
+      {
+       "w": "the",
+       "start": 12.255,
+       "end": 12.487
+      },
+      {
+       "w": "toughest",
+       "start": 12.487,
+       "end": 12.976
+      },
+      {
+       "w": "jails",
+       "start": 12.976,
+       "end": 13.311
+      },
+      {
+       "w": "in",
+       "start": 13.311,
+       "end": 13.492
+      },
+      {
+       "w": "France.",
+       "start": 13.492,
+       "end": 13.878
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "vaujour/vo/line2.mp3",
+   "start": 14.628,
+   "dur": 7.001,
+   "sentences": [
+    {
+     "text": "Inside was Michel Vaujour.",
+     "start": 14.628,
+     "end": 16.556,
+     "words": [
+      {
+       "w": "Inside",
+       "start": 14.628,
+       "end": 15.145
+      },
+      {
+       "w": "was",
+       "start": 15.145,
+       "end": 15.454
+      },
+      {
+       "w": "Michel",
+       "start": 15.454,
+       "end": 15.971
+      },
+      {
+       "w": "Vaujour.",
+       "start": 15.971,
+       "end": 16.556
+      }
+     ]
+    },
+    {
+     "text": "An armed robber, and already one of France's most famous escape artists.",
+     "start": 17.023,
+     "end": 21.629,
+     "words": [
+      {
+       "w": "An",
+       "start": 17.023,
+       "end": 17.23
+      },
+      {
+       "w": "armed",
+       "start": 17.23,
+       "end": 17.616
+      },
+      {
+       "w": "robber,",
+       "start": 17.616,
+       "end": 18.061
+      },
+      {
+       "w": "and",
+       "start": 18.339,
+       "end": 18.592
+      },
+      {
+       "w": "already",
+       "start": 18.592,
+       "end": 19.07
+      },
+      {
+       "w": "one",
+       "start": 19.07,
+       "end": 19.323
+      },
+      {
+       "w": "of",
+       "start": 19.323,
+       "end": 19.52
+      },
+      {
+       "w": "France's",
+       "start": 19.52,
+       "end": 19.998
+      },
+      {
+       "w": "most",
+       "start": 19.998,
+       "end": 20.307
+      },
+      {
+       "w": "famous",
+       "start": 20.307,
+       "end": 20.729
+      },
+      {
+       "w": "escape",
+       "start": 20.729,
+       "end": 21.151
+      },
+      {
+       "w": "artists.",
+       "start": 21.151,
+       "end": 21.629
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "vaujour/vo/line3.mp3",
+   "start": 22.379,
+   "dur": 6.269,
+   "sentences": [
+    {
+     "text": "Back in 1979, he had walked out of a prison with a fake gun, carved from a bar of soap.",
+     "start": 22.379,
+     "end": 28.649,
+     "words": [
+      {
+       "w": "Back",
+       "start": 22.379,
+       "end": 22.687
+      },
+      {
+       "w": "in",
+       "start": 22.687,
+       "end": 22.883
+      },
+      {
+       "w": "1979,",
+       "start": 22.883,
+       "end": 24.029
+      },
+      {
+       "w": "he",
+       "start": 24.243,
+       "end": 24.415
+      },
+      {
+       "w": "had",
+       "start": 24.415,
+       "end": 24.637
+      },
+      {
+       "w": "walked",
+       "start": 24.637,
+       "end": 25.006
+      },
+      {
+       "w": "out",
+       "start": 25.006,
+       "end": 25.228
+      },
+      {
+       "w": "of",
+       "start": 25.228,
+       "end": 25.4
+      },
+      {
+       "w": "a",
+       "start": 25.4,
+       "end": 25.523
+      },
+      {
+       "w": "prison",
+       "start": 25.523,
+       "end": 25.892
+      },
+      {
+       "w": "with",
+       "start": 25.892,
+       "end": 26.163
+      },
+      {
+       "w": "a",
+       "start": 26.163,
+       "end": 26.286
+      },
+      {
+       "w": "fake",
+       "start": 26.286,
+       "end": 26.557
+      },
+      {
+       "w": "gun,",
+       "start": 26.557,
+       "end": 26.779
+      },
+      {
+       "w": "carved",
+       "start": 27.019,
+       "end": 27.44
+      },
+      {
+       "w": "from",
+       "start": 27.44,
+       "end": 27.749
+      },
+      {
+       "w": "a",
+       "start": 27.749,
+       "end": 27.89
+      },
+      {
+       "w": "bar",
+       "start": 27.89,
+       "end": 28.143
+      },
+      {
+       "w": "of",
+       "start": 28.143,
+       "end": 28.339
+      },
+      {
+       "w": "soap.",
+       "start": 28.339,
+       "end": 28.649
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "vaujour/vo/line4.mp3",
+   "start": 29.399,
+   "dur": 7.576,
+   "sentences": [
+    {
+     "text": "Outside, his wife Nadine had a plan.",
+     "start": 29.399,
+     "end": 32.088,
+     "words": [
+      {
+       "w": "Outside,",
+       "start": 29.399,
+       "end": 29.991
+      },
+      {
+       "w": "his",
+       "start": 30.295,
+       "end": 30.564
+      },
+      {
+       "w": "wife",
+       "start": 30.564,
+       "end": 30.893
+      },
+      {
+       "w": "Nadine",
+       "start": 30.893,
+       "end": 31.341
+      },
+      {
+       "w": "had",
+       "start": 31.341,
+       "end": 31.61
+      },
+      {
+       "w": "a",
+       "start": 31.61,
+       "end": 31.759
+      },
+      {
+       "w": "plan.",
+       "start": 31.759,
+       "end": 32.088
+      }
+     ]
+    },
+    {
+     "text": "For months, she took helicopter flying lessons.",
+     "start": 32.616,
+     "end": 35.411,
+     "words": [
+      {
+       "w": "For",
+       "start": 32.616,
+       "end": 32.87
+      },
+      {
+       "w": "months,",
+       "start": 32.87,
+       "end": 33.294
+      },
+      {
+       "w": "she",
+       "start": 33.294,
+       "end": 33.548
+      },
+      {
+       "w": "took",
+       "start": 33.548,
+       "end": 33.858
+      },
+      {
+       "w": "helicopter",
+       "start": 33.858,
+       "end": 34.508
+      },
+      {
+       "w": "flying",
+       "start": 34.508,
+       "end": 34.931
+      },
+      {
+       "w": "lessons.",
+       "start": 34.931,
+       "end": 35.411
+      }
+     ]
+    },
+    {
+     "text": "Nobody knew why.",
+     "start": 36.024,
+     "end": 36.974,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 36.024,
+       "end": 36.431
+      },
+      {
+       "w": "knew",
+       "start": 36.431,
+       "end": 36.73
+      },
+      {
+       "w": "why.",
+       "start": 36.73,
+       "end": 36.974
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "vaujour/vo/line5.mp3",
+   "start": 37.724,
+   "dur": 4.467,
+   "sentences": [
+    {
+     "text": "That Monday morning, she rented a helicopter, and flew straight toward the prison.",
+     "start": 37.724,
+     "end": 42.191,
+     "words": [
+      {
+       "w": "That",
+       "start": 37.724,
+       "end": 37.988
+      },
+      {
+       "w": "Monday",
+       "start": 37.988,
+       "end": 38.349
+      },
+      {
+       "w": "morning,",
+       "start": 38.349,
+       "end": 38.758
+      },
+      {
+       "w": "she",
+       "start": 38.915,
+       "end": 39.134
+      },
+      {
+       "w": "rented",
+       "start": 39.134,
+       "end": 39.498
+      },
+      {
+       "w": "a",
+       "start": 39.498,
+       "end": 39.619
+      },
+      {
+       "w": "helicopter,",
+       "start": 39.619,
+       "end": 40.177
+      },
+      {
+       "w": "and",
+       "start": 40.177,
+       "end": 40.409
+      },
+      {
+       "w": "flew",
+       "start": 40.409,
+       "end": 40.693
+      },
+      {
+       "w": "straight",
+       "start": 40.693,
+       "end": 41.184
+      },
+      {
+       "w": "toward",
+       "start": 41.184,
+       "end": 41.571
+      },
+      {
+       "w": "the",
+       "start": 41.571,
+       "end": 41.804
+      },
+      {
+       "w": "prison.",
+       "start": 41.804,
+       "end": 42.191
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "vaujour/vo/line6.mp3",
+   "start": 42.941,
+   "dur": 6.4,
+   "sentences": [
+    {
+     "text": "Inside, Michel made his move.",
+     "start": 42.941,
+     "end": 45.252,
+     "words": [
+      {
+       "w": "Inside,",
+       "start": 42.941,
+       "end": 43.569
+      },
+      {
+       "w": "Michel",
+       "start": 43.929,
+       "end": 44.36
+      },
+      {
+       "w": "made",
+       "start": 44.36,
+       "end": 44.677
+      },
+      {
+       "w": "his",
+       "start": 44.677,
+       "end": 44.935
+      },
+      {
+       "w": "move.",
+       "start": 44.935,
+       "end": 45.252
+      }
+     ]
+    },
+    {
+     "text": "In his hand, a pistol.",
+     "start": 45.658,
+     "end": 47.126,
+     "words": [
+      {
+       "w": "In",
+       "start": 45.658,
+       "end": 45.829
+      },
+      {
+       "w": "his",
+       "start": 45.829,
+       "end": 46.049
+      },
+      {
+       "w": "hand,",
+       "start": 46.049,
+       "end": 46.318
+      },
+      {
+       "w": "a",
+       "start": 46.563,
+       "end": 46.704
+      },
+      {
+       "w": "pistol.",
+       "start": 46.704,
+       "end": 47.126
+      }
+     ]
+    },
+    {
+     "text": "In his pockets, grenades.",
+     "start": 47.562,
+     "end": 49.341,
+     "words": [
+      {
+       "w": "In",
+       "start": 47.562,
+       "end": 47.736
+      },
+      {
+       "w": "his",
+       "start": 47.736,
+       "end": 47.961
+      },
+      {
+       "w": "pockets,",
+       "start": 47.961,
+       "end": 48.384
+      },
+      {
+       "w": "grenades.",
+       "start": 48.664,
+       "end": 49.341
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "vaujour/vo/line7.mp3",
+   "start": 50.091,
+   "dur": 3.631,
+   "sentences": [
+    {
+     "text": "The guards backed away.",
+     "start": 50.091,
+     "end": 51.327,
+     "words": [
+      {
+       "w": "The",
+       "start": 50.091,
+       "end": 50.314
+      },
+      {
+       "w": "guards",
+       "start": 50.314,
+       "end": 50.684
+      },
+      {
+       "w": "backed",
+       "start": 50.684,
+       "end": 51.055
+      },
+      {
+       "w": "away.",
+       "start": 51.055,
+       "end": 51.327
+      }
+     ]
+    },
+    {
+     "text": "He forced his way up to the roof.",
+     "start": 51.856,
+     "end": 53.722,
+     "words": [
+      {
+       "w": "He",
+       "start": 51.856,
+       "end": 52.033
+      },
+      {
+       "w": "forced",
+       "start": 52.033,
+       "end": 52.411
+      },
+      {
+       "w": "his",
+       "start": 52.411,
+       "end": 52.638
+      },
+      {
+       "w": "way",
+       "start": 52.638,
+       "end": 52.865
+      },
+      {
+       "w": "up",
+       "start": 52.865,
+       "end": 53.041
+      },
+      {
+       "w": "to",
+       "start": 53.041,
+       "end": 53.218
+      },
+      {
+       "w": "the",
+       "start": 53.218,
+       "end": 53.445
+      },
+      {
+       "w": "roof.",
+       "start": 53.445,
+       "end": 53.722
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "vaujour/vo/line8.mp3",
+   "start": 54.472,
+   "dur": 4.937,
+   "sentences": [
+    {
+     "text": "But the grenades were nectarines.",
+     "start": 54.472,
+     "end": 56.345,
+     "words": [
+      {
+       "w": "But",
+       "start": 54.472,
+       "end": 54.709
+      },
+      {
+       "w": "the",
+       "start": 54.709,
+       "end": 54.947
+      },
+      {
+       "w": "grenades",
+       "start": 54.947,
+       "end": 55.448
+      },
+      {
+       "w": "were",
+       "start": 55.448,
+       "end": 55.738
+      },
+      {
+       "w": "nectarines.",
+       "start": 55.738,
+       "end": 56.345
+      }
+     ]
+    },
+    {
+     "text": "Painted green.",
+     "start": 56.74,
+     "end": 57.6,
+     "words": [
+      {
+       "w": "Painted",
+       "start": 56.74,
+       "end": 57.228
+      },
+      {
+       "w": "green.",
+       "start": 57.228,
+       "end": 57.6
+      }
+     ]
+    },
+    {
+     "text": "And the gun was fake.",
+     "start": 58.036,
+     "end": 59.409,
+     "words": [
+      {
+       "w": "And",
+       "start": 58.036,
+       "end": 58.299
+      },
+      {
+       "w": "the",
+       "start": 58.299,
+       "end": 58.562
+      },
+      {
+       "w": "gun",
+       "start": 58.562,
+       "end": 58.825
+      },
+      {
+       "w": "was",
+       "start": 58.825,
+       "end": 59.088
+      },
+      {
+       "w": "fake.",
+       "start": 59.088,
+       "end": 59.409
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "vaujour/vo/line9.mp3",
+   "start": 60.159,
+   "dur": 7.184,
+   "sentences": [
+    {
+     "text": "Above the roof, Nadine held the helicopter steady.",
+     "start": 60.159,
+     "end": 63.077,
+     "words": [
+      {
+       "w": "Above",
+       "start": 60.159,
+       "end": 60.484
+      },
+      {
+       "w": "the",
+       "start": 60.484,
+       "end": 60.709
+      },
+      {
+       "w": "roof,",
+       "start": 60.709,
+       "end": 60.984
+      },
+      {
+       "w": "Nadine",
+       "start": 61.176,
+       "end": 61.567
+      },
+      {
+       "w": "held",
+       "start": 61.567,
+       "end": 61.853
+      },
+      {
+       "w": "the",
+       "start": 61.853,
+       "end": 62.087
+      },
+      {
+       "w": "helicopter",
+       "start": 62.087,
+       "end": 62.686
+      },
+      {
+       "w": "steady.",
+       "start": 62.686,
+       "end": 63.077
+      }
+     ]
+    },
+    {
+     "text": "A rope dropped down.",
+     "start": 63.661,
+     "end": 64.751,
+     "words": [
+      {
+       "w": "A",
+       "start": 63.661,
+       "end": 63.785
+      },
+      {
+       "w": "rope",
+       "start": 63.785,
+       "end": 64.057
+      },
+      {
+       "w": "dropped",
+       "start": 64.057,
+       "end": 64.478
+      },
+      {
+       "w": "down.",
+       "start": 64.478,
+       "end": 64.751
+      }
+     ]
+    },
+    {
+     "text": "Michel climbed.",
+     "start": 65.225,
+     "end": 66.093,
+     "words": [
+      {
+       "w": "Michel",
+       "start": 65.225,
+       "end": 65.632
+      },
+      {
+       "w": "climbed.",
+       "start": 65.632,
+       "end": 66.093
+      }
+     ]
+    },
+    {
+     "text": "And they were gone.",
+     "start": 66.505,
+     "end": 67.343,
+     "words": [
+      {
+       "w": "And",
+       "start": 66.505,
+       "end": 66.684
+      },
+      {
+       "w": "they",
+       "start": 66.684,
+       "end": 66.904
+      },
+      {
+       "w": "were",
+       "start": 66.904,
+       "end": 67.123
+      },
+      {
+       "w": "gone.",
+       "start": 67.123,
+       "end": 67.343
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "vaujour/vo/line10.mp3",
+   "start": 68.093,
+   "dur": 5.956,
+   "sentences": [
+    {
+     "text": "France was stunned.",
+     "start": 68.093,
+     "end": 69.408,
+     "words": [
+      {
+       "w": "France",
+       "start": 68.093,
+       "end": 68.574
+      },
+      {
+       "w": "was",
+       "start": 68.574,
+       "end": 68.863
+      },
+      {
+       "w": "stunned.",
+       "start": 68.863,
+       "end": 69.408
+      }
+     ]
+    },
+    {
+     "text": "A brand new pilot had just beaten one of the toughest prisons in the country.",
+     "start": 69.905,
+     "end": 74.049,
+     "words": [
+      {
+       "w": "A",
+       "start": 69.905,
+       "end": 70.028
+      },
+      {
+       "w": "brand",
+       "start": 70.028,
+       "end": 70.347
+      },
+      {
+       "w": "new",
+       "start": 70.347,
+       "end": 70.567
+      },
+      {
+       "w": "pilot",
+       "start": 70.567,
+       "end": 70.886
+      },
+      {
+       "w": "had",
+       "start": 70.886,
+       "end": 71.107
+      },
+      {
+       "w": "just",
+       "start": 71.107,
+       "end": 71.376
+      },
+      {
+       "w": "beaten",
+       "start": 71.376,
+       "end": 71.744
+      },
+      {
+       "w": "one",
+       "start": 71.744,
+       "end": 71.965
+      },
+      {
+       "w": "of",
+       "start": 71.965,
+       "end": 72.136
+      },
+      {
+       "w": "the",
+       "start": 72.136,
+       "end": 72.357
+      },
+      {
+       "w": "toughest",
+       "start": 72.357,
+       "end": 72.823
+      },
+      {
+       "w": "prisons",
+       "start": 72.823,
+       "end": 73.24
+      },
+      {
+       "w": "in",
+       "start": 73.24,
+       "end": 73.411
+      },
+      {
+       "w": "the",
+       "start": 73.411,
+       "end": 73.632
+      },
+      {
+       "w": "country.",
+       "start": 73.632,
+       "end": 74.049
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "vaujour/vo/line11.mp3",
+   "start": 74.799,
+   "dur": 2.769,
+   "sentences": [
+    {
+     "text": "But this love story doesn't end in the sky.",
+     "start": 74.799,
+     "end": 77.568,
+     "words": [
+      {
+       "w": "But",
+       "start": 74.799,
+       "end": 75.067
+      },
+      {
+       "w": "this",
+       "start": 75.067,
+       "end": 75.394
+      },
+      {
+       "w": "love",
+       "start": 75.394,
+       "end": 75.722
+      },
+      {
+       "w": "story",
+       "start": 75.722,
+       "end": 76.109
+      },
+      {
+       "w": "doesn't",
+       "start": 76.109,
+       "end": 76.555
+      },
+      {
+       "w": "end",
+       "start": 76.555,
+       "end": 76.823
+      },
+      {
+       "w": "in",
+       "start": 76.823,
+       "end": 77.032
+      },
+      {
+       "w": "the",
+       "start": 77.032,
+       "end": 77.3
+      },
+      {
+       "w": "sky.",
+       "start": 77.3,
+       "end": 77.568
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "vaujour/vo/line12.mp3",
+   "start": 78.318,
+   "dur": 7.367,
+   "sentences": [
+    {
+     "text": "Months later, Michel was caught in another bank robbery in Paris.",
+     "start": 78.318,
+     "end": 82.237,
+     "words": [
+      {
+       "w": "Months",
+       "start": 78.318,
+       "end": 78.722
+      },
+      {
+       "w": "later,",
+       "start": 78.722,
+       "end": 79.072
+      },
+      {
+       "w": "Michel",
+       "start": 79.318,
+       "end": 79.712
+      },
+      {
+       "w": "was",
+       "start": 79.712,
+       "end": 79.949
+      },
+      {
+       "w": "caught",
+       "start": 79.949,
+       "end": 80.343
+      },
+      {
+       "w": "in",
+       "start": 80.343,
+       "end": 80.528
+      },
+      {
+       "w": "another",
+       "start": 80.528,
+       "end": 80.975
+      },
+      {
+       "w": "bank",
+       "start": 80.975,
+       "end": 81.264
+      },
+      {
+       "w": "robbery",
+       "start": 81.264,
+       "end": 81.711
+      },
+      {
+       "w": "in",
+       "start": 81.711,
+       "end": 81.896
+      },
+      {
+       "w": "Paris.",
+       "start": 81.896,
+       "end": 82.237
+      }
+     ]
+    },
+    {
+     "text": "Police opened fire.",
+     "start": 82.724,
+     "end": 83.969,
+     "words": [
+      {
+       "w": "Police",
+       "start": 82.724,
+       "end": 83.179
+      },
+      {
+       "w": "opened",
+       "start": 83.179,
+       "end": 83.635
+      },
+      {
+       "w": "fire.",
+       "start": 83.635,
+       "end": 83.969
+      }
+     ]
+    },
+    {
+     "text": "He was shot in the head.",
+     "start": 84.504,
+     "end": 85.684,
+     "words": [
+      {
+       "w": "He",
+       "start": 84.504,
+       "end": 84.657
+      },
+      {
+       "w": "was",
+       "start": 84.657,
+       "end": 84.853
+      },
+      {
+       "w": "shot",
+       "start": 84.853,
+       "end": 85.094
+      },
+      {
+       "w": "in",
+       "start": 85.094,
+       "end": 85.247
+      },
+      {
+       "w": "the",
+       "start": 85.247,
+       "end": 85.444
+      },
+      {
+       "w": "head.",
+       "start": 85.444,
+       "end": 85.684
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "vaujour/vo/line13.mp3",
+   "start": 86.434,
+   "dur": 5.094,
+   "sentences": [
+    {
+     "text": "He fell into a coma.",
+     "start": 86.434,
+     "end": 87.786,
+     "words": [
+      {
+       "w": "He",
+       "start": 86.434,
+       "end": 86.645
+      },
+      {
+       "w": "fell",
+       "start": 86.645,
+       "end": 86.975
+      },
+      {
+       "w": "into",
+       "start": 86.975,
+       "end": 87.305
+      },
+      {
+       "w": "a",
+       "start": 87.305,
+       "end": 87.455
+      },
+      {
+       "w": "coma.",
+       "start": 87.455,
+       "end": 87.786
+      }
+     ]
+    },
+    {
+     "text": "Somehow, he survived, partly paralyzed.",
+     "start": 88.309,
+     "end": 91.528,
+     "words": [
+      {
+       "w": "Somehow,",
+       "start": 88.309,
+       "end": 89.002
+      },
+      {
+       "w": "he",
+       "start": 89.002,
+       "end": 89.279
+      },
+      {
+       "w": "survived,",
+       "start": 89.279,
+       "end": 90.031
+      },
+      {
+       "w": "partly",
+       "start": 90.473,
+       "end": 90.913
+      },
+      {
+       "w": "paralyzed.",
+       "start": 90.913,
+       "end": 91.528
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "vaujour/vo/line14.mp3",
+   "start": 92.278,
+   "dur": 5.198,
+   "sentences": [
+    {
+     "text": "That September, police found Nadine hiding in a safe house in the south west of France.",
+     "start": 92.278,
+     "end": 97.477,
+     "words": [
+      {
+       "w": "That",
+       "start": 92.278,
+       "end": 92.587
+      },
+      {
+       "w": "September,",
+       "start": 92.587,
+       "end": 93.176
+      },
+      {
+       "w": "police",
+       "start": 93.421,
+       "end": 93.811
+      },
+      {
+       "w": "found",
+       "start": 93.811,
+       "end": 94.149
+      },
+      {
+       "w": "Nadine",
+       "start": 94.149,
+       "end": 94.539
+      },
+      {
+       "w": "hiding",
+       "start": 94.539,
+       "end": 94.929
+      },
+      {
+       "w": "in",
+       "start": 94.929,
+       "end": 95.111
+      },
+      {
+       "w": "a",
+       "start": 95.111,
+       "end": 95.241
+      },
+      {
+       "w": "safe",
+       "start": 95.241,
+       "end": 95.527
+      },
+      {
+       "w": "house",
+       "start": 95.527,
+       "end": 95.865
+      },
+      {
+       "w": "in",
+       "start": 95.865,
+       "end": 96.047
+      },
+      {
+       "w": "the",
+       "start": 96.047,
+       "end": 96.281
+      },
+      {
+       "w": "south",
+       "start": 96.281,
+       "end": 96.619
+      },
+      {
+       "w": "west",
+       "start": 96.619,
+       "end": 96.905
+      },
+      {
+       "w": "of",
+       "start": 96.905,
+       "end": 97.087
+      },
+      {
+       "w": "France.",
+       "start": 97.087,
+       "end": 97.477
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "vaujour/vo/line15.mp3",
+   "start": 98.227,
+   "dur": 4.859,
+   "sentences": [
+    {
+     "text": "Michel went back behind bars.",
+     "start": 98.227,
+     "end": 100.168,
+     "words": [
+      {
+       "w": "Michel",
+       "start": 98.227,
+       "end": 98.689
+      },
+      {
+       "w": "went",
+       "start": 98.689,
+       "end": 99.028
+      },
+      {
+       "w": "back",
+       "start": 99.028,
+       "end": 99.367
+      },
+      {
+       "w": "behind",
+       "start": 99.367,
+       "end": 99.829
+      },
+      {
+       "w": "bars.",
+       "start": 99.829,
+       "end": 100.168
+      }
+     ]
+    },
+    {
+     "text": "This time, there would be no helicopter.",
+     "start": 100.665,
+     "end": 103.085,
+     "words": [
+      {
+       "w": "This",
+       "start": 100.665,
+       "end": 100.981
+      },
+      {
+       "w": "time,",
+       "start": 100.981,
+       "end": 101.298
+      },
+      {
+       "w": "there",
+       "start": 101.562,
+       "end": 101.877
+      },
+      {
+       "w": "would",
+       "start": 101.877,
+       "end": 102.191
+      },
+      {
+       "w": "be",
+       "start": 102.191,
+       "end": 102.36
+      },
+      {
+       "w": "no",
+       "start": 102.36,
+       "end": 102.529
+      },
+      {
+       "w": "helicopter.",
+       "start": 102.529,
+       "end": 103.085
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "vaujour/vo/line16.mp3",
+   "start": 103.835,
+   "dur": 8.15,
+   "sentences": [
+    {
+     "text": "Then, in 2003, the man who had escaped again and again finally walked out the front door.",
+     "start": 103.835,
+     "end": 110.475,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 103.835,
+       "end": 104.268
+      },
+      {
+       "w": "in",
+       "start": 104.487,
+       "end": 104.672
+      },
+      {
+       "w": "2003,",
+       "start": 104.672,
+       "end": 105.596
+      },
+      {
+       "w": "the",
+       "start": 105.966,
+       "end": 106.217
+      },
+      {
+       "w": "man",
+       "start": 106.217,
+       "end": 106.467
+      },
+      {
+       "w": "who",
+       "start": 106.467,
+       "end": 106.718
+      },
+      {
+       "w": "had",
+       "start": 106.718,
+       "end": 106.968
+      },
+      {
+       "w": "escaped",
+       "start": 106.968,
+       "end": 107.441
+      },
+      {
+       "w": "again",
+       "start": 107.441,
+       "end": 107.803
+      },
+      {
+       "w": "and",
+       "start": 107.803,
+       "end": 108.054
+      },
+      {
+       "w": "again",
+       "start": 108.054,
+       "end": 108.415
+      },
+      {
+       "w": "finally",
+       "start": 108.415,
+       "end": 108.889
+      },
+      {
+       "w": "walked",
+       "start": 108.889,
+       "end": 109.306
+      },
+      {
+       "w": "out",
+       "start": 109.306,
+       "end": 109.557
+      },
+      {
+       "w": "the",
+       "start": 109.557,
+       "end": 109.807
+      },
+      {
+       "w": "front",
+       "start": 109.807,
+       "end": 110.169
+      },
+      {
+       "w": "door.",
+       "start": 110.169,
+       "end": 110.475
+      }
+     ]
+    },
+    {
+     "text": "On parole.",
+     "start": 110.984,
+     "end": 111.731,
+     "words": [
+      {
+       "w": "On",
+       "start": 110.984,
+       "end": 111.222
+      },
+      {
+       "w": "parole.",
+       "start": 111.222,
+       "end": 111.731
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "vaujour/vo/line17.mp3",
+   "start": 112.736,
+   "dur": 10.58,
+   "sentences": [
+    {
+     "text": "Love, or madness?",
+     "start": 112.736,
+     "end": 114.429,
+     "words": [
+      {
+       "w": "Love,",
+       "start": 112.736,
+       "end": 113.215
+      },
+      {
+       "w": "or",
+       "start": 113.547,
+       "end": 113.804
+      },
+      {
+       "w": "madness?",
+       "start": 113.804,
+       "end": 114.429
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 114.877,
+     "end": 115.863,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 114.877,
+       "end": 115.082
+      },
+      {
+       "w": "me",
+       "start": 115.082,
+       "end": 115.212
+      },
+      {
+       "w": "in",
+       "start": 115.212,
+       "end": 115.342
+      },
+      {
+       "w": "the",
+       "start": 115.342,
+       "end": 115.51
+      },
+      {
+       "w": "comments.",
+       "start": 115.51,
+       "end": 115.863
+      }
+     ]
+    },
+    {
+     "text": "Then watch ESCAPED number three, the man who slipped through a six inch food slot.",
+     "start": 116.266,
+     "end": 121.398,
+     "words": [
+      {
+       "w": "Then",
+       "start": 116.266,
+       "end": 116.606
+      },
+      {
+       "w": "watch",
+       "start": 116.606,
+       "end": 117.008
+      },
+      {
+       "w": "ESCAPED",
+       "start": 117.008,
+       "end": 117.533
+      },
+      {
+       "w": "number",
+       "start": 117.533,
+       "end": 117.996
+      },
+      {
+       "w": "three,",
+       "start": 117.996,
+       "end": 118.398
+      },
+      {
+       "w": "the",
+       "start": 118.732,
+       "end": 118.954
+      },
+      {
+       "w": "man",
+       "start": 118.954,
+       "end": 119.176
+      },
+      {
+       "w": "who",
+       "start": 119.176,
+       "end": 119.398
+      },
+      {
+       "w": "slipped",
+       "start": 119.398,
+       "end": 119.818
+      },
+      {
+       "w": "through",
+       "start": 119.818,
+       "end": 120.238
+      },
+      {
+       "w": "a",
+       "start": 120.238,
+       "end": 120.361
+      },
+      {
+       "w": "six",
+       "start": 120.361,
+       "end": 120.584
+      },
+      {
+       "w": "inch",
+       "start": 120.584,
+       "end": 120.855
+      },
+      {
+       "w": "food",
+       "start": 120.855,
+       "end": 121.127
+      },
+      {
+       "w": "slot.",
+       "start": 121.127,
+       "end": 121.398
+      }
+     ]
+    },
+    {
+     "text": "And follow for more escapes.",
+     "start": 121.792,
+     "end": 123.315,
+     "words": [
+      {
+       "w": "And",
+       "start": 121.792,
+       "end": 122.017
+      },
+      {
+       "w": "follow",
+       "start": 122.017,
+       "end": 122.391
+      },
+      {
+       "w": "for",
+       "start": 122.391,
+       "end": 122.616
+      },
+      {
+       "w": "more",
+       "start": 122.616,
+       "end": 122.891
+      },
+      {
+       "w": "escapes.",
+       "start": 122.891,
+       "end": 123.315
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

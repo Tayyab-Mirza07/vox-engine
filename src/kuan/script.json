@@ -1,0 +1,38 @@
+{
+  "title": "कुएँ वाली आवाज़ (The Voice in the Well) — Hindi horror short #1, FICTION",
+  "gap": 0.3,
+  "tail": 1.2,
+  "lines": [
+    "गाँव के पुराने कुएँ से, रात तीन बजे, किसी ने मेरी माँ की आवाज़ में मुझे पुकारा।",
+    "दादी कहती थीं, आधी रात के बाद कुआँ नाम पुकारे, तो जवाब मत देना।",
+    "उस रात बिजली गई हुई थी। आँगन में बस दो दीये जल रहे थे।",
+    "फिर आवाज़ आई। राजू… बेटा… मैं गिर गई हूँ। रस्सी फेंको।",
+    "वो बिल्कुल माँ की आवाज़ थी। मैं टॉर्च और रस्सी लेकर कुएँ की तरफ़ भागा।",
+    "तभी पीछे से, घर के अंदर से, माँ चिल्लाई। राजू! कहाँ जा रहा है? अंदर आ!",
+    "मैं वहीं जम गया। कुएँ से फिर आवाज़ आई, बहुत धीमी। वो मैं नहीं हूँ।",
+    "मैंने काँपते हाथों से टॉर्च कुएँ के अंदर की…",
+    "अगली सुबह दादी ने बस इतना कहा। कुएँ वाली कभी झूठ नहीं बोलती।",
+    "तो उस रात, घर के अंदर कौन था? कमेंट में बताओ। ऐसी और कहानियों के लिए फ़ॉलो करो।"
+  ],
+  "tts": [
+    "[serious] गाँव के पुराने कुएँ से, रात तीन बजे, किसी ने मेरी माँ की आवाज़ में मुझे पुकारा।",
+    "[slowly] दादी कहती थीं, आधी रात के बाद कुआँ नाम पुकारे, तो जवाब मत देना।",
+    "उस रात बिजली गई हुई थी। आँगन में बस दो दीये जल रहे थे।",
+    "फिर आवाज़ आई। [whispers] राजू… बेटा… मैं गिर गई हूँ। रस्सी फेंको।",
+    "[nervous] वो बिल्कुल माँ की आवाज़ थी। मैं टॉर्च और रस्सी लेकर कुएँ की तरफ़ भागा।",
+    "तभी पीछे से, घर के अंदर से, माँ चिल्लाई। [shouting] राजू! कहाँ जा रहा है? अंदर आ!",
+    "[scared] मैं वहीं जम गया। कुएँ से फिर आवाज़ आई, बहुत धीमी। [whispers] वो मैं नहीं हूँ।",
+    "[trembling] मैंने काँपते हाथों से टॉर्च कुएँ के अंदर की…",
+    "[slowly] अगली सुबह दादी ने बस इतना कहा। [whispers] कुएँ वाली कभी झूठ नहीं बोलती।",
+    "[serious] तो उस रात, घर के अंदर कौन था? कमेंट में बताओ। ऐसी और कहानियों के लिए फ़ॉलो करो।"
+  ],
+  "structure": {
+    "label": "FICTION — original story, not a true event. Hindi horror channel test #1 (not for Chronos Galaxy).",
+    "oneLiner": "A boy hears his mother call from the village well at 3 AM — then hears her call from inside the house too.",
+    "hook": "line 0: the voice from the well, in his mother's voice, at 3 AM",
+    "masterLoop": {"opens": 0, "question": "whose voice was it?", "closes": 9, "twist": "the well says it isn't her — so who was in the house? The final question loops back to line 0."},
+    "jumpscare": "end of line 7: hard cut from the torch beam to the face in the well, sting + flash + shake, ~0.7 s; then black",
+    "reference": "owner's @aakhriframe_ village 3D horror reel (style only: stylised 3D village at night, diyas, torch, pale ghost reveal); story, characters and shots are our own",
+    "voice": "ElevenLabs Shardul K - Deep Horror Storyteller (Aano0MRpH01ekWzUtv60), eleven_v4, Hindi"
+  }
+}

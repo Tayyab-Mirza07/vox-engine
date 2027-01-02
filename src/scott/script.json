@@ -1,0 +1,86 @@
+{
+  "title": "The Only Man Who Swam Off Alcatraz",
+  "gap": 0.1,
+  "tail": 1.0,
+  "lines": [
+    "One prisoner swam off Alcatraz and reached the shore alive. Teenagers found him, half frozen, under the Golden Gate Bridge.",
+    "So why do the records say he never escaped? His name was John Paul Scott. San Francisco, December 1962.",
+    "Six months earlier, three men had vanished from Alcatraz on a raft. Scott, a bank robber, worked in the prison kitchen. And in the kitchen basement, there was a window with bars. So how do you cut steel with kitchen tools?",
+    "With string. Bit by bit, he rubbed kitchen string, coated in cleaning powder, across the bars like a saw, until they gave way.",
+    "On December 16th, after dinner, Scott and another prisoner, Darl Parker, slipped out through that window. But the bay was the real wall. Cold water, about 50 degrees, and strong currents.",
+    "They had no boat. So, your guess: what did they use to float? A, a raincoat raft. B, rubber gloves. C, a wooden door. Comment your answer.",
+    "The answer is B. They blew up rubber gloves from the kitchen, and stuffed them into their shirt sleeves, like water wings.",
+    "Parker had hurt his foot. He made it only to a small rock about a hundred yards away, called Little Alcatraz, and guards found him there. But Scott kept swimming. Where would the water take him?",
+    "The current pulled him west, toward the Golden Gate, where the bay meets the Pacific Ocean. About three miles of cold, black water.",
+    "That evening, teenagers near Fort Point, an old fort right under the Golden Gate Bridge, found a man on the rocks. He was unconscious, freezing, and close to death.",
+    "Soldiers took him to an army hospital at the Presidio. Then they looked at his clothes. Prison clothes. He was the man from Alcatraz.",
+    "So did he escape? Remember the question from the start? Scott reached the shore, but he never got away. Within hours, he was back on the Rock.",
+    "That is why the records call him recaptured, not escaped. But he proved what everyone said was impossible: a man could swim off Alcatraz, and live.",
+    "Three months later, in March 1963, Alcatraz closed for good. The old prison cost too much to run, and the escapes did not help.",
+    "Which brings back the three men on the raft. If Scott could reach the shore, could they? Watch my Alcatraz Part 2 next, and follow for a new mystery every day."
+  ],
+  "tts": [
+    "[serious] One prisoner swam off Alcatraz and reached the shore alive. Teenagers found him, half frozen, under the Golden Gate Bridge.",
+    "[curious] So why do the records say he never escaped? [serious] His name was John Paul Scott. San Francisco, December nineteen sixty-two.",
+    "Six months earlier, three men had vanished from Alcatraz on a raft. Scott, a bank robber, worked in the prison kitchen. And in the kitchen basement, there was a window with bars. [curious] So how do you cut steel with kitchen tools?",
+    "With string. Bit by bit, he rubbed kitchen string, coated in cleaning powder, across the bars like a saw... until they gave way.",
+    "On December sixteenth, after dinner, Scott and another prisoner, Darl Parker, slipped out through that window. [serious] But the bay was the real wall. Cold water, about fifty degrees, and strong currents.",
+    "They had no boat. [curious] So, your guess: what did they use to float? A, a raincoat raft. B, rubber gloves. C, a wooden door. Comment your answer.",
+    "The answer is B. They blew up rubber gloves from the kitchen, and stuffed them into their shirt sleeves... like water wings.",
+    "Parker had hurt his foot. He made it only to a small rock about a hundred yards away, called Little Alcatraz, and guards found him there. [curious] But Scott kept swimming. Where would the water take him?",
+    "The current pulled him west, toward the Golden Gate, where the bay meets the Pacific Ocean. About three miles of cold, black water.",
+    "That evening, teenagers near Fort Point, an old fort right under the Golden Gate Bridge, found a man on the rocks. [serious] He was unconscious, freezing... and close to death.",
+    "Soldiers took him to an army hospital at the Presidio. Then they looked at his clothes. Prison clothes. [serious] He was the man from Alcatraz.",
+    "[curious] So did he escape? Remember the question from the start? Scott reached the shore... but he never got away. Within hours, he was back on the Rock.",
+    "That is why the records call him recaptured, not escaped. But he proved what everyone said was impossible: a man could swim off Alcatraz... and live.",
+    "Three months later, in March nineteen sixty-three, Alcatraz closed for good. The old prison cost too much to run, and the escapes did not help.",
+    "[curious] Which brings back the three men on the raft. If Scott could reach the shore... could they? Watch my Alcatraz Part 2 next, and follow for a new mystery every day."
+  ],
+  "structure": {
+    "oneLiner": "One prisoner swam off Alcatraz and reached the shore alive.",
+    "hook": "Line 0: the only man who swam off Alcatraz and reached shore, found half frozen under the Golden Gate Bridge; 3D Alcatraz at night in frame 1 with a poster 'HE MADE IT TO SHORE.'; no date or name first",
+    "hookCheck": {
+      "simple": "two short sentences, everyday words, 19 words, one idea (a man swam off Alcatraz)",
+      "stakes": "a man's life in freezing water; found half frozen",
+      "subject": "'Alcatraz' is the 5th word; island on screen in frame 1, Golden Gate Bridge named in the hook",
+      "curiosityGap": "if he reached shore, why do the records say he never escaped? (master loop, line 1 -> closes lines 11-12)"
+    },
+    "bigQuestion": "If a man swam off Alcatraz and lived, why is he not counted as an escape?",
+    "masterLoop": {"opens": 1, "question": "why do the records say he never escaped?", "closes": 12},
+    "loops": [
+      {"opens": 2, "question": "how do you cut steel with kitchen tools?", "closes": 3},
+      {"opens": 4, "question": "the bay is the real wall: how do they get across?", "closes": 6},
+      {"opens": 5, "question": "quiz: what did they use to float?", "closes": 6},
+      {"opens": 7, "question": "where would the water take Scott?", "closes": 9},
+      {"opens": 9, "question": "who is the man on the rocks?", "closes": 10},
+      {"opens": 2, "question": "the three men on the raft (June 1962)", "closes": 14},
+      {"opens": 14, "question": "could the June men have made it? (CTA to Alcatraz Part 2)", "closes": "next Short"}
+    ],
+    "quiz": {
+      "line": 5,
+      "question": "What did Scott and Parker use to float?",
+      "options": ["A raincoat raft", "Rubber gloves", "A wooden door"],
+      "answer": "B"
+    },
+    "rehooks": [2, 4, 5, 7, 11],
+    "payoff": "Lines 11-12: he reached shore but never got away, back on the Rock within hours -> 'recaptured, not escaped'; yet he proved a man could swim off Alcatraz and live",
+    "cta": "Line 14: the June 1962 raft men -> Alcatraz Part 2 thumbnail + follow",
+    "fiveW1H": {
+      "who": "John Paul Scott (bank robber) and Darl Lee Parker",
+      "what": "the only confirmed swim from Alcatraz to the mainland",
+      "when": "16 December 1962, evening",
+      "where": "Alcatraz kitchen basement -> Little Alcatraz -> Fort Point under the Golden Gate Bridge",
+      "why": "to escape the Rock, six months after the June 1962 escape",
+      "how": "bars cut with string and cleaning powder; inflated rubber gloves in shirt sleeves as floats"
+    },
+    "factNotes": [
+      "Scott and Parker cut kitchen-basement window bars with string/twine made abrasive with kitchen cleanser (Wikipedia, SF Chronicle 2025, alcatraz101)",
+      "Floats: inflated rubber/surgical gloves stuffed into shirt sleeves (Wikipedia; accounts differ on shirt vs jacket sleeves, so 'shirt sleeves' kept general)",
+      "Parker hurt (broke) his foot/ankle and was caught on Little Alcatraz, ~100 yards off the island (Wikipedia, BOP)",
+      "Scott found by teenagers at Fort Point under the Golden Gate Bridge, unconscious with hypothermia and exhaustion; taken to Letterman Army Hospital (Presidio); recognized by his prison clothes; returned to Alcatraz (Wikipedia, SF Chronicle)",
+      "Alcatraz to Fort Point straight line ~5 km (~3 mi); December bay water ~50 F",
+      "Alcatraz closed 21 March 1963, mainly for cost (NPS/BOP)",
+      "Not used: exact clock times (sources disagree: 5:47 PM discovery vs 7:40 AM/PM) and 16 vs 17 Dec for the find; 'within hours' kept general"
+    ]
+  }
+}

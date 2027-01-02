@@ -1,0 +1,963 @@
+{
+  "total": 59.086,
+  "lines": [
+    {
+      "index": 0,
+      "file": "kuan/vo/line0.mp3",
+      "start": 0.25,
+      "dur": 5.695,
+      "sentences": [
+        {
+          "text": "Gaon ke purane kuen se, raat teen baje, kisi ne meri maa ki awaaz mein mujhe pukara.",
+          "start": 0.37,
+          "end": 5.7,
+          "words": [
+            {
+              "w": "Gaon",
+              "start": 0.37,
+              "end": 0.693
+            },
+            {
+              "w": "ke",
+              "start": 0.693,
+              "end": 0.887
+            },
+            {
+              "w": "purane",
+              "start": 0.887,
+              "end": 1.339
+            },
+            {
+              "w": "kuen",
+              "start": 1.339,
+              "end": 1.662
+            },
+            {
+              "w": "se,",
+              "start": 1.662,
+              "end": 1.92
+            },
+            {
+              "w": "raat",
+              "start": 2.15,
+              "end": 2.36
+            },
+            {
+              "w": "teen",
+              "start": 2.54,
+              "end": 2.802
+            },
+            {
+              "w": "baje,",
+              "start": 2.802,
+              "end": 3.13
+            },
+            {
+              "w": "kisi",
+              "start": 3.36,
+              "end": 3.632
+            },
+            {
+              "w": "ne",
+              "start": 3.632,
+              "end": 3.795
+            },
+            {
+              "w": "meri",
+              "start": 3.795,
+              "end": 4.067
+            },
+            {
+              "w": "maa",
+              "start": 4.067,
+              "end": 4.285
+            },
+            {
+              "w": "ki",
+              "start": 4.285,
+              "end": 4.448
+            },
+            {
+              "w": "awaaz",
+              "start": 4.448,
+              "end": 4.775
+            },
+            {
+              "w": "mein",
+              "start": 4.775,
+              "end": 4.993
+            },
+            {
+              "w": "mujhe",
+              "start": 4.993,
+              "end": 5.265
+            },
+            {
+              "w": "pukara.",
+              "start": 5.265,
+              "end": 5.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "file": "kuan/vo/line1.mp3",
+      "start": 6.245,
+      "dur": 6.113,
+      "sentences": [
+        {
+          "text": "Dadi kehti thin, aadhi raat ke baad kuan naam pukare, to jawab mat dena.",
+          "start": 6.38,
+          "end": 12.02,
+          "words": [
+            {
+              "w": "Dadi",
+              "start": 6.38,
+              "end": 6.827
+            },
+            {
+              "w": "kehti",
+              "start": 6.827,
+              "end": 7.273
+            },
+            {
+              "w": "thin,",
+              "start": 7.273,
+              "end": 7.72
+            },
+            {
+              "w": "aadhi",
+              "start": 7.93,
+              "end": 8.287
+            },
+            {
+              "w": "raat",
+              "start": 8.287,
+              "end": 8.645
+            },
+            {
+              "w": "ke",
+              "start": 8.645,
+              "end": 8.913
+            },
+            {
+              "w": "baad",
+              "start": 8.913,
+              "end": 9.27
+            },
+            {
+              "w": "kuan",
+              "start": 9.43,
+              "end": 9.774
+            },
+            {
+              "w": "naam",
+              "start": 9.774,
+              "end": 10.049
+            },
+            {
+              "w": "pukare,",
+              "start": 10.049,
+              "end": 10.6
+            },
+            {
+              "w": "to",
+              "start": 10.85,
+              "end": 11.056
+            },
+            {
+              "w": "jawab",
+              "start": 11.056,
+              "end": 11.401
+            },
+            {
+              "w": "mat",
+              "start": 11.401,
+              "end": 11.607
+            },
+            {
+              "w": "dena.",
+              "start": 11.607,
+              "end": 12.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "file": "kuan/vo/line2.mp3",
+      "start": 12.657,
+      "dur": 4.571,
+      "sentences": [
+        {
+          "text": "Us raat bijli gayi hui thi.",
+          "start": 12.657,
+          "end": 14.477,
+          "words": [
+            {
+              "w": "Us",
+              "start": 12.657,
+              "end": 12.961
+            },
+            {
+              "w": "raat",
+              "start": 12.961,
+              "end": 13.264
+            },
+            {
+              "w": "bijli",
+              "start": 13.264,
+              "end": 13.654
+            },
+            {
+              "w": "gayi",
+              "start": 13.654,
+              "end": 13.957
+            },
+            {
+              "w": "hui",
+              "start": 13.957,
+              "end": 14.261
+            },
+            {
+              "w": "thi.",
+              "start": 14.261,
+              "end": 14.477
+            }
+          ]
+        },
+        {
+          "text": "Aangan mein bas do diye jal rahe the.",
+          "start": 14.712,
+          "end": 16.927,
+          "words": [
+            {
+              "w": "Aangan",
+              "start": 14.712,
+              "end": 15.096
+            },
+            {
+              "w": "mein",
+              "start": 15.096,
+              "end": 15.309
+            },
+            {
+              "w": "bas",
+              "start": 15.309,
+              "end": 15.607
+            },
+            {
+              "w": "do",
+              "start": 15.607,
+              "end": 15.82
+            },
+            {
+              "w": "diye",
+              "start": 15.82,
+              "end": 16.118
+            },
+            {
+              "w": "jal",
+              "start": 16.118,
+              "end": 16.416
+            },
+            {
+              "w": "rahe",
+              "start": 16.416,
+              "end": 16.714
+            },
+            {
+              "w": "the.",
+              "start": 16.714,
+              "end": 16.927
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "file": "kuan/vo/line3.mp3",
+      "start": 17.529,
+      "dur": 4.362,
+      "sentences": [
+        {
+          "text": "Phir awaaz aayi.",
+          "start": 17.529,
+          "end": 18.388,
+          "words": [
+            {
+              "w": "Phir",
+              "start": 17.529,
+              "end": 17.79
+            },
+            {
+              "w": "awaaz",
+              "start": 17.79,
+              "end": 18.126
+            },
+            {
+              "w": "aayi.",
+              "start": 18.126,
+              "end": 18.388
+            }
+          ]
+        },
+        {
+          "text": "Raju…",
+          "start": 18.633,
+          "end": 19.121,
+          "words": [
+            {
+              "w": "Raju…",
+              "start": 18.633,
+              "end": 19.121
+            }
+          ]
+        },
+        {
+          "text": "beta…",
+          "start": 19.362,
+          "end": 19.715,
+          "words": [
+            {
+              "w": "beta…",
+              "start": 19.362,
+              "end": 19.715
+            }
+          ]
+        },
+        {
+          "text": "main gir gayi hoon.",
+          "start": 19.916,
+          "end": 20.686,
+          "words": [
+            {
+              "w": "main",
+              "start": 19.916,
+              "end": 20.076
+            },
+            {
+              "w": "gir",
+              "start": 20.076,
+              "end": 20.301
+            },
+            {
+              "w": "gayi",
+              "start": 20.301,
+              "end": 20.526
+            },
+            {
+              "w": "hoon.",
+              "start": 20.526,
+              "end": 20.686
+            }
+          ]
+        },
+        {
+          "text": "Rassi phenko.",
+          "start": 20.924,
+          "end": 21.636,
+          "words": [
+            {
+              "w": "Rassi",
+              "start": 20.924,
+              "end": 21.325
+            },
+            {
+              "w": "phenko.",
+              "start": 21.325,
+              "end": 21.636
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "file": "kuan/vo/line4.mp3",
+      "start": 22.191,
+      "dur": 5.433,
+      "sentences": [
+        {
+          "text": "Wo bilkul maa ki awaaz thi.",
+          "start": 22.3,
+          "end": 24.7,
+          "words": [
+            {
+              "w": "Wo",
+              "start": 22.3,
+              "end": 22.485
+            },
+            {
+              "w": "bilkul",
+              "start": 22.485,
+              "end": 22.98
+            },
+            {
+              "w": "maa",
+              "start": 23.18,
+              "end": 23.538
+            },
+            {
+              "w": "ki",
+              "start": 23.538,
+              "end": 23.806
+            },
+            {
+              "w": "awaaz",
+              "start": 23.806,
+              "end": 24.342
+            },
+            {
+              "w": "thi.",
+              "start": 24.342,
+              "end": 24.7
+            }
+          ]
+        },
+        {
+          "text": "Main torch aur rassi lekar kuen ki taraf bhaga.",
+          "start": 24.94,
+          "end": 27.32,
+          "words": [
+            {
+              "w": "Main",
+              "start": 24.94,
+              "end": 25.163
+            },
+            {
+              "w": "torch",
+              "start": 25.163,
+              "end": 25.498
+            },
+            {
+              "w": "aur",
+              "start": 25.498,
+              "end": 25.666
+            },
+            {
+              "w": "rassi",
+              "start": 25.666,
+              "end": 26.001
+            },
+            {
+              "w": "lekar",
+              "start": 26.001,
+              "end": 26.28
+            },
+            {
+              "w": "kuen",
+              "start": 26.41,
+              "end": 26.649
+            },
+            {
+              "w": "ki",
+              "start": 26.649,
+              "end": 26.793
+            },
+            {
+              "w": "taraf",
+              "start": 26.793,
+              "end": 27.033
+            },
+            {
+              "w": "bhaga.",
+              "start": 27.033,
+              "end": 27.32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "file": "kuan/vo/line5.mp3",
+      "start": 27.925,
+      "dur": 6.113,
+      "sentences": [
+        {
+          "text": "Tabhi peeche se, ghar ke andar se, maa chillayi.",
+          "start": 27.925,
+          "end": 31.115,
+          "words": [
+            {
+              "w": "Tabhi",
+              "start": 27.925,
+              "end": 28.307
+            },
+            {
+              "w": "peeche",
+              "start": 28.307,
+              "end": 28.689
+            },
+            {
+              "w": "se,",
+              "start": 28.689,
+              "end": 28.962
+            },
+            {
+              "w": "ghar",
+              "start": 29.186,
+              "end": 29.473
+            },
+            {
+              "w": "ke",
+              "start": 29.473,
+              "end": 29.677
+            },
+            {
+              "w": "andar",
+              "start": 29.677,
+              "end": 30.046
+            },
+            {
+              "w": "se,",
+              "start": 30.046,
+              "end": 30.25
+            },
+            {
+              "w": "maa",
+              "start": 30.492,
+              "end": 30.686
+            },
+            {
+              "w": "chillayi.",
+              "start": 30.686,
+              "end": 31.115
+            }
+          ]
+        },
+        {
+          "text": "Raju!",
+          "start": 31.397,
+          "end": 31.935,
+          "words": [
+            {
+              "w": "Raju!",
+              "start": 31.397,
+              "end": 31.935
+            }
+          ]
+        },
+        {
+          "text": "Kahan ja raha hai?",
+          "start": 32.162,
+          "end": 32.944,
+          "words": [
+            {
+              "w": "Kahan",
+              "start": 32.162,
+              "end": 32.39
+            },
+            {
+              "w": "ja",
+              "start": 32.39,
+              "end": 32.553
+            },
+            {
+              "w": "raha",
+              "start": 32.553,
+              "end": 32.781
+            },
+            {
+              "w": "hai?",
+              "start": 32.781,
+              "end": 32.944
+            }
+          ]
+        },
+        {
+          "text": "Andar aa!",
+          "start": 33.259,
+          "end": 33.713,
+          "words": [
+            {
+              "w": "Andar",
+              "start": 33.259,
+              "end": 33.551
+            },
+            {
+              "w": "aa!",
+              "start": 33.551,
+              "end": 33.713
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "file": "kuan/vo/line6.mp3",
+      "start": 34.337,
+      "dur": 5.695,
+      "sentences": [
+        {
+          "text": "Main wahin jam gaya.",
+          "start": 34.518,
+          "end": 35.574,
+          "words": [
+            {
+              "w": "Main",
+              "start": 34.518,
+              "end": 34.721
+            },
+            {
+              "w": "wahin",
+              "start": 34.721,
+              "end": 35.006
+            },
+            {
+              "w": "jam",
+              "start": 35.006,
+              "end": 35.29
+            },
+            {
+              "w": "gaya.",
+              "start": 35.29,
+              "end": 35.574
+            }
+          ]
+        },
+        {
+          "text": "Kuen se phir awaaz aayi, bahut dheemi.",
+          "start": 35.822,
+          "end": 38.223,
+          "words": [
+            {
+              "w": "Kuen",
+              "start": 35.822,
+              "end": 36.081
+            },
+            {
+              "w": "se",
+              "start": 36.081,
+              "end": 36.266
+            },
+            {
+              "w": "phir",
+              "start": 36.266,
+              "end": 36.526
+            },
+            {
+              "w": "awaaz",
+              "start": 36.526,
+              "end": 36.86
+            },
+            {
+              "w": "aayi,",
+              "start": 36.86,
+              "end": 37.119
+            },
+            {
+              "w": "bahut",
+              "start": 37.375,
+              "end": 37.852
+            },
+            {
+              "w": "dheemi.",
+              "start": 37.852,
+              "end": 38.223
+            }
+          ]
+        },
+        {
+          "text": "Wo main nahin hoon.",
+          "start": 38.485,
+          "end": 39.756,
+          "words": [
+            {
+              "w": "Wo",
+              "start": 38.485,
+              "end": 38.774
+            },
+            {
+              "w": "main",
+              "start": 38.774,
+              "end": 39.063
+            },
+            {
+              "w": "nahin",
+              "start": 39.063,
+              "end": 39.467
+            },
+            {
+              "w": "hoon.",
+              "start": 39.467,
+              "end": 39.756
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "file": "kuan/vo/line7.mp3",
+      "start": 40.332,
+      "dur": 5.381,
+      "sentences": [
+        {
+          "text": "Maine kaanpte haathon se torch kuen ke andar ki…",
+          "start": 40.51,
+          "end": 43.72,
+          "words": [
+            {
+              "w": "Maine",
+              "start": 40.51,
+              "end": 41.06
+            },
+            {
+              "w": "kaanpte",
+              "start": 41.23,
+              "end": 41.654
+            },
+            {
+              "w": "haathon",
+              "start": 41.654,
+              "end": 42.018
+            },
+            {
+              "w": "se",
+              "start": 42.018,
+              "end": 42.2
+            },
+            {
+              "w": "torch",
+              "start": 42.36,
+              "end": 42.69
+            },
+            {
+              "w": "kuen",
+              "start": 42.86,
+              "end": 43.113
+            },
+            {
+              "w": "ke",
+              "start": 43.113,
+              "end": 43.265
+            },
+            {
+              "w": "andar",
+              "start": 43.265,
+              "end": 43.518
+            },
+            {
+              "w": "ki…",
+              "start": 43.518,
+              "end": 43.72
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "file": "kuan/vo/line8.mp3",
+      "start": 46.013,
+      "dur": 5.799,
+      "sentences": [
+        {
+          "text": "Agli subah dadi ne bas itna kaha.",
+          "start": 46.13,
+          "end": 49.11,
+          "words": [
+            {
+              "w": "Agli",
+              "start": 46.13,
+              "end": 46.635
+            },
+            {
+              "w": "subah",
+              "start": 46.635,
+              "end": 47.14
+            },
+            {
+              "w": "dadi",
+              "start": 47.38,
+              "end": 47.794
+            },
+            {
+              "w": "ne",
+              "start": 47.794,
+              "end": 48.042
+            },
+            {
+              "w": "bas",
+              "start": 48.042,
+              "end": 48.29
+            },
+            {
+              "w": "itna",
+              "start": 48.39,
+              "end": 48.75
+            },
+            {
+              "w": "kaha.",
+              "start": 48.75,
+              "end": 49.11
+            }
+          ]
+        },
+        {
+          "text": "Kuen wali kabhi jhooth nahin bolti.",
+          "start": 49.32,
+          "end": 51.58,
+          "words": [
+            {
+              "w": "Kuen",
+              "start": 49.32,
+              "end": 49.64
+            },
+            {
+              "w": "wali",
+              "start": 49.64,
+              "end": 49.96
+            },
+            {
+              "w": "kabhi",
+              "start": 50.19,
+              "end": 50.468
+            },
+            {
+              "w": "jhooth",
+              "start": 50.468,
+              "end": 50.746
+            },
+            {
+              "w": "nahin",
+              "start": 50.746,
+              "end": 51.093
+            },
+            {
+              "w": "bolti.",
+              "start": 51.093,
+              "end": 51.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "file": "kuan/vo/line9.mp3",
+      "start": 52.112,
+      "dur": 5.773,
+      "sentences": [
+        {
+          "text": "To us raat, ghar ke andar kaun tha?",
+          "start": 52.11,
+          "end": 54.33,
+          "words": [
+            {
+              "w": "To",
+              "start": 52.11,
+              "end": 52.345
+            },
+            {
+              "w": "us",
+              "start": 52.345,
+              "end": 52.579
+            },
+            {
+              "w": "raat,",
+              "start": 52.579,
+              "end": 52.97
+            },
+            {
+              "w": "ghar",
+              "start": 53.18,
+              "end": 53.362
+            },
+            {
+              "w": "ke",
+              "start": 53.362,
+              "end": 53.543
+            },
+            {
+              "w": "andar",
+              "start": 53.543,
+              "end": 53.846
+            },
+            {
+              "w": "kaun",
+              "start": 53.846,
+              "end": 54.088
+            },
+            {
+              "w": "tha?",
+              "start": 54.088,
+              "end": 54.33
+            }
+          ]
+        },
+        {
+          "text": "Comment mein batao.",
+          "start": 54.54,
+          "end": 55.25,
+          "words": [
+            {
+              "w": "Comment",
+              "start": 54.54,
+              "end": 54.806
+            },
+            {
+              "w": "mein",
+              "start": 54.806,
+              "end": 54.984
+            },
+            {
+              "w": "batao.",
+              "start": 54.984,
+              "end": 55.25
+            }
+          ]
+        },
+        {
+          "text": "Aisi aur kahaniyon ke liye follow karo.",
+          "start": 55.5,
+          "end": 57.61,
+          "words": [
+            {
+              "w": "Aisi",
+              "start": 55.5,
+              "end": 55.73
+            },
+            {
+              "w": "aur",
+              "start": 55.73,
+              "end": 55.902
+            },
+            {
+              "w": "kahaniyon",
+              "start": 55.902,
+              "end": 56.418
+            },
+            {
+              "w": "ke",
+              "start": 56.418,
+              "end": 56.59
+            },
+            {
+              "w": "liye",
+              "start": 56.59,
+              "end": 56.82
+            },
+            {
+              "w": "follow",
+              "start": 57.09,
+              "end": 57.374
+            },
+            {
+              "w": "karo.",
+              "start": 57.374,
+              "end": 57.61
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+ "title": "On the Morning He Died, JFK Said How Easy It Would Be",
+ "gap": 0.1,
+ "tail": 1.0,
+ "lines": [
+  "On the morning he died, President Kennedy said how easy it would be to shoot a president.",
+  "Hours later, in Dallas, it happened. But one thing from that day is still locked away, and no one may see it until the year 2103. What is it?",
+  "Friday, November 22nd, 1963. Fort Worth, Texas. It was raining. Kennedy was on a two-day trip to win back Texas before the next election.",
+  "In his hotel room, he saw the morning paper. A full-page ad, framed in black, attacked him. He told his wife Jackie: we're heading into nut country today.",
+  "Then, his aides later wrote, he said it. If anyone really wanted to shoot the president, it would not be hard. A high building, a rifle, and nobody could stop it.",
+  "Before noon, Air Force One landed in Dallas. And the sun came out. Why did that matter so much?",
+  "Here is your guess. The president's car had a clear plastic roof. Why was it left off that day? A, it was too hot. B, the rain had stopped. C, it was broken. Comment your answer.",
+  "The answer is B. His aide had said: if it is not raining, take the bubble top off. Kennedy wanted the crowds to see him. And the roof was not even bulletproof.",
+  "Huge crowds lined the streets. In the front seat, the Texas governor's wife turned around and smiled: Mr. President, you can't say Dallas doesn't love you.",
+  "At 12:30, the car slowed for a sharp turn, past a brick building called the Texas School Book Depository. Shots rang out from a sixth-floor window.",
+  "The car raced to Parkland Hospital. At 1 PM, John F. Kennedy was declared dead. He was 46 years old.",
+  "Within ninety minutes, police arrested a 24-year-old named Lee Harvey Oswald. He said he was just a patsy. Two days later, he was shot dead on live TV, before any trial.",
+  "Back at the airport, Lyndon Johnson took the oath on board Air Force One. Jackie stood beside him, still in her pink suit, stained with her husband's blood.",
+  "People begged her to change. She refused. Let them see what they've done.",
+  "Remember the thing locked away until 2103? It is that suit. Never cleaned. Sealed in a box in a government vault near Washington. Her daughter gave it on one condition: no one sees it for a hundred years.",
+  "Kennedy's death froze America. Twenty-two years earlier, another morning did too. Follow, every story here is true, and watch the final hours of Pearl Harbor."
+ ],
+ "tts": [
+  "[serious] On the morning he died, President Kennedy said how easy it would be to shoot a president.",
+  "Hours later, in Dallas, it happened. But one thing from that day is still locked away... and no one may see it until the year twenty-one oh three. [curious] What is it?",
+  "Friday, November twenty-second, nineteen sixty-three. Fort Worth, Texas. It was raining. Kennedy was on a two-day trip to win back Texas before the next election.",
+  "In his hotel room, he saw the morning paper. A full-page ad, framed in black, attacked him. He told his wife Jackie: [dryly] we're heading into nut country today.",
+  "Then, his aides later wrote, he said it. [serious] If anyone really wanted to shoot the president, it would not be hard. A high building... a rifle... and nobody could stop it.",
+  "Before noon, Air Force One landed in Dallas. And the sun came out. [curious] Why did that matter so much?",
+  "Here is your guess. The president's car had a clear plastic roof. Why was it left off that day? A... it was too hot. B... the rain had stopped. C... it was broken. Comment your answer.",
+  "The answer is B. His aide had said: if it is not raining, take the bubble top off. Kennedy wanted the crowds to see him. [serious] And the roof was not even bulletproof.",
+  "Huge crowds lined the streets. In the front seat, the Texas governor's wife turned around and smiled: [warmly] Mr. President, you can't say Dallas doesn't love you.",
+  "[serious] At twelve thirty, the car slowed for a sharp turn, past a brick building called the Texas School Book Depository. [pause] Shots rang out from a sixth-floor window.",
+  "The car raced to Parkland Hospital. At one P M, John F. Kennedy was declared dead. [softly] He was forty-six years old.",
+  "Within ninety minutes, police arrested a twenty-four-year-old named Lee Harvey Oswald. He said he was just a patsy. Two days later, he was shot dead on live TV... before any trial.",
+  "Back at the airport, Lyndon Johnson took the oath on board Air Force One. Jackie stood beside him, still in her pink suit... [softly] stained with her husband's blood.",
+  "People begged her to change. She refused. [firmly] Let them see what they've done.",
+  "Remember the thing locked away until twenty-one oh three? [serious] It is that suit. Never cleaned. Sealed in a box in a government vault near Washington. Her daughter gave it on one condition: no one sees it for a hundred years.",
+  "Kennedy's death froze America. Twenty-two years earlier, another morning did too. Follow, every story here is true, and watch the final hours of Pearl Harbor."
+ ],
+ "spoken": {
+  "2103": "twenty one oh three",
+  "2103?": "twenty one oh three",
+  "22nd": "twenty second",
+  "1963": "nineteen sixty three",
+  "12:30": "twelve thirty",
+  "1": "one",
+  "PM": "p m",
+  "46": "forty six",
+  "24-year-old": "twenty four year old"
+ },
+ "structure": {
+  "series": "FINAL HOURS #12 · JFK (22 Nov 1963)",
+  "oneLiner": "On the morning he died, JFK said how easy it would be to shoot a president.",
+  "hook": "On the morning he died, President Kennedy said how easy it would be to shoot a president.",
+  "hookCheck": {
+   "simple": "one idea, 17 everyday words, no date first",
+   "stakes": "a president's life",
+   "subject": "'President Kennedy' spoken in the first 2 s; frame 1 = PD photo of JFK in Dallas + HE SAW IT COMING.",
+   "curiosityGap": "he predicted it? and what is locked away until 2103? (master loop, closes at line 14)"
+  },
+  "bigQuestion": "What from that day is still locked away until 2103?",
+  "masterLoop": {"opens": 1, "question": "What is locked away until 2103?", "closes": 14},
+  "loops": [
+   {"opens": 3, "question": "What did he say that morning?", "closes": 4},
+   {"opens": 5, "question": "Why did the sun coming out matter?", "closes": 7},
+   {"opens": 6, "question": "Quiz: why was the roof left off?", "closes": 7},
+   {"opens": 9, "question": "Who fired?", "closes": 11},
+   {"opens": 11, "question": "Oswald killed before any trial: what really happened?", "closes": "open (CTA mood) - Warren Commission mentioned in fact notes only"},
+   {"opens": 12, "question": "Why would she keep the stained suit on?", "closes": 13},
+   {"opens": 15, "question": "Pearl Harbor's final hours", "closes": "next Short (Pearl Harbor FINAL HOURS #11)"}
+  ],
+  "quiz": {
+   "line": 6,
+   "question": "Why was the clear plastic roof left off that day?",
+   "options": ["It was too hot", "The rain had stopped", "It was broken"],
+   "answer": "B"
+  },
+  "pinnedComment": "🧩 Quiz: how old was John F. Kennedy when he died? A) 46 B) 52 C) 61. Answer before the end 👇",
+  "rehooks": [5, 6, 9, 14],
+  "payoff": "Line 14: the locked-away thing is Jackie's pink suit, never cleaned, sealed until 2103.",
+  "cta": "Pearl Harbor FINAL HOURS #11 (another day that froze America, 22 years earlier).",
+  "fiveW1H": {
+   "who": "John F. Kennedy, Jackie Kennedy, Lee Harvey Oswald, Lyndon Johnson",
+   "what": "the last day and assassination of JFK",
+   "when": "Friday 22 Nov 1963 (Oswald killed 24 Nov)",
+   "where": "Fort Worth -> Love Field -> Dealey Plaza, Dallas -> Parkland -> Air Force One",
+   "why": "Texas political trip ahead of 1964; bubble top off because the rain stopped",
+   "how": "shots from the 6th floor of the Texas School Book Depository (Warren Commission)"
+  },
+  "factNotes": [
+   "Rain in Fort Worth that morning; Kennedy spoke outside the Hotel Texas, then at the Chamber of Commerce breakfast (JFK Library).",
+   "Dallas Morning News black-bordered full-page ad 'Welcome Mr. Kennedy'; 'We're heading into nut country today' (Manchester, The Death of a President; Biography.com).",
+   "Kennedy told O'Donnell and Jackie that if anybody really wanted to shoot the president it was not a very difficult job: a high building and a telescopic rifle (O'Donnell & Powers; Manchester). Warren Report ch. 8: the President himself had mentioned the danger from a concealed sniper that morning. Script says 'his aides later wrote'.",
+   "Air Force One landed at Love Field ~11:38-11:40 AM; skies had cleared. O'Donnell's instruction: if the weather is clear, the bubble top off; Secret Service removed it after downtown reported clear (Warren testimony; PBS NewsHour). The bubble top was not bulletproof.",
+   "Nellie Connally: 'Mr. President, you can't say Dallas doesn't love you' just before the turn onto Elm St.",
+   "12:30 PM shots from the 6th-floor SE window of the Texas School Book Depository (Warren Commission). Car slowed for the sharp left turn onto Elm. No wounds or the moment itself shown.",
+   "Parkland Hospital; pronounced dead 1:00 PM CST; aged 46.",
+   "Oswald (24) arrested ~1:50 PM at the Texas Theatre; 'I'm just a patsy'; shot by Jack Ruby on 24 Nov in the Dallas police basement on live TV. The police officer killed in Oak Cliff is not named.",
+   "LBJ sworn in aboard Air Force One at Love Field, 2:38 PM, by Judge Sarah Hughes; Jackie beside him in the pink suit (Cecil Stoughton photo). 'Let them see what they've done' (her words as reported, incl. Lady Bird Johnson's diary).",
+   "Suit at the National Archives, College Park, Maryland; never cleaned; deed of gift by Caroline Kennedy (2003) bars public display until 2103.",
+   "Pearl Harbor 7 Dec 1941 -> 22 Nov 1963 = 22 years."
+  ]
+ }
+}

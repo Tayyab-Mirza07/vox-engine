@@ -1,0 +1,2605 @@
+{
+ "total": 154.939,
+ "lines": [
+  {
+   "index": 0,
+   "file": "jfk/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.486,
+   "sentences": [
+    {
+     "text": "On the morning he died, President Kennedy said how easy it would be to shoot a president.",
+     "start": 0.43,
+     "end": 5.4,
+     "words": [
+      {
+       "w": "On",
+       "start": 0.43,
+       "end": 0.604
+      },
+      {
+       "w": "the",
+       "start": 0.604,
+       "end": 0.827
+      },
+      {
+       "w": "morning",
+       "start": 0.827,
+       "end": 1.248
+      },
+      {
+       "w": "he",
+       "start": 1.248,
+       "end": 1.421
+      },
+      {
+       "w": "died,",
+       "start": 1.421,
+       "end": 1.694
+      },
+      {
+       "w": "President",
+       "start": 1.924,
+       "end": 2.438
+      },
+      {
+       "w": "Kennedy",
+       "start": 2.438,
+       "end": 2.854
+      },
+      {
+       "w": "said",
+       "start": 2.854,
+       "end": 3.123
+      },
+      {
+       "w": "how",
+       "start": 3.123,
+       "end": 3.344
+      },
+      {
+       "w": "easy",
+       "start": 3.344,
+       "end": 3.613
+      },
+      {
+       "w": "it",
+       "start": 3.613,
+       "end": 3.784
+      },
+      {
+       "w": "would",
+       "start": 3.784,
+       "end": 4.102
+      },
+      {
+       "w": "be",
+       "start": 4.102,
+       "end": 4.274
+      },
+      {
+       "w": "to",
+       "start": 4.274,
+       "end": 4.445
+      },
+      {
+       "w": "shoot",
+       "start": 4.445,
+       "end": 4.763
+      },
+      {
+       "w": "a",
+       "start": 4.763,
+       "end": 4.886
+      },
+      {
+       "w": "president.",
+       "start": 4.886,
+       "end": 5.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "jfk/vo/line1.mp3",
+   "start": 5.836,
+   "dur": 10.162,
+   "sentences": [
+    {
+     "text": "Hours later, in Dallas, it happened.",
+     "start": 5.836,
+     "end": 7.672,
+     "words": [
+      {
+       "w": "Hours",
+       "start": 5.836,
+       "end": 6.275
+      },
+      {
+       "w": "later,",
+       "start": 6.275,
+       "end": 6.714
+      },
+      {
+       "w": "in",
+       "start": 6.889,
+       "end": 6.933
+      },
+      {
+       "w": "Dallas,",
+       "start": 6.933,
+       "end": 7.027
+      },
+      {
+       "w": "it",
+       "start": 7.027,
+       "end": 7.2
+      },
+      {
+       "w": "happened.",
+       "start": 7.2,
+       "end": 7.672
+      }
+     ]
+    },
+    {
+     "text": "But one thing from that day is still locked away, and no one may see it until the year 2103.",
+     "start": 7.969,
+     "end": 14.963,
+     "words": [
+      {
+       "w": "But",
+       "start": 7.969,
+       "end": 8.017
+      },
+      {
+       "w": "one",
+       "start": 8.017,
+       "end": 8.065
+      },
+      {
+       "w": "thing",
+       "start": 8.065,
+       "end": 8.135
+      },
+      {
+       "w": "from",
+       "start": 8.135,
+       "end": 8.193
+      },
+      {
+       "w": "that",
+       "start": 8.193,
+       "end": 8.252
+      },
+      {
+       "w": "day",
+       "start": 8.252,
+       "end": 8.3
+      },
+      {
+       "w": "is",
+       "start": 8.3,
+       "end": 8.338
+      },
+      {
+       "w": "still",
+       "start": 8.338,
+       "end": 8.407
+      },
+      {
+       "w": "locked",
+       "start": 8.407,
+       "end": 8.487
+      },
+      {
+       "w": "away,",
+       "start": 8.487,
+       "end": 8.546
+      },
+      {
+       "w": "and",
+       "start": 8.778,
+       "end": 9.25
+      },
+      {
+       "w": "no",
+       "start": 9.25,
+       "end": 9.617
+      },
+      {
+       "w": "one",
+       "start": 9.617,
+       "end": 10.089
+      },
+      {
+       "w": "may",
+       "start": 10.089,
+       "end": 10.56
+      },
+      {
+       "w": "see",
+       "start": 10.56,
+       "end": 11.032
+      },
+      {
+       "w": "it",
+       "start": 11.032,
+       "end": 11.399
+      },
+      {
+       "w": "until",
+       "start": 11.399,
+       "end": 12.08
+      },
+      {
+       "w": "the",
+       "start": 12.08,
+       "end": 12.552
+      },
+      {
+       "w": "year",
+       "start": 12.552,
+       "end": 13.129
+      },
+      {
+       "w": "2103.",
+       "start": 13.129,
+       "end": 14.963
+      }
+     ]
+    },
+    {
+     "text": "What is it?",
+     "start": 15.186,
+     "end": 15.756,
+     "words": [
+      {
+       "w": "What",
+       "start": 15.186,
+       "end": 15.437
+      },
+      {
+       "w": "is",
+       "start": 15.437,
+       "end": 15.596
+      },
+      {
+       "w": "it?",
+       "start": 15.596,
+       "end": 15.756
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "jfk/vo/line2.mp3",
+   "start": 16.097,
+   "dur": 10.214,
+   "sentences": [
+    {
+     "text": "Friday, November 22nd, 1963.",
+     "start": 16.097,
+     "end": 19.44,
+     "words": [
+      {
+       "w": "Friday,",
+       "start": 16.097,
+       "end": 16.64
+      },
+      {
+       "w": "November",
+       "start": 16.869,
+       "end": 17.353
+      },
+      {
+       "w": "22nd,",
+       "start": 17.353,
+       "end": 18.041
+      },
+      {
+       "w": "1963.",
+       "start": 18.216,
+       "end": 19.44
+      }
+     ]
+    },
+    {
+     "text": "Fort Worth, Texas.",
+     "start": 19.681,
+     "end": 20.862,
+     "words": [
+      {
+       "w": "Fort",
+       "start": 19.681,
+       "end": 20.032
+      },
+      {
+       "w": "Worth,",
+       "start": 20.032,
+       "end": 20.447
+      },
+      {
+       "w": "Texas.",
+       "start": 20.447,
+       "end": 20.862
+      }
+     ]
+    },
+    {
+     "text": "It was raining.",
+     "start": 21.074,
+     "end": 21.863,
+     "words": [
+      {
+       "w": "It",
+       "start": 21.074,
+       "end": 21.241
+      },
+      {
+       "w": "was",
+       "start": 21.241,
+       "end": 21.456
+      },
+      {
+       "w": "raining.",
+       "start": 21.456,
+       "end": 21.863
+      }
+     ]
+    },
+    {
+     "text": "Kennedy was on a two-day trip to win back Texas before the next election.",
+     "start": 22.063,
+     "end": 26.068,
+     "words": [
+      {
+       "w": "Kennedy",
+       "start": 22.063,
+       "end": 22.494
+      },
+      {
+       "w": "was",
+       "start": 22.494,
+       "end": 22.722
+      },
+      {
+       "w": "on",
+       "start": 22.722,
+       "end": 22.9
+      },
+      {
+       "w": "a",
+       "start": 22.9,
+       "end": 23.026
+      },
+      {
+       "w": "two-day",
+       "start": 23.026,
+       "end": 23.406
+      },
+      {
+       "w": "trip",
+       "start": 23.406,
+       "end": 23.685
+      },
+      {
+       "w": "to",
+       "start": 23.685,
+       "end": 23.863
+      },
+      {
+       "w": "win",
+       "start": 23.863,
+       "end": 24.091
+      },
+      {
+       "w": "back",
+       "start": 24.091,
+       "end": 24.37
+      },
+      {
+       "w": "Texas",
+       "start": 24.37,
+       "end": 24.699
+      },
+      {
+       "w": "before",
+       "start": 24.699,
+       "end": 25.079
+      },
+      {
+       "w": "the",
+       "start": 25.079,
+       "end": 25.308
+      },
+      {
+       "w": "next",
+       "start": 25.308,
+       "end": 25.586
+      },
+      {
+       "w": "election.",
+       "start": 25.586,
+       "end": 26.068
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "jfk/vo/line3.mp3",
+   "start": 26.411,
+   "dur": 9.874,
+   "sentences": [
+    {
+     "text": "In his hotel room, he saw the morning paper.",
+     "start": 26.411,
+     "end": 29.03,
+     "words": [
+      {
+       "w": "In",
+       "start": 26.411,
+       "end": 26.609
+      },
+      {
+       "w": "his",
+       "start": 26.609,
+       "end": 26.863
+      },
+      {
+       "w": "hotel",
+       "start": 26.863,
+       "end": 27.23
+      },
+      {
+       "w": "room,",
+       "start": 27.23,
+       "end": 27.541
+      },
+      {
+       "w": "he",
+       "start": 27.774,
+       "end": 27.934
+      },
+      {
+       "w": "saw",
+       "start": 27.934,
+       "end": 28.139
+      },
+      {
+       "w": "the",
+       "start": 28.139,
+       "end": 28.345
+      },
+      {
+       "w": "morning",
+       "start": 28.345,
+       "end": 28.733
+      },
+      {
+       "w": "paper.",
+       "start": 28.733,
+       "end": 29.03
+      }
+     ]
+    },
+    {
+     "text": "A full-page ad, framed in black, attacked him.",
+     "start": 29.257,
+     "end": 32.426,
+     "words": [
+      {
+       "w": "A",
+       "start": 29.257,
+       "end": 29.441
+      },
+      {
+       "w": "full-page",
+       "start": 29.441,
+       "end": 30.144
+      },
+      {
+       "w": "ad,",
+       "start": 30.144,
+       "end": 30.403
+      },
+      {
+       "w": "framed",
+       "start": 30.554,
+       "end": 30.951
+      },
+      {
+       "w": "in",
+       "start": 30.951,
+       "end": 31.137
+      },
+      {
+       "w": "black,",
+       "start": 31.137,
+       "end": 31.482
+      },
+      {
+       "w": "attacked",
+       "start": 31.482,
+       "end": 32.122
+      },
+      {
+       "w": "him.",
+       "start": 32.122,
+       "end": 32.426
+      }
+     ]
+    },
+    {
+     "text": "He told his wife Jackie: we're heading into nut country today.",
+     "start": 32.659,
+     "end": 35.978,
+     "words": [
+      {
+       "w": "He",
+       "start": 32.659,
+       "end": 32.815
+      },
+      {
+       "w": "told",
+       "start": 32.815,
+       "end": 33.06
+      },
+      {
+       "w": "his",
+       "start": 33.06,
+       "end": 33.261
+      },
+      {
+       "w": "wife",
+       "start": 33.261,
+       "end": 33.507
+      },
+      {
+       "w": "Jackie:",
+       "start": 33.507,
+       "end": 33.842
+      },
+      {
+       "w": "we're",
+       "start": 34.063,
+       "end": 34.333
+      },
+      {
+       "w": "heading",
+       "start": 34.333,
+       "end": 34.75
+      },
+      {
+       "w": "into",
+       "start": 34.75,
+       "end": 35.02
+      },
+      {
+       "w": "nut",
+       "start": 35.02,
+       "end": 35.241
+      },
+      {
+       "w": "country",
+       "start": 35.241,
+       "end": 35.659
+      },
+      {
+       "w": "today.",
+       "start": 35.659,
+       "end": 35.978
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "jfk/vo/line4.mp3",
+   "start": 36.386,
+   "dur": 9.639,
+   "sentences": [
+    {
+     "text": "Then, his aides later wrote, he said it.",
+     "start": 36.386,
+     "end": 38.901,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 36.386,
+       "end": 36.877
+      },
+      {
+       "w": "his",
+       "start": 37.105,
+       "end": 37.291
+      },
+      {
+       "w": "aides",
+       "start": 37.291,
+       "end": 37.56
+      },
+      {
+       "w": "later",
+       "start": 37.56,
+       "end": 37.83
+      },
+      {
+       "w": "wrote,",
+       "start": 37.83,
+       "end": 38.099
+      },
+      {
+       "w": "he",
+       "start": 38.317,
+       "end": 38.481
+      },
+      {
+       "w": "said",
+       "start": 38.481,
+       "end": 38.738
+      },
+      {
+       "w": "it.",
+       "start": 38.738,
+       "end": 38.901
+      }
+     ]
+    },
+    {
+     "text": "If anyone really wanted to shoot the president, it would not be hard.",
+     "start": 39.113,
+     "end": 42.623,
+     "words": [
+      {
+       "w": "If",
+       "start": 39.113,
+       "end": 39.274
+      },
+      {
+       "w": "anyone",
+       "start": 39.274,
+       "end": 39.62
+      },
+      {
+       "w": "really",
+       "start": 39.62,
+       "end": 39.965
+      },
+      {
+       "w": "wanted",
+       "start": 39.965,
+       "end": 40.311
+      },
+      {
+       "w": "to",
+       "start": 40.311,
+       "end": 40.472
+      },
+      {
+       "w": "shoot",
+       "start": 40.472,
+       "end": 40.772
+      },
+      {
+       "w": "the",
+       "start": 40.772,
+       "end": 40.979
+      },
+      {
+       "w": "president,",
+       "start": 40.979,
+       "end": 41.463
+      },
+      {
+       "w": "it",
+       "start": 41.654,
+       "end": 41.799
+      },
+      {
+       "w": "would",
+       "start": 41.799,
+       "end": 42.067
+      },
+      {
+       "w": "not",
+       "start": 42.067,
+       "end": 42.252
+      },
+      {
+       "w": "be",
+       "start": 42.252,
+       "end": 42.397
+      },
+      {
+       "w": "hard.",
+       "start": 42.397,
+       "end": 42.623
+      }
+     ]
+    },
+    {
+     "text": "A high building, a rifle, and nobody could stop it.",
+     "start": 42.832,
+     "end": 45.787,
+     "words": [
+      {
+       "w": "A",
+       "start": 42.832,
+       "end": 42.948
+      },
+      {
+       "w": "high",
+       "start": 42.948,
+       "end": 43.203
+      },
+      {
+       "w": "building,",
+       "start": 43.203,
+       "end": 43.644
+      },
+      {
+       "w": "a",
+       "start": 43.838,
+       "end": 43.996
+      },
+      {
+       "w": "rifle,",
+       "start": 43.996,
+       "end": 44.407
+      },
+      {
+       "w": "and",
+       "start": 44.629,
+       "end": 44.819
+      },
+      {
+       "w": "nobody",
+       "start": 44.819,
+       "end": 45.135
+      },
+      {
+       "w": "could",
+       "start": 45.135,
+       "end": 45.408
+      },
+      {
+       "w": "stop",
+       "start": 45.408,
+       "end": 45.64
+      },
+      {
+       "w": "it.",
+       "start": 45.64,
+       "end": 45.787
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "jfk/vo/line5.mp3",
+   "start": 46.125,
+   "dur": 6.531,
+   "sentences": [
+    {
+     "text": "Before noon, Air Force One landed in Dallas.",
+     "start": 46.125,
+     "end": 49.207,
+     "words": [
+      {
+       "w": "Before",
+       "start": 46.125,
+       "end": 46.631
+      },
+      {
+       "w": "noon,",
+       "start": 46.631,
+       "end": 47.003
+      },
+      {
+       "w": "Air",
+       "start": 47.231,
+       "end": 47.493
+      },
+      {
+       "w": "Force",
+       "start": 47.493,
+       "end": 47.87
+      },
+      {
+       "w": "One",
+       "start": 47.87,
+       "end": 48.132
+      },
+      {
+       "w": "landed",
+       "start": 48.132,
+       "end": 48.568
+      },
+      {
+       "w": "in",
+       "start": 48.568,
+       "end": 48.771
+      },
+      {
+       "w": "Dallas.",
+       "start": 48.771,
+       "end": 49.207
+      }
+     ]
+    },
+    {
+     "text": "And the sun came out.",
+     "start": 49.439,
+     "end": 50.612,
+     "words": [
+      {
+       "w": "And",
+       "start": 49.439,
+       "end": 49.663
+      },
+      {
+       "w": "the",
+       "start": 49.663,
+       "end": 49.888
+      },
+      {
+       "w": "sun",
+       "start": 49.888,
+       "end": 50.113
+      },
+      {
+       "w": "came",
+       "start": 50.113,
+       "end": 50.388
+      },
+      {
+       "w": "out.",
+       "start": 50.388,
+       "end": 50.612
+      }
+     ]
+    },
+    {
+     "text": "Why did that matter so much?",
+     "start": 50.842,
+     "end": 52.381,
+     "words": [
+      {
+       "w": "Why",
+       "start": 50.842,
+       "end": 51.066
+      },
+      {
+       "w": "did",
+       "start": 51.066,
+       "end": 51.289
+      },
+      {
+       "w": "that",
+       "start": 51.289,
+       "end": 51.562
+      },
+      {
+       "w": "matter",
+       "start": 51.562,
+       "end": 51.934
+      },
+      {
+       "w": "so",
+       "start": 51.934,
+       "end": 52.108
+      },
+      {
+       "w": "much?",
+       "start": 52.108,
+       "end": 52.381
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "jfk/vo/line6.mp3",
+   "start": 52.755,
+   "dur": 13.793,
+   "sentences": [
+    {
+     "text": "Here is your guess.",
+     "start": 52.755,
+     "end": 53.805,
+     "words": [
+      {
+       "w": "Here",
+       "start": 52.755,
+       "end": 53.03
+      },
+      {
+       "w": "is",
+       "start": 53.03,
+       "end": 53.205
+      },
+      {
+       "w": "your",
+       "start": 53.205,
+       "end": 53.48
+      },
+      {
+       "w": "guess.",
+       "start": 53.48,
+       "end": 53.805
+      }
+     ]
+    },
+    {
+     "text": "The president's car had a clear plastic roof.",
+     "start": 54.019,
+     "end": 56.629,
+     "words": [
+      {
+       "w": "The",
+       "start": 54.019,
+       "end": 54.264
+      },
+      {
+       "w": "president's",
+       "start": 54.264,
+       "end": 54.889
+      },
+      {
+       "w": "car",
+       "start": 54.889,
+       "end": 55.134
+      },
+      {
+       "w": "had",
+       "start": 55.134,
+       "end": 55.379
+      },
+      {
+       "w": "a",
+       "start": 55.379,
+       "end": 55.514
+      },
+      {
+       "w": "clear",
+       "start": 55.514,
+       "end": 55.868
+      },
+      {
+       "w": "plastic",
+       "start": 55.868,
+       "end": 56.33
+      },
+      {
+       "w": "roof.",
+       "start": 56.33,
+       "end": 56.629
+      }
+     ]
+    },
+    {
+     "text": "Why was it left off that day?",
+     "start": 56.858,
+     "end": 58.361,
+     "words": [
+      {
+       "w": "Why",
+       "start": 56.858,
+       "end": 57.066
+      },
+      {
+       "w": "was",
+       "start": 57.066,
+       "end": 57.274
+      },
+      {
+       "w": "it",
+       "start": 57.274,
+       "end": 57.436
+      },
+      {
+       "w": "left",
+       "start": 57.436,
+       "end": 57.69
+      },
+      {
+       "w": "off",
+       "start": 57.69,
+       "end": 57.898
+      },
+      {
+       "w": "that",
+       "start": 57.898,
+       "end": 58.153
+      },
+      {
+       "w": "day?",
+       "start": 58.153,
+       "end": 58.361
+      }
+     ]
+    },
+    {
+     "text": "A, it was too hot.",
+     "start": 58.585,
+     "end": 60.007,
+     "words": [
+      {
+       "w": "A,",
+       "start": 58.585,
+       "end": 58.908
+      },
+      {
+       "w": "it",
+       "start": 59.113,
+       "end": 59.297
+      },
+      {
+       "w": "was",
+       "start": 59.297,
+       "end": 59.533
+      },
+      {
+       "w": "too",
+       "start": 59.533,
+       "end": 59.77
+      },
+      {
+       "w": "hot.",
+       "start": 59.77,
+       "end": 60.007
+      }
+     ]
+    },
+    {
+     "text": "B, the rain had stopped.",
+     "start": 60.228,
+     "end": 61.939,
+     "words": [
+      {
+       "w": "B,",
+       "start": 60.228,
+       "end": 60.646
+      },
+      {
+       "w": "the",
+       "start": 60.871,
+       "end": 61.08
+      },
+      {
+       "w": "rain",
+       "start": 61.08,
+       "end": 61.336
+      },
+      {
+       "w": "had",
+       "start": 61.336,
+       "end": 61.545
+      },
+      {
+       "w": "stopped.",
+       "start": 61.545,
+       "end": 61.939
+      }
+     ]
+    },
+    {
+     "text": "C, it was broken.",
+     "start": 62.143,
+     "end": 63.579,
+     "words": [
+      {
+       "w": "C,",
+       "start": 62.143,
+       "end": 62.597
+      },
+      {
+       "w": "it",
+       "start": 62.798,
+       "end": 62.974
+      },
+      {
+       "w": "was",
+       "start": 62.974,
+       "end": 63.201
+      },
+      {
+       "w": "broken.",
+       "start": 63.201,
+       "end": 63.579
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 63.787,
+     "end": 64.706,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 63.787,
+       "end": 64.15
+      },
+      {
+       "w": "your",
+       "start": 64.15,
+       "end": 64.385
+      },
+      {
+       "w": "answer.",
+       "start": 64.385,
+       "end": 64.706
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "jfk/vo/line7.mp3",
+   "start": 66.648,
+   "dur": 10.214,
+   "sentences": [
+    {
+     "text": "The answer is B. His aide had said: if it is not raining, take the bubble top off.",
+     "start": 66.648,
+     "end": 72.2,
+     "words": [
+      {
+       "w": "The",
+       "start": 66.648,
+       "end": 66.818
+      },
+      {
+       "w": "answer",
+       "start": 66.818,
+       "end": 67.101
+      },
+      {
+       "w": "is",
+       "start": 67.101,
+       "end": 67.233
+      },
+      {
+       "w": "B.",
+       "start": 67.233,
+       "end": 67.327
+      },
+      {
+       "w": "His",
+       "start": 67.327,
+       "end": 67.497
+      },
+      {
+       "w": "aide",
+       "start": 67.497,
+       "end": 67.705
+      },
+      {
+       "w": "had",
+       "start": 67.705,
+       "end": 67.875
+      },
+      {
+       "w": "said:",
+       "start": 67.875,
+       "end": 68.082
+      },
+      {
+       "w": "if",
+       "start": 68.307,
+       "end": 68.452
+      },
+      {
+       "w": "it",
+       "start": 68.452,
+       "end": 68.598
+      },
+      {
+       "w": "is",
+       "start": 68.598,
+       "end": 68.743
+      },
+      {
+       "w": "not",
+       "start": 68.743,
+       "end": 68.93
+      },
+      {
+       "w": "raining,",
+       "start": 68.93,
+       "end": 69.282
+      },
+      {
+       "w": "take",
+       "start": 69.516,
+       "end": 70.073
+      },
+      {
+       "w": "the",
+       "start": 70.073,
+       "end": 70.529
+      },
+      {
+       "w": "bubble",
+       "start": 70.529,
+       "end": 71.289
+      },
+      {
+       "w": "top",
+       "start": 71.289,
+       "end": 71.745
+      },
+      {
+       "w": "off.",
+       "start": 71.745,
+       "end": 72.2
+      }
+     ]
+    },
+    {
+     "text": "Kennedy wanted the crowds to see him.",
+     "start": 72.42,
+     "end": 74.389,
+     "words": [
+      {
+       "w": "Kennedy",
+       "start": 72.42,
+       "end": 72.833
+      },
+      {
+       "w": "wanted",
+       "start": 72.833,
+       "end": 73.198
+      },
+      {
+       "w": "the",
+       "start": 73.198,
+       "end": 73.417
+      },
+      {
+       "w": "crowds",
+       "start": 73.417,
+       "end": 73.782
+      },
+      {
+       "w": "to",
+       "start": 73.782,
+       "end": 73.952
+      },
+      {
+       "w": "see",
+       "start": 73.952,
+       "end": 74.171
+      },
+      {
+       "w": "him.",
+       "start": 74.171,
+       "end": 74.389
+      }
+     ]
+    },
+    {
+     "text": "And the roof was not even bulletproof.",
+     "start": 74.616,
+     "end": 76.657,
+     "words": [
+      {
+       "w": "And",
+       "start": 74.616,
+       "end": 74.837
+      },
+      {
+       "w": "the",
+       "start": 74.837,
+       "end": 75.058
+      },
+      {
+       "w": "roof",
+       "start": 75.058,
+       "end": 75.329
+      },
+      {
+       "w": "was",
+       "start": 75.329,
+       "end": 75.55
+      },
+      {
+       "w": "not",
+       "start": 75.55,
+       "end": 75.772
+      },
+      {
+       "w": "even",
+       "start": 75.772,
+       "end": 76.042
+      },
+      {
+       "w": "bulletproof.",
+       "start": 76.042,
+       "end": 76.657
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "jfk/vo/line8.mp3",
+   "start": 76.962,
+   "dur": 9.979,
+   "sentences": [
+    {
+     "text": "Huge crowds lined the streets.",
+     "start": 76.962,
+     "end": 79.199,
+     "words": [
+      {
+       "w": "Huge",
+       "start": 76.962,
+       "end": 77.34
+      },
+      {
+       "w": "crowds",
+       "start": 77.34,
+       "end": 77.857
+      },
+      {
+       "w": "lined",
+       "start": 77.857,
+       "end": 78.304
+      },
+      {
+       "w": "the",
+       "start": 78.304,
+       "end": 78.614
+      },
+      {
+       "w": "streets.",
+       "start": 78.614,
+       "end": 79.199
+      }
+     ]
+    },
+    {
+     "text": "In the front seat, the Texas governor's wife turned around and smiled: Mr.",
+     "start": 79.407,
+     "end": 83.291,
+     "words": [
+      {
+       "w": "In",
+       "start": 79.407,
+       "end": 79.545
+      },
+      {
+       "w": "the",
+       "start": 79.545,
+       "end": 79.723
+      },
+      {
+       "w": "front",
+       "start": 79.723,
+       "end": 79.98
+      },
+      {
+       "w": "seat,",
+       "start": 79.98,
+       "end": 80.198
+      },
+      {
+       "w": "the",
+       "start": 80.468,
+       "end": 80.689
+      },
+      {
+       "w": "Texas",
+       "start": 80.689,
+       "end": 81.007
+      },
+      {
+       "w": "governor's",
+       "start": 81.007,
+       "end": 81.522
+      },
+      {
+       "w": "wife",
+       "start": 81.522,
+       "end": 81.792
+      },
+      {
+       "w": "turned",
+       "start": 81.792,
+       "end": 82.159
+      },
+      {
+       "w": "around",
+       "start": 82.159,
+       "end": 82.527
+      },
+      {
+       "w": "and",
+       "start": 82.527,
+       "end": 82.748
+      },
+      {
+       "w": "smiled:",
+       "start": 82.748,
+       "end": 83.115
+      },
+      {
+       "w": "Mr.",
+       "start": 83.115,
+       "end": 83.291
+      }
+     ]
+    },
+    {
+     "text": "President, you can't say Dallas doesn't love you.",
+     "start": 83.508,
+     "end": 86.941,
+     "words": [
+      {
+       "w": "President,",
+       "start": 83.508,
+       "end": 84.576
+      },
+      {
+       "w": "you",
+       "start": 84.763,
+       "end": 85.011
+      },
+      {
+       "w": "can't",
+       "start": 85.011,
+       "end": 85.315
+      },
+      {
+       "w": "say",
+       "start": 85.315,
+       "end": 85.563
+      },
+      {
+       "w": "Dallas",
+       "start": 85.563,
+       "end": 85.976
+      },
+      {
+       "w": "doesn't",
+       "start": 85.976,
+       "end": 86.389
+      },
+      {
+       "w": "love",
+       "start": 86.389,
+       "end": 86.693
+      },
+      {
+       "w": "you.",
+       "start": 86.693,
+       "end": 86.941
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "jfk/vo/line9.mp3",
+   "start": 87.041,
+   "dur": 9.326,
+   "sentences": [
+    {
+     "text": "At 12:30, the car slowed for a sharp turn, past a brick building called the Texas School Book Depository.",
+     "start": 87.041,
+     "end": 93.585,
+     "words": [
+      {
+       "w": "At",
+       "start": 87.041,
+       "end": 87.256
+      },
+      {
+       "w": "12:30,",
+       "start": 87.256,
+       "end": 88.089
+      },
+      {
+       "w": "the",
+       "start": 88.325,
+       "end": 88.559
+      },
+      {
+       "w": "car",
+       "start": 88.559,
+       "end": 88.793
+      },
+      {
+       "w": "slowed",
+       "start": 88.793,
+       "end": 89.182
+      },
+      {
+       "w": "for",
+       "start": 89.182,
+       "end": 89.416
+      },
+      {
+       "w": "a",
+       "start": 89.416,
+       "end": 89.546
+      },
+      {
+       "w": "sharp",
+       "start": 89.546,
+       "end": 89.883
+      },
+      {
+       "w": "turn,",
+       "start": 89.883,
+       "end": 90.169
+      },
+      {
+       "w": "past",
+       "start": 90.439,
+       "end": 90.697
+      },
+      {
+       "w": "a",
+       "start": 90.697,
+       "end": 90.815
+      },
+      {
+       "w": "brick",
+       "start": 90.815,
+       "end": 91.12
+      },
+      {
+       "w": "building",
+       "start": 91.12,
+       "end": 91.566
+      },
+      {
+       "w": "called",
+       "start": 91.566,
+       "end": 91.918
+      },
+      {
+       "w": "the",
+       "start": 91.918,
+       "end": 92.129
+      },
+      {
+       "w": "Texas",
+       "start": 92.129,
+       "end": 92.434
+      },
+      {
+       "w": "School",
+       "start": 92.434,
+       "end": 92.786
+      },
+      {
+       "w": "Book",
+       "start": 92.786,
+       "end": 93.045
+      },
+      {
+       "w": "Depository.",
+       "start": 93.045,
+       "end": 93.585
+      }
+     ]
+    },
+    {
+     "text": "Shots rang out from a sixth-floor window.",
+     "start": 93.825,
+     "end": 96.091,
+     "words": [
+      {
+       "w": "Shots",
+       "start": 93.825,
+       "end": 94.163
+      },
+      {
+       "w": "rang",
+       "start": 94.163,
+       "end": 94.45
+      },
+      {
+       "w": "out",
+       "start": 94.45,
+       "end": 94.684
+      },
+      {
+       "w": "from",
+       "start": 94.684,
+       "end": 94.971
+      },
+      {
+       "w": "a",
+       "start": 94.971,
+       "end": 95.101
+      },
+      {
+       "w": "sixth-floor",
+       "start": 95.101,
+       "end": 95.7
+      },
+      {
+       "w": "window.",
+       "start": 95.7,
+       "end": 96.091
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "jfk/vo/line10.mp3",
+   "start": 96.466,
+   "dur": 7.34,
+   "sentences": [
+    {
+     "text": "The car raced to Parkland Hospital.",
+     "start": 96.466,
+     "end": 98.625,
+     "words": [
+      {
+       "w": "The",
+       "start": 96.466,
+       "end": 96.722
+      },
+      {
+       "w": "car",
+       "start": 96.722,
+       "end": 96.978
+      },
+      {
+       "w": "raced",
+       "start": 96.978,
+       "end": 97.347
+      },
+      {
+       "w": "to",
+       "start": 97.347,
+       "end": 97.545
+      },
+      {
+       "w": "Parkland",
+       "start": 97.545,
+       "end": 98.085
+      },
+      {
+       "w": "Hospital.",
+       "start": 98.085,
+       "end": 98.625
+      }
+     ]
+    },
+    {
+     "text": "At 1 PM, John F. Kennedy was declared dead.",
+     "start": 98.829,
+     "end": 101.716,
+     "words": [
+      {
+       "w": "At",
+       "start": 98.829,
+       "end": 99.096
+      },
+      {
+       "w": "1",
+       "start": 99.096,
+       "end": 99.438
+      },
+      {
+       "w": "PM,",
+       "start": 99.438,
+       "end": 99.705
+      },
+      {
+       "w": "John",
+       "start": 99.926,
+       "end": 100.199
+      },
+      {
+       "w": "F.",
+       "start": 100.199,
+       "end": 100.323
+      },
+      {
+       "w": "Kennedy",
+       "start": 100.323,
+       "end": 100.746
+      },
+      {
+       "w": "was",
+       "start": 100.746,
+       "end": 100.97
+      },
+      {
+       "w": "declared",
+       "start": 100.97,
+       "end": 101.442
+      },
+      {
+       "w": "dead.",
+       "start": 101.442,
+       "end": 101.716
+      }
+     ]
+    },
+    {
+     "text": "He was 46 years old.",
+     "start": 101.954,
+     "end": 103.488,
+     "words": [
+      {
+       "w": "He",
+       "start": 101.954,
+       "end": 102.142
+      },
+      {
+       "w": "was",
+       "start": 102.142,
+       "end": 102.385
+      },
+      {
+       "w": "46",
+       "start": 102.385,
+       "end": 102.896
+      },
+      {
+       "w": "years",
+       "start": 102.896,
+       "end": 103.245
+      },
+      {
+       "w": "old.",
+       "start": 103.245,
+       "end": 103.488
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "jfk/vo/line11.mp3",
+   "start": 103.907,
+   "dur": 11.886,
+   "sentences": [
+    {
+     "text": "Within ninety minutes, police arrested a 24-year-old named Lee Harvey Oswald.",
+     "start": 103.907,
+     "end": 108.93,
+     "words": [
+      {
+       "w": "Within",
+       "start": 103.907,
+       "end": 104.297
+      },
+      {
+       "w": "ninety",
+       "start": 104.297,
+       "end": 104.686
+      },
+      {
+       "w": "minutes,",
+       "start": 104.686,
+       "end": 105.128
+      },
+      {
+       "w": "police",
+       "start": 105.312,
+       "end": 105.736
+      },
+      {
+       "w": "arrested",
+       "start": 105.736,
+       "end": 106.273
+      },
+      {
+       "w": "a",
+       "start": 106.273,
+       "end": 106.415
+      },
+      {
+       "w": "24-year-old",
+       "start": 106.415,
+       "end": 107.46
+      },
+      {
+       "w": "named",
+       "start": 107.46,
+       "end": 107.828
+      },
+      {
+       "w": "Lee",
+       "start": 107.828,
+       "end": 108.082
+      },
+      {
+       "w": "Harvey",
+       "start": 108.082,
+       "end": 108.506
+      },
+      {
+       "w": "Oswald.",
+       "start": 108.506,
+       "end": 108.93
+      }
+     ]
+    },
+    {
+     "text": "He said he was just a patsy.",
+     "start": 109.157,
+     "end": 110.777,
+     "words": [
+      {
+       "w": "He",
+       "start": 109.157,
+       "end": 109.337
+      },
+      {
+       "w": "said",
+       "start": 109.337,
+       "end": 109.62
+      },
+      {
+       "w": "he",
+       "start": 109.62,
+       "end": 109.799
+      },
+      {
+       "w": "was",
+       "start": 109.799,
+       "end": 110.031
+      },
+      {
+       "w": "just",
+       "start": 110.031,
+       "end": 110.314
+      },
+      {
+       "w": "a",
+       "start": 110.314,
+       "end": 110.442
+      },
+      {
+       "w": "patsy.",
+       "start": 110.442,
+       "end": 110.777
+      }
+     ]
+    },
+    {
+     "text": "Two days later, he was shot dead on live TV, before any trial.",
+     "start": 111.016,
+     "end": 115.54,
+     "words": [
+      {
+       "w": "Two",
+       "start": 111.016,
+       "end": 111.229
+      },
+      {
+       "w": "days",
+       "start": 111.229,
+       "end": 111.488
+      },
+      {
+       "w": "later,",
+       "start": 111.488,
+       "end": 111.795
+      },
+      {
+       "w": "he",
+       "start": 112.082,
+       "end": 112.3
+      },
+      {
+       "w": "was",
+       "start": 112.3,
+       "end": 112.58
+      },
+      {
+       "w": "shot",
+       "start": 112.58,
+       "end": 112.922
+      },
+      {
+       "w": "dead",
+       "start": 112.922,
+       "end": 113.264
+      },
+      {
+       "w": "on",
+       "start": 113.264,
+       "end": 113.482
+      },
+      {
+       "w": "live",
+       "start": 113.482,
+       "end": 113.824
+      },
+      {
+       "w": "TV,",
+       "start": 113.824,
+       "end": 114.041
+      },
+      {
+       "w": "before",
+       "start": 114.269,
+       "end": 114.784
+      },
+      {
+       "w": "any",
+       "start": 114.784,
+       "end": 115.093
+      },
+      {
+       "w": "trial.",
+       "start": 115.093,
+       "end": 115.54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "jfk/vo/line12.mp3",
+   "start": 115.892,
+   "dur": 9.352,
+   "sentences": [
+    {
+     "text": "Back at the airport, Lyndon Johnson took the oath on board Air Force One.",
+     "start": 115.892,
+     "end": 120.111,
+     "words": [
+      {
+       "w": "Back",
+       "start": 115.892,
+       "end": 116.149
+      },
+      {
+       "w": "at",
+       "start": 116.149,
+       "end": 116.312
+      },
+      {
+       "w": "the",
+       "start": 116.312,
+       "end": 116.521
+      },
+      {
+       "w": "airport,",
+       "start": 116.521,
+       "end": 116.917
+      },
+      {
+       "w": "Lyndon",
+       "start": 117.15,
+       "end": 117.539
+      },
+      {
+       "w": "Johnson",
+       "start": 117.539,
+       "end": 117.981
+      },
+      {
+       "w": "took",
+       "start": 117.981,
+       "end": 118.267
+      },
+      {
+       "w": "the",
+       "start": 118.267,
+       "end": 118.5
+      },
+      {
+       "w": "oath",
+       "start": 118.5,
+       "end": 118.786
+      },
+      {
+       "w": "on",
+       "start": 118.786,
+       "end": 118.968
+      },
+      {
+       "w": "board",
+       "start": 118.968,
+       "end": 119.306
+      },
+      {
+       "w": "Air",
+       "start": 119.306,
+       "end": 119.539
+      },
+      {
+       "w": "Force",
+       "start": 119.539,
+       "end": 119.877
+      },
+      {
+       "w": "One.",
+       "start": 119.877,
+       "end": 120.111
+      }
+     ]
+    },
+    {
+     "text": "Jackie stood beside him, still in her pink suit, stained with her husband's blood.",
+     "start": 120.329,
+     "end": 124.982,
+     "words": [
+      {
+       "w": "Jackie",
+       "start": 120.329,
+       "end": 120.715
+      },
+      {
+       "w": "stood",
+       "start": 120.715,
+       "end": 121.049
+      },
+      {
+       "w": "beside",
+       "start": 121.049,
+       "end": 121.435
+      },
+      {
+       "w": "him,",
+       "start": 121.435,
+       "end": 121.667
+      },
+      {
+       "w": "still",
+       "start": 121.892,
+       "end": 122.223
+      },
+      {
+       "w": "in",
+       "start": 122.223,
+       "end": 122.402
+      },
+      {
+       "w": "her",
+       "start": 122.402,
+       "end": 122.631
+      },
+      {
+       "w": "pink",
+       "start": 122.631,
+       "end": 122.912
+      },
+      {
+       "w": "suit,",
+       "start": 122.912,
+       "end": 123.192
+      },
+      {
+       "w": "stained",
+       "start": 123.396,
+       "end": 123.787
+      },
+      {
+       "w": "with",
+       "start": 123.787,
+       "end": 124.039
+      },
+      {
+       "w": "her",
+       "start": 124.039,
+       "end": 124.246
+      },
+      {
+       "w": "husband's",
+       "start": 124.246,
+       "end": 124.683
+      },
+      {
+       "w": "blood.",
+       "start": 124.683,
+       "end": 124.982
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "jfk/vo/line13.mp3",
+   "start": 125.344,
+   "dur": 4.989,
+   "sentences": [
+    {
+     "text": "People begged her to change.",
+     "start": 125.344,
+     "end": 127.132,
+     "words": [
+      {
+       "w": "People",
+       "start": 125.344,
+       "end": 125.784
+      },
+      {
+       "w": "begged",
+       "start": 125.784,
+       "end": 126.224
+      },
+      {
+       "w": "her",
+       "start": 126.224,
+       "end": 126.487
+      },
+      {
+       "w": "to",
+       "start": 126.487,
+       "end": 126.692
+      },
+      {
+       "w": "change.",
+       "start": 126.692,
+       "end": 127.132
+      }
+     ]
+    },
+    {
+     "text": "She refused.",
+     "start": 127.35,
+     "end": 128.278,
+     "words": [
+      {
+       "w": "She",
+       "start": 127.35,
+       "end": 127.672
+      },
+      {
+       "w": "refused.",
+       "start": 127.672,
+       "end": 128.278
+      }
+     ]
+    },
+    {
+     "text": "Let them see what they've done.",
+     "start": 128.504,
+     "end": 130.334,
+     "words": [
+      {
+       "w": "Let",
+       "start": 128.504,
+       "end": 128.753
+      },
+      {
+       "w": "them",
+       "start": 128.753,
+       "end": 129.058
+      },
+      {
+       "w": "see",
+       "start": 129.058,
+       "end": 129.308
+      },
+      {
+       "w": "what",
+       "start": 129.308,
+       "end": 129.613
+      },
+      {
+       "w": "they've",
+       "start": 129.613,
+       "end": 130.029
+      },
+      {
+       "w": "done.",
+       "start": 130.029,
+       "end": 130.334
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "jfk/vo/line14.mp3",
+   "start": 130.434,
+   "dur": 12.617,
+   "sentences": [
+    {
+     "text": "Remember the thing locked away until 2103?",
+     "start": 130.434,
+     "end": 133.165,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 130.434,
+       "end": 130.885
+      },
+      {
+       "w": "the",
+       "start": 130.885,
+       "end": 131.099
+      },
+      {
+       "w": "thing",
+       "start": 131.099,
+       "end": 131.408
+      },
+      {
+       "w": "locked",
+       "start": 131.408,
+       "end": 131.764
+      },
+      {
+       "w": "away",
+       "start": 131.764,
+       "end": 132.025
+      },
+      {
+       "w": "until",
+       "start": 132.025,
+       "end": 132.334
+      },
+      {
+       "w": "2103?",
+       "start": 132.334,
+       "end": 133.165
+      }
+     ]
+    },
+    {
+     "text": "It is that suit.",
+     "start": 133.383,
+     "end": 134.395,
+     "words": [
+      {
+       "w": "It",
+       "start": 133.383,
+       "end": 133.58
+      },
+      {
+       "w": "is",
+       "start": 133.58,
+       "end": 133.777
+      },
+      {
+       "w": "that",
+       "start": 133.777,
+       "end": 134.086
+      },
+      {
+       "w": "suit.",
+       "start": 134.086,
+       "end": 134.395
+      }
+     ]
+    },
+    {
+     "text": "Never cleaned.",
+     "start": 134.598,
+     "end": 135.439,
+     "words": [
+      {
+       "w": "Never",
+       "start": 134.598,
+       "end": 134.962
+      },
+      {
+       "w": "cleaned.",
+       "start": 134.962,
+       "end": 135.439
+      }
+     ]
+    },
+    {
+     "text": "Sealed in a box in a government vault near Washington.",
+     "start": 135.654,
+     "end": 138.375,
+     "words": [
+      {
+       "w": "Sealed",
+       "start": 135.654,
+       "end": 136
+      },
+      {
+       "w": "in",
+       "start": 136,
+       "end": 136.161
+      },
+      {
+       "w": "a",
+       "start": 136.161,
+       "end": 136.276
+      },
+      {
+       "w": "box",
+       "start": 136.276,
+       "end": 136.484
+      },
+      {
+       "w": "in",
+       "start": 136.484,
+       "end": 136.645
+      },
+      {
+       "w": "a",
+       "start": 136.645,
+       "end": 136.761
+      },
+      {
+       "w": "government",
+       "start": 136.761,
+       "end": 137.291
+      },
+      {
+       "w": "vault",
+       "start": 137.291,
+       "end": 137.591
+      },
+      {
+       "w": "near",
+       "start": 137.591,
+       "end": 137.845
+      },
+      {
+       "w": "Washington.",
+       "start": 137.845,
+       "end": 138.375
+      }
+     ]
+    },
+    {
+     "text": "Her daughter gave it on one condition: no one sees it for a hundred years.",
+     "start": 138.604,
+     "end": 142.824,
+     "words": [
+      {
+       "w": "Her",
+       "start": 138.604,
+       "end": 138.805
+      },
+      {
+       "w": "daughter",
+       "start": 138.805,
+       "end": 139.229
+      },
+      {
+       "w": "gave",
+       "start": 139.229,
+       "end": 139.475
+      },
+      {
+       "w": "it",
+       "start": 139.475,
+       "end": 139.631
+      },
+      {
+       "w": "on",
+       "start": 139.631,
+       "end": 139.788
+      },
+      {
+       "w": "one",
+       "start": 139.788,
+       "end": 139.989
+      },
+      {
+       "w": "condition:",
+       "start": 139.989,
+       "end": 140.458
+      },
+      {
+       "w": "no",
+       "start": 140.677,
+       "end": 140.87
+      },
+      {
+       "w": "one",
+       "start": 140.87,
+       "end": 141.118
+      },
+      {
+       "w": "sees",
+       "start": 141.118,
+       "end": 141.421
+      },
+      {
+       "w": "it",
+       "start": 141.421,
+       "end": 141.613
+      },
+      {
+       "w": "for",
+       "start": 141.613,
+       "end": 141.861
+      },
+      {
+       "w": "a",
+       "start": 141.861,
+       "end": 141.999
+      },
+      {
+       "w": "hundred",
+       "start": 141.999,
+       "end": 142.467
+      },
+      {
+       "w": "years.",
+       "start": 142.467,
+       "end": 142.824
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "jfk/vo/line15.mp3",
+   "start": 143.151,
+   "dur": 10.789,
+   "sentences": [
+    {
+     "text": "Kennedy's death froze America.",
+     "start": 143.151,
+     "end": 145.373,
+     "words": [
+      {
+       "w": "Kennedy's",
+       "start": 143.151,
+       "end": 143.832
+      },
+      {
+       "w": "death",
+       "start": 143.832,
+       "end": 144.298
+      },
+      {
+       "w": "froze",
+       "start": 144.298,
+       "end": 144.763
+      },
+      {
+       "w": "America.",
+       "start": 144.763,
+       "end": 145.373
+      }
+     ]
+    },
+    {
+     "text": "Twenty-two years earlier, another morning did too.",
+     "start": 145.588,
+     "end": 148.517,
+     "words": [
+      {
+       "w": "Twenty-two",
+       "start": 145.588,
+       "end": 146.121
+      },
+      {
+       "w": "years",
+       "start": 146.121,
+       "end": 146.452
+      },
+      {
+       "w": "earlier,",
+       "start": 146.452,
+       "end": 146.883
+      },
+      {
+       "w": "another",
+       "start": 147.109,
+       "end": 147.569
+      },
+      {
+       "w": "morning",
+       "start": 147.569,
+       "end": 148.029
+      },
+      {
+       "w": "did",
+       "start": 148.029,
+       "end": 148.273
+      },
+      {
+       "w": "too.",
+       "start": 148.273,
+       "end": 148.517
+      }
+     ]
+    },
+    {
+     "text": "Follow, every story here is true, and watch the final hours of Pearl Harbor.",
+     "start": 148.73,
+     "end": 153.692,
+     "words": [
+      {
+       "w": "Follow,",
+       "start": 148.73,
+       "end": 149.215
+      },
+      {
+       "w": "every",
+       "start": 149.441,
+       "end": 149.828
+      },
+      {
+       "w": "story",
+       "start": 149.828,
+       "end": 150.215
+      },
+      {
+       "w": "here",
+       "start": 150.215,
+       "end": 150.543
+      },
+      {
+       "w": "is",
+       "start": 150.543,
+       "end": 150.751
+      },
+      {
+       "w": "true,",
+       "start": 150.751,
+       "end": 151.079
+      },
+      {
+       "w": "and",
+       "start": 151.283,
+       "end": 151.518
+      },
+      {
+       "w": "watch",
+       "start": 151.518,
+       "end": 151.859
+      },
+      {
+       "w": "the",
+       "start": 151.859,
+       "end": 152.095
+      },
+      {
+       "w": "final",
+       "start": 152.095,
+       "end": 152.435
+      },
+      {
+       "w": "hours",
+       "start": 152.435,
+       "end": 152.776
+      },
+      {
+       "w": "of",
+       "start": 152.776,
+       "end": 152.959
+      },
+      {
+       "w": "Pearl",
+       "start": 152.959,
+       "end": 153.299
+      },
+      {
+       "w": "Harbor.",
+       "start": 153.299,
+       "end": 153.692
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

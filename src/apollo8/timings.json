@@ -1,0 +1,2444 @@
+{
+ "total": 150.211,
+ "lines": [
+  {
+   "index": 0,
+   "file": "apollo8/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 6.348,
+   "sentences": [
+    {
+     "text": "On Christmas Eve, three men flew behind the Moon.",
+     "start": 0.25,
+     "end": 3.575,
+     "words": [
+      {
+       "w": "On",
+       "start": 0.25,
+       "end": 0.488
+      },
+      {
+       "w": "Christmas",
+       "start": 0.488,
+       "end": 1.202
+      },
+      {
+       "w": "Eve,",
+       "start": 1.202,
+       "end": 1.508
+      },
+      {
+       "w": "three",
+       "start": 1.734,
+       "end": 2.086
+      },
+      {
+       "w": "men",
+       "start": 2.086,
+       "end": 2.33
+      },
+      {
+       "w": "flew",
+       "start": 2.33,
+       "end": 2.627
+      },
+      {
+       "w": "behind",
+       "start": 2.627,
+       "end": 3.033
+      },
+      {
+       "w": "the",
+       "start": 3.033,
+       "end": 3.277
+      },
+      {
+       "w": "Moon.",
+       "start": 3.277,
+       "end": 3.575
+      }
+     ]
+    },
+    {
+     "text": "If one engine failed, they would never come home.",
+     "start": 3.801,
+     "end": 6.598,
+     "words": [
+      {
+       "w": "If",
+       "start": 3.801,
+       "end": 3.986
+      },
+      {
+       "w": "one",
+       "start": 3.986,
+       "end": 4.225
+      },
+      {
+       "w": "engine",
+       "start": 4.225,
+       "end": 4.623
+      },
+      {
+       "w": "failed,",
+       "start": 4.623,
+       "end": 5.02
+      },
+      {
+       "w": "they",
+       "start": 5.232,
+       "end": 5.487
+      },
+      {
+       "w": "would",
+       "start": 5.487,
+       "end": 5.788
+      },
+      {
+       "w": "never",
+       "start": 5.788,
+       "end": 6.089
+      },
+      {
+       "w": "come",
+       "start": 6.089,
+       "end": 6.343
+      },
+      {
+       "w": "home.",
+       "start": 6.343,
+       "end": 6.598
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "apollo8/vo/line1.mp3",
+   "start": 6.698,
+   "dur": 7.993,
+   "sentences": [
+    {
+     "text": "No rescue ship.",
+     "start": 6.698,
+     "end": 7.799,
+     "words": [
+      {
+       "w": "No",
+       "start": 6.698,
+       "end": 6.931
+      },
+      {
+       "w": "rescue",
+       "start": 6.931,
+       "end": 7.432
+      },
+      {
+       "w": "ship.",
+       "start": 7.432,
+       "end": 7.799
+      }
+     ]
+    },
+    {
+     "text": "No backup engine.",
+     "start": 8.034,
+     "end": 9.122,
+     "words": [
+      {
+       "w": "No",
+       "start": 8.034,
+       "end": 8.24
+      },
+      {
+       "w": "backup",
+       "start": 8.24,
+       "end": 8.681
+      },
+      {
+       "w": "engine.",
+       "start": 8.681,
+       "end": 9.122
+      }
+     ]
+    },
+    {
+     "text": "And behind the Moon, no radio at all.",
+     "start": 9.366,
+     "end": 11.857,
+     "words": [
+      {
+       "w": "And",
+       "start": 9.366,
+       "end": 9.562
+      },
+      {
+       "w": "behind",
+       "start": 9.562,
+       "end": 9.888
+      },
+      {
+       "w": "the",
+       "start": 9.888,
+       "end": 10.084
+      },
+      {
+       "w": "Moon,",
+       "start": 10.084,
+       "end": 10.324
+      },
+      {
+       "w": "no",
+       "start": 10.545,
+       "end": 10.8
+      },
+      {
+       "w": "radio",
+       "start": 10.8,
+       "end": 11.274
+      },
+      {
+       "w": "at",
+       "start": 11.274,
+       "end": 11.529
+      },
+      {
+       "w": "all.",
+       "start": 11.529,
+       "end": 11.857
+      }
+     ]
+    },
+    {
+     "text": "So would that one engine bring them home?",
+     "start": 12.071,
+     "end": 14.481,
+     "words": [
+      {
+       "w": "So",
+       "start": 12.071,
+       "end": 12.258
+      },
+      {
+       "w": "would",
+       "start": 12.258,
+       "end": 12.606
+      },
+      {
+       "w": "that",
+       "start": 12.606,
+       "end": 12.901
+      },
+      {
+       "w": "one",
+       "start": 12.901,
+       "end": 13.142
+      },
+      {
+       "w": "engine",
+       "start": 13.142,
+       "end": 13.544
+      },
+      {
+       "w": "bring",
+       "start": 13.544,
+       "end": 13.892
+      },
+      {
+       "w": "them",
+       "start": 13.892,
+       "end": 14.186
+      },
+      {
+       "w": "home?",
+       "start": 14.186,
+       "end": 14.481
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "apollo8/vo/line2.mp3",
+   "start": 14.791,
+   "dur": 9.77,
+   "sentences": [
+    {
+     "text": "December 1968.",
+     "start": 14.791,
+     "end": 16.678,
+     "words": [
+      {
+       "w": "December",
+       "start": 14.791,
+       "end": 15.409
+      },
+      {
+       "w": "1968.",
+       "start": 15.409,
+       "end": 16.678
+      }
+     ]
+    },
+    {
+     "text": "Frank Borman, Jim Lovell and Bill Anders were about to become the first people ever to leave Earth and fly to the Moon.",
+     "start": 16.913,
+     "end": 24.365,
+     "words": [
+      {
+       "w": "Frank",
+       "start": 16.913,
+       "end": 17.301
+      },
+      {
+       "w": "Borman,",
+       "start": 17.301,
+       "end": 17.75
+      },
+      {
+       "w": "Jim",
+       "start": 17.919,
+       "end": 18.17
+      },
+      {
+       "w": "Lovell",
+       "start": 18.17,
+       "end": 18.588
+      },
+      {
+       "w": "and",
+       "start": 18.588,
+       "end": 18.839
+      },
+      {
+       "w": "Bill",
+       "start": 18.839,
+       "end": 19.146
+      },
+      {
+       "w": "Anders",
+       "start": 19.146,
+       "end": 19.565
+      },
+      {
+       "w": "were",
+       "start": 19.565,
+       "end": 19.872
+      },
+      {
+       "w": "about",
+       "start": 19.872,
+       "end": 20.235
+      },
+      {
+       "w": "to",
+       "start": 20.235,
+       "end": 20.43
+      },
+      {
+       "w": "become",
+       "start": 20.43,
+       "end": 20.849
+      },
+      {
+       "w": "the",
+       "start": 20.849,
+       "end": 21.1
+      },
+      {
+       "w": "first",
+       "start": 21.1,
+       "end": 21.463
+      },
+      {
+       "w": "people",
+       "start": 21.463,
+       "end": 21.881
+      },
+      {
+       "w": "ever",
+       "start": 21.881,
+       "end": 22.188
+      },
+      {
+       "w": "to",
+       "start": 22.188,
+       "end": 22.383
+      },
+      {
+       "w": "leave",
+       "start": 22.383,
+       "end": 22.746
+      },
+      {
+       "w": "Earth",
+       "start": 22.746,
+       "end": 23.109
+      },
+      {
+       "w": "and",
+       "start": 23.109,
+       "end": 23.36
+      },
+      {
+       "w": "fly",
+       "start": 23.36,
+       "end": 23.611
+      },
+      {
+       "w": "to",
+       "start": 23.611,
+       "end": 23.807
+      },
+      {
+       "w": "the",
+       "start": 23.807,
+       "end": 24.058
+      },
+      {
+       "w": "Moon.",
+       "start": 24.058,
+       "end": 24.365
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "apollo8/vo/line3.mp3",
+   "start": 24.661,
+   "dur": 6.348,
+   "sentences": [
+    {
+     "text": "But they were not supposed to go yet.",
+     "start": 24.661,
+     "end": 26.502,
+     "words": [
+      {
+       "w": "But",
+       "start": 24.661,
+       "end": 24.863
+      },
+      {
+       "w": "they",
+       "start": 24.863,
+       "end": 25.11
+      },
+      {
+       "w": "were",
+       "start": 25.11,
+       "end": 25.357
+      },
+      {
+       "w": "not",
+       "start": 25.357,
+       "end": 25.559
+      },
+      {
+       "w": "supposed",
+       "start": 25.559,
+       "end": 25.985
+      },
+      {
+       "w": "to",
+       "start": 25.985,
+       "end": 26.143
+      },
+      {
+       "w": "go",
+       "start": 26.143,
+       "end": 26.3
+      },
+      {
+       "w": "yet.",
+       "start": 26.3,
+       "end": 26.502
+      }
+     ]
+    },
+    {
+     "text": "Their landing craft was not ready.",
+     "start": 26.714,
+     "end": 28.358,
+     "words": [
+      {
+       "w": "Their",
+       "start": 26.714,
+       "end": 27.003
+      },
+      {
+       "w": "landing",
+       "start": 27.003,
+       "end": 27.381
+      },
+      {
+       "w": "craft",
+       "start": 27.381,
+       "end": 27.67
+      },
+      {
+       "w": "was",
+       "start": 27.67,
+       "end": 27.87
+      },
+      {
+       "w": "not",
+       "start": 27.87,
+       "end": 28.069
+      },
+      {
+       "w": "ready.",
+       "start": 28.069,
+       "end": 28.358
+      }
+     ]
+    },
+    {
+     "text": "So why did NASA send them early?",
+     "start": 28.581,
+     "end": 30.761,
+     "words": [
+      {
+       "w": "So",
+       "start": 28.581,
+       "end": 28.796
+      },
+      {
+       "w": "why",
+       "start": 28.796,
+       "end": 29.072
+      },
+      {
+       "w": "did",
+       "start": 29.072,
+       "end": 29.348
+      },
+      {
+       "w": "NASA",
+       "start": 29.348,
+       "end": 29.686
+      },
+      {
+       "w": "send",
+       "start": 29.686,
+       "end": 30.024
+      },
+      {
+       "w": "them",
+       "start": 30.024,
+       "end": 30.362
+      },
+      {
+       "w": "early?",
+       "start": 30.362,
+       "end": 30.761
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "apollo8/vo/line4.mp3",
+   "start": 31.109,
+   "dur": 9.509,
+   "sentences": [
+    {
+     "text": "Because the Soviets had just flown a spacecraft around the Moon and back, with two tortoises on board.",
+     "start": 31.109,
+     "end": 37.033,
+     "words": [
+      {
+       "w": "Because",
+       "start": 31.109,
+       "end": 31.54
+      },
+      {
+       "w": "the",
+       "start": 31.54,
+       "end": 31.769
+      },
+      {
+       "w": "Soviets",
+       "start": 31.769,
+       "end": 32.201
+      },
+      {
+       "w": "had",
+       "start": 32.201,
+       "end": 32.429
+      },
+      {
+       "w": "just",
+       "start": 32.429,
+       "end": 32.709
+      },
+      {
+       "w": "flown",
+       "start": 32.709,
+       "end": 33.039
+      },
+      {
+       "w": "a",
+       "start": 33.039,
+       "end": 33.166
+      },
+      {
+       "w": "spacecraft",
+       "start": 33.166,
+       "end": 33.75
+      },
+      {
+       "w": "around",
+       "start": 33.75,
+       "end": 34.131
+      },
+      {
+       "w": "the",
+       "start": 34.131,
+       "end": 34.359
+      },
+      {
+       "w": "Moon",
+       "start": 34.359,
+       "end": 34.639
+      },
+      {
+       "w": "and",
+       "start": 34.639,
+       "end": 34.867
+      },
+      {
+       "w": "back,",
+       "start": 34.867,
+       "end": 35.146
+      },
+      {
+       "w": "with",
+       "start": 35.363,
+       "end": 35.665
+      },
+      {
+       "w": "two",
+       "start": 35.665,
+       "end": 35.911
+      },
+      {
+       "w": "tortoises",
+       "start": 35.911,
+       "end": 36.486
+      },
+      {
+       "w": "on",
+       "start": 36.486,
+       "end": 36.677
+      },
+      {
+       "w": "board.",
+       "start": 36.677,
+       "end": 37.033
+      }
+     ]
+    },
+    {
+     "text": "The race was close.",
+     "start": 37.247,
+     "end": 38.378,
+     "words": [
+      {
+       "w": "The",
+       "start": 37.247,
+       "end": 37.489
+      },
+      {
+       "w": "race",
+       "start": 37.489,
+       "end": 37.786
+      },
+      {
+       "w": "was",
+       "start": 37.786,
+       "end": 38.028
+      },
+      {
+       "w": "close.",
+       "start": 38.028,
+       "end": 38.378
+      }
+     ]
+    },
+    {
+     "text": "So NASA changed the plan.",
+     "start": 38.591,
+     "end": 40.395,
+     "words": [
+      {
+       "w": "So",
+       "start": 38.591,
+       "end": 38.82
+      },
+      {
+       "w": "NASA",
+       "start": 38.82,
+       "end": 39.181
+      },
+      {
+       "w": "changed",
+       "start": 39.181,
+       "end": 39.739
+      },
+      {
+       "w": "the",
+       "start": 39.739,
+       "end": 40.034
+      },
+      {
+       "w": "plan.",
+       "start": 40.034,
+       "end": 40.395
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "apollo8/vo/line5.mp3",
+   "start": 40.717,
+   "dur": 10.606,
+   "sentences": [
+    {
+     "text": "On December 21st, the giant Saturn V rocket carried people for the first time.",
+     "start": 40.717,
+     "end": 46.277,
+     "words": [
+      {
+       "w": "On",
+       "start": 40.717,
+       "end": 40.907
+      },
+      {
+       "w": "December",
+       "start": 40.907,
+       "end": 41.422
+      },
+      {
+       "w": "21st,",
+       "start": 41.422,
+       "end": 42.099
+      },
+      {
+       "w": "the",
+       "start": 42.342,
+       "end": 42.6
+      },
+      {
+       "w": "giant",
+       "start": 42.6,
+       "end": 42.974
+      },
+      {
+       "w": "Saturn",
+       "start": 42.974,
+       "end": 43.404
+      },
+      {
+       "w": "V",
+       "start": 43.404,
+       "end": 43.72
+      },
+      {
+       "w": "rocket",
+       "start": 43.72,
+       "end": 44.151
+      },
+      {
+       "w": "carried",
+       "start": 44.151,
+       "end": 44.639
+      },
+      {
+       "w": "people",
+       "start": 44.639,
+       "end": 45.07
+      },
+      {
+       "w": "for",
+       "start": 45.07,
+       "end": 45.329
+      },
+      {
+       "w": "the",
+       "start": 45.329,
+       "end": 45.587
+      },
+      {
+       "w": "first",
+       "start": 45.587,
+       "end": 45.961
+      },
+      {
+       "w": "time.",
+       "start": 45.961,
+       "end": 46.277
+      }
+     ]
+    },
+    {
+     "text": "Three days later, they reached the Moon and slipped behind it.",
+     "start": 46.498,
+     "end": 49.711,
+     "words": [
+      {
+       "w": "Three",
+       "start": 46.498,
+       "end": 46.806
+      },
+      {
+       "w": "days",
+       "start": 46.806,
+       "end": 47.066
+      },
+      {
+       "w": "later,",
+       "start": 47.066,
+       "end": 47.374
+      },
+      {
+       "w": "they",
+       "start": 47.575,
+       "end": 47.82
+      },
+      {
+       "w": "reached",
+       "start": 47.82,
+       "end": 48.198
+      },
+      {
+       "w": "the",
+       "start": 48.198,
+       "end": 48.398
+      },
+      {
+       "w": "Moon",
+       "start": 48.398,
+       "end": 48.643
+      },
+      {
+       "w": "and",
+       "start": 48.643,
+       "end": 48.843
+      },
+      {
+       "w": "slipped",
+       "start": 48.843,
+       "end": 49.221
+      },
+      {
+       "w": "behind",
+       "start": 49.221,
+       "end": 49.555
+      },
+      {
+       "w": "it.",
+       "start": 49.555,
+       "end": 49.711
+      }
+     ]
+    },
+    {
+     "text": "Radio silence.",
+     "start": 49.938,
+     "end": 51.09,
+     "words": [
+      {
+       "w": "Radio",
+       "start": 49.938,
+       "end": 50.437
+      },
+      {
+       "w": "silence.",
+       "start": 50.437,
+       "end": 51.09
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "apollo8/vo/line6.mp3",
+   "start": 51.423,
+   "dur": 9.639,
+   "sentences": [
+    {
+     "text": "Behind the Moon, the engine fired, and they were in orbit.",
+     "start": 51.423,
+     "end": 54.911,
+     "words": [
+      {
+       "w": "Behind",
+       "start": 51.423,
+       "end": 51.824
+      },
+      {
+       "w": "the",
+       "start": 51.824,
+       "end": 52.065
+      },
+      {
+       "w": "Moon,",
+       "start": 52.065,
+       "end": 52.359
+      },
+      {
+       "w": "the",
+       "start": 52.602,
+       "end": 52.861
+      },
+      {
+       "w": "engine",
+       "start": 52.861,
+       "end": 53.293
+      },
+      {
+       "w": "fired,",
+       "start": 53.293,
+       "end": 53.667
+      },
+      {
+       "w": "and",
+       "start": 53.872,
+       "end": 54.055
+      },
+      {
+       "w": "they",
+       "start": 54.055,
+       "end": 54.279
+      },
+      {
+       "w": "were",
+       "start": 54.279,
+       "end": 54.504
+      },
+      {
+       "w": "in",
+       "start": 54.504,
+       "end": 54.646
+      },
+      {
+       "w": "orbit.",
+       "start": 54.646,
+       "end": 54.911
+      }
+     ]
+    },
+    {
+     "text": "The first humans to see the far side with their own eyes.",
+     "start": 55.125,
+     "end": 58.567,
+     "words": [
+      {
+       "w": "The",
+       "start": 55.125,
+       "end": 55.371
+      },
+      {
+       "w": "first",
+       "start": 55.371,
+       "end": 55.726
+      },
+      {
+       "w": "humans",
+       "start": 55.726,
+       "end": 56.136
+      },
+      {
+       "w": "to",
+       "start": 56.136,
+       "end": 56.327
+      },
+      {
+       "w": "see",
+       "start": 56.327,
+       "end": 56.573
+      },
+      {
+       "w": "the",
+       "start": 56.573,
+       "end": 56.819
+      },
+      {
+       "w": "far",
+       "start": 56.819,
+       "end": 57.064
+      },
+      {
+       "w": "side",
+       "start": 57.064,
+       "end": 57.365
+      },
+      {
+       "w": "with",
+       "start": 57.365,
+       "end": 57.665
+      },
+      {
+       "w": "their",
+       "start": 57.665,
+       "end": 58.02
+      },
+      {
+       "w": "own",
+       "start": 58.02,
+       "end": 58.266
+      },
+      {
+       "w": "eyes.",
+       "start": 58.266,
+       "end": 58.567
+      }
+     ]
+    },
+    {
+     "text": "Grey, scarred and empty.",
+     "start": 58.795,
+     "end": 60.768,
+     "words": [
+      {
+       "w": "Grey,",
+       "start": 58.795,
+       "end": 59.188
+      },
+      {
+       "w": "scarred",
+       "start": 59.397,
+       "end": 59.995
+      },
+      {
+       "w": "and",
+       "start": 59.995,
+       "end": 60.311
+      },
+      {
+       "w": "empty.",
+       "start": 60.311,
+       "end": 60.768
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "apollo8/vo/line7.mp3",
+   "start": 61.162,
+   "dur": 4.911,
+   "sentences": [
+    {
+     "text": "Then, on the fourth orbit, they saw something no one had planned to photograph.",
+     "start": 61.162,
+     "end": 66.073,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 61.162,
+       "end": 61.659
+      },
+      {
+       "w": "on",
+       "start": 61.903,
+       "end": 62.064
+      },
+      {
+       "w": "the",
+       "start": 62.064,
+       "end": 62.272
+      },
+      {
+       "w": "fourth",
+       "start": 62.272,
+       "end": 62.618
+      },
+      {
+       "w": "orbit,",
+       "start": 62.618,
+       "end": 62.918
+      },
+      {
+       "w": "they",
+       "start": 63.146,
+       "end": 63.431
+      },
+      {
+       "w": "saw",
+       "start": 63.431,
+       "end": 63.664
+      },
+      {
+       "w": "something",
+       "start": 63.664,
+       "end": 64.208
+      },
+      {
+       "w": "no",
+       "start": 64.208,
+       "end": 64.39
+      },
+      {
+       "w": "one",
+       "start": 64.39,
+       "end": 64.623
+      },
+      {
+       "w": "had",
+       "start": 64.623,
+       "end": 64.856
+      },
+      {
+       "w": "planned",
+       "start": 64.856,
+       "end": 65.296
+      },
+      {
+       "w": "to",
+       "start": 65.296,
+       "end": 65.478
+      },
+      {
+       "w": "photograph.",
+       "start": 65.478,
+       "end": 66.073
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "apollo8/vo/line8.mp3",
+   "start": 66.173,
+   "dur": 9.9,
+   "sentences": [
+    {
+     "text": "The Earth, rising over the Moon.",
+     "start": 66.173,
+     "end": 69.02,
+     "words": [
+      {
+       "w": "The",
+       "start": 66.173,
+       "end": 66.625
+      },
+      {
+       "w": "Earth,",
+       "start": 66.625,
+       "end": 67.278
+      },
+      {
+       "w": "rising",
+       "start": 67.46,
+       "end": 67.969
+      },
+      {
+       "w": "over",
+       "start": 67.969,
+       "end": 68.342
+      },
+      {
+       "w": "the",
+       "start": 68.342,
+       "end": 68.647
+      },
+      {
+       "w": "Moon.",
+       "start": 68.647,
+       "end": 69.02
+      }
+     ]
+    },
+    {
+     "text": "Bill Anders grabbed a camera.",
+     "start": 69.245,
+     "end": 70.908,
+     "words": [
+      {
+       "w": "Bill",
+       "start": 69.245,
+       "end": 69.536
+      },
+      {
+       "w": "Anders",
+       "start": 69.536,
+       "end": 69.932
+      },
+      {
+       "w": "grabbed",
+       "start": 69.932,
+       "end": 70.38
+      },
+      {
+       "w": "a",
+       "start": 70.38,
+       "end": 70.512
+      },
+      {
+       "w": "camera.",
+       "start": 70.512,
+       "end": 70.908
+      }
+     ]
+    },
+    {
+     "text": "That picture, Earthrise, became one of the most famous photographs ever taken.",
+     "start": 71.12,
+     "end": 76.074,
+     "words": [
+      {
+       "w": "That",
+       "start": 71.12,
+       "end": 71.387
+      },
+      {
+       "w": "picture,",
+       "start": 71.387,
+       "end": 71.801
+      },
+      {
+       "w": "Earthrise,",
+       "start": 72.073,
+       "end": 72.767
+      },
+      {
+       "w": "became",
+       "start": 72.965,
+       "end": 73.37
+      },
+      {
+       "w": "one",
+       "start": 73.37,
+       "end": 73.613
+      },
+      {
+       "w": "of",
+       "start": 73.613,
+       "end": 73.803
+      },
+      {
+       "w": "the",
+       "start": 73.803,
+       "end": 74.046
+      },
+      {
+       "w": "most",
+       "start": 74.046,
+       "end": 74.343
+      },
+      {
+       "w": "famous",
+       "start": 74.343,
+       "end": 74.749
+      },
+      {
+       "w": "photographs",
+       "start": 74.749,
+       "end": 75.425
+      },
+      {
+       "w": "ever",
+       "start": 75.425,
+       "end": 75.722
+      },
+      {
+       "w": "taken.",
+       "start": 75.722,
+       "end": 76.074
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "apollo8/vo/line9.mp3",
+   "start": 76.174,
+   "dur": 11.651,
+   "sentences": [
+    {
+     "text": "That night, Christmas Eve, they went live on TV.",
+     "start": 76.174,
+     "end": 79.545,
+     "words": [
+      {
+       "w": "That",
+       "start": 76.174,
+       "end": 76.446
+      },
+      {
+       "w": "night,",
+       "start": 76.446,
+       "end": 76.769
+      },
+      {
+       "w": "Christmas",
+       "start": 77.033,
+       "end": 77.559
+      },
+      {
+       "w": "Eve,",
+       "start": 77.559,
+       "end": 77.784
+      },
+      {
+       "w": "they",
+       "start": 78.006,
+       "end": 78.366
+      },
+      {
+       "w": "went",
+       "start": 78.366,
+       "end": 78.726
+      },
+      {
+       "w": "live",
+       "start": 78.726,
+       "end": 79.086
+      },
+      {
+       "w": "on",
+       "start": 79.086,
+       "end": 79.316
+      },
+      {
+       "w": "TV.",
+       "start": 79.316,
+       "end": 79.545
+      }
+     ]
+    },
+    {
+     "text": "Hundreds of millions of people were watching.",
+     "start": 79.763,
+     "end": 82.272,
+     "words": [
+      {
+       "w": "Hundreds",
+       "start": 79.763,
+       "end": 80.254
+      },
+      {
+       "w": "of",
+       "start": 80.254,
+       "end": 80.435
+      },
+      {
+       "w": "millions",
+       "start": 80.435,
+       "end": 80.927
+      },
+      {
+       "w": "of",
+       "start": 80.927,
+       "end": 81.108
+      },
+      {
+       "w": "people",
+       "start": 81.108,
+       "end": 81.496
+      },
+      {
+       "w": "were",
+       "start": 81.496,
+       "end": 81.78
+      },
+      {
+       "w": "watching.",
+       "start": 81.78,
+       "end": 82.272
+      }
+     ]
+    },
+    {
+     "text": "The crew read from the Book of Genesis, and wished God's blessing on all of you on the good Earth.",
+     "start": 82.493,
+     "end": 87.626,
+     "words": [
+      {
+       "w": "The",
+       "start": 82.493,
+       "end": 82.706
+      },
+      {
+       "w": "crew",
+       "start": 82.706,
+       "end": 82.966
+      },
+      {
+       "w": "read",
+       "start": 82.966,
+       "end": 83.227
+      },
+      {
+       "w": "from",
+       "start": 83.227,
+       "end": 83.488
+      },
+      {
+       "w": "the",
+       "start": 83.488,
+       "end": 83.701
+      },
+      {
+       "w": "Book",
+       "start": 83.701,
+       "end": 83.962
+      },
+      {
+       "w": "of",
+       "start": 83.962,
+       "end": 84.127
+      },
+      {
+       "w": "Genesis,",
+       "start": 84.127,
+       "end": 84.53
+      },
+      {
+       "w": "and",
+       "start": 84.73,
+       "end": 84.937
+      },
+      {
+       "w": "wished",
+       "start": 84.937,
+       "end": 85.281
+      },
+      {
+       "w": "God's",
+       "start": 85.281,
+       "end": 85.534
+      },
+      {
+       "w": "blessing",
+       "start": 85.534,
+       "end": 85.971
+      },
+      {
+       "w": "on",
+       "start": 85.971,
+       "end": 86.132
+      },
+      {
+       "w": "all",
+       "start": 86.132,
+       "end": 86.339
+      },
+      {
+       "w": "of",
+       "start": 86.339,
+       "end": 86.5
+      },
+      {
+       "w": "you",
+       "start": 86.5,
+       "end": 86.707
+      },
+      {
+       "w": "on",
+       "start": 86.707,
+       "end": 86.868
+      },
+      {
+       "w": "the",
+       "start": 86.868,
+       "end": 87.074
+      },
+      {
+       "w": "good",
+       "start": 87.074,
+       "end": 87.327
+      },
+      {
+       "w": "Earth.",
+       "start": 87.327,
+       "end": 87.626
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "apollo8/vo/line10.mp3",
+   "start": 87.924,
+   "dur": 7.889,
+   "sentences": [
+    {
+     "text": "But to get home, that one engine had to fire again.",
+     "start": 88.086,
+     "end": 91.356,
+     "words": [
+      {
+       "w": "But",
+       "start": 88.086,
+       "end": 88.307
+      },
+      {
+       "w": "to",
+       "start": 88.307,
+       "end": 88.478
+      },
+      {
+       "w": "get",
+       "start": 88.478,
+       "end": 88.699
+      },
+      {
+       "w": "home,",
+       "start": 88.699,
+       "end": 88.968
+      },
+      {
+       "w": "that",
+       "start": 89.175,
+       "end": 89.495
+      },
+      {
+       "w": "one",
+       "start": 89.495,
+       "end": 89.757
+      },
+      {
+       "w": "engine",
+       "start": 89.757,
+       "end": 90.193
+      },
+      {
+       "w": "had",
+       "start": 90.193,
+       "end": 90.455
+      },
+      {
+       "w": "to",
+       "start": 90.455,
+       "end": 90.658
+      },
+      {
+       "w": "fire",
+       "start": 90.658,
+       "end": 90.978
+      },
+      {
+       "w": "again.",
+       "start": 90.978,
+       "end": 91.356
+      }
+     ]
+    },
+    {
+     "text": "Behind the Moon.",
+     "start": 91.577,
+     "end": 92.488,
+     "words": [
+      {
+       "w": "Behind",
+       "start": 91.577,
+       "end": 91.968
+      },
+      {
+       "w": "the",
+       "start": 91.968,
+       "end": 92.202
+      },
+      {
+       "w": "Moon.",
+       "start": 92.202,
+       "end": 92.488
+      }
+     ]
+    },
+    {
+     "text": "In silence.",
+     "start": 92.699,
+     "end": 93.586,
+     "words": [
+      {
+       "w": "In",
+       "start": 92.699,
+       "end": 92.958
+      },
+      {
+       "w": "silence.",
+       "start": 92.958,
+       "end": 93.586
+      }
+     ]
+    },
+    {
+     "text": "Mission Control could only wait.",
+     "start": 93.805,
+     "end": 95.629,
+     "words": [
+      {
+       "w": "Mission",
+       "start": 93.805,
+       "end": 94.254
+      },
+      {
+       "w": "Control",
+       "start": 94.254,
+       "end": 94.704
+      },
+      {
+       "w": "could",
+       "start": 94.704,
+       "end": 95.048
+      },
+      {
+       "w": "only",
+       "start": 95.048,
+       "end": 95.338
+      },
+      {
+       "w": "wait.",
+       "start": 95.338,
+       "end": 95.629
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "apollo8/vo/line11.mp3",
+   "start": 95.913,
+   "dur": 14.263,
+   "sentences": [
+    {
+     "text": "So here is your guess.",
+     "start": 95.913,
+     "end": 97.233,
+     "words": [
+      {
+       "w": "So",
+       "start": 95.913,
+       "end": 96.102
+      },
+      {
+       "w": "here",
+       "start": 96.102,
+       "end": 96.398
+      },
+      {
+       "w": "is",
+       "start": 96.398,
+       "end": 96.586
+      },
+      {
+       "w": "your",
+       "start": 96.586,
+       "end": 96.883
+      },
+      {
+       "w": "guess.",
+       "start": 96.883,
+       "end": 97.233
+      }
+     ]
+    },
+    {
+     "text": "When they came back around, what did Lovell say first?",
+     "start": 97.438,
+     "end": 100.51,
+     "words": [
+      {
+       "w": "When",
+       "start": 97.438,
+       "end": 97.672
+      },
+      {
+       "w": "they",
+       "start": 97.672,
+       "end": 97.905
+      },
+      {
+       "w": "came",
+       "start": 97.905,
+       "end": 98.138
+      },
+      {
+       "w": "back",
+       "start": 98.138,
+       "end": 98.372
+      },
+      {
+       "w": "around,",
+       "start": 98.372,
+       "end": 98.69
+      },
+      {
+       "w": "what",
+       "start": 98.997,
+       "end": 99.289
+      },
+      {
+       "w": "did",
+       "start": 99.289,
+       "end": 99.528
+      },
+      {
+       "w": "Lovell",
+       "start": 99.528,
+       "end": 99.926
+      },
+      {
+       "w": "say",
+       "start": 99.926,
+       "end": 100.165
+      },
+      {
+       "w": "first?",
+       "start": 100.165,
+       "end": 100.51
+      }
+     ]
+    },
+    {
+     "text": "A, we're coming home.",
+     "start": 100.745,
+     "end": 102.189,
+     "words": [
+      {
+       "w": "A,",
+       "start": 100.745,
+       "end": 101.071
+      },
+      {
+       "w": "we're",
+       "start": 101.278,
+       "end": 101.549
+      },
+      {
+       "w": "coming",
+       "start": 101.549,
+       "end": 101.918
+      },
+      {
+       "w": "home.",
+       "start": 101.918,
+       "end": 102.189
+      }
+     ]
+    },
+    {
+     "text": "B, there is a Santa Claus.",
+     "start": 102.405,
+     "end": 104.551,
+     "words": [
+      {
+       "w": "B,",
+       "start": 102.405,
+       "end": 102.798
+      },
+      {
+       "w": "there",
+       "start": 103.035,
+       "end": 103.422
+      },
+      {
+       "w": "is",
+       "start": 103.422,
+       "end": 103.63
+      },
+      {
+       "w": "a",
+       "start": 103.63,
+       "end": 103.779
+      },
+      {
+       "w": "Santa",
+       "start": 103.779,
+       "end": 104.165
+      },
+      {
+       "w": "Claus.",
+       "start": 104.165,
+       "end": 104.551
+      }
+     ]
+    },
+    {
+     "text": "C, Merry Christmas, Houston.",
+     "start": 104.768,
+     "end": 106.793,
+     "words": [
+      {
+       "w": "C,",
+       "start": 104.768,
+       "end": 105.192
+      },
+      {
+       "w": "Merry",
+       "start": 105.424,
+       "end": 105.712
+      },
+      {
+       "w": "Christmas,",
+       "start": 105.712,
+       "end": 106.178
+      },
+      {
+       "w": "Houston.",
+       "start": 106.178,
+       "end": 106.793
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 107.019,
+     "end": 107.914,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 107.019,
+       "end": 107.373
+      },
+      {
+       "w": "your",
+       "start": 107.373,
+       "end": 107.602
+      },
+      {
+       "w": "answer.",
+       "start": 107.602,
+       "end": 107.914
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "apollo8/vo/line12.mp3",
+   "start": 110.276,
+   "dur": 10.893,
+   "sentences": [
+    {
+     "text": "The answer is B. It was now Christmas morning in Houston.",
+     "start": 110.276,
+     "end": 114.091,
+     "words": [
+      {
+       "w": "The",
+       "start": 110.276,
+       "end": 110.555
+      },
+      {
+       "w": "answer",
+       "start": 110.555,
+       "end": 111.02
+      },
+      {
+       "w": "is",
+       "start": 111.02,
+       "end": 111.238
+      },
+      {
+       "w": "B.",
+       "start": 111.238,
+       "end": 111.393
+      },
+      {
+       "w": "It",
+       "start": 111.393,
+       "end": 111.61
+      },
+      {
+       "w": "was",
+       "start": 111.61,
+       "end": 111.889
+      },
+      {
+       "w": "now",
+       "start": 111.889,
+       "end": 112.168
+      },
+      {
+       "w": "Christmas",
+       "start": 112.168,
+       "end": 112.819
+      },
+      {
+       "w": "morning",
+       "start": 112.819,
+       "end": 113.347
+      },
+      {
+       "w": "in",
+       "start": 113.347,
+       "end": 113.564
+      },
+      {
+       "w": "Houston.",
+       "start": 113.564,
+       "end": 114.091
+      }
+     ]
+    },
+    {
+     "text": "Lovell said: please be informed, there is a Santa Claus.",
+     "start": 114.312,
+     "end": 118.114,
+     "words": [
+      {
+       "w": "Lovell",
+       "start": 114.312,
+       "end": 114.697
+      },
+      {
+       "w": "said:",
+       "start": 114.697,
+       "end": 114.978
+      },
+      {
+       "w": "please",
+       "start": 115.204,
+       "end": 115.591
+      },
+      {
+       "w": "be",
+       "start": 115.591,
+       "end": 115.773
+      },
+      {
+       "w": "informed,",
+       "start": 115.773,
+       "end": 116.264
+      },
+      {
+       "w": "there",
+       "start": 116.516,
+       "end": 116.924
+      },
+      {
+       "w": "is",
+       "start": 116.924,
+       "end": 117.143
+      },
+      {
+       "w": "a",
+       "start": 117.143,
+       "end": 117.3
+      },
+      {
+       "w": "Santa",
+       "start": 117.3,
+       "end": 117.707
+      },
+      {
+       "w": "Claus.",
+       "start": 117.707,
+       "end": 118.114
+      }
+     ]
+    },
+    {
+     "text": "The engine had fired.",
+     "start": 118.354,
+     "end": 119.663,
+     "words": [
+      {
+       "w": "The",
+       "start": 118.354,
+       "end": 118.61
+      },
+      {
+       "w": "engine",
+       "start": 118.61,
+       "end": 119.037
+      },
+      {
+       "w": "had",
+       "start": 119.037,
+       "end": 119.293
+      },
+      {
+       "w": "fired.",
+       "start": 119.293,
+       "end": 119.663
+      }
+     ]
+    },
+    {
+     "text": "They were coming home.",
+     "start": 119.88,
+     "end": 121.169,
+     "words": [
+      {
+       "w": "They",
+       "start": 119.88,
+       "end": 120.176
+      },
+      {
+       "w": "were",
+       "start": 120.176,
+       "end": 120.471
+      },
+      {
+       "w": "coming",
+       "start": 120.471,
+       "end": 120.874
+      },
+      {
+       "w": "home.",
+       "start": 120.874,
+       "end": 121.169
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "apollo8/vo/line13.mp3",
+   "start": 121.269,
+   "dur": 9.848,
+   "sentences": [
+    {
+     "text": "On December 27th, they splashed down in the Pacific.",
+     "start": 121.269,
+     "end": 124.58,
+     "words": [
+      {
+       "w": "On",
+       "start": 121.269,
+       "end": 121.449
+      },
+      {
+       "w": "December",
+       "start": 121.449,
+       "end": 121.937
+      },
+      {
+       "w": "27th,",
+       "start": 121.937,
+       "end": 122.682
+      },
+      {
+       "w": "they",
+       "start": 122.91,
+       "end": 123.158
+      },
+      {
+       "w": "splashed",
+       "start": 123.158,
+       "end": 123.587
+      },
+      {
+       "w": "down",
+       "start": 123.587,
+       "end": 123.835
+      },
+      {
+       "w": "in",
+       "start": 123.835,
+       "end": 123.994
+      },
+      {
+       "w": "the",
+       "start": 123.994,
+       "end": 124.197
+      },
+      {
+       "w": "Pacific.",
+       "start": 124.197,
+       "end": 124.58
+      }
+     ]
+    },
+    {
+     "text": "One telegram, from a stranger, said: thank you, Apollo 8.",
+     "start": 124.823,
+     "end": 128.654,
+     "words": [
+      {
+       "w": "One",
+       "start": 124.823,
+       "end": 125.101
+      },
+      {
+       "w": "telegram,",
+       "start": 125.101,
+       "end": 125.688
+      },
+      {
+       "w": "from",
+       "start": 125.688,
+       "end": 126.004
+      },
+      {
+       "w": "a",
+       "start": 126.004,
+       "end": 126.148
+      },
+      {
+       "w": "stranger,",
+       "start": 126.148,
+       "end": 126.695
+      },
+      {
+       "w": "said:",
+       "start": 126.87,
+       "end": 127.217
+      },
+      {
+       "w": "thank",
+       "start": 127.448,
+       "end": 127.649
+      },
+      {
+       "w": "you,",
+       "start": 127.649,
+       "end": 127.789
+      },
+      {
+       "w": "Apollo",
+       "start": 127.789,
+       "end": 128.252
+      },
+      {
+       "w": "8.",
+       "start": 128.252,
+       "end": 128.654
+      }
+     ]
+    },
+    {
+     "text": "You saved 1968.",
+     "start": 128.862,
+     "end": 130.829,
+     "words": [
+      {
+       "w": "You",
+       "start": 128.862,
+       "end": 129.152
+      },
+      {
+       "w": "saved",
+       "start": 129.152,
+       "end": 129.572
+      },
+      {
+       "w": "1968.",
+       "start": 129.572,
+       "end": 130.829
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "apollo8/vo/line14.mp3",
+   "start": 131.217,
+   "dur": 7.21,
+   "sentences": [
+    {
+     "text": "Anders later said: we came all this way to explore the Moon, and the most important thing is that we discovered the Earth.",
+     "start": 131.217,
+     "end": 138.208,
+     "words": [
+      {
+       "w": "Anders",
+       "start": 131.217,
+       "end": 131.678
+      },
+      {
+       "w": "later",
+       "start": 131.678,
+       "end": 132.078
+      },
+      {
+       "w": "said:",
+       "start": 132.078,
+       "end": 132.415
+      },
+      {
+       "w": "we",
+       "start": 132.61,
+       "end": 132.79
+      },
+      {
+       "w": "came",
+       "start": 132.79,
+       "end": 133.072
+      },
+      {
+       "w": "all",
+       "start": 133.072,
+       "end": 133.304
+      },
+      {
+       "w": "this",
+       "start": 133.304,
+       "end": 133.586
+      },
+      {
+       "w": "way",
+       "start": 133.586,
+       "end": 133.817
+      },
+      {
+       "w": "to",
+       "start": 133.817,
+       "end": 133.997
+      },
+      {
+       "w": "explore",
+       "start": 133.997,
+       "end": 134.433
+      },
+      {
+       "w": "the",
+       "start": 134.433,
+       "end": 134.664
+      },
+      {
+       "w": "Moon,",
+       "start": 134.664,
+       "end": 134.947
+      },
+      {
+       "w": "and",
+       "start": 135.158,
+       "end": 135.365
+      },
+      {
+       "w": "the",
+       "start": 135.365,
+       "end": 135.571
+      },
+      {
+       "w": "most",
+       "start": 135.571,
+       "end": 135.823
+      },
+      {
+       "w": "important",
+       "start": 135.823,
+       "end": 136.305
+      },
+      {
+       "w": "thing",
+       "start": 136.305,
+       "end": 136.603
+      },
+      {
+       "w": "is",
+       "start": 136.603,
+       "end": 136.764
+      },
+      {
+       "w": "that",
+       "start": 136.764,
+       "end": 137.016
+      },
+      {
+       "w": "we",
+       "start": 137.016,
+       "end": 137.176
+      },
+      {
+       "w": "discovered",
+       "start": 137.176,
+       "end": 137.704
+      },
+      {
+       "w": "the",
+       "start": 137.704,
+       "end": 137.91
+      },
+      {
+       "w": "Earth.",
+       "start": 137.91,
+       "end": 138.208
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "apollo8/vo/line15.mp3",
+   "start": 138.527,
+   "dur": 10.684,
+   "sentences": [
+    {
+     "text": "Sixteen months later, Lovell flew to the Moon again.",
+     "start": 138.527,
+     "end": 141.773,
+     "words": [
+      {
+       "w": "Sixteen",
+       "start": 138.527,
+       "end": 139.017
+      },
+      {
+       "w": "months",
+       "start": 139.017,
+       "end": 139.449
+      },
+      {
+       "w": "later,",
+       "start": 139.449,
+       "end": 139.824
+      },
+      {
+       "w": "Lovell",
+       "start": 140.099,
+       "end": 140.48
+      },
+      {
+       "w": "flew",
+       "start": 140.48,
+       "end": 140.759
+      },
+      {
+       "w": "to",
+       "start": 140.759,
+       "end": 140.936
+      },
+      {
+       "w": "the",
+       "start": 140.936,
+       "end": 141.164
+      },
+      {
+       "w": "Moon",
+       "start": 141.164,
+       "end": 141.443
+      },
+      {
+       "w": "again.",
+       "start": 141.443,
+       "end": 141.773
+      }
+     ]
+    },
+    {
+     "text": "This time, there was an explosion.",
+     "start": 142.001,
+     "end": 144.006,
+     "words": [
+      {
+       "w": "This",
+       "start": 142.001,
+       "end": 142.35
+      },
+      {
+       "w": "time,",
+       "start": 142.35,
+       "end": 142.698
+      },
+      {
+       "w": "there",
+       "start": 142.916,
+       "end": 143.199
+      },
+      {
+       "w": "was",
+       "start": 143.199,
+       "end": 143.395
+      },
+      {
+       "w": "an",
+       "start": 143.395,
+       "end": 143.548
+      },
+      {
+       "w": "explosion.",
+       "start": 143.548,
+       "end": 144.006
+      }
+     ]
+    },
+    {
+     "text": "Follow, every story here is true, and watch what happened on Apollo 13.",
+     "start": 144.224,
+     "end": 148.955,
+     "words": [
+      {
+       "w": "Follow,",
+       "start": 144.224,
+       "end": 144.63
+      },
+      {
+       "w": "every",
+       "start": 144.846,
+       "end": 145.247
+      },
+      {
+       "w": "story",
+       "start": 145.247,
+       "end": 145.647
+      },
+      {
+       "w": "here",
+       "start": 145.647,
+       "end": 145.986
+      },
+      {
+       "w": "is",
+       "start": 145.986,
+       "end": 146.202
+      },
+      {
+       "w": "true,",
+       "start": 146.202,
+       "end": 146.541
+      },
+      {
+       "w": "and",
+       "start": 146.758,
+       "end": 146.971
+      },
+      {
+       "w": "watch",
+       "start": 146.971,
+       "end": 147.278
+      },
+      {
+       "w": "what",
+       "start": 147.278,
+       "end": 147.538
+      },
+      {
+       "w": "happened",
+       "start": 147.538,
+       "end": 147.986
+      },
+      {
+       "w": "on",
+       "start": 147.986,
+       "end": 148.152
+      },
+      {
+       "w": "Apollo",
+       "start": 148.152,
+       "end": 148.506
+      },
+      {
+       "w": "13.",
+       "start": 148.506,
+       "end": 148.955
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

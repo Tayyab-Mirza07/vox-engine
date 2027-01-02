@@ -1,0 +1,55 @@
+{
+  "title": "The Final Hours of the Kursk",
+  "series": "FINAL HOURS #6",
+  "style": "FINAL HOURS cartoon style + 'Barents Sea' clock HUD (12 AUG 11:28 AM → 21 AUG) + real PD/CC photos (Oscar-class sub DoD 1983, NORSAR seismogram, museum model, Moscow memorial); crew never shown individually, officer not named",
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "uFIXVu9mmnDZ7dTKCBTX",
+    "model": "eleven_v4"
+  },
+  "gap": 0.35,
+  "tail": 1.6,
+  "spoken": {
+    "August 12th, 2000": "August twelfth, two thousand",
+    "11:28": "Eleven twenty eight",
+    "August 21st": "August twenty first",
+    "2001": "two thousand one"
+  },
+  "lines": [
+    "One hundred eighteen men were on board Russia's most powerful submarine. Twenty-three of them survived the explosion, and waited in the dark for a rescue that never came.",
+    "These are the final hours of the Kursk.",
+    "August 12th, 2000. The Barents Sea, inside the Arctic Circle. The Kursk, a nuclear-powered giant longer than a football field and a half, joins the biggest Russian naval exercise in years.",
+    "Her sailors believed she was unsinkable.",
+    "11:28 in the morning. In the torpedo room, a practice torpedo starts leaking its fuel, a volatile peroxide. It explodes.",
+    "Two minutes and fifteen seconds later, the fire sets off the warheads around it. The second blast is so strong, seismographs in Norway record it like an earthquake.",
+    "The Kursk slams into the seabed, a hundred and eight meters down.",
+    "In the front of the boat, nobody survives. But at the back, in compartment nine, twenty-three men are still alive.",
+    "A young officer pulls out a notebook and starts writing. Thirteen fifteen. Everyone from sections six, seven and eight has moved to nine. There are twenty-three of us here.",
+    "And on the surface? Nobody had noticed yet.",
+    "The Kursk missed its scheduled radio check. It took the navy hours to raise the alarm, and the wreck wasn't found until the next morning.",
+    "Russia's rescue submarines were old. Again and again, they failed to lock onto the escape hatch.",
+    "Britain and Norway offered help. For days, Russia said no.",
+    "President Putin stayed on vacation. Families found out from the TV news.",
+    "And inside compartment nine, the air was running out.",
+    "The officer's last lines were written by touch, in total darkness. Hello to everyone. Don't despair.",
+    "On August 21st, nine days after the explosion, Norwegian divers finally opened the hatch. Compartment nine was flooded. Nobody was alive.",
+    "Weeks later, on American TV, Putin was asked what happened to the Kursk. His answer: It sank.",
+    "Officially, one faulty torpedo caused it all. But some Russian admirals still blame a collision with a foreign submarine.",
+    "In 2001, the Kursk was lifted from the seabed. That's when the officer's note was found, still in his pocket.",
+    "One hundred eighteen men. Twenty-three survived the blast. And help came too late for every one of them.",
+    "Could they have been saved? Tell me in the comments. Then watch FINAL HOURS number five, Bhopal. And follow for more."
+  ],
+  "structure": {
+    "hook": "line 0: 118 men, 23 survived the blast and waited in the dark for a rescue that never came (cold open, intense)",
+    "5W1H": "who (118 crew of K-141 Kursk; Russian Navy; Putin; Norwegian/British rescuers), what (torpedo explosion and sinking), when (12-21 Aug 2000), where (Barents Sea, 108 m deep), how (HTP leak in a practice torpedo → explosion → warheads detonated 135 s later), why (faulty torpedo; slow alarm; old rescue gear; refusal of foreign help)",
+    "rehooks": [
+      "line 9: and on the surface? nobody had noticed yet",
+      "line 14: inside compartment nine, the air was running out"
+    ],
+    "tension": "lines 4-15",
+    "release": "line 16: divers open the hatch, nobody alive",
+    "payoff": "lines 17-20: 'It sank', official cause vs collision theory, 2001 raising and the note",
+    "cta": "line 21: comment question + FINAL HOURS #5 Bhopal thumbnail + follow"
+  },
+  "notes": "Sources: Russian Prosecutor General's report (Ustinov, July 2002: HTP leak in 65-76A practice torpedo, first explosion 11:28:27, second 11:30:42 ~135 s later); NORSAR seismic records (second event ~magnitude 4.2); BBC/Guardian coverage Aug 2000 (foreign offers 14 Aug, accepted 16 Aug; Norwegian divers opened the aft hatch 21 Aug; compartment 9 flooded); Kolesnikov note dated 13:15 listing 23 men from compartments 6-8, last lines written in the dark ('Hello to everyone, don't despair'), recovered Oct 2001 after Mammoet/Smit raising; Putin on CNN Larry King 8 Sep 2000: 'It sank'; length ~154 m; depth ~108 m. Officer intentionally not named; no crew photos shown."
+}

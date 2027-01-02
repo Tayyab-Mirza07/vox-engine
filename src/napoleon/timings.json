@@ -1,0 +1,2868 @@
+{
+ "total": 175.542,
+ "lines": [
+  {
+   "index": 0,
+   "file": "napoleon/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.799,
+   "sentences": [
+    {
+     "text": "They locked Napoleon on a tiny island.",
+     "start": 0.25,
+     "end": 2.64,
+     "words": [
+      {
+       "w": "They",
+       "start": 0.25,
+       "end": 0.567
+      },
+      {
+       "w": "locked",
+       "start": 0.567,
+       "end": 0.999
+      },
+      {
+       "w": "Napoleon",
+       "start": 0.999,
+       "end": 1.546
+      },
+      {
+       "w": "on",
+       "start": 1.546,
+       "end": 1.747
+      },
+      {
+       "w": "a",
+       "start": 1.747,
+       "end": 1.891
+      },
+      {
+       "w": "tiny",
+       "start": 1.891,
+       "end": 2.208
+      },
+      {
+       "w": "island.",
+       "start": 2.208,
+       "end": 2.64
+      }
+     ]
+    },
+    {
+     "text": "Ten months later, he sailed back to take France.",
+     "start": 2.847,
+     "end": 5.821,
+     "words": [
+      {
+       "w": "Ten",
+       "start": 2.847,
+       "end": 3.073
+      },
+      {
+       "w": "months",
+       "start": 3.073,
+       "end": 3.45
+      },
+      {
+       "w": "later,",
+       "start": 3.45,
+       "end": 3.777
+      },
+      {
+       "w": "he",
+       "start": 3.999,
+       "end": 4.192
+      },
+      {
+       "w": "sailed",
+       "start": 4.192,
+       "end": 4.606
+      },
+      {
+       "w": "back",
+       "start": 4.606,
+       "end": 4.91
+      },
+      {
+       "w": "to",
+       "start": 4.91,
+       "end": 5.103
+      },
+      {
+       "w": "take",
+       "start": 5.103,
+       "end": 5.407
+      },
+      {
+       "w": "France.",
+       "start": 5.407,
+       "end": 5.821
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "napoleon/vo/line1.mp3",
+   "start": 6.169,
+   "dur": 4.232,
+   "sentences": [
+    {
+     "text": "And the soldiers sent to shoot him...",
+     "start": 6.169,
+     "end": 8.06,
+     "words": [
+      {
+       "w": "And",
+       "start": 6.169,
+       "end": 6.39
+      },
+      {
+       "w": "the",
+       "start": 6.39,
+       "end": 6.611
+      },
+      {
+       "w": "soldiers",
+       "start": 6.611,
+       "end": 7.078
+      },
+      {
+       "w": "sent",
+       "start": 7.078,
+       "end": 7.348
+      },
+      {
+       "w": "to",
+       "start": 7.348,
+       "end": 7.52
+      },
+      {
+       "w": "shoot",
+       "start": 7.52,
+       "end": 7.839
+      },
+      {
+       "w": "him...",
+       "start": 7.839,
+       "end": 8.06
+      }
+     ]
+    },
+    {
+     "text": "cheered him instead.",
+     "start": 8.278,
+     "end": 9.502,
+     "words": [
+      {
+       "w": "cheered",
+       "start": 8.278,
+       "end": 8.762
+      },
+      {
+       "w": "him",
+       "start": 8.762,
+       "end": 9.018
+      },
+      {
+       "w": "instead.",
+       "start": 9.018,
+       "end": 9.502
+      }
+     ]
+    },
+    {
+     "text": "How?",
+     "start": 9.726,
+     "end": 10.159,
+     "words": [
+      {
+       "w": "How?",
+       "start": 9.726,
+       "end": 10.159
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "napoleon/vo/line2.mp3",
+   "start": 10.521,
+   "dur": 8.986,
+   "sentences": [
+    {
+     "text": "April 1814.",
+     "start": 10.521,
+     "end": 11.054,
+     "words": [
+      {
+       "w": "April",
+       "start": 10.521,
+       "end": 10.81
+      },
+      {
+       "w": "1814.",
+       "start": 10.81,
+       "end": 11.054
+      }
+     ]
+    },
+    {
+     "text": "Europe's armies take Paris.",
+     "start": 11.272,
+     "end": 12.354,
+     "words": [
+      {
+       "w": "Europe's",
+       "start": 11.272,
+       "end": 11.6
+      },
+      {
+       "w": "armies",
+       "start": 11.6,
+       "end": 11.89
+      },
+      {
+       "w": "take",
+       "start": 11.89,
+       "end": 12.103
+      },
+      {
+       "w": "Paris.",
+       "start": 12.103,
+       "end": 12.354
+      }
+     ]
+    },
+    {
+     "text": "Napoleon, the man who ruled most of Europe, is forced to give up his throne.",
+     "start": 12.59,
+     "end": 19.304,
+     "words": [
+      {
+       "w": "Napoleon,",
+       "start": 12.59,
+       "end": 14.38
+      },
+      {
+       "w": "the",
+       "start": 14.589,
+       "end": 14.675
+      },
+      {
+       "w": "man",
+       "start": 14.675,
+       "end": 14.761
+      },
+      {
+       "w": "who",
+       "start": 14.761,
+       "end": 14.847
+      },
+      {
+       "w": "ruled",
+       "start": 14.847,
+       "end": 14.971
+      },
+      {
+       "w": "most",
+       "start": 14.971,
+       "end": 15.076
+      },
+      {
+       "w": "of",
+       "start": 15.076,
+       "end": 15.143
+      },
+      {
+       "w": "Europe,",
+       "start": 15.143,
+       "end": 15.286
+      },
+      {
+       "w": "is",
+       "start": 15.504,
+       "end": 15.879
+      },
+      {
+       "w": "forced",
+       "start": 15.879,
+       "end": 16.682
+      },
+      {
+       "w": "to",
+       "start": 16.682,
+       "end": 17.056
+      },
+      {
+       "w": "give",
+       "start": 17.056,
+       "end": 17.645
+      },
+      {
+       "w": "up",
+       "start": 17.645,
+       "end": 18.019
+      },
+      {
+       "w": "his",
+       "start": 18.019,
+       "end": 18.501
+      },
+      {
+       "w": "throne.",
+       "start": 18.501,
+       "end": 19.304
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "napoleon/vo/line3.mp3",
+   "start": 19.627,
+   "dur": 9.77,
+   "sentences": [
+    {
+     "text": "His prize is Elba, a small island off the coast of Italy.",
+     "start": 19.627,
+     "end": 23.268,
+     "words": [
+      {
+       "w": "His",
+       "start": 19.627,
+       "end": 19.956
+      },
+      {
+       "w": "prize",
+       "start": 19.956,
+       "end": 20.432
+      },
+      {
+       "w": "is",
+       "start": 20.432,
+       "end": 20.688
+      },
+      {
+       "w": "Elba,",
+       "start": 20.688,
+       "end": 21.09
+      },
+      {
+       "w": "a",
+       "start": 21.312,
+       "end": 21.428
+      },
+      {
+       "w": "small",
+       "start": 21.428,
+       "end": 21.731
+      },
+      {
+       "w": "island",
+       "start": 21.731,
+       "end": 22.08
+      },
+      {
+       "w": "off",
+       "start": 22.08,
+       "end": 22.29
+      },
+      {
+       "w": "the",
+       "start": 22.29,
+       "end": 22.499
+      },
+      {
+       "w": "coast",
+       "start": 22.499,
+       "end": 22.802
+      },
+      {
+       "w": "of",
+       "start": 22.802,
+       "end": 22.965
+      },
+      {
+       "w": "Italy.",
+       "start": 22.965,
+       "end": 23.268
+      }
+     ]
+    },
+    {
+     "text": "He can still call himself Emperor, of about twelve thousand people.",
+     "start": 23.495,
+     "end": 27.188,
+     "words": [
+      {
+       "w": "He",
+       "start": 23.495,
+       "end": 23.663
+      },
+      {
+       "w": "can",
+       "start": 23.663,
+       "end": 23.879
+      },
+      {
+       "w": "still",
+       "start": 23.879,
+       "end": 24.19
+      },
+      {
+       "w": "call",
+       "start": 24.19,
+       "end": 24.454
+      },
+      {
+       "w": "himself",
+       "start": 24.454,
+       "end": 24.862
+      },
+      {
+       "w": "Emperor,",
+       "start": 24.862,
+       "end": 25.269
+      },
+      {
+       "w": "of",
+       "start": 25.495,
+       "end": 25.667
+      },
+      {
+       "w": "about",
+       "start": 25.667,
+       "end": 25.986
+      },
+      {
+       "w": "twelve",
+       "start": 25.986,
+       "end": 26.354
+      },
+      {
+       "w": "thousand",
+       "start": 26.354,
+       "end": 26.82
+      },
+      {
+       "w": "people.",
+       "start": 26.82,
+       "end": 27.188
+      }
+     ]
+    },
+    {
+     "text": "A British officer keeps watch.",
+     "start": 27.408,
+     "end": 29.182,
+     "words": [
+      {
+       "w": "A",
+       "start": 27.408,
+       "end": 27.544
+      },
+      {
+       "w": "British",
+       "start": 27.544,
+       "end": 28.008
+      },
+      {
+       "w": "officer",
+       "start": 28.008,
+       "end": 28.472
+      },
+      {
+       "w": "keeps",
+       "start": 28.472,
+       "end": 28.827
+      },
+      {
+       "w": "watch.",
+       "start": 28.827,
+       "end": 29.182
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "napoleon/vo/line4.mp3",
+   "start": 29.517,
+   "dur": 6.713,
+   "sentences": [
+    {
+     "text": "They even let him keep about a thousand soldiers.",
+     "start": 29.517,
+     "end": 32.253,
+     "words": [
+      {
+       "w": "They",
+       "start": 29.517,
+       "end": 29.798
+      },
+      {
+       "w": "even",
+       "start": 29.798,
+       "end": 30.08
+      },
+      {
+       "w": "let",
+       "start": 30.08,
+       "end": 30.31
+      },
+      {
+       "w": "him",
+       "start": 30.31,
+       "end": 30.54
+      },
+      {
+       "w": "keep",
+       "start": 30.54,
+       "end": 30.821
+      },
+      {
+       "w": "about",
+       "start": 30.821,
+       "end": 31.154
+      },
+      {
+       "w": "a",
+       "start": 31.154,
+       "end": 31.281
+      },
+      {
+       "w": "thousand",
+       "start": 31.281,
+       "end": 31.767
+      },
+      {
+       "w": "soldiers.",
+       "start": 31.767,
+       "end": 32.253
+      }
+     ]
+    },
+    {
+     "text": "Why?",
+     "start": 32.469,
+     "end": 32.825,
+     "words": [
+      {
+       "w": "Why?",
+       "start": 32.469,
+       "end": 32.825
+      }
+     ]
+    },
+    {
+     "text": "Because the winners thought he was finished.",
+     "start": 33.05,
+     "end": 35.036,
+     "words": [
+      {
+       "w": "Because",
+       "start": 33.05,
+       "end": 33.406
+      },
+      {
+       "w": "the",
+       "start": 33.406,
+       "end": 33.594
+      },
+      {
+       "w": "winners",
+       "start": 33.594,
+       "end": 33.949
+      },
+      {
+       "w": "thought",
+       "start": 33.949,
+       "end": 34.305
+      },
+      {
+       "w": "he",
+       "start": 34.305,
+       "end": 34.451
+      },
+      {
+       "w": "was",
+       "start": 34.451,
+       "end": 34.639
+      },
+      {
+       "w": "finished.",
+       "start": 34.639,
+       "end": 35.036
+      }
+     ]
+    },
+    {
+     "text": "He wasn't.",
+     "start": 35.258,
+     "end": 36.042,
+     "words": [
+      {
+       "w": "He",
+       "start": 35.258,
+       "end": 35.532
+      },
+      {
+       "w": "wasn't.",
+       "start": 35.532,
+       "end": 36.042
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "napoleon/vo/line5.mp3",
+   "start": 36.35,
+   "dur": 9.744,
+   "sentences": [
+    {
+     "text": "On Elba, he read the French papers.",
+     "start": 36.35,
+     "end": 38.776,
+     "words": [
+      {
+       "w": "On",
+       "start": 36.35,
+       "end": 36.652
+      },
+      {
+       "w": "Elba,",
+       "start": 36.652,
+       "end": 37.126
+      },
+      {
+       "w": "he",
+       "start": 37.378,
+       "end": 37.55
+      },
+      {
+       "w": "read",
+       "start": 37.55,
+       "end": 37.82
+      },
+      {
+       "w": "the",
+       "start": 37.82,
+       "end": 38.04
+      },
+      {
+       "w": "French",
+       "start": 38.04,
+       "end": 38.408
+      },
+      {
+       "w": "papers.",
+       "start": 38.408,
+       "end": 38.776
+      }
+     ]
+    },
+    {
+     "text": "The new king, Louis the Eighteenth, was unpopular.",
+     "start": 39.005,
+     "end": 42.133,
+     "words": [
+      {
+       "w": "The",
+       "start": 39.005,
+       "end": 39.245
+      },
+      {
+       "w": "new",
+       "start": 39.245,
+       "end": 39.485
+      },
+      {
+       "w": "king,",
+       "start": 39.485,
+       "end": 39.779
+      },
+      {
+       "w": "Louis",
+       "start": 39.949,
+       "end": 40.319
+      },
+      {
+       "w": "the",
+       "start": 40.319,
+       "end": 40.575
+      },
+      {
+       "w": "Eighteenth,",
+       "start": 40.575,
+       "end": 41.231
+      },
+      {
+       "w": "was",
+       "start": 41.231,
+       "end": 41.501
+      },
+      {
+       "w": "unpopular.",
+       "start": 41.501,
+       "end": 42.133
+      }
+     ]
+    },
+    {
+     "text": "Old soldiers were angry, many sent home on half pay.",
+     "start": 42.368,
+     "end": 46.094,
+     "words": [
+      {
+       "w": "Old",
+       "start": 42.368,
+       "end": 42.625
+      },
+      {
+       "w": "soldiers",
+       "start": 42.625,
+       "end": 43.166
+      },
+      {
+       "w": "were",
+       "start": 43.166,
+       "end": 43.479
+      },
+      {
+       "w": "angry,",
+       "start": 43.479,
+       "end": 43.85
+      },
+      {
+       "w": "many",
+       "start": 44.078,
+       "end": 44.447
+      },
+      {
+       "w": "sent",
+       "start": 44.447,
+       "end": 44.817
+      },
+      {
+       "w": "home",
+       "start": 44.817,
+       "end": 45.187
+      },
+      {
+       "w": "on",
+       "start": 45.187,
+       "end": 45.422
+      },
+      {
+       "w": "half",
+       "start": 45.422,
+       "end": 45.792
+      },
+      {
+       "w": "pay.",
+       "start": 45.792,
+       "end": 46.094
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "napoleon/vo/line6.mp3",
+   "start": 46.214,
+   "dur": 7.288,
+   "sentences": [
+    {
+     "text": "February 1815.",
+     "start": 46.214,
+     "end": 48.077,
+     "words": [
+      {
+       "w": "February",
+       "start": 46.214,
+       "end": 46.895
+      },
+      {
+       "w": "1815.",
+       "start": 46.895,
+       "end": 48.077
+      }
+     ]
+    },
+    {
+     "text": "The British officer sails to the mainland for a few days.",
+     "start": 48.292,
+     "end": 51.377,
+     "words": [
+      {
+       "w": "The",
+       "start": 48.292,
+       "end": 48.514
+      },
+      {
+       "w": "British",
+       "start": 48.514,
+       "end": 48.934
+      },
+      {
+       "w": "officer",
+       "start": 48.934,
+       "end": 49.353
+      },
+      {
+       "w": "sails",
+       "start": 49.353,
+       "end": 49.674
+      },
+      {
+       "w": "to",
+       "start": 49.674,
+       "end": 49.847
+      },
+      {
+       "w": "the",
+       "start": 49.847,
+       "end": 50.069
+      },
+      {
+       "w": "mainland",
+       "start": 50.069,
+       "end": 50.538
+      },
+      {
+       "w": "for",
+       "start": 50.538,
+       "end": 50.76
+      },
+      {
+       "w": "a",
+       "start": 50.76,
+       "end": 50.884
+      },
+      {
+       "w": "few",
+       "start": 50.884,
+       "end": 51.106
+      },
+      {
+       "w": "days.",
+       "start": 51.106,
+       "end": 51.377
+      }
+     ]
+    },
+    {
+     "text": "Napoleon moves fast.",
+     "start": 51.627,
+     "end": 53.248,
+     "words": [
+      {
+       "w": "Napoleon",
+       "start": 51.627,
+       "end": 52.344
+      },
+      {
+       "w": "moves",
+       "start": 52.344,
+       "end": 52.834
+      },
+      {
+       "w": "fast.",
+       "start": 52.834,
+       "end": 53.248
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "napoleon/vo/line7.mp3",
+   "start": 53.622,
+   "dur": 6.531,
+   "sentences": [
+    {
+     "text": "On the night of February 26th, he slips out of the harbour on a small warship, with about a thousand men.",
+     "start": 53.622,
+     "end": 59.902,
+     "words": [
+      {
+       "w": "On",
+       "start": 53.622,
+       "end": 53.831
+      },
+      {
+       "w": "the",
+       "start": 53.831,
+       "end": 54.1
+      },
+      {
+       "w": "night",
+       "start": 54.1,
+       "end": 54.489
+      },
+      {
+       "w": "of",
+       "start": 54.489,
+       "end": 54.698
+      },
+      {
+       "w": "February",
+       "start": 54.698,
+       "end": 55.265
+      },
+      {
+       "w": "26th,",
+       "start": 55.265,
+       "end": 55.594
+      },
+      {
+       "w": "he",
+       "start": 55.819,
+       "end": 55.986
+      },
+      {
+       "w": "slips",
+       "start": 55.986,
+       "end": 56.295
+      },
+      {
+       "w": "out",
+       "start": 56.295,
+       "end": 56.509
+      },
+      {
+       "w": "of",
+       "start": 56.509,
+       "end": 56.676
+      },
+      {
+       "w": "the",
+       "start": 56.676,
+       "end": 56.89
+      },
+      {
+       "w": "harbour",
+       "start": 56.89,
+       "end": 57.294
+      },
+      {
+       "w": "on",
+       "start": 57.294,
+       "end": 57.461
+      },
+      {
+       "w": "a",
+       "start": 57.461,
+       "end": 57.58
+      },
+      {
+       "w": "small",
+       "start": 57.58,
+       "end": 57.889
+      },
+      {
+       "w": "warship,",
+       "start": 57.889,
+       "end": 58.294
+      },
+      {
+       "w": "with",
+       "start": 58.584,
+       "end": 58.838
+      },
+      {
+       "w": "about",
+       "start": 58.838,
+       "end": 59.139
+      },
+      {
+       "w": "a",
+       "start": 59.139,
+       "end": 59.255
+      },
+      {
+       "w": "thousand",
+       "start": 59.255,
+       "end": 59.694
+      },
+      {
+       "w": "men.",
+       "start": 59.694,
+       "end": 59.902
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "napoleon/vo/line8.mp3",
+   "start": 60.273,
+   "dur": 6.844,
+   "sentences": [
+    {
+     "text": "At sea, a royal French warship sails right past them.",
+     "start": 60.273,
+     "end": 63.872,
+     "words": [
+      {
+       "w": "At",
+       "start": 60.273,
+       "end": 60.579
+      },
+      {
+       "w": "sea,",
+       "start": 60.579,
+       "end": 60.972
+      },
+      {
+       "w": "a",
+       "start": 61.178,
+       "end": 61.316
+      },
+      {
+       "w": "royal",
+       "start": 61.316,
+       "end": 61.673
+      },
+      {
+       "w": "French",
+       "start": 61.673,
+       "end": 62.086
+      },
+      {
+       "w": "warship",
+       "start": 62.086,
+       "end": 62.553
+      },
+      {
+       "w": "sails",
+       "start": 62.553,
+       "end": 62.91
+      },
+      {
+       "w": "right",
+       "start": 62.91,
+       "end": 63.268
+      },
+      {
+       "w": "past",
+       "start": 63.268,
+       "end": 63.57
+      },
+      {
+       "w": "them.",
+       "start": 63.57,
+       "end": 63.872
+      }
+     ]
+    },
+    {
+     "text": "His soldiers hide below deck.",
+     "start": 64.072,
+     "end": 65.65,
+     "words": [
+      {
+       "w": "His",
+       "start": 64.072,
+       "end": 64.298
+      },
+      {
+       "w": "soldiers",
+       "start": 64.298,
+       "end": 64.773
+      },
+      {
+       "w": "hide",
+       "start": 64.773,
+       "end": 65.049
+      },
+      {
+       "w": "below",
+       "start": 65.049,
+       "end": 65.374
+      },
+      {
+       "w": "deck.",
+       "start": 65.374,
+       "end": 65.65
+      }
+     ]
+    },
+    {
+     "text": "Nobody looks closer.",
+     "start": 65.889,
+     "end": 66.929,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 65.889,
+       "end": 66.251
+      },
+      {
+       "w": "looks",
+       "start": 66.251,
+       "end": 66.566
+      },
+      {
+       "w": "closer.",
+       "start": 66.566,
+       "end": 66.929
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "napoleon/vo/line9.mp3",
+   "start": 67.237,
+   "dur": 8.072,
+   "sentences": [
+    {
+     "text": "On March 1st, he lands in the south of France.",
+     "start": 67.237,
+     "end": 70.226,
+     "words": [
+      {
+       "w": "On",
+       "start": 67.237,
+       "end": 67.493
+      },
+      {
+       "w": "March",
+       "start": 67.493,
+       "end": 67.968
+      },
+      {
+       "w": "1st,",
+       "start": 67.968,
+       "end": 68.297
+      },
+      {
+       "w": "he",
+       "start": 68.495,
+       "end": 68.665
+      },
+      {
+       "w": "lands",
+       "start": 68.665,
+       "end": 68.982
+      },
+      {
+       "w": "in",
+       "start": 68.982,
+       "end": 69.153
+      },
+      {
+       "w": "the",
+       "start": 69.153,
+       "end": 69.372
+      },
+      {
+       "w": "south",
+       "start": 69.372,
+       "end": 69.689
+      },
+      {
+       "w": "of",
+       "start": 69.689,
+       "end": 69.86
+      },
+      {
+       "w": "France.",
+       "start": 69.86,
+       "end": 70.226
+      }
+     ]
+    },
+    {
+     "text": "Now the hard part.",
+     "start": 70.455,
+     "end": 71.503,
+     "words": [
+      {
+       "w": "Now",
+       "start": 70.455,
+       "end": 70.691
+      },
+      {
+       "w": "the",
+       "start": 70.691,
+       "end": 70.927
+      },
+      {
+       "w": "hard",
+       "start": 70.927,
+       "end": 71.215
+      },
+      {
+       "w": "part.",
+       "start": 71.215,
+       "end": 71.503
+      }
+     ]
+    },
+    {
+     "text": "France has a king, and an army sworn to obey him.",
+     "start": 71.726,
+     "end": 75.096,
+     "words": [
+      {
+       "w": "France",
+       "start": 71.726,
+       "end": 72.141
+      },
+      {
+       "w": "has",
+       "start": 72.141,
+       "end": 72.391
+      },
+      {
+       "w": "a",
+       "start": 72.391,
+       "end": 72.529
+      },
+      {
+       "w": "king,",
+       "start": 72.529,
+       "end": 72.834
+      },
+      {
+       "w": "and",
+       "start": 73.074,
+       "end": 73.345
+      },
+      {
+       "w": "an",
+       "start": 73.345,
+       "end": 73.557
+      },
+      {
+       "w": "army",
+       "start": 73.557,
+       "end": 73.889
+      },
+      {
+       "w": "sworn",
+       "start": 73.889,
+       "end": 74.281
+      },
+      {
+       "w": "to",
+       "start": 74.281,
+       "end": 74.493
+      },
+      {
+       "w": "obey",
+       "start": 74.493,
+       "end": 74.825
+      },
+      {
+       "w": "him.",
+       "start": 74.825,
+       "end": 75.096
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "napoleon/vo/line10.mp3",
+   "start": 75.429,
+   "dur": 6.949,
+   "sentences": [
+    {
+     "text": "So he avoids the royal towns, and marches north through the Alps.",
+     "start": 75.429,
+     "end": 79.389,
+     "words": [
+      {
+       "w": "So",
+       "start": 75.429,
+       "end": 75.627
+      },
+      {
+       "w": "he",
+       "start": 75.627,
+       "end": 75.825
+      },
+      {
+       "w": "avoids",
+       "start": 75.825,
+       "end": 76.249
+      },
+      {
+       "w": "the",
+       "start": 76.249,
+       "end": 76.504
+      },
+      {
+       "w": "royal",
+       "start": 76.504,
+       "end": 76.872
+      },
+      {
+       "w": "towns,",
+       "start": 76.872,
+       "end": 77.239
+      },
+      {
+       "w": "and",
+       "start": 77.239,
+       "end": 77.494
+      },
+      {
+       "w": "marches",
+       "start": 77.494,
+       "end": 77.975
+      },
+      {
+       "w": "north",
+       "start": 77.975,
+       "end": 78.343
+      },
+      {
+       "w": "through",
+       "start": 78.343,
+       "end": 78.824
+      },
+      {
+       "w": "the",
+       "start": 78.824,
+       "end": 79.078
+      },
+      {
+       "w": "Alps.",
+       "start": 79.078,
+       "end": 79.389
+      }
+     ]
+    },
+    {
+     "text": "Today that road is called the Route Napoleon.",
+     "start": 79.614,
+     "end": 82.187,
+     "words": [
+      {
+       "w": "Today",
+       "start": 79.614,
+       "end": 79.955
+      },
+      {
+       "w": "that",
+       "start": 79.955,
+       "end": 80.244
+      },
+      {
+       "w": "road",
+       "start": 80.244,
+       "end": 80.533
+      },
+      {
+       "w": "is",
+       "start": 80.533,
+       "end": 80.717
+      },
+      {
+       "w": "called",
+       "start": 80.717,
+       "end": 81.11
+      },
+      {
+       "w": "the",
+       "start": 81.11,
+       "end": 81.347
+      },
+      {
+       "w": "Route",
+       "start": 81.347,
+       "end": 81.688
+      },
+      {
+       "w": "Napoleon.",
+       "start": 81.688,
+       "end": 82.187
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "napoleon/vo/line11.mp3",
+   "start": 82.497,
+   "dur": 6.87,
+   "sentences": [
+    {
+     "text": "March 7th.",
+     "start": 82.497,
+     "end": 83.359,
+     "words": [
+      {
+       "w": "March",
+       "start": 82.497,
+       "end": 83.006
+      },
+      {
+       "w": "7th.",
+       "start": 83.006,
+       "end": 83.359
+      }
+     ]
+    },
+    {
+     "text": "Near Grenoble, at a place called Laffrey, a regiment blocks the road.",
+     "start": 83.597,
+     "end": 87.569,
+     "words": [
+      {
+       "w": "Near",
+       "start": 83.597,
+       "end": 83.902
+      },
+      {
+       "w": "Grenoble,",
+       "start": 83.902,
+       "end": 84.43
+      },
+      {
+       "w": "at",
+       "start": 84.581,
+       "end": 84.742
+      },
+      {
+       "w": "a",
+       "start": 84.742,
+       "end": 84.857
+      },
+      {
+       "w": "place",
+       "start": 84.857,
+       "end": 85.156
+      },
+      {
+       "w": "called",
+       "start": 85.156,
+       "end": 85.501
+      },
+      {
+       "w": "Laffrey,",
+       "start": 85.501,
+       "end": 85.891
+      },
+      {
+       "w": "a",
+       "start": 86.125,
+       "end": 86.248
+      },
+      {
+       "w": "regiment",
+       "start": 86.248,
+       "end": 86.713
+      },
+      {
+       "w": "blocks",
+       "start": 86.713,
+       "end": 87.08
+      },
+      {
+       "w": "the",
+       "start": 87.08,
+       "end": 87.3
+      },
+      {
+       "w": "road.",
+       "start": 87.3,
+       "end": 87.569
+      }
+     ]
+    },
+    {
+     "text": "Their muskets are loaded.",
+     "start": 87.807,
+     "end": 89.368,
+     "words": [
+      {
+       "w": "Their",
+       "start": 87.807,
+       "end": 88.182
+      },
+      {
+       "w": "muskets",
+       "start": 88.182,
+       "end": 88.674
+      },
+      {
+       "w": "are",
+       "start": 88.674,
+       "end": 88.934
+      },
+      {
+       "w": "loaded.",
+       "start": 88.934,
+       "end": 89.368
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "napoleon/vo/line12.mp3",
+   "start": 89.488,
+   "dur": 11.598,
+   "sentences": [
+    {
+     "text": "So here is your guess.",
+     "start": 89.488,
+     "end": 90.887,
+     "words": [
+      {
+       "w": "So",
+       "start": 89.488,
+       "end": 89.687
+      },
+      {
+       "w": "here",
+       "start": 89.687,
+       "end": 90.002
+      },
+      {
+       "w": "is",
+       "start": 90.002,
+       "end": 90.202
+      },
+      {
+       "w": "your",
+       "start": 90.202,
+       "end": 90.516
+      },
+      {
+       "w": "guess.",
+       "start": 90.516,
+       "end": 90.887
+      }
+     ]
+    },
+    {
+     "text": "What did Napoleon do?",
+     "start": 91.097,
+     "end": 92.415,
+     "words": [
+      {
+       "w": "What",
+       "start": 91.097,
+       "end": 91.413
+      },
+      {
+       "w": "did",
+       "start": 91.413,
+       "end": 91.67
+      },
+      {
+       "w": "Napoleon",
+       "start": 91.67,
+       "end": 92.214
+      },
+      {
+       "w": "do?",
+       "start": 92.214,
+       "end": 92.415
+      }
+     ]
+    },
+    {
+     "text": "A, he turned back.",
+     "start": 92.64,
+     "end": 94.082,
+     "words": [
+      {
+       "w": "A,",
+       "start": 92.64,
+       "end": 92.973
+      },
+      {
+       "w": "he",
+       "start": 93.197,
+       "end": 93.385
+      },
+      {
+       "w": "turned",
+       "start": 93.385,
+       "end": 93.787
+      },
+      {
+       "w": "back.",
+       "start": 93.787,
+       "end": 94.082
+      }
+     ]
+    },
+    {
+     "text": "B, he walked up to them, alone.",
+     "start": 94.302,
+     "end": 96.533,
+     "words": [
+      {
+       "w": "B,",
+       "start": 94.302,
+       "end": 94.707
+      },
+      {
+       "w": "he",
+       "start": 94.943,
+       "end": 95.114
+      },
+      {
+       "w": "walked",
+       "start": 95.114,
+       "end": 95.478
+      },
+      {
+       "w": "up",
+       "start": 95.478,
+       "end": 95.649
+      },
+      {
+       "w": "to",
+       "start": 95.649,
+       "end": 95.819
+      },
+      {
+       "w": "them,",
+       "start": 95.819,
+       "end": 96.087
+      },
+      {
+       "w": "alone.",
+       "start": 96.087,
+       "end": 96.533
+      }
+     ]
+    },
+    {
+     "text": "C, he paid them.",
+     "start": 96.766,
+     "end": 98.087,
+     "words": [
+      {
+       "w": "C,",
+       "start": 96.766,
+       "end": 97.188
+      },
+      {
+       "w": "he",
+       "start": 97.43,
+       "end": 97.588
+      },
+      {
+       "w": "paid",
+       "start": 97.588,
+       "end": 97.838
+      },
+      {
+       "w": "them.",
+       "start": 97.838,
+       "end": 98.087
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 98.319,
+     "end": 99.227,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 98.319,
+       "end": 98.678
+      },
+      {
+       "w": "your",
+       "start": 98.678,
+       "end": 98.911
+      },
+      {
+       "w": "answer.",
+       "start": 98.911,
+       "end": 99.227
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "napoleon/vo/line13.mp3",
+   "start": 101.206,
+   "dur": 9.169,
+   "sentences": [
+    {
+     "text": "The answer is B. The story goes, he stepped forward, opened his coat, and said: if any of you wants to kill his Emperor, here I am.",
+     "start": 101.206,
+     "end": 110.134,
+     "words": [
+      {
+       "w": "The",
+       "start": 101.206,
+       "end": 101.387
+      },
+      {
+       "w": "answer",
+       "start": 101.387,
+       "end": 101.688
+      },
+      {
+       "w": "is",
+       "start": 101.688,
+       "end": 101.829
+      },
+      {
+       "w": "B.",
+       "start": 101.829,
+       "end": 101.929
+      },
+      {
+       "w": "The",
+       "start": 101.929,
+       "end": 102.11
+      },
+      {
+       "w": "story",
+       "start": 102.11,
+       "end": 102.371
+      },
+      {
+       "w": "goes,",
+       "start": 102.371,
+       "end": 102.592
+      },
+      {
+       "w": "he",
+       "start": 102.815,
+       "end": 102.976
+      },
+      {
+       "w": "stepped",
+       "start": 102.976,
+       "end": 103.366
+      },
+      {
+       "w": "forward,",
+       "start": 103.366,
+       "end": 103.757
+      },
+      {
+       "w": "opened",
+       "start": 103.999,
+       "end": 104.415
+      },
+      {
+       "w": "his",
+       "start": 104.415,
+       "end": 104.665
+      },
+      {
+       "w": "coat,",
+       "start": 104.665,
+       "end": 104.97
+      },
+      {
+       "w": "and",
+       "start": 105.2,
+       "end": 105.567
+      },
+      {
+       "w": "said:",
+       "start": 105.567,
+       "end": 106.014
+      },
+      {
+       "w": "if",
+       "start": 106.23,
+       "end": 106.268
+      },
+      {
+       "w": "any",
+       "start": 106.268,
+       "end": 106.316
+      },
+      {
+       "w": "of",
+       "start": 106.316,
+       "end": 106.354
+      },
+      {
+       "w": "you",
+       "start": 106.354,
+       "end": 106.402
+      },
+      {
+       "w": "wants",
+       "start": 106.402,
+       "end": 106.472
+      },
+      {
+       "w": "to",
+       "start": 106.472,
+       "end": 106.51
+      },
+      {
+       "w": "kill",
+       "start": 106.51,
+       "end": 106.569
+      },
+      {
+       "w": "his",
+       "start": 106.569,
+       "end": 106.618
+      },
+      {
+       "w": "Emperor,",
+       "start": 106.618,
+       "end": 106.71
+      },
+      {
+       "w": "here",
+       "start": 106.93,
+       "end": 108.462
+      },
+      {
+       "w": "I",
+       "start": 108.462,
+       "end": 109.159
+      },
+      {
+       "w": "am.",
+       "start": 109.159,
+       "end": 110.134
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "napoleon/vo/line14.mp3",
+   "start": 110.495,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "Nobody fired.",
+     "start": 110.495,
+     "end": 111.478,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 110.495,
+       "end": 111.021
+      },
+      {
+       "w": "fired.",
+       "start": 111.021,
+       "end": 111.478
+      }
+     ]
+    },
+    {
+     "text": "They shouted Long live the Emperor, and joined him.",
+     "start": 111.758,
+     "end": 114.878,
+     "words": [
+      {
+       "w": "They",
+       "start": 111.758,
+       "end": 111.841
+      },
+      {
+       "w": "shouted",
+       "start": 111.841,
+       "end": 111.969
+      },
+      {
+       "w": "Long",
+       "start": 111.969,
+       "end": 112.052
+      },
+      {
+       "w": "live",
+       "start": 112.052,
+       "end": 112.135
+      },
+      {
+       "w": "the",
+       "start": 112.135,
+       "end": 112.202
+      },
+      {
+       "w": "Emperor,",
+       "start": 112.202,
+       "end": 112.33
+      },
+      {
+       "w": "and",
+       "start": 112.558,
+       "end": 113.191
+      },
+      {
+       "w": "joined",
+       "start": 113.191,
+       "end": 114.245
+      },
+      {
+       "w": "him.",
+       "start": 114.245,
+       "end": 114.878
+      }
+     ]
+    },
+    {
+     "text": "That's how.",
+     "start": 115.112,
+     "end": 115.652,
+     "words": [
+      {
+       "w": "That's",
+       "start": 115.112,
+       "end": 115.431
+      },
+      {
+       "w": "how.",
+       "start": 115.431,
+       "end": 115.652
+      }
+     ]
+    },
+    {
+     "text": "Not with guns.",
+     "start": 115.869,
+     "end": 116.771,
+     "words": [
+      {
+       "w": "Not",
+       "start": 115.869,
+       "end": 116.131
+      },
+      {
+       "w": "with",
+       "start": 116.131,
+       "end": 116.451
+      },
+      {
+       "w": "guns.",
+       "start": 116.451,
+       "end": 116.771
+      }
+     ]
+    },
+    {
+     "text": "With nerve.",
+     "start": 116.987,
+     "end": 117.781,
+     "words": [
+      {
+       "w": "With",
+       "start": 116.987,
+       "end": 117.351
+      },
+      {
+       "w": "nerve.",
+       "start": 117.351,
+       "end": 117.781
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "napoleon/vo/line15.mp3",
+   "start": 118.112,
+   "dur": 7.367,
+   "sentences": [
+    {
+     "text": "The king sends Marshal Ney, one of Napoleon's old generals.",
+     "start": 118.112,
+     "end": 121.909,
+     "words": [
+      {
+       "w": "The",
+       "start": 118.112,
+       "end": 118.372
+      },
+      {
+       "w": "king",
+       "start": 118.372,
+       "end": 118.69
+      },
+      {
+       "w": "sends",
+       "start": 118.69,
+       "end": 119.066
+      },
+      {
+       "w": "Marshal",
+       "start": 119.066,
+       "end": 119.557
+      },
+      {
+       "w": "Ney,",
+       "start": 119.557,
+       "end": 119.817
+      },
+      {
+       "w": "one",
+       "start": 120.082,
+       "end": 120.335
+      },
+      {
+       "w": "of",
+       "start": 120.335,
+       "end": 120.531
+      },
+      {
+       "w": "Napoleon's",
+       "start": 120.531,
+       "end": 121.122
+      },
+      {
+       "w": "old",
+       "start": 121.122,
+       "end": 121.375
+      },
+      {
+       "w": "generals.",
+       "start": 121.375,
+       "end": 121.909
+      }
+     ]
+    },
+    {
+     "text": "Ney promises to bring him back in an iron cage.",
+     "start": 122.125,
+     "end": 125.221,
+     "words": [
+      {
+       "w": "Ney",
+       "start": 122.125,
+       "end": 122.393
+      },
+      {
+       "w": "promises",
+       "start": 122.393,
+       "end": 122.958
+      },
+      {
+       "w": "to",
+       "start": 122.958,
+       "end": 123.167
+      },
+      {
+       "w": "bring",
+       "start": 123.167,
+       "end": 123.554
+      },
+      {
+       "w": "him",
+       "start": 123.554,
+       "end": 123.821
+      },
+      {
+       "w": "back",
+       "start": 123.821,
+       "end": 124.149
+      },
+      {
+       "w": "in",
+       "start": 124.149,
+       "end": 124.357
+      },
+      {
+       "w": "an",
+       "start": 124.357,
+       "end": 124.566
+      },
+      {
+       "w": "iron",
+       "start": 124.566,
+       "end": 124.893
+      },
+      {
+       "w": "cage.",
+       "start": 124.893,
+       "end": 125.221
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "napoleon/vo/line16.mp3",
+   "start": 125.599,
+   "dur": 9.456,
+   "sentences": [
+    {
+     "text": "Instead, Ney joins him too.",
+     "start": 125.599,
+     "end": 127.595,
+     "words": [
+      {
+       "w": "Instead,",
+       "start": 125.599,
+       "end": 126.216
+      },
+      {
+       "w": "Ney",
+       "start": 126.424,
+       "end": 126.687
+      },
+      {
+       "w": "joins",
+       "start": 126.687,
+       "end": 127.068
+      },
+      {
+       "w": "him",
+       "start": 127.068,
+       "end": 127.332
+      },
+      {
+       "w": "too.",
+       "start": 127.332,
+       "end": 127.595
+      }
+     ]
+    },
+    {
+     "text": "On March 19th, the king flees Paris at night.",
+     "start": 127.809,
+     "end": 130.893,
+     "words": [
+      {
+       "w": "On",
+       "start": 127.809,
+       "end": 128.051
+      },
+      {
+       "w": "March",
+       "start": 128.051,
+       "end": 128.501
+      },
+      {
+       "w": "19th,",
+       "start": 128.501,
+       "end": 128.883
+      },
+      {
+       "w": "the",
+       "start": 129.091,
+       "end": 129.337
+      },
+      {
+       "w": "king",
+       "start": 129.337,
+       "end": 129.637
+      },
+      {
+       "w": "flees",
+       "start": 129.637,
+       "end": 129.992
+      },
+      {
+       "w": "Paris",
+       "start": 129.992,
+       "end": 130.347
+      },
+      {
+       "w": "at",
+       "start": 130.347,
+       "end": 130.538
+      },
+      {
+       "w": "night.",
+       "start": 130.538,
+       "end": 130.893
+      }
+     ]
+    },
+    {
+     "text": "The next evening, Napoleon walks into the palace.",
+     "start": 131.12,
+     "end": 133.933,
+     "words": [
+      {
+       "w": "The",
+       "start": 131.12,
+       "end": 131.318
+      },
+      {
+       "w": "next",
+       "start": 131.318,
+       "end": 131.56
+      },
+      {
+       "w": "evening,",
+       "start": 131.56,
+       "end": 131.934
+      },
+      {
+       "w": "Napoleon",
+       "start": 132.1,
+       "end": 132.62
+      },
+      {
+       "w": "walks",
+       "start": 132.62,
+       "end": 132.976
+      },
+      {
+       "w": "into",
+       "start": 132.976,
+       "end": 133.277
+      },
+      {
+       "w": "the",
+       "start": 133.277,
+       "end": 133.523
+      },
+      {
+       "w": "palace.",
+       "start": 133.523,
+       "end": 133.933
+      }
+     ]
+    },
+    {
+     "text": "No battle.",
+     "start": 134.161,
+     "end": 134.842,
+     "words": [
+      {
+       "w": "No",
+       "start": 134.161,
+       "end": 134.378
+      },
+      {
+       "w": "battle.",
+       "start": 134.378,
+       "end": 134.842
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "napoleon/vo/line17.mp3",
+   "start": 135.175,
+   "dur": 11.389,
+   "sentences": [
+    {
+     "text": "Legend says the Paris papers changed their headlines day by day, from monster to His Majesty.",
+     "start": 135.175,
+     "end": 141.873,
+     "words": [
+      {
+       "w": "Legend",
+       "start": 135.175,
+       "end": 135.613
+      },
+      {
+       "w": "says",
+       "start": 135.613,
+       "end": 135.935
+      },
+      {
+       "w": "the",
+       "start": 135.935,
+       "end": 136.198
+      },
+      {
+       "w": "Paris",
+       "start": 136.198,
+       "end": 136.578
+      },
+      {
+       "w": "papers",
+       "start": 136.578,
+       "end": 137.017
+      },
+      {
+       "w": "changed",
+       "start": 137.017,
+       "end": 137.514
+      },
+      {
+       "w": "their",
+       "start": 137.514,
+       "end": 137.894
+      },
+      {
+       "w": "headlines",
+       "start": 137.894,
+       "end": 138.508
+      },
+      {
+       "w": "day",
+       "start": 138.508,
+       "end": 138.771
+      },
+      {
+       "w": "by",
+       "start": 138.771,
+       "end": 138.975
+      },
+      {
+       "w": "day,",
+       "start": 138.975,
+       "end": 139.239
+      },
+      {
+       "w": "from",
+       "start": 139.522,
+       "end": 139.946
+      },
+      {
+       "w": "monster",
+       "start": 139.946,
+       "end": 140.601
+      },
+      {
+       "w": "to",
+       "start": 140.601,
+       "end": 140.871
+      },
+      {
+       "w": "His",
+       "start": 140.871,
+       "end": 141.218
+      },
+      {
+       "w": "Majesty.",
+       "start": 141.218,
+       "end": 141.873
+      }
+     ]
+    },
+    {
+     "text": "Historians say that list was made up later.",
+     "start": 142.099,
+     "end": 144.477,
+     "words": [
+      {
+       "w": "Historians",
+       "start": 142.099,
+       "end": 142.681
+      },
+      {
+       "w": "say",
+       "start": 142.681,
+       "end": 142.909
+      },
+      {
+       "w": "that",
+       "start": 142.909,
+       "end": 143.187
+      },
+      {
+       "w": "list",
+       "start": 143.187,
+       "end": 143.465
+      },
+      {
+       "w": "was",
+       "start": 143.465,
+       "end": 143.693
+      },
+      {
+       "w": "made",
+       "start": 143.693,
+       "end": 143.971
+      },
+      {
+       "w": "up",
+       "start": 143.971,
+       "end": 144.148
+      },
+      {
+       "w": "later.",
+       "start": 144.148,
+       "end": 144.477
+      }
+     ]
+    },
+    {
+     "text": "But the comeback was real.",
+     "start": 144.703,
+     "end": 146.333,
+     "words": [
+      {
+       "w": "But",
+       "start": 144.703,
+       "end": 144.96
+      },
+      {
+       "w": "the",
+       "start": 144.96,
+       "end": 145.218
+      },
+      {
+       "w": "comeback",
+       "start": 145.218,
+       "end": 145.761
+      },
+      {
+       "w": "was",
+       "start": 145.761,
+       "end": 146.019
+      },
+      {
+       "w": "real.",
+       "start": 146.019,
+       "end": 146.333
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "napoleon/vo/line18.mp3",
+   "start": 146.684,
+   "dur": 5.642,
+   "sentences": [
+    {
+     "text": "It lasted about a hundred days, and ended at Waterloo, in June 1815.",
+     "start": 146.684,
+     "end": 152.076,
+     "words": [
+      {
+       "w": "It",
+       "start": 146.684,
+       "end": 146.886
+      },
+      {
+       "w": "lasted",
+       "start": 146.886,
+       "end": 147.319
+      },
+      {
+       "w": "about",
+       "start": 147.319,
+       "end": 147.693
+      },
+      {
+       "w": "a",
+       "start": 147.693,
+       "end": 147.838
+      },
+      {
+       "w": "hundred",
+       "start": 147.838,
+       "end": 148.328
+      },
+      {
+       "w": "days,",
+       "start": 148.328,
+       "end": 148.645
+      },
+      {
+       "w": "and",
+       "start": 148.815,
+       "end": 149.056
+      },
+      {
+       "w": "ended",
+       "start": 149.056,
+       "end": 149.404
+      },
+      {
+       "w": "at",
+       "start": 149.404,
+       "end": 149.591
+      },
+      {
+       "w": "Waterloo,",
+       "start": 149.591,
+       "end": 150.1
+      },
+      {
+       "w": "in",
+       "start": 150.3,
+       "end": 150.544
+      },
+      {
+       "w": "June",
+       "start": 150.544,
+       "end": 150.927
+      },
+      {
+       "w": "1815.",
+       "start": 150.927,
+       "end": 152.076
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "napoleon/vo/line19.mp3",
+   "start": 152.447,
+   "dur": 9.639,
+   "sentences": [
+    {
+     "text": "This time, Britain sent him to Saint Helena, an island in the South Atlantic, about twelve hundred miles from Africa.",
+     "start": 152.447,
+     "end": 159.552,
+     "words": [
+      {
+       "w": "This",
+       "start": 152.447,
+       "end": 152.789
+      },
+      {
+       "w": "time,",
+       "start": 152.789,
+       "end": 153.131
+      },
+      {
+       "w": "Britain",
+       "start": 153.349,
+       "end": 153.779
+      },
+      {
+       "w": "sent",
+       "start": 153.779,
+       "end": 154.057
+      },
+      {
+       "w": "him",
+       "start": 154.057,
+       "end": 154.285
+      },
+      {
+       "w": "to",
+       "start": 154.285,
+       "end": 154.462
+      },
+      {
+       "w": "Saint",
+       "start": 154.462,
+       "end": 154.79
+      },
+      {
+       "w": "Helena,",
+       "start": 154.79,
+       "end": 155.17
+      },
+      {
+       "w": "an",
+       "start": 155.458,
+       "end": 155.63
+      },
+      {
+       "w": "island",
+       "start": 155.63,
+       "end": 155.998
+      },
+      {
+       "w": "in",
+       "start": 155.998,
+       "end": 156.17
+      },
+      {
+       "w": "the",
+       "start": 156.17,
+       "end": 156.391
+      },
+      {
+       "w": "South",
+       "start": 156.391,
+       "end": 156.71
+      },
+      {
+       "w": "Atlantic,",
+       "start": 156.71,
+       "end": 157.177
+      },
+      {
+       "w": "about",
+       "start": 157.395,
+       "end": 157.729
+      },
+      {
+       "w": "twelve",
+       "start": 157.729,
+       "end": 158.114
+      },
+      {
+       "w": "hundred",
+       "start": 158.114,
+       "end": 158.551
+      },
+      {
+       "w": "miles",
+       "start": 158.551,
+       "end": 158.884
+      },
+      {
+       "w": "from",
+       "start": 158.884,
+       "end": 159.167
+      },
+      {
+       "w": "Africa.",
+       "start": 159.167,
+       "end": 159.552
+      }
+     ]
+    },
+    {
+     "text": "No ship to take.",
+     "start": 159.778,
+     "end": 160.855,
+     "words": [
+      {
+       "w": "No",
+       "start": 159.778,
+       "end": 159.987
+      },
+      {
+       "w": "ship",
+       "start": 159.987,
+       "end": 160.317
+      },
+      {
+       "w": "to",
+       "start": 160.317,
+       "end": 160.526
+      },
+      {
+       "w": "take.",
+       "start": 160.526,
+       "end": 160.855
+      }
+     ]
+    },
+    {
+     "text": "No way home.",
+     "start": 161.023,
+     "end": 162.086,
+     "words": [
+      {
+       "w": "No",
+       "start": 161.023,
+       "end": 161.299
+      },
+      {
+       "w": "way",
+       "start": 161.299,
+       "end": 161.653
+      },
+      {
+       "w": "home.",
+       "start": 161.653,
+       "end": 162.086
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "napoleon/vo/line20.mp3",
+   "start": 162.206,
+   "dur": 3.683,
+   "sentences": [
+    {
+     "text": "He died there in 1821.",
+     "start": 162.206,
+     "end": 164.451,
+     "words": [
+      {
+       "w": "He",
+       "start": 162.206,
+       "end": 162.527
+      },
+      {
+       "w": "died",
+       "start": 162.527,
+       "end": 163.03
+      },
+      {
+       "w": "there",
+       "start": 163.03,
+       "end": 163.626
+      },
+      {
+       "w": "in",
+       "start": 163.626,
+       "end": 163.947
+      },
+      {
+       "w": "1821.",
+       "start": 163.947,
+       "end": 164.451
+      }
+     ]
+    },
+    {
+     "text": "He was fifty-one.",
+     "start": 164.691,
+     "end": 165.632,
+     "words": [
+      {
+       "w": "He",
+       "start": 164.691,
+       "end": 164.879
+      },
+      {
+       "w": "was",
+       "start": 164.879,
+       "end": 165.121
+      },
+      {
+       "w": "fifty-one.",
+       "start": 165.121,
+       "end": 165.632
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "napoleon/vo/line21.mp3",
+   "start": 166.009,
+   "dur": 8.333,
+   "sentences": [
+    {
+     "text": "Follow, every story here is true, and watch the escape from Alcatraz, the island prison America said no one could leave.",
+     "start": 166.009,
+     "end": 174.114,
+     "words": [
+      {
+       "w": "Follow,",
+       "start": 166.009,
+       "end": 166.478
+      },
+      {
+       "w": "every",
+       "start": 166.715,
+       "end": 167.093
+      },
+      {
+       "w": "story",
+       "start": 167.093,
+       "end": 167.471
+      },
+      {
+       "w": "here",
+       "start": 167.471,
+       "end": 167.791
+      },
+      {
+       "w": "is",
+       "start": 167.791,
+       "end": 167.994
+      },
+      {
+       "w": "true,",
+       "start": 167.994,
+       "end": 168.314
+      },
+      {
+       "w": "and",
+       "start": 168.533,
+       "end": 168.569
+      },
+      {
+       "w": "watch",
+       "start": 168.569,
+       "end": 168.621
+      },
+      {
+       "w": "the",
+       "start": 168.621,
+       "end": 168.657
+      },
+      {
+       "w": "escape",
+       "start": 168.657,
+       "end": 168.718
+      },
+      {
+       "w": "from",
+       "start": 168.718,
+       "end": 168.762
+      },
+      {
+       "w": "Alcatraz,",
+       "start": 168.762,
+       "end": 168.839
+      },
+      {
+       "w": "the",
+       "start": 169.056,
+       "end": 169.474
+      },
+      {
+       "w": "island",
+       "start": 169.474,
+       "end": 170.17
+      },
+      {
+       "w": "prison",
+       "start": 170.17,
+       "end": 170.866
+      },
+      {
+       "w": "America",
+       "start": 170.866,
+       "end": 171.655
+      },
+      {
+       "w": "said",
+       "start": 171.655,
+       "end": 172.165
+      },
+      {
+       "w": "no",
+       "start": 172.165,
+       "end": 172.49
+      },
+      {
+       "w": "one",
+       "start": 172.49,
+       "end": 172.907
+      },
+      {
+       "w": "could",
+       "start": 172.907,
+       "end": 173.511
+      },
+      {
+       "w": "leave.",
+       "start": 173.511,
+       "end": 174.114
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

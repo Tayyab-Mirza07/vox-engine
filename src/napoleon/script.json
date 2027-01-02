@@ -1,0 +1,161 @@
+{
+ "title": "Napoleon Escaped His Island Prison. The Army Sent to Stop Him Joined Him.",
+ "gap": 0.12,
+ "tail": 1.2,
+ "lines": [
+  "They locked Napoleon on a tiny island. Ten months later, he sailed back to take France.",
+  "And the soldiers sent to shoot him... cheered him instead. How?",
+  "April 1814. Europe's armies take Paris. Napoleon, the man who ruled most of Europe, is forced to give up his throne.",
+  "His prize is Elba, a small island off the coast of Italy. He can still call himself Emperor, of about twelve thousand people. A British officer keeps watch.",
+  "They even let him keep about a thousand soldiers. Why? Because the winners thought he was finished. He wasn't.",
+  "On Elba, he read the French papers. The new king, Louis the Eighteenth, was unpopular. Old soldiers were angry, many sent home on half pay.",
+  "February 1815. The British officer sails to the mainland for a few days. Napoleon moves fast.",
+  "On the night of February 26th, he slips out of the harbour on a small warship, with about a thousand men.",
+  "At sea, a royal French warship sails right past them. His soldiers hide below deck. Nobody looks closer.",
+  "On March 1st, he lands in the south of France. Now the hard part. France has a king, and an army sworn to obey him.",
+  "So he avoids the royal towns, and marches north through the Alps. Today that road is called the Route Napoleon.",
+  "March 7th. Near Grenoble, at a place called Laffrey, a regiment blocks the road. Their muskets are loaded.",
+  "So here is your guess. What did Napoleon do? A, he turned back. B, he walked up to them, alone. C, he paid them. Comment your answer.",
+  "The answer is B. The story goes, he stepped forward, opened his coat, and said: if any of you wants to kill his Emperor, here I am.",
+  "Nobody fired. They shouted Long live the Emperor, and joined him. That's how. Not with guns. With nerve.",
+  "The king sends Marshal Ney, one of Napoleon's old generals. Ney promises to bring him back in an iron cage.",
+  "Instead, Ney joins him too. On March 19th, the king flees Paris at night. The next evening, Napoleon walks into the palace. No battle.",
+  "Legend says the Paris papers changed their headlines day by day, from monster to His Majesty. Historians say that list was made up later. But the comeback was real.",
+  "It lasted about a hundred days, and ended at Waterloo, in June 1815.",
+  "This time, Britain sent him to Saint Helena, an island in the South Atlantic, about twelve hundred miles from Africa. No ship to take. No way home.",
+  "He died there in 1821. He was fifty-one.",
+  "Follow, every story here is true, and watch the escape from Alcatraz, the island prison America said no one could leave."
+ ],
+ "tts": [
+  "They locked Napoleon on a tiny island. [serious] Ten months later, he sailed back to take France.",
+  "And the soldiers sent to shoot him... [curious] cheered him instead. How?",
+  "April, eighteen fourteen. Europe's armies take Paris. Napoleon, the man who ruled most of Europe, is forced to give up his throne.",
+  "His prize is Elba, a small island off the coast of Italy. He can still call himself Emperor... of about twelve thousand people. A British officer keeps watch.",
+  "They even let him keep about a thousand soldiers. Why? Because the winners thought he was finished. [serious] He wasn't.",
+  "On Elba, he read the French papers. The new king, Louis the Eighteenth, was unpopular. Old soldiers were angry, many sent home on half pay.",
+  "February, eighteen fifteen. The British officer sails to the mainland for a few days. [serious] Napoleon moves fast.",
+  "On the night of February twenty sixth, he slips out of the harbour on a small warship, with about a thousand men.",
+  "At sea, a royal French warship sails right past them. [softly] His soldiers hide below deck. Nobody looks closer.",
+  "On March first, he lands in the south of France. Now the hard part. France has a king, and an army sworn to obey him.",
+  "So he avoids the royal towns, and marches north through the Alps. Today that road is called the Route Napol\u00e9on.",
+  "March seventh. Near Grenoble, at a place called Laffrey, a regiment blocks the road. [serious] Their muskets are loaded.",
+  "So here is your guess. What did Napoleon do? A, he turned back. B, he walked up to them, alone. C, he paid them. Comment your answer.",
+  "The answer is B. The story goes, he stepped forward, opened his coat, and said... [serious] if any of you wants to kill his Emperor, here I am.",
+  "Nobody fired. They shouted, Long live the Emperor, and joined him. That's how. Not with guns. With nerve.",
+  "The king sends Marshal Ney, one of Napoleon's old generals. Ney promises to bring him back in an iron cage.",
+  "Instead, Ney joins him too. On March nineteenth, the king flees Paris at night. The next evening, Napoleon walks into the palace. No battle.",
+  "Legend says the Paris papers changed their headlines day by day, from monster, to His Majesty. Historians say that list was made up later. But the comeback was real.",
+  "It lasted about a hundred days, and ended at Waterloo, in June, eighteen fifteen.",
+  "This time, Britain sent him to Saint Helena, an island in the South Atlantic, about twelve hundred miles from Africa. [softly] No ship to take. No way home.",
+  "He died there in eighteen twenty one. He was fifty one.",
+  "Follow, every story here is true, and watch the escape from Alcatraz, the island prison America said no one could leave."
+ ],
+ "spoken": {
+  "1814.": "eighteen fourteen",
+  "1815.": "eighteen fifteen",
+  "1815": "eighteen fifteen",
+  "26th,": "twenty sixth",
+  "1st,": "first",
+  "7th.": "seventh",
+  "19th,": "nineteenth",
+  "1821.": "eighteen twenty one",
+  "fifty-one.": "fifty one"
+ },
+ "structure": {
+  "series": "ESCAPED \u00b7 Napoleon's escape from Elba (26 Feb \u2013 20 Mar 1815)",
+  "oneLiner": "Napoleon escaped from his island prison and took France back without a battle.",
+  "hook": "They locked Napoleon on a tiny island. Ten months later, he sailed back to take France.",
+  "hookCheck": {
+   "simple": "one idea, 16 words, no date or name first",
+   "stakes": "an empire and a new war for Europe; loaded muskets at Laffrey",
+   "subject": "'Napoleon' is the 3rd word; David portrait in frame 1",
+   "curiosityGap": "how did the soldiers sent to shoot him end up cheering him?"
+  },
+  "bigQuestion": "How did the soldiers sent to shoot him cheer him instead?",
+  "loops": [
+   {
+    "opens": 1,
+    "question": "How did the soldiers sent to shoot him cheer him? (master)",
+    "closes": 14
+   },
+   {
+    "opens": 4,
+    "question": "Why let him keep a thousand soldiers?",
+    "closes": 4
+   },
+   {
+    "opens": 6,
+    "question": "The guard is away \u2014 how does he get out?",
+    "closes": 7
+   },
+   {
+    "opens": 8,
+    "question": "Will the royal warship catch him?",
+    "closes": 8
+   },
+   {
+    "opens": 9,
+    "question": "How do you take a country with a king and an army?",
+    "closes": 14
+   },
+   {
+    "opens": 12,
+    "question": "Quiz A/B/C",
+    "closes": 13
+   },
+   {
+    "opens": 15,
+    "question": "Will Ney bring him back in a cage?",
+    "closes": 16
+   },
+   {
+    "opens": 17,
+    "question": "Did the headlines really change? (legend vs truth)",
+    "closes": 17
+   },
+   {
+    "opens": 18,
+    "question": "What happens after Waterloo?",
+    "closes": 20
+   },
+   {
+    "opens": 21,
+    "question": "CTA \u2192 Alcatraz Part 1",
+    "closes": "next Short"
+   }
+  ],
+  "quiz": {
+   "line": 12,
+   "question": "What did Napoleon do at Laffrey?",
+   "options": [
+    "He turned back",
+    "He walked up to them, alone",
+    "He paid them"
+   ],
+   "answer": 1
+  },
+  "pinnedComment": "Quiz: How far is Saint Helena from Africa? A) 12 miles B) 120 miles C) 1,200 miles. The answer is in the video.",
+  "legendVsTruth": "the 'changing Moniteur headlines' list is apocryphal",
+  "paintedPlateTest": {
+   "lines": [
+    5,
+    7,
+    19
+   ],
+   "shots": [
+    "empty Elba study at night + bicorne shadow on the wall",
+    "empty harbour steps at night + lantern flicker",
+    "empty Saint Helena room, window sea light, empty chair"
+   ]
+  },
+  "cta": "Alcatraz Part 1",
+  "fiveW1H": {
+   "who": "Napoleon, Louis XVIII, Ney, the 5th Line",
+   "what": "escape from Elba and the Hundred Days",
+   "when": "26 Feb \u2013 20 Mar 1815",
+   "where": "Elba \u2192 Golfe-Juan \u2192 Alps \u2192 Laffrey \u2192 Paris",
+   "why": "unpopular king, angry army",
+   "how": "small warship, Alpine road, walking up to the muskets"
+  }
+ }
+}

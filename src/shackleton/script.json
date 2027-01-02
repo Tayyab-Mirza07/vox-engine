@@ -1,0 +1,152 @@
+{
+ "title": "Shackleton and the Endurance (1914–1916, wreck found 2022)",
+ "gap": 0.12,
+ "tail": 1.0,
+ "lines": [
+  "Their ship has just been crushed by the ice. 28 men are stranded on a frozen sea, and nobody in the world knows where they are.",
+  "How do you rescue 28 men when no one is coming? And why would their ship turn up a century later, almost perfect?",
+  "Their leader was Ernest Shackleton, a British explorer. In 1914, his ship Endurance sailed south. The plan: walk across Antarctica.",
+  "But a day's sail from land, the sea froze around them. The ship was trapped, and for ten months it drifted. So they waited for spring.",
+  "Spring made it worse. The moving ice crushed her hull, and she sank. So where do 28 men live now?",
+  "On the ice itself. For months they camped on drifting floes, eating seals and penguins. Then, in April 1916, the floes began to break up.",
+  "They crammed into three small lifeboats. Seven days later, they reached Elephant Island, their first solid ground in 497 days.",
+  "But no ship ever passed that island. So who would save them?",
+  "Shackleton himself. With five men, he sailed a 22-foot lifeboat 800 miles across the most dangerous ocean on Earth.",
+  "How do you steer that? Their navigator, Frank Worsley, used a sextant, and in over two weeks, he saw the sun just four times.",
+  "And yet, he found it: South Georgia, a remote island in the South Atlantic. But they had landed on the wrong side.",
+  "The whaling station was on the far side, behind mountains no one had crossed. Shackleton and two men walked for 36 hours, screws in their boots for grip.",
+  "They staggered in, filthy and bearded. The manager had met Shackleton before, and didn't recognize him. But 22 men were still waiting on Elephant Island.",
+  "Three rescue ships turned back, blocked by ice. The fourth, a small Chilean tug called Yelcho, got through in August 1916. Were they still alive?",
+  "Shackleton called out, 'Are you all well?' The answer came back: 'All safe, all well!' Every one of the 28 men survived.",
+  "Even the legend grew. A famous ad, 'Men wanted for hazardous journey, safe return doubtful,' is still quoted today. No copy has ever been found.",
+  "And the ship? In 2022, searchers found Endurance 3,000 meters down, her name still on the stern. Remember the navigator? She lay just four miles from where he said she sank.",
+  "Two years earlier, another ship met the ice, and 1,500 people never came home. Watch the Titanic's final hours next, and follow for more."
+ ],
+ "tts": [
+  "[serious] Their ship has just been crushed by the ice. Twenty-eight men are stranded on a frozen sea, and nobody in the world knows where they are.",
+  "[curious] How do you rescue twenty-eight men when no one is coming? And why would their ship turn up a century later, almost perfect?",
+  "Their leader was Ernest Shackleton, a British explorer. In nineteen fourteen, his ship Endurance sailed south. The plan: walk across Antarctica.",
+  "But a day's sail from land, the sea froze around them. The ship was trapped, and for ten months it drifted. So they waited for spring.",
+  "[serious] Spring made it worse. The moving ice crushed her hull, and she sank. So where do twenty-eight men live now?",
+  "On the ice itself. For months they camped on drifting floes, eating seals and penguins. Then, in April nineteen sixteen, the floes began to break up.",
+  "They crammed into three small lifeboats. Seven days later, they reached Elephant Island, their first solid ground in four hundred and ninety-seven days.",
+  "[serious] But no ship ever passed that island. So who would save them?",
+  "Shackleton himself. With five men, he sailed a twenty-two-foot lifeboat eight hundred miles across the most dangerous ocean on Earth.",
+  "How do you steer that? Their navigator, Frank Worsley, used a sextant, and in over two weeks, he saw the sun just four times.",
+  "And yet, he found it: South Georgia, a remote island in the South Atlantic. But they had landed on the wrong side.",
+  "The whaling station was on the far side, behind mountains no one had crossed. Shackleton and two men walked for thirty-six hours, screws in their boots for grip.",
+  "They staggered in, filthy and bearded. The manager had met Shackleton before, and didn't recognize him. But twenty-two men were still waiting on Elephant Island.",
+  "Three rescue ships turned back, blocked by ice. The fourth, a small Chilean tug called Yelcho, got through in August nineteen sixteen. Were they still alive?",
+  "Shackleton called out, 'Are you all well?' The answer came back: 'All safe, all well!' Every one of the twenty-eight men survived.",
+  "[curious] Even the legend grew. A famous ad, 'Men wanted for hazardous journey, safe return doubtful,' is still quoted today. No copy has ever been found.",
+  "[curious] And the ship? In twenty twenty-two, searchers found Endurance three thousand meters down, her name still on the stern. Remember the navigator? She lay just four miles from where he said she sank.",
+  "Two years earlier, another ship met the ice, and fifteen hundred people never came home. Watch the Titanic's final hours next, and follow for more."
+ ],
+ "spoken": {
+  "28": "twenty-eight",
+  "1914,": "nineteen fourteen,",
+  "1916,": "nineteen sixteen,",
+  "1916.": "nineteen sixteen.",
+  "497": "four hundred and ninety-seven",
+  "22-foot": "twenty-two-foot",
+  "800": "eight hundred",
+  "36": "thirty-six",
+  "22": "twenty-two",
+  "2022,": "twenty twenty-two,",
+  "3,000": "three thousand",
+  "1,500": "fifteen hundred"
+ },
+ "structure": {
+  "series": "SURVIVED #1",
+  "hook": "Ship crushed by the ice, 28 men stranded, nobody knows where they are (line 0) - no date in the hook",
+  "bigQuestion": "How do you rescue 28 men when no one is coming? (line 1)",
+  "masterLoop": "Why would their ship turn up a century later, almost perfect? opened line 1, closed line 16 with the navigator callback",
+  "loops": [
+   {
+    "opens": 0,
+    "question": "What happens to the stranded men?",
+    "closes": 1
+   },
+   {
+    "opens": 2,
+    "question": "What went wrong with the plan?",
+    "closes": 3
+   },
+   {
+    "opens": 3,
+    "question": "Will spring free them?",
+    "closes": 4
+   },
+   {
+    "opens": 4,
+    "question": "Where do 28 men live now?",
+    "closes": 5
+   },
+   {
+    "opens": 5,
+    "question": "The floes break up: then what?",
+    "closes": 6
+   },
+   {
+    "opens": 7,
+    "question": "Who would save them?",
+    "closes": 8
+   },
+   {
+    "opens": 9,
+    "question": "How do you steer a tiny boat across that?",
+    "closes": 10
+   },
+   {
+    "opens": 10,
+    "question": "Wrong side of the island: now what?",
+    "closes": 11
+   },
+   {
+    "opens": 12,
+    "question": "22 men still waiting: will help reach them?",
+    "closes": 13
+   },
+   {
+    "opens": 13,
+    "question": "Were they still alive?",
+    "closes": 14
+   },
+   {
+    "opens": 15,
+    "question": "Was the famous ad real?",
+    "closes": 15
+   },
+   {
+    "opens": 1,
+    "question": "MASTER: why would the ship turn up a century later?",
+    "closes": 16
+   },
+   {
+    "opens": 17,
+    "question": "CTA -> Titanic FINAL HOURS",
+    "closes": null
+   }
+  ],
+  "rehooks": [
+   4,
+   7,
+   9,
+   13
+  ],
+  "tension": "trapped, crushed, ice camp, 800-mile open-boat voyage, wrong side, unclimbed mountains",
+  "release": "All safe, all well (14)",
+  "twist": "the famous ad was probably never published (15)",
+  "payoff": "wreck found 2022, four miles from Worsley's position (16)",
+  "cta": "Titanic FINAL HOURS #2",
+  "5W1H": {
+   "who": "Ernest Shackleton, 27 men, navigator Frank Worsley",
+   "what": "ship lost; all 28 survive",
+   "when": "1914-1916; wreck found March 2022",
+   "where": "Weddell Sea, Elephant Island, South Georgia",
+   "why": "pack ice trapped and crushed the ship; no way to call for help",
+   "how": "open-boat voyage of ~800 mi + 36-hour mountain crossing; four rescue attempts"
+  }
+ },
+ "notes": "Sources: Wikipedia 'Imperial Trans-Antarctic Expedition', 'Endurance (1912 ship)', 'James Caird'; Endurance22 'Endurance is found' (5 Mar 2022, 3,008 m, ~4 mi from Worsley's position); National Geographic; Smithsonian 'Shackleton probably never took out an ad'. Trapped Jan 1915 ~ a day's sail from Vahsel Bay; crushed 27 Oct 1915, sank 21 Nov 1915; ice camps to 9 Apr 1916; Elephant Island 15 Apr 1916 (first land in 497 days since South Georgia, 5 Dec 1914); James Caird left 24 Apr, King Haakon Bay 10 May; Shackleton, Worsley, Crean crossed in ~36 h, Stromness 20 May; Yelcho (Luis Pardo) 30 Aug 1916 on the 4th attempt; 'Are you all well?' 'All safe, all well'. Shackleton died 5 Jan 1922, Grytviken."
+}

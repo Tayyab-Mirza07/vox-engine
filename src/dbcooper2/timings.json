@@ -1,0 +1,2056 @@
+{
+ "total": 118.654,
+ "lines": [
+  {
+   "index": 0,
+   "file": "dbcooper2/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.329,
+   "sentences": [
+    {
+     "text": "D.B. Cooper jumped in November.",
+     "start": 0.25,
+     "end": 2.332,
+     "words": [
+      {
+       "w": "D.B.",
+       "start": 0.25,
+       "end": 0.65
+      },
+      {
+       "w": "Cooper",
+       "start": 0.73,
+       "end": 1.13
+      },
+      {
+       "w": "jumped",
+       "start": 1.21,
+       "end": 1.45
+      },
+      {
+       "w": "in",
+       "start": 1.49,
+       "end": 1.53
+      },
+      {
+       "w": "November.",
+       "start": 1.61,
+       "end": 2.332
+      }
+     ]
+    },
+    {
+     "text": "But his money seems to have reached the river months later.",
+     "start": 2.43,
+     "end": 5.63,
+     "words": [
+      {
+       "w": "But",
+       "start": 2.43,
+       "end": 2.51
+      },
+      {
+       "w": "his",
+       "start": 2.63,
+       "end": 2.75
+      },
+      {
+       "w": "money",
+       "start": 2.83,
+       "end": 3.15
+      },
+      {
+       "w": "seems",
+       "start": 3.19,
+       "end": 3.39
+      },
+      {
+       "w": "to",
+       "start": 3.47,
+       "end": 3.55
+      },
+      {
+       "w": "have",
+       "start": 3.63,
+       "end": 3.71
+      },
+      {
+       "w": "reached",
+       "start": 3.75,
+       "end": 3.95
+      },
+      {
+       "w": "the",
+       "start": 4.03,
+       "end": 4.11
+      },
+      {
+       "w": "river",
+       "start": 4.19,
+       "end": 4.59
+      },
+      {
+       "w": "months",
+       "start": 4.75,
+       "end": 4.91
+      },
+      {
+       "w": "later.",
+       "start": 4.99,
+       "end": 5.63
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "dbcooper2/vo/line1.mp3",
+   "start": 5.719,
+   "dur": 4.728,
+   "sentences": [
+    {
+     "text": "So where was it all that time?",
+     "start": 5.719,
+     "end": 7.852,
+     "words": [
+      {
+       "w": "So",
+       "start": 5.719,
+       "end": 5.959
+      },
+      {
+       "w": "where",
+       "start": 6.199,
+       "end": 6.439
+      },
+      {
+       "w": "was",
+       "start": 6.519,
+       "end": 6.759
+      },
+      {
+       "w": "it",
+       "start": 6.799,
+       "end": 6.839
+      },
+      {
+       "w": "all",
+       "start": 6.919,
+       "end": 6.999
+      },
+      {
+       "w": "that",
+       "start": 7.079,
+       "end": 7.159
+      },
+      {
+       "w": "time?",
+       "start": 7.239,
+       "end": 7.852
+      }
+     ]
+    },
+    {
+     "text": "And who, or what, moved it?",
+     "start": 7.932,
+     "end": 10.492,
+     "words": [
+      {
+       "w": "And",
+       "start": 7.932,
+       "end": 8.012
+      },
+      {
+       "w": "who,",
+       "start": 8.092,
+       "end": 8.732
+      },
+      {
+       "w": "or",
+       "start": 8.812,
+       "end": 8.892
+      },
+      {
+       "w": "what,",
+       "start": 9.132,
+       "end": 9.692
+      },
+      {
+       "w": "moved",
+       "start": 9.852,
+       "end": 10.012
+      },
+      {
+       "w": "it?",
+       "start": 10.092,
+       "end": 10.492
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "dbcooper2/vo/line2.mp3",
+   "start": 10.587,
+   "dur": 9.378,
+   "sentences": [
+    {
+     "text": "1971.",
+     "start": 10.587,
+     "end": 12.12,
+     "words": [
+      {
+       "w": "1971.",
+       "start": 10.587,
+       "end": 12.12
+      }
+     ]
+    },
+    {
+     "text": "Cooper hijacks a passenger jet, takes two hundred thousand dollars, and jumps into a storm at night.",
+     "start": 12.16,
+     "end": 18.335,
+     "words": [
+      {
+       "w": "Cooper",
+       "start": 12.16,
+       "end": 12.44
+      },
+      {
+       "w": "hijacks",
+       "start": 12.52,
+       "end": 13.08
+      },
+      {
+       "w": "a",
+       "start": 13.133,
+       "end": 13.187
+      },
+      {
+       "w": "passenger",
+       "start": 13.24,
+       "end": 13.72
+      },
+      {
+       "w": "jet,",
+       "start": 13.8,
+       "end": 14.28
+      },
+      {
+       "w": "takes",
+       "start": 14.44,
+       "end": 14.6
+      },
+      {
+       "w": "two",
+       "start": 14.68,
+       "end": 14.76
+      },
+      {
+       "w": "hundred",
+       "start": 14.92,
+       "end": 15.08
+      },
+      {
+       "w": "thousand",
+       "start": 15.32,
+       "end": 15.64
+      },
+      {
+       "w": "dollars,",
+       "start": 15.72,
+       "end": 16.36
+      },
+      {
+       "w": "and",
+       "start": 16.44,
+       "end": 16.52
+      },
+      {
+       "w": "jumps",
+       "start": 16.6,
+       "end": 16.84
+      },
+      {
+       "w": "into",
+       "start": 16.92,
+       "end": 17.08
+      },
+      {
+       "w": "a",
+       "start": 17.16,
+       "end": 17.24
+      },
+      {
+       "w": "storm",
+       "start": 17.32,
+       "end": 17.64
+      },
+      {
+       "w": "at",
+       "start": 17.72,
+       "end": 17.8
+      },
+      {
+       "w": "night.",
+       "start": 17.88,
+       "end": 18.335
+      }
+     ]
+    },
+    {
+     "text": "He is never seen again.",
+     "start": 18.415,
+     "end": 20.015,
+     "words": [
+      {
+       "w": "He",
+       "start": 18.415,
+       "end": 18.495
+      },
+      {
+       "w": "is",
+       "start": 18.575,
+       "end": 18.655
+      },
+      {
+       "w": "never",
+       "start": 18.815,
+       "end": 19.055
+      },
+      {
+       "w": "seen",
+       "start": 19.135,
+       "end": 19.295
+      },
+      {
+       "w": "again.",
+       "start": 19.375,
+       "end": 20.015
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "dbcooper2/vo/line3.mp3",
+   "start": 20.105,
+   "dur": 8.385,
+   "sentences": [
+    {
+     "text": "The FBI works out where he should have landed: here, in the forests of Washington State.",
+     "start": 20.105,
+     "end": 25.718,
+     "words": [
+      {
+       "w": "The",
+       "start": 20.105,
+       "end": 20.265
+      },
+      {
+       "w": "FBI",
+       "start": 20.345,
+       "end": 20.825
+      },
+      {
+       "w": "works",
+       "start": 20.905,
+       "end": 21.145
+      },
+      {
+       "w": "out",
+       "start": 21.225,
+       "end": 21.385
+      },
+      {
+       "w": "where",
+       "start": 21.545,
+       "end": 21.785
+      },
+      {
+       "w": "he",
+       "start": 21.905,
+       "end": 22.025
+      },
+      {
+       "w": "should",
+       "start": 22.145,
+       "end": 22.265
+      },
+      {
+       "w": "have",
+       "start": 22.345,
+       "end": 22.425
+      },
+      {
+       "w": "landed:",
+       "start": 22.545,
+       "end": 23.115
+      },
+      {
+       "w": "here,",
+       "start": 23.275,
+       "end": 23.707
+      },
+      {
+       "w": "in",
+       "start": 23.747,
+       "end": 23.787
+      },
+      {
+       "w": "the",
+       "start": 23.867,
+       "end": 23.947
+      },
+      {
+       "w": "forests",
+       "start": 24.027,
+       "end": 24.427
+      },
+      {
+       "w": "of",
+       "start": 24.507,
+       "end": 24.587
+      },
+      {
+       "w": "Washington",
+       "start": 24.667,
+       "end": 25.147
+      },
+      {
+       "w": "State.",
+       "start": 25.227,
+       "end": 25.718
+      }
+     ]
+    },
+    {
+     "text": "They search for weeks, and find nothing.",
+     "start": 25.843,
+     "end": 28.563,
+     "words": [
+      {
+       "w": "They",
+       "start": 25.843,
+       "end": 26.003
+      },
+      {
+       "w": "search",
+       "start": 26.123,
+       "end": 26.243
+      },
+      {
+       "w": "for",
+       "start": 26.323,
+       "end": 26.483
+      },
+      {
+       "w": "weeks,",
+       "start": 26.643,
+       "end": 27.283
+      },
+      {
+       "w": "and",
+       "start": 27.363,
+       "end": 27.443
+      },
+      {
+       "w": "find",
+       "start": 27.563,
+       "end": 27.683
+      },
+      {
+       "w": "nothing.",
+       "start": 27.843,
+       "end": 28.563
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "dbcooper2/vo/line4.mp3",
+   "start": 28.63,
+   "dur": 9.848,
+   "sentences": [
+    {
+     "text": "Nine years later, a boy is digging in the sand by a river.",
+     "start": 28.63,
+     "end": 32.248,
+     "words": [
+      {
+       "w": "Nine",
+       "start": 28.63,
+       "end": 28.91
+      },
+      {
+       "w": "years",
+       "start": 28.95,
+       "end": 29.166
+      },
+      {
+       "w": "later,",
+       "start": 29.19,
+       "end": 29.59
+      },
+      {
+       "w": "a",
+       "start": 29.91,
+       "end": 29.99
+      },
+      {
+       "w": "boy",
+       "start": 30.11,
+       "end": 30.23
+      },
+      {
+       "w": "is",
+       "start": 30.31,
+       "end": 30.47
+      },
+      {
+       "w": "digging",
+       "start": 30.55,
+       "end": 30.79
+      },
+      {
+       "w": "in",
+       "start": 30.83,
+       "end": 30.87
+      },
+      {
+       "w": "the",
+       "start": 30.95,
+       "end": 31.03
+      },
+      {
+       "w": "sand",
+       "start": 31.23,
+       "end": 31.43
+      },
+      {
+       "w": "by",
+       "start": 31.47,
+       "end": 31.51
+      },
+      {
+       "w": "a",
+       "start": 31.59,
+       "end": 31.67
+      },
+      {
+       "w": "river.",
+       "start": 31.83,
+       "end": 32.248
+      }
+     ]
+    },
+    {
+     "text": "He finds three bundles of rotting twenty dollar bills.",
+     "start": 32.328,
+     "end": 35.586,
+     "words": [
+      {
+       "w": "He",
+       "start": 32.328,
+       "end": 32.408
+      },
+      {
+       "w": "finds",
+       "start": 32.528,
+       "end": 32.808
+      },
+      {
+       "w": "three",
+       "start": 32.968,
+       "end": 33.128
+      },
+      {
+       "w": "bundles",
+       "start": 33.328,
+       "end": 33.528
+      },
+      {
+       "w": "of",
+       "start": 33.608,
+       "end": 33.768
+      },
+      {
+       "w": "rotting",
+       "start": 33.848,
+       "end": 34.248
+      },
+      {
+       "w": "twenty",
+       "start": 34.328,
+       "end": 34.488
+      },
+      {
+       "w": "dollar",
+       "start": 34.648,
+       "end": 34.808
+      },
+      {
+       "w": "bills.",
+       "start": 34.968,
+       "end": 35.586
+      }
+     ]
+    },
+    {
+     "text": "The serial numbers match.",
+     "start": 35.666,
+     "end": 37.163,
+     "words": [
+      {
+       "w": "The",
+       "start": 35.666,
+       "end": 35.746
+      },
+      {
+       "w": "serial",
+       "start": 35.906,
+       "end": 36.066
+      },
+      {
+       "w": "numbers",
+       "start": 36.146,
+       "end": 36.466
+      },
+      {
+       "w": "match.",
+       "start": 36.546,
+       "end": 37.163
+      }
+     ]
+    },
+    {
+     "text": "It's Cooper's money.",
+     "start": 37.243,
+     "end": 38.523,
+     "words": [
+      {
+       "w": "It's",
+       "start": 37.243,
+       "end": 37.403
+      },
+      {
+       "w": "Cooper's",
+       "start": 37.483,
+       "end": 37.883
+      },
+      {
+       "w": "money.",
+       "start": 37.963,
+       "end": 38.523
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "dbcooper2/vo/line5.mp3",
+   "start": 38.619,
+   "dur": 4.65,
+   "sentences": [
+    {
+     "text": "Case solved?",
+     "start": 38.619,
+     "end": 39.522,
+     "words": [
+      {
+       "w": "Case",
+       "start": 38.619,
+       "end": 38.939
+      },
+      {
+       "w": "solved?",
+       "start": 38.979,
+       "end": 39.522
+      }
+     ]
+    },
+    {
+     "text": "Look where the boy was.",
+     "start": 39.659,
+     "end": 40.915,
+     "words": [
+      {
+       "w": "Look",
+       "start": 39.659,
+       "end": 39.819
+      },
+      {
+       "w": "where",
+       "start": 39.899,
+       "end": 39.979
+      },
+      {
+       "w": "the",
+       "start": 40.019,
+       "end": 40.059
+      },
+      {
+       "w": "boy",
+       "start": 40.139,
+       "end": 40.299
+      },
+      {
+       "w": "was.",
+       "start": 40.379,
+       "end": 40.915
+      }
+     ]
+    },
+    {
+     "text": "About twenty miles from the jump zone.",
+     "start": 40.994,
+     "end": 43.314,
+     "words": [
+      {
+       "w": "About",
+       "start": 40.994,
+       "end": 41.314
+      },
+      {
+       "w": "twenty",
+       "start": 41.394,
+       "end": 41.634
+      },
+      {
+       "w": "miles",
+       "start": 41.794,
+       "end": 42.114
+      },
+      {
+       "w": "from",
+       "start": 42.194,
+       "end": 42.274
+      },
+      {
+       "w": "the",
+       "start": 42.314,
+       "end": 42.354
+      },
+      {
+       "w": "jump",
+       "start": 42.434,
+       "end": 42.674
+      },
+      {
+       "w": "zone.",
+       "start": 42.754,
+       "end": 43.314
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "dbcooper2/vo/line6.mp3",
+   "start": 43.408,
+   "dur": 10.162,
+   "sentences": [
+    {
+     "text": "So the river carried it there.",
+     "start": 43.408,
+     "end": 45.248,
+     "words": [
+      {
+       "w": "So",
+       "start": 43.408,
+       "end": 43.648
+      },
+      {
+       "w": "the",
+       "start": 43.808,
+       "end": 43.888
+      },
+      {
+       "w": "river",
+       "start": 43.968,
+       "end": 44.208
+      },
+      {
+       "w": "carried",
+       "start": 44.288,
+       "end": 44.688
+      },
+      {
+       "w": "it",
+       "start": 44.728,
+       "end": 44.768
+      },
+      {
+       "w": "there.",
+       "start": 44.848,
+       "end": 45.248
+      }
+     ]
+    },
+    {
+     "text": "Right?",
+     "start": 45.408,
+     "end": 45.728,
+     "words": [
+      {
+       "w": "Right?",
+       "start": 45.408,
+       "end": 45.728
+      }
+     ]
+    },
+    {
+     "text": "Look again.",
+     "start": 45.914,
+     "end": 46.606,
+     "words": [
+      {
+       "w": "Look",
+       "start": 45.914,
+       "end": 45.994
+      },
+      {
+       "w": "again.",
+       "start": 46.074,
+       "end": 46.606
+      }
+     ]
+    },
+    {
+     "text": "The river from the jump zone joins the big one here.",
+     "start": 46.766,
+     "end": 49.862,
+     "words": [
+      {
+       "w": "The",
+       "start": 46.766,
+       "end": 46.846
+      },
+      {
+       "w": "river",
+       "start": 46.926,
+       "end": 47.166
+      },
+      {
+       "w": "from",
+       "start": 47.246,
+       "end": 47.326
+      },
+      {
+       "w": "the",
+       "start": 47.406,
+       "end": 47.486
+      },
+      {
+       "w": "jump",
+       "start": 47.566,
+       "end": 47.806
+      },
+      {
+       "w": "zone",
+       "start": 47.886,
+       "end": 48.206
+      },
+      {
+       "w": "joins",
+       "start": 48.286,
+       "end": 48.526
+      },
+      {
+       "w": "the",
+       "start": 48.606,
+       "end": 48.686
+      },
+      {
+       "w": "big",
+       "start": 48.766,
+       "end": 48.926
+      },
+      {
+       "w": "one",
+       "start": 49.006,
+       "end": 49.246
+      },
+      {
+       "w": "here.",
+       "start": 49.326,
+       "end": 49.862
+      }
+     ]
+    },
+    {
+     "text": "The money was up here.",
+     "start": 49.985,
+     "end": 51.265,
+     "words": [
+      {
+       "w": "The",
+       "start": 49.985,
+       "end": 50.065
+      },
+      {
+       "w": "money",
+       "start": 50.145,
+       "end": 50.385
+      },
+      {
+       "w": "was",
+       "start": 50.465,
+       "end": 50.625
+      },
+      {
+       "w": "up",
+       "start": 50.705,
+       "end": 50.785
+      },
+      {
+       "w": "here.",
+       "start": 50.865,
+       "end": 51.265
+      }
+     ]
+    },
+    {
+     "text": "It would have had to float upstream.",
+     "start": 51.444,
+     "end": 53.604,
+     "words": [
+      {
+       "w": "It",
+       "start": 51.444,
+       "end": 51.524
+      },
+      {
+       "w": "would",
+       "start": 51.604,
+       "end": 51.684
+      },
+      {
+       "w": "have",
+       "start": 51.764,
+       "end": 51.844
+      },
+      {
+       "w": "had",
+       "start": 51.924,
+       "end": 52.004
+      },
+      {
+       "w": "to",
+       "start": 52.084,
+       "end": 52.244
+      },
+      {
+       "w": "float",
+       "start": 52.404,
+       "end": 52.564
+      },
+      {
+       "w": "upstream.",
+       "start": 52.644,
+       "end": 53.604
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "dbcooper2/vo/line7.mp3",
+   "start": 53.71,
+   "dur": 8.15,
+   "sentences": [
+    {
+     "text": "So when did the money get there?",
+     "start": 53.71,
+     "end": 55.678,
+     "words": [
+      {
+       "w": "So",
+       "start": 53.71,
+       "end": 54.03
+      },
+      {
+       "w": "when",
+       "start": 54.35,
+       "end": 54.51
+      },
+      {
+       "w": "did",
+       "start": 54.59,
+       "end": 54.67
+      },
+      {
+       "w": "the",
+       "start": 54.71,
+       "end": 54.75
+      },
+      {
+       "w": "money",
+       "start": 54.87,
+       "end": 54.99
+      },
+      {
+       "w": "get",
+       "start": 55.07,
+       "end": 55.23
+      },
+      {
+       "w": "there?",
+       "start": 55.39,
+       "end": 55.678
+      }
+     ]
+    },
+    {
+     "text": "In 2020, scientists put one bill under a microscope.",
+     "start": 55.812,
+     "end": 59.763,
+     "words": [
+      {
+       "w": "In",
+       "start": 55.812,
+       "end": 55.892
+      },
+      {
+       "w": "2020,",
+       "start": 55.972,
+       "end": 56.932
+      },
+      {
+       "w": "scientists",
+       "start": 57.012,
+       "end": 57.652
+      },
+      {
+       "w": "put",
+       "start": 57.772,
+       "end": 57.892
+      },
+      {
+       "w": "one",
+       "start": 57.972,
+       "end": 58.212
+      },
+      {
+       "w": "bill",
+       "start": 58.292,
+       "end": 58.612
+      },
+      {
+       "w": "under",
+       "start": 58.732,
+       "end": 58.852
+      },
+      {
+       "w": "a",
+       "start": 58.892,
+       "end": 58.932
+      },
+      {
+       "w": "microscope.",
+       "start": 59.012,
+       "end": 59.763
+      }
+     ]
+    },
+    {
+     "text": "Something on it gave them a date.",
+     "start": 59.973,
+     "end": 61.893,
+     "words": [
+      {
+       "w": "Something",
+       "start": 59.973,
+       "end": 60.293
+      },
+      {
+       "w": "on",
+       "start": 60.373,
+       "end": 60.533
+      },
+      {
+       "w": "it",
+       "start": 60.613,
+       "end": 60.773
+      },
+      {
+       "w": "gave",
+       "start": 60.853,
+       "end": 61.013
+      },
+      {
+       "w": "them",
+       "start": 61.093,
+       "end": 61.173
+      },
+      {
+       "w": "a",
+       "start": 61.213,
+       "end": 61.253
+      },
+      {
+       "w": "date.",
+       "start": 61.333,
+       "end": 61.893
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "dbcooper2/vo/line8.mp3",
+   "start": 62,
+   "dur": 7.21,
+   "sentences": [
+    {
+     "text": "Your guess.",
+     "start": 62,
+     "end": 62.962,
+     "words": [
+      {
+       "w": "Your",
+       "start": 62,
+       "end": 62.24
+      },
+      {
+       "w": "guess.",
+       "start": 62.32,
+       "end": 62.962
+      }
+     ]
+    },
+    {
+     "text": "A, the ink.",
+     "start": 63.114,
+     "end": 64.397,
+     "words": [
+      {
+       "w": "A,",
+       "start": 63.114,
+       "end": 63.575
+      },
+      {
+       "w": "the",
+       "start": 63.743,
+       "end": 63.823
+      },
+      {
+       "w": "ink.",
+       "start": 63.903,
+       "end": 64.397
+      }
+     ]
+    },
+    {
+     "text": "B, tiny algae.",
+     "start": 64.619,
+     "end": 66.186,
+     "words": [
+      {
+       "w": "B,",
+       "start": 64.619,
+       "end": 65.091
+      },
+      {
+       "w": "tiny",
+       "start": 65.226,
+       "end": 65.546
+      },
+      {
+       "w": "algae.",
+       "start": 65.706,
+       "end": 66.186
+      }
+     ]
+    },
+    {
+     "text": "C, a fingerprint.",
+     "start": 66.482,
+     "end": 68.175,
+     "words": [
+      {
+       "w": "C,",
+       "start": 66.482,
+       "end": 66.882
+      },
+      {
+       "w": "a",
+       "start": 67.135,
+       "end": 67.215
+      },
+      {
+       "w": "fingerprint.",
+       "start": 67.295,
+       "end": 68.175
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "dbcooper2/vo/line9.mp3",
+   "start": 69.35,
+   "dur": 8.673,
+   "sentences": [
+    {
+     "text": "It's B. River algae too small to see.",
+     "start": 69.35,
+     "end": 72.522,
+     "words": [
+      {
+       "w": "It's",
+       "start": 69.35,
+       "end": 69.59
+      },
+      {
+       "w": "B.",
+       "start": 69.67,
+       "end": 70.169
+      },
+      {
+       "w": "River",
+       "start": 70.318,
+       "end": 70.558
+      },
+      {
+       "w": "algae",
+       "start": 70.638,
+       "end": 71.038
+      },
+      {
+       "w": "too",
+       "start": 71.358,
+       "end": 71.518
+      },
+      {
+       "w": "small",
+       "start": 71.598,
+       "end": 71.838
+      },
+      {
+       "w": "to",
+       "start": 71.918,
+       "end": 71.998
+      },
+      {
+       "w": "see.",
+       "start": 72.078,
+       "end": 72.522
+      }
+     ]
+    },
+    {
+     "text": "And the kinds on that bill, the study says, bloom in warmer months.",
+     "start": 72.629,
+     "end": 76.756,
+     "words": [
+      {
+       "w": "And",
+       "start": 72.629,
+       "end": 72.709
+      },
+      {
+       "w": "the",
+       "start": 72.749,
+       "end": 72.789
+      },
+      {
+       "w": "kinds",
+       "start": 72.869,
+       "end": 73.109
+      },
+      {
+       "w": "on",
+       "start": 73.189,
+       "end": 73.269
+      },
+      {
+       "w": "that",
+       "start": 73.349,
+       "end": 73.509
+      },
+      {
+       "w": "bill,",
+       "start": 73.589,
+       "end": 74.069
+      },
+      {
+       "w": "the",
+       "start": 74.109,
+       "end": 74.149
+      },
+      {
+       "w": "study",
+       "start": 74.229,
+       "end": 74.549
+      },
+      {
+       "w": "says,",
+       "start": 74.709,
+       "end": 74.949
+      },
+      {
+       "w": "bloom",
+       "start": 75.225,
+       "end": 75.545
+      },
+      {
+       "w": "in",
+       "start": 75.625,
+       "end": 75.705
+      },
+      {
+       "w": "warmer",
+       "start": 75.865,
+       "end": 76.105
+      },
+      {
+       "w": "months.",
+       "start": 76.185,
+       "end": 76.756
+      }
+     ]
+    },
+    {
+     "text": "Not in November.",
+     "start": 76.932,
+     "end": 78.052,
+     "words": [
+      {
+       "w": "Not",
+       "start": 76.932,
+       "end": 77.092
+      },
+      {
+       "w": "in",
+       "start": 77.172,
+       "end": 77.212
+      },
+      {
+       "w": "November.",
+       "start": 77.252,
+       "end": 78.052
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "dbcooper2/vo/line10.mp3",
+   "start": 78.163,
+   "dur": 5.224,
+   "sentences": [
+    {
+     "text": "So the money probably didn't fall into the river that night.",
+     "start": 78.163,
+     "end": 81.722,
+     "words": [
+      {
+       "w": "So",
+       "start": 78.163,
+       "end": 78.403
+      },
+      {
+       "w": "the",
+       "start": 78.643,
+       "end": 78.723
+      },
+      {
+       "w": "money",
+       "start": 78.883,
+       "end": 79.043
+      },
+      {
+       "w": "probably",
+       "start": 79.123,
+       "end": 79.603
+      },
+      {
+       "w": "didn't",
+       "start": 79.763,
+       "end": 80.083
+      },
+      {
+       "w": "fall",
+       "start": 80.163,
+       "end": 80.243
+      },
+      {
+       "w": "into",
+       "start": 80.323,
+       "end": 80.483
+      },
+      {
+       "w": "the",
+       "start": 80.523,
+       "end": 80.563
+      },
+      {
+       "w": "river",
+       "start": 80.643,
+       "end": 80.883
+      },
+      {
+       "w": "that",
+       "start": 81.003,
+       "end": 81.123
+      },
+      {
+       "w": "night.",
+       "start": 81.203,
+       "end": 81.722
+      }
+     ]
+    },
+    {
+     "text": "It went in months later.",
+     "start": 81.802,
+     "end": 83.402,
+     "words": [
+      {
+       "w": "It",
+       "start": 81.802,
+       "end": 81.882
+      },
+      {
+       "w": "went",
+       "start": 81.962,
+       "end": 82.042
+      },
+      {
+       "w": "in",
+       "start": 82.122,
+       "end": 82.282
+      },
+      {
+       "w": "months",
+       "start": 82.362,
+       "end": 82.682
+      },
+      {
+       "w": "later.",
+       "start": 82.762,
+       "end": 83.402
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "dbcooper2/vo/line11.mp3",
+   "start": 83.527,
+   "dur": 6.348,
+   "sentences": [
+    {
+     "text": "So, three possibilities.",
+     "start": 83.527,
+     "end": 85.367,
+     "words": [
+      {
+       "w": "So,",
+       "start": 83.527,
+       "end": 84.167
+      },
+      {
+       "w": "three",
+       "start": 84.247,
+       "end": 84.407
+      },
+      {
+       "w": "possibilities.",
+       "start": 84.567,
+       "end": 85.367
+      }
+     ]
+    },
+    {
+     "text": "Cooper died, and his money lay in the wild until something washed it out.",
+     "start": 85.566,
+     "end": 89.886,
+     "words": [
+      {
+       "w": "Cooper",
+       "start": 85.566,
+       "end": 85.886
+      },
+      {
+       "w": "died,",
+       "start": 85.966,
+       "end": 86.446
+      },
+      {
+       "w": "and",
+       "start": 86.526,
+       "end": 86.606
+      },
+      {
+       "w": "his",
+       "start": 86.686,
+       "end": 86.766
+      },
+      {
+       "w": "money",
+       "start": 86.846,
+       "end": 87.086
+      },
+      {
+       "w": "lay",
+       "start": 87.166,
+       "end": 87.326
+      },
+      {
+       "w": "in",
+       "start": 87.406,
+       "end": 87.486
+      },
+      {
+       "w": "the",
+       "start": 87.526,
+       "end": 87.566
+      },
+      {
+       "w": "wild",
+       "start": 87.646,
+       "end": 88.046
+      },
+      {
+       "w": "until",
+       "start": 88.126,
+       "end": 88.366
+      },
+      {
+       "w": "something",
+       "start": 88.526,
+       "end": 88.846
+      },
+      {
+       "w": "washed",
+       "start": 88.926,
+       "end": 89.166
+      },
+      {
+       "w": "it",
+       "start": 89.246,
+       "end": 89.326
+      },
+      {
+       "w": "out.",
+       "start": 89.406,
+       "end": 89.886
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "dbcooper2/vo/line12.mp3",
+   "start": 90.015,
+   "dur": 5.355,
+   "sentences": [
+    {
+     "text": "Or a stranger found it, and never told anyone.",
+     "start": 90.015,
+     "end": 93.055,
+     "words": [
+      {
+       "w": "Or",
+       "start": 90.015,
+       "end": 90.255
+      },
+      {
+       "w": "a",
+       "start": 90.575,
+       "end": 90.655
+      },
+      {
+       "w": "stranger",
+       "start": 90.735,
+       "end": 91.135
+      },
+      {
+       "w": "found",
+       "start": 91.215,
+       "end": 91.455
+      },
+      {
+       "w": "it,",
+       "start": 91.535,
+       "end": 91.695
+      },
+      {
+       "w": "and",
+       "start": 91.775,
+       "end": 91.935
+      },
+      {
+       "w": "never",
+       "start": 92.015,
+       "end": 92.175
+      },
+      {
+       "w": "told",
+       "start": 92.255,
+       "end": 92.495
+      },
+      {
+       "w": "anyone.",
+       "start": 92.575,
+       "end": 93.055
+      }
+     ]
+    },
+    {
+     "text": "Or Cooper came back.",
+     "start": 93.295,
+     "end": 95.396,
+     "words": [
+      {
+       "w": "Or",
+       "start": 93.295,
+       "end": 94.036
+      },
+      {
+       "w": "Cooper",
+       "start": 94.116,
+       "end": 94.436
+      },
+      {
+       "w": "came",
+       "start": 94.516,
+       "end": 94.676
+      },
+      {
+       "w": "back.",
+       "start": 94.756,
+       "end": 95.396
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "dbcooper2/vo/line13.mp3",
+   "start": 95.51,
+   "dur": 11.572,
+   "sentences": [
+    {
+     "text": "Nobody has proved any of them.",
+     "start": 95.51,
+     "end": 97.488,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 95.51,
+       "end": 95.99
+      },
+      {
+       "w": "has",
+       "start": 96.11,
+       "end": 96.23
+      },
+      {
+       "w": "proved",
+       "start": 96.43,
+       "end": 96.63
+      },
+      {
+       "w": "any",
+       "start": 96.71,
+       "end": 96.95
+      },
+      {
+       "w": "of",
+       "start": 97.03,
+       "end": 97.11
+      },
+      {
+       "w": "them.",
+       "start": 97.23,
+       "end": 97.488
+      }
+     ]
+    },
+    {
+     "text": "But count what's missing.",
+     "start": 97.604,
+     "end": 98.724,
+     "words": [
+      {
+       "w": "But",
+       "start": 97.604,
+       "end": 97.684
+      },
+      {
+       "w": "count",
+       "start": 97.764,
+       "end": 98.004
+      },
+      {
+       "w": "what's",
+       "start": 98.084,
+       "end": 98.244
+      },
+      {
+       "w": "missing.",
+       "start": 98.444,
+       "end": 98.724
+      }
+     ]
+    },
+    {
+     "text": "He took ten thousand bills.",
+     "start": 98.929,
+     "end": 100.785,
+     "words": [
+      {
+       "w": "He",
+       "start": 98.929,
+       "end": 99.089
+      },
+      {
+       "w": "took",
+       "start": 99.209,
+       "end": 99.329
+      },
+      {
+       "w": "ten",
+       "start": 99.409,
+       "end": 99.569
+      },
+      {
+       "w": "thousand",
+       "start": 99.729,
+       "end": 100.049
+      },
+      {
+       "w": "bills.",
+       "start": 100.209,
+       "end": 100.785
+      }
+     ]
+    },
+    {
+     "text": "The boy found two hundred and ninety.",
+     "start": 100.934,
+     "end": 103.059,
+     "words": [
+      {
+       "w": "The",
+       "start": 100.934,
+       "end": 100.974
+      },
+      {
+       "w": "boy",
+       "start": 101.014,
+       "end": 101.254
+      },
+      {
+       "w": "found",
+       "start": 101.334,
+       "end": 101.654
+      },
+      {
+       "w": "two",
+       "start": 101.734,
+       "end": 101.814
+      },
+      {
+       "w": "hundred",
+       "start": 101.974,
+       "end": 102.214
+      },
+      {
+       "w": "and",
+       "start": 102.294,
+       "end": 102.374
+      },
+      {
+       "w": "ninety.",
+       "start": 102.454,
+       "end": 103.059
+      }
+     ]
+    },
+    {
+     "text": "The other nine thousand, seven hundred and ten have never been found.",
+     "start": 103.099,
+     "end": 107.139,
+     "words": [
+      {
+       "w": "The",
+       "start": 103.099,
+       "end": 103.139
+      },
+      {
+       "w": "other",
+       "start": 103.219,
+       "end": 103.459
+      },
+      {
+       "w": "nine",
+       "start": 103.619,
+       "end": 103.779
+      },
+      {
+       "w": "thousand,",
+       "start": 103.939,
+       "end": 104.379
+      },
+      {
+       "w": "seven",
+       "start": 104.419,
+       "end": 104.579
+      },
+      {
+       "w": "hundred",
+       "start": 104.659,
+       "end": 104.899
+      },
+      {
+       "w": "and",
+       "start": 104.979,
+       "end": 105.139
+      },
+      {
+       "w": "ten",
+       "start": 105.259,
+       "end": 105.379
+      },
+      {
+       "w": "have",
+       "start": 105.699,
+       "end": 105.939
+      },
+      {
+       "w": "never",
+       "start": 106.019,
+       "end": 106.259
+      },
+      {
+       "w": "been",
+       "start": 106.379,
+       "end": 106.499
+      },
+      {
+       "w": "found.",
+       "start": 106.699,
+       "end": 107.139
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "dbcooper2/vo/line14.mp3",
+   "start": 107.222,
+   "dur": 4.31,
+   "sentences": [
+    {
+     "text": "The FBI has every serial number.",
+     "start": 107.222,
+     "end": 109.794,
+     "words": [
+      {
+       "w": "The",
+       "start": 107.222,
+       "end": 107.382
+      },
+      {
+       "w": "FBI",
+       "start": 107.462,
+       "end": 108.022
+      },
+      {
+       "w": "has",
+       "start": 108.102,
+       "end": 108.342
+      },
+      {
+       "w": "every",
+       "start": 108.422,
+       "end": 108.662
+      },
+      {
+       "w": "serial",
+       "start": 108.822,
+       "end": 109.142
+      },
+      {
+       "w": "number.",
+       "start": 109.222,
+       "end": 109.794
+      }
+     ]
+    },
+    {
+     "text": "So check your old twenties.",
+     "start": 109.874,
+     "end": 111.554,
+     "words": [
+      {
+       "w": "So",
+       "start": 109.874,
+       "end": 110.034
+      },
+      {
+       "w": "check",
+       "start": 110.274,
+       "end": 110.434
+      },
+      {
+       "w": "your",
+       "start": 110.514,
+       "end": 110.594
+      },
+      {
+       "w": "old",
+       "start": 110.674,
+       "end": 110.754
+      },
+      {
+       "w": "twenties.",
+       "start": 110.834,
+       "end": 111.554
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "dbcooper2/vo/line15.mp3",
+   "start": 111.672,
+   "dur": 5.982,
+   "sentences": [
+    {
+     "text": "Follow.",
+     "start": 111.672,
+     "end": 112.314,
+     "words": [
+      {
+       "w": "Follow.",
+       "start": 111.672,
+       "end": 112.314
+      }
+     ]
+    },
+    {
+     "text": "Every story here is true.",
+     "start": 112.457,
+     "end": 114.34,
+     "words": [
+      {
+       "w": "Every",
+       "start": 112.457,
+       "end": 112.697
+      },
+      {
+       "w": "story",
+       "start": 112.777,
+       "end": 113.097
+      },
+      {
+       "w": "here",
+       "start": 113.257,
+       "end": 113.497
+      },
+      {
+       "w": "is",
+       "start": 113.577,
+       "end": 113.737
+      },
+      {
+       "w": "true.",
+       "start": 113.817,
+       "end": 114.34
+      }
+     ]
+    },
+    {
+     "text": "And how did he get off that plane?",
+     "start": 114.447,
+     "end": 116.299,
+     "words": [
+      {
+       "w": "And",
+       "start": 114.447,
+       "end": 114.527
+      },
+      {
+       "w": "how",
+       "start": 114.687,
+       "end": 114.767
+      },
+      {
+       "w": "did",
+       "start": 114.847,
+       "end": 114.927
+      },
+      {
+       "w": "he",
+       "start": 115.007,
+       "end": 115.087
+      },
+      {
+       "w": "get",
+       "start": 115.167,
+       "end": 115.247
+      },
+      {
+       "w": "off",
+       "start": 115.327,
+       "end": 115.407
+      },
+      {
+       "w": "that",
+       "start": 115.487,
+       "end": 115.647
+      },
+      {
+       "w": "plane?",
+       "start": 115.727,
+       "end": 116.299
+      }
+     ]
+    },
+    {
+     "text": "That's part one.",
+     "start": 116.414,
+     "end": 117.694,
+     "words": [
+      {
+       "w": "That's",
+       "start": 116.414,
+       "end": 116.734
+      },
+      {
+       "w": "part",
+       "start": 116.854,
+       "end": 116.974
+      },
+      {
+       "w": "one.",
+       "start": 117.134,
+       "end": 117.694
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

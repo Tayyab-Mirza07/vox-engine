@@ -1,0 +1,891 @@
+{
+ "total": 104.6,
+ "lines": [
+  {
+   "index": 0,
+   "who": "DRIVER",
+   "file": "cab/vo/line0.mp3",
+   "start": 0.04,
+   "dur": 2.534,
+   "sentences": [
+    {
+     "text": "Madam, aap DONO ko kahan utarna hai?",
+     "start": 0.2,
+     "end": 2.489,
+     "words": [
+      {
+       "w": "Madam,",
+       "start": 0.2,
+       "end": 0.68
+      },
+      {
+       "w": "aap",
+       "start": 0.84,
+       "end": 1.16
+      },
+      {
+       "w": "DONO",
+       "start": 1.2,
+       "end": 1.4,
+       "red": 1
+      },
+      {
+       "w": "ko",
+       "start": 1.48,
+       "end": 1.64
+      },
+      {
+       "w": "kahan",
+       "start": 1.68,
+       "end": 1.84
+      },
+      {
+       "w": "utarna",
+       "start": 1.88,
+       "end": 2.2
+      },
+      {
+       "w": "hai?",
+       "start": 2.28,
+       "end": 2.489
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "who": "SANA",
+   "file": "cab/vo/line1.mp3",
+   "start": 2.68,
+   "dur": 3.03,
+   "sentences": [
+    {
+     "text": "Dono?",
+     "start": 2.743,
+     "end": 3.471,
+     "words": [
+      {
+       "w": "Dono?",
+       "start": 2.743,
+       "end": 3.471,
+       "red": 1
+      }
+     ]
+    },
+    {
+     "text": "Bhaiya, main akeli hoon.",
+     "start": 3.711,
+     "end": 5.64,
+     "words": [
+      {
+       "w": "Bhaiya,",
+       "start": 3.711,
+       "end": 4.431
+      },
+      {
+       "w": "main",
+       "start": 4.591,
+       "end": 4.751
+      },
+      {
+       "w": "akeli",
+       "start": 4.831,
+       "end": 5.231,
+       "red": 1
+      },
+      {
+       "w": "hoon.",
+       "start": 5.271,
+       "end": 5.64
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "who": "SANA",
+   "file": "cab/vo/line2.mp3",
+   "start": 7.5,
+   "dur": 2.482,
+   "sentences": [
+    {
+     "text": "Ammi, cab mil gayi.",
+     "start": 7.648,
+     "end": 9.004,
+     "words": [
+      {
+       "w": "Ammi,",
+       "start": 7.648,
+       "end": 7.98
+      },
+      {
+       "w": "cab",
+       "start": 8.14,
+       "end": 8.3
+      },
+      {
+       "w": "mil",
+       "start": 8.38,
+       "end": 8.5
+      },
+      {
+       "w": "gayi.",
+       "start": 8.54,
+       "end": 9.004
+      }
+     ]
+    },
+    {
+     "text": "Nau minute mein ghar.",
+     "start": 9.084,
+     "end": 9.935,
+     "words": [
+      {
+       "w": "Nau",
+       "start": 9.084,
+       "end": 9.217,
+       "red": 1
+      },
+      {
+       "w": "minute",
+       "start": 9.244,
+       "end": 9.484
+      },
+      {
+       "w": "mein",
+       "start": 9.511,
+       "end": 9.604
+      },
+      {
+       "w": "ghar.",
+       "start": 9.644,
+       "end": 9.935
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "who": "AMMI",
+   "file": "cab/vo/line3.mp3",
+   "start": 10.21,
+   "dur": 4.023,
+   "sentences": [
+    {
+     "text": "Saath mein kaun hai, beta?",
+     "start": 10.38,
+     "end": 12.202,
+     "words": [
+      {
+       "w": "Saath",
+       "start": 10.38,
+       "end": 10.7
+      },
+      {
+       "w": "mein",
+       "start": 10.78,
+       "end": 10.86
+      },
+      {
+       "w": "kaun",
+       "start": 10.94,
+       "end": 11.1,
+       "red": 1
+      },
+      {
+       "w": "hai,",
+       "start": 11.18,
+       "end": 11.287
+      },
+      {
+       "w": "beta?",
+       "start": 11.313,
+       "end": 12.202
+      }
+     ]
+    },
+    {
+     "text": "Kisi ke rone ki awaaz aa rahi hai.",
+     "start": 12.242,
+     "end": 14.255,
+     "words": [
+      {
+       "w": "Kisi",
+       "start": 12.242,
+       "end": 12.482
+      },
+      {
+       "w": "ke",
+       "start": 12.522,
+       "end": 12.642
+      },
+      {
+       "w": "rone",
+       "start": 12.682,
+       "end": 13.002,
+       "red": 1
+      },
+      {
+       "w": "ki",
+       "start": 13.042,
+       "end": 13.162
+      },
+      {
+       "w": "awaaz",
+       "start": 13.242,
+       "end": 13.535
+      },
+      {
+       "w": "aa",
+       "start": 13.562,
+       "end": 13.642
+      },
+      {
+       "w": "rahi",
+       "start": 13.682,
+       "end": 13.882
+      },
+      {
+       "w": "hai.",
+       "start": 13.962,
+       "end": 14.255
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "who": "SANA",
+   "file": "cab/vo/line4.mp3",
+   "start": 17.5,
+   "dur": 2.9,
+   "sentences": [
+    {
+     "text": "Bhaiya, AC band kar dijiye.",
+     "start": 17.98,
+     "end": 20.343,
+     "words": [
+      {
+       "w": "Bhaiya,",
+       "start": 17.98,
+       "end": 18.796
+      },
+      {
+       "w": "AC",
+       "start": 18.876,
+       "end": 19.196
+      },
+      {
+       "w": "band",
+       "start": 19.436,
+       "end": 19.636,
+       "red": 1
+      },
+      {
+       "w": "kar",
+       "start": 19.676,
+       "end": 19.796
+      },
+      {
+       "w": "dijiye.",
+       "start": 19.836,
+       "end": 20.343
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "who": "DRIVER",
+   "file": "cab/vo/line5.mp3",
+   "start": 24.46,
+   "dur": 2.9,
+   "sentences": [
+    {
+     "text": "AC to chal hi nahi raha, madam.",
+     "start": 24.543,
+     "end": 27.303,
+     "words": [
+      {
+       "w": "AC",
+       "start": 24.543,
+       "end": 24.863
+      },
+      {
+       "w": "to",
+       "start": 24.943,
+       "end": 25.183
+      },
+      {
+       "w": "chal",
+       "start": 25.583,
+       "end": 25.823
+      },
+      {
+       "w": "hi",
+       "start": 25.863,
+       "end": 25.983
+      },
+      {
+       "w": "nahi",
+       "start": 26.023,
+       "end": 26.183,
+       "red": 1
+      },
+      {
+       "w": "raha,",
+       "start": 26.223,
+       "end": 26.783
+      },
+      {
+       "w": "madam.",
+       "start": 26.823,
+       "end": 27.303
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "who": "SANA",
+   "file": "cab/vo/line6.mp3",
+   "start": 30.5,
+   "dur": 1.933,
+   "sentences": [
+    {
+     "text": "Bhaiya, left lena tha!",
+     "start": 30.66,
+     "end": 32.341,
+     "words": [
+      {
+       "w": "Bhaiya,",
+       "start": 30.66,
+       "end": 31.18
+      },
+      {
+       "w": "left",
+       "start": 31.38,
+       "end": 31.62,
+       "red": 1
+      },
+      {
+       "w": "lena",
+       "start": 31.7,
+       "end": 31.9
+      },
+      {
+       "w": "tha!",
+       "start": 31.94,
+       "end": 32.341
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "who": "DRIVER",
+   "file": "cab/vo/line7.mp3",
+   "start": 35.06,
+   "dur": 3.37,
+   "sentences": [
+    {
+     "text": "Aage road band hai.",
+     "start": 35.087,
+     "end": 37.484,
+     "words": [
+      {
+       "w": "Aage",
+       "start": 35.087,
+       "end": 35.487
+      },
+      {
+       "w": "road",
+       "start": 35.887,
+       "end": 36.207
+      },
+      {
+       "w": "band",
+       "start": 36.287,
+       "end": 36.527
+      },
+      {
+       "w": "hai.",
+       "start": 36.607,
+       "end": 37.484
+      }
+     ]
+    },
+    {
+     "text": "Shortcut hai.",
+     "start": 37.644,
+     "end": 38.44,
+     "words": [
+      {
+       "w": "Shortcut",
+       "start": 37.644,
+       "end": 38.044,
+       "red": 1
+      },
+      {
+       "w": "hai.",
+       "start": 38.124,
+       "end": 38.44
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "who": "SANA",
+   "file": "cab/vo/line8.mp3",
+   "start": 42.1,
+   "dur": 2.011,
+   "sentences": [
+    {
+     "text": "Ye phone kiska hai?",
+     "start": 42.34,
+     "end": 44.032,
+     "words": [
+      {
+       "w": "Ye",
+       "start": 42.34,
+       "end": 42.5
+      },
+      {
+       "w": "phone",
+       "start": 42.58,
+       "end": 43.38
+      },
+      {
+       "w": "kiska",
+       "start": 43.42,
+       "end": 43.78,
+       "red": 1
+      },
+      {
+       "w": "hai?",
+       "start": 43.82,
+       "end": 44.032
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "who": "DRIVER",
+   "file": "cab/vo/line9.mp3",
+   "start": 44.4,
+   "dur": 2.717,
+   "sentences": [
+    {
+     "text": "Pichli sawari bhool gayi hogi.",
+     "start": 44.473,
+     "end": 47.025,
+     "words": [
+      {
+       "w": "Pichli",
+       "start": 44.473,
+       "end": 44.8,
+       "red": 1
+      },
+      {
+       "w": "sawari",
+       "start": 44.88,
+       "end": 45.84
+      },
+      {
+       "w": "bhool",
+       "start": 46.16,
+       "end": 46.36
+      },
+      {
+       "w": "gayi",
+       "start": 46.4,
+       "end": 46.56
+      },
+      {
+       "w": "hogi.",
+       "start": 46.64,
+       "end": 47.025
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "who": "PAPA",
+   "file": "cab/vo/line10.mp3",
+   "start": 47.7,
+   "dur": 3.448,
+   "sentences": [
+    {
+     "text": "Neha?",
+     "start": 48.02,
+     "end": 49.01,
+     "words": [
+      {
+       "w": "Neha?",
+       "start": 48.02,
+       "end": 49.01
+      }
+     ]
+    },
+    {
+     "text": "Beta, teen din se kahan ho?",
+     "start": 49.05,
+     "end": 51.075,
+     "words": [
+      {
+       "w": "Beta,",
+       "start": 49.05,
+       "end": 49.73
+      },
+      {
+       "w": "teen",
+       "start": 49.81,
+       "end": 49.97,
+       "red": 1
+      },
+      {
+       "w": "din",
+       "start": 50.05,
+       "end": 50.17,
+       "red": 1
+      },
+      {
+       "w": "se",
+       "start": 50.21,
+       "end": 50.37
+      },
+      {
+       "w": "kahan",
+       "start": 50.45,
+       "end": 50.73
+      },
+      {
+       "w": "ho?",
+       "start": 50.77,
+       "end": 51.075
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "who": "SANA",
+   "file": "cab/vo/line11.mp3",
+   "start": 55.5,
+   "dur": 2.064,
+   "sentences": [
+    {
+     "text": "Lock?",
+     "start": 55.66,
+     "end": 56.54,
+     "words": [
+      {
+       "w": "Lock?",
+       "start": 55.66,
+       "end": 56.54
+      }
+     ]
+    },
+    {
+     "text": "Lock kyun kiya?",
+     "start": 56.62,
+     "end": 57.474,
+     "words": [
+      {
+       "w": "Lock",
+       "start": 56.62,
+       "end": 56.78
+      },
+      {
+       "w": "kyun",
+       "start": 56.86,
+       "end": 57.02,
+       "red": 1
+      },
+      {
+       "w": "kiya?",
+       "start": 57.06,
+       "end": 57.474
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "who": "DRIVER",
+   "file": "cab/vo/line12.mp3",
+   "start": 58.3,
+   "dur": 3.84,
+   "sentences": [
+    {
+     "text": "Raat ka waqt hai, madam.",
+     "start": 58.54,
+     "end": 60.599,
+     "words": [
+      {
+       "w": "Raat",
+       "start": 58.54,
+       "end": 58.78
+      },
+      {
+       "w": "ka",
+       "start": 58.86,
+       "end": 59.02
+      },
+      {
+       "w": "waqt",
+       "start": 59.1,
+       "end": 59.34
+      },
+      {
+       "w": "hai,",
+       "start": 59.42,
+       "end": 59.607
+      },
+      {
+       "w": "madam.",
+       "start": 59.633,
+       "end": 60.599
+      }
+     ]
+    },
+    {
+     "text": "Aap ki safety ke liye.",
+     "start": 60.679,
+     "end": 62.087,
+     "words": [
+      {
+       "w": "Aap",
+       "start": 60.679,
+       "end": 60.879
+      },
+      {
+       "w": "ki",
+       "start": 60.879,
+       "end": 61.079
+      },
+      {
+       "w": "safety",
+       "start": 61.119,
+       "end": 61.479,
+       "red": 1
+      },
+      {
+       "w": "ke",
+       "start": 61.559,
+       "end": 61.639
+      },
+      {
+       "w": "liye.",
+       "start": 61.719,
+       "end": 62.087
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "who": "NEHA",
+   "file": "cab/vo/line13.mp3",
+   "start": 69.2,
+   "dur": 3.03,
+   "sentences": [
+    {
+     "text": "Darr mat.",
+     "start": 69.36,
+     "end": 70.472,
+     "words": [
+      {
+       "w": "Darr",
+       "start": 69.36,
+       "end": 69.52
+      },
+      {
+       "w": "mat.",
+       "start": 69.6,
+       "end": 70.472
+      }
+     ]
+    },
+    {
+     "text": "Main bhi yahin baithi thi.",
+     "start": 70.712,
+     "end": 72.028,
+     "words": [
+      {
+       "w": "Main",
+       "start": 70.712,
+       "end": 70.872
+      },
+      {
+       "w": "bhi",
+       "start": 70.952,
+       "end": 71.072
+      },
+      {
+       "w": "yahin",
+       "start": 71.112,
+       "end": 71.352,
+       "red": 1
+      },
+      {
+       "w": "baithi",
+       "start": 71.432,
+       "end": 71.672
+      },
+      {
+       "w": "thi.",
+       "start": 71.752,
+       "end": 72.028
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "who": "NEHA",
+   "file": "cab/vo/line14.mp3",
+   "start": 72.95,
+   "dur": 1.646,
+   "sentences": [
+    {
+     "text": "Utar ja.",
+     "start": 73.083,
+     "end": 73.83,
+     "words": [
+      {
+       "w": "Utar",
+       "start": 73.083,
+       "end": 73.27,
+       "red": 1
+      },
+      {
+       "w": "ja.",
+       "start": 73.31,
+       "end": 73.83,
+       "red": 1
+      }
+     ]
+    },
+    {
+     "text": "Abhi!",
+     "start": 73.91,
+     "end": 74.406,
+     "words": [
+      {
+       "w": "Abhi!",
+       "start": 73.91,
+       "end": 74.406
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "who": "NEHA",
+   "file": "cab/vo/line15.mp3",
+   "start": 86.96,
+   "dur": 3.187,
+   "sentences": [
+    {
+     "text": "Bhaiya, mujhe kahan utaroge?",
+     "start": 87.042,
+     "end": 89.983,
+     "words": [
+      {
+       "w": "Bhaiya,",
+       "start": 87.042,
+       "end": 88.002
+      },
+      {
+       "w": "mujhe",
+       "start": 88.322,
+       "end": 88.802
+      },
+      {
+       "w": "kahan",
+       "start": 88.882,
+       "end": 89.162
+      },
+      {
+       "w": "utaroge?",
+       "start": 89.202,
+       "end": 89.983,
+       "red": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "who": "NAYI DRIVER",
+   "file": "cab/vo/line16.mp3",
+   "start": 94.26,
+   "dur": 2.456,
+   "sentences": [
+    {
+     "text": "Madam, aap DONO ko kahan utarna hai?",
+     "start": 94.315,
+     "end": 96.653,
+     "words": [
+      {
+       "w": "Madam,",
+       "start": 94.315,
+       "end": 94.822
+      },
+      {
+       "w": "aap",
+       "start": 95.015,
+       "end": 95.175
+      },
+      {
+       "w": "DONO",
+       "start": 95.215,
+       "end": 95.415,
+       "red": 1
+      },
+      {
+       "w": "ko",
+       "start": 95.495,
+       "end": 95.735
+      },
+      {
+       "w": "kahan",
+       "start": 95.775,
+       "end": 95.935
+      },
+      {
+       "w": "utarna",
+       "start": 95.975,
+       "end": 96.375
+      },
+      {
+       "w": "hai?",
+       "start": 96.415,
+       "end": 96.653
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

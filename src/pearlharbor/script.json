@@ -1,0 +1,135 @@
+{
+ "title": "Pearl Harbor — Final Hours (7 December 1941)",
+ "gap": 0.12,
+ "tail": 1.0,
+ "lines": [
+  "Sunday, December 7th, 1941. In under two hours, more than 2,400 Americans are killed, and the US Navy's battleships lie burning in the mud.",
+  "These are the final hours of Pearl Harbor. How did Japan's fleet cross the Pacific unseen? And why was its greatest victory also its biggest mistake?",
+  "Pearl Harbor is America's Navy base in Hawaii. On November 26th, six Japanese aircraft carriers left northern Japan, with their radios silent.",
+  "For eleven days, nobody saw them. Then, that Sunday morning, America got two warnings.",
+  "At 6:45 AM, the destroyer USS Ward sinks a small submarine at the harbor entrance. The first American shots of the war. But the report moves slowly.",
+  "At 7:02, a radar station sees more than fifty planes, 132 miles north, and coming closer.",
+  "The officer on duty says: don't worry about it. He thinks they are American bombers, due from California. He's wrong.",
+  "At 7:55, 183 planes arrive. Their leader radios three words: Tora, Tora, Tora. Surprise achieved.",
+  "On Battleship Row, sailors are eating breakfast, or getting ready for church.",
+  "Around 8:10, a bomb punches through the USS Arizona and sets off her ammunition. 1,177 men die aboard her, nearly half of all the dead that day.",
+  "The USS Oklahoma rolls over, trapping hundreds inside. Rescuers cut through her hull for days, and pull out 32 men alive.",
+  "At 8:54, a second wave: 171 more planes. Before 10 AM, it's over.",
+  "2,403 Americans killed. 19 ships sunk or damaged. 188 planes destroyed. Japan loses 29. And in Washington, a message had come too late.",
+  "Japan's final message, meant to come before the attack, arrived almost an hour after the bombs. And American codebreakers had read it hours earlier.",
+  "The next day, Roosevelt calls December 7th a date which will live in infamy. But Japan has already made its biggest mistake.",
+  "America's aircraft carriers were not in the harbor. All three were away. And Japan never hit the giant fuel tanks or the repair yards. Six of the eight battleships would fight again.",
+  "Six months later, at Midway, American planes sank four Japanese carriers. All four had attacked Pearl Harbor.",
+  "And the Arizona? She's still on the harbor floor. Drops of oil still rise from her every day. People call them her black tears.",
+  "Could Pearl Harbor have been stopped? Tell me below. This war began here, and ended over Hiroshima. Watch its final hours next. And follow for more."
+ ],
+ "tts": [
+  "[serious] Sunday, December seventh, nineteen forty-one. In under two hours, more than twenty-four hundred Americans are killed, and the US Navy's battleships lie burning in the mud.",
+  "These are the final hours of Pearl Harbor. How did Japan's fleet cross the Pacific unseen? And why was its greatest victory also its biggest mistake?",
+  "Pearl Harbor is America's Navy base in Hawaii. On November twenty-sixth, six Japanese aircraft carriers left northern Japan, with their radios silent.",
+  "[curious] For eleven days, nobody saw them. Then, that Sunday morning, America got two warnings.",
+  "At six forty-five ay em, the destroyer USS Ward sinks a small submarine at the harbor entrance. The first American shots of the war. But the report moves slowly.",
+  "At seven oh two, a radar station sees more than fifty planes, one hundred and thirty-two miles north, and coming closer.",
+  "The officer on duty says: don't worry about it. He thinks they are American bombers, due from California. He's wrong.",
+  "[intense] At seven fifty-five, one hundred and eighty-three planes arrive. Their leader radios three words: Tora, Tora, Tora. Surprise achieved.",
+  "On Battleship Row, sailors are eating breakfast, or getting ready for church.",
+  "Around eight ten, a bomb punches through the USS Arizona and sets off her ammunition. Eleven hundred and seventy-seven men die aboard her, nearly half of all the dead that day.",
+  "The USS Oklahoma rolls over, trapping hundreds inside. Rescuers cut through her hull for days, and pull out thirty-two men alive.",
+  "At eight fifty-four, a second wave: one hundred and seventy-one more planes. Before ten ay em, it's over.",
+  "Two thousand four hundred and three Americans killed. Nineteen ships sunk or damaged. One hundred and eighty-eight planes destroyed. Japan loses twenty-nine. And in Washington, a message had come too late.",
+  "Japan's final message, meant to come before the attack, arrived almost an hour after the bombs. And American codebreakers had read it hours earlier.",
+  "The next day, Roosevelt calls December seventh a date which will live in infamy. But Japan has already made its biggest mistake.",
+  "America's aircraft carriers were not in the harbor. All three were away. And Japan never hit the giant fuel tanks or the repair yards. Six of the eight battleships would fight again.",
+  "Six months later, at Midway, American planes sank four Japanese carriers. All four had attacked Pearl Harbor.",
+  "[softly] And the Arizona? She's still on the harbor floor. Drops of oil still rise from her every day. People call them her black tears.",
+  "Could Pearl Harbor have been stopped? Tell me below. This war began here, and ended over Hiroshima. Watch its final hours next. And follow for more."
+ ],
+ "spoken": {
+  "7th,": "seventh",
+  "7th": "seventh",
+  "1941.": "nineteen forty-one.",
+  "2,400": "twenty-four hundred",
+  "26th,": "twenty-sixth,",
+  "6:45": "six forty-five",
+  "AM,": "ay em,",
+  "AM": "ay em",
+  "7:02,": "seven oh two,",
+  "132": "one hundred and thirty-two",
+  "7:55,": "seven fifty-five,",
+  "183": "one hundred and eighty-three",
+  "8:10,": "eight ten,",
+  "1,177": "eleven hundred and seventy-seven",
+  "32": "thirty-two",
+  "8:54,": "eight fifty-four,",
+  "171": "one hundred and seventy-one",
+  "10": "ten",
+  "2,403": "two thousand four hundred and three",
+  "19": "nineteen",
+  "188": "one hundred and eighty-eight",
+  "29.": "twenty-nine."
+ },
+ "structure": {
+  "hook": "Sunday 7 Dec 1941: under two hours, 2,400+ Americans killed, battleships burning (line 0)",
+  "bigQuestion": "How did Japan's fleet cross the Pacific unseen? (line 1)",
+  "masterLoop": "Why was Japan's greatest victory also its biggest mistake? opened line 1, reminded line 14, closed lines 15-16",
+  "loops": [
+   {
+    "opens": 1,
+    "question": "How did the fleet cross unseen?",
+    "closes": 2
+   },
+   {
+    "opens": 3,
+    "question": "What were the two warnings?",
+    "closes": 6
+   },
+   {
+    "opens": 4,
+    "question": "The report moves slowly: does anyone act?",
+    "closes": 6
+   },
+   {
+    "opens": 6,
+    "question": "He's wrong: what is really coming?",
+    "closes": 7
+   },
+   {
+    "opens": 8,
+    "question": "Sailors at breakfast: what hits them?",
+    "closes": 10
+   },
+   {
+    "opens": 12,
+    "question": "What message came too late?",
+    "closes": 13
+   },
+   {
+    "opens": 1,
+    "question": "Japan's biggest mistake?",
+    "closes": 15
+   },
+   {
+    "opens": 9,
+    "question": "What happened to the Arizona?",
+    "closes": 17
+   },
+   {
+    "opens": 18,
+    "question": "How did the war end? -> Hiroshima FINAL HOURS",
+    "closes": "next Short"
+   }
+  ],
+  "rehooks": [
+   "line 3: two warnings",
+   "line 6: He's wrong",
+   "line 12: a message had come too late",
+   "line 14: biggest mistake"
+  ],
+  "tension": "silent fleet, two missed warnings, 'don't worry about it', Tora Tora Tora",
+  "release": "it's over before 10 AM; infamy speech",
+  "payoff": "carriers away, fuel tanks and yards untouched, six battleships return, Midway; Arizona still leaks oil",
+  "cta": "comment (could it have been stopped?) + Hiroshima FINAL HOURS #10 + follow",
+  "5W1H": "who: Japanese carrier strike force vs US Pacific Fleet; what: surprise air attack; when: 7 Dec 1941, 7:55-~9:45 AM local; where: Pearl Harbor, Oahu, Hawaii; why: Japan aimed to cripple the US fleet before expanding in Southeast Asia; how: six carriers, two waves (183 + 171 planes) launched ~230 mi north"
+ },
+ "notes": "Sources: Wikipedia 'Attack on Pearl Harbor', 'USS Ward (DD-139)', 'Opana Point', 'USS Arizona (BB-39)', 'USS Oklahoma (BB-37)', 'Battle of Midway', 'Infamy speech'; NHHC Pearl Harbor timeline; NPS Pearl Harbor National Memorial. Fleet left Hitokappu Bay (Kurils) 26 Nov under radio silence; Ward fired ~6:37-6:45 (NHHC 0645); Opana radar 7:02, >50 planes ~132 mi north, Lt Tyler: B-17s from California expected; first wave 183 planes, Tora signal 7:53, attack 7:55; Arizona hit ~8:06-8:10, 1,177 killed; Oklahoma capsized, 429 killed, 32 rescued through hull; second wave 171 planes 8:54, over before 10 AM; toll 2,403 US dead (incl. 68 civilians), 19 ships incl. 8 battleships damaged/sunk, 188 aircraft destroyed; Japan 29 planes, 64 men; 14-part message due 1 PM DC (7:30 AM Hawaii), handed over 2:20 PM DC, already decrypted (MAGIC); FDR speech 8 Dec; carriers Enterprise, Lexington at sea, Saratoga at San Diego; fuel tanks (~4.5M bbl) and yards untouched; 6 of 8 battleships returned; Midway June 1942 sank Akagi, Kaga, Soryu, Hiryu; Arizona leaks oil ('black tears'). No victims named or shown; drawn planes unmarked."
+}

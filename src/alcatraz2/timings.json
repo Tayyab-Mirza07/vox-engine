@@ -1,0 +1,2744 @@
+{
+ "total": 162.959,
+ "lines": [
+  {
+   "index": 0,
+   "file": "alcatraz2/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 7.393,
+   "sentences": [
+    {
+     "text": "Three men escaped from Alcatraz.",
+     "start": 0.25,
+     "end": 2.507,
+     "words": [
+      {
+       "w": "Three",
+       "start": 0.25,
+       "end": 0.675
+      },
+      {
+       "w": "men",
+       "start": 0.675,
+       "end": 0.97
+      },
+      {
+       "w": "escaped",
+       "start": 0.97,
+       "end": 1.526
+      },
+      {
+       "w": "from",
+       "start": 1.526,
+       "end": 1.885
+      },
+      {
+       "w": "Alcatraz.",
+       "start": 1.885,
+       "end": 2.507
+      }
+     ]
+    },
+    {
+     "text": "The FBI searched for seventeen years, and never found a single body.",
+     "start": 2.716,
+     "end": 7.352,
+     "words": [
+      {
+       "w": "The",
+       "start": 2.716,
+       "end": 3
+      },
+      {
+       "w": "FBI",
+       "start": 3,
+       "end": 3.284
+      },
+      {
+       "w": "searched",
+       "start": 3.284,
+       "end": 3.885
+      },
+      {
+       "w": "for",
+       "start": 3.885,
+       "end": 4.169
+      },
+      {
+       "w": "seventeen",
+       "start": 4.169,
+       "end": 4.832
+      },
+      {
+       "w": "years,",
+       "start": 4.832,
+       "end": 5.243
+      },
+      {
+       "w": "and",
+       "start": 5.474,
+       "end": 5.73
+      },
+      {
+       "w": "never",
+       "start": 5.73,
+       "end": 6.1
+      },
+      {
+       "w": "found",
+       "start": 6.1,
+       "end": 6.47
+      },
+      {
+       "w": "a",
+       "start": 6.47,
+       "end": 6.612
+      },
+      {
+       "w": "single",
+       "start": 6.612,
+       "end": 7.039
+      },
+      {
+       "w": "body.",
+       "start": 7.039,
+       "end": 7.352
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "alcatraz2/vo/line1.mp3",
+   "start": 7.743,
+   "dur": 5.669,
+   "sentences": [
+    {
+     "text": "The FBI says they drowned.",
+     "start": 7.743,
+     "end": 9.69,
+     "words": [
+      {
+       "w": "The",
+       "start": 7.743,
+       "end": 8.05
+      },
+      {
+       "w": "FBI",
+       "start": 8.05,
+       "end": 8.357
+      },
+      {
+       "w": "says",
+       "start": 8.357,
+       "end": 8.733
+      },
+      {
+       "w": "they",
+       "start": 8.733,
+       "end": 9.109
+      },
+      {
+       "w": "drowned.",
+       "start": 9.109,
+       "end": 9.69
+      }
+     ]
+    },
+    {
+     "text": "So why is the US government still hunting them today?",
+     "start": 9.898,
+     "end": 13.221,
+     "words": [
+      {
+       "w": "So",
+       "start": 9.898,
+       "end": 10.099
+      },
+      {
+       "w": "why",
+       "start": 10.099,
+       "end": 10.356
+      },
+      {
+       "w": "is",
+       "start": 10.356,
+       "end": 10.557
+      },
+      {
+       "w": "the",
+       "start": 10.557,
+       "end": 10.815
+      },
+      {
+       "w": "US",
+       "start": 10.815,
+       "end": 11.015
+      },
+      {
+       "w": "government",
+       "start": 11.015,
+       "end": 11.674
+      },
+      {
+       "w": "still",
+       "start": 11.674,
+       "end": 12.047
+      },
+      {
+       "w": "hunting",
+       "start": 12.047,
+       "end": 12.534
+      },
+      {
+       "w": "them",
+       "start": 12.534,
+       "end": 12.849
+      },
+      {
+       "w": "today?",
+       "start": 12.849,
+       "end": 13.221
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "alcatraz2/vo/line2.mp3",
+   "start": 13.511,
+   "dur": 11.102,
+   "sentences": [
+    {
+     "text": "June 1962.",
+     "start": 13.511,
+     "end": 15.52,
+     "words": [
+      {
+       "w": "June",
+       "start": 13.511,
+       "end": 13.991
+      },
+      {
+       "w": "1962.",
+       "start": 13.991,
+       "end": 15.52
+      }
+     ]
+    },
+    {
+     "text": "Fake heads in their beds.",
+     "start": 15.732,
+     "end": 17.372,
+     "words": [
+      {
+       "w": "Fake",
+       "start": 15.732,
+       "end": 16.06
+      },
+      {
+       "w": "heads",
+       "start": 16.06,
+       "end": 16.448
+      },
+      {
+       "w": "in",
+       "start": 16.448,
+       "end": 16.656
+      },
+      {
+       "w": "their",
+       "start": 16.656,
+       "end": 17.044
+      },
+      {
+       "w": "beds.",
+       "start": 17.044,
+       "end": 17.372
+      }
+     ]
+    },
+    {
+     "text": "A raft made of fifty stolen raincoats.",
+     "start": 17.572,
+     "end": 20.199,
+     "words": [
+      {
+       "w": "A",
+       "start": 17.572,
+       "end": 17.73
+      },
+      {
+       "w": "raft",
+       "start": 17.73,
+       "end": 18.078
+      },
+      {
+       "w": "made",
+       "start": 18.078,
+       "end": 18.427
+      },
+      {
+       "w": "of",
+       "start": 18.427,
+       "end": 18.648
+      },
+      {
+       "w": "fifty",
+       "start": 18.648,
+       "end": 19.06
+      },
+      {
+       "w": "stolen",
+       "start": 19.06,
+       "end": 19.534
+      },
+      {
+       "w": "raincoats.",
+       "start": 19.534,
+       "end": 20.199
+      }
+     ]
+    },
+    {
+     "text": "Then they paddled into the dark.",
+     "start": 20.439,
+     "end": 22.166,
+     "words": [
+      {
+       "w": "Then",
+       "start": 20.439,
+       "end": 20.71
+      },
+      {
+       "w": "they",
+       "start": 20.71,
+       "end": 20.982
+      },
+      {
+       "w": "paddled",
+       "start": 20.982,
+       "end": 21.401
+      },
+      {
+       "w": "into",
+       "start": 21.401,
+       "end": 21.673
+      },
+      {
+       "w": "the",
+       "start": 21.673,
+       "end": 21.895
+      },
+      {
+       "w": "dark.",
+       "start": 21.895,
+       "end": 22.166
+      }
+     ]
+    },
+    {
+     "text": "But could anyone survive that water?",
+     "start": 22.382,
+     "end": 24.391,
+     "words": [
+      {
+       "w": "But",
+       "start": 22.382,
+       "end": 22.614
+      },
+      {
+       "w": "could",
+       "start": 22.614,
+       "end": 22.949
+      },
+      {
+       "w": "anyone",
+       "start": 22.949,
+       "end": 23.335
+      },
+      {
+       "w": "survive",
+       "start": 23.335,
+       "end": 23.773
+      },
+      {
+       "w": "that",
+       "start": 23.773,
+       "end": 24.056
+      },
+      {
+       "w": "water?",
+       "start": 24.056,
+       "end": 24.391
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "alcatraz2/vo/line3.mp3",
+   "start": 24.713,
+   "dur": 12.513,
+   "sentences": [
+    {
+     "text": "San Francisco Bay, on the US West Coast, is around fifty degrees, with deadly currents.",
+     "start": 24.713,
+     "end": 30.632,
+     "words": [
+      {
+       "w": "San",
+       "start": 24.713,
+       "end": 25.006
+      },
+      {
+       "w": "Francisco",
+       "start": 25.006,
+       "end": 25.689
+      },
+      {
+       "w": "Bay,",
+       "start": 25.689,
+       "end": 25.982
+      },
+      {
+       "w": "on",
+       "start": 26.143,
+       "end": 26.355
+      },
+      {
+       "w": "the",
+       "start": 26.355,
+       "end": 26.627
+      },
+      {
+       "w": "US",
+       "start": 26.627,
+       "end": 26.838
+      },
+      {
+       "w": "West",
+       "start": 26.838,
+       "end": 27.17
+      },
+      {
+       "w": "Coast,",
+       "start": 27.17,
+       "end": 27.563
+      },
+      {
+       "w": "is",
+       "start": 27.72,
+       "end": 27.916
+      },
+      {
+       "w": "around",
+       "start": 27.916,
+       "end": 28.336
+      },
+      {
+       "w": "fifty",
+       "start": 28.336,
+       "end": 28.7
+      },
+      {
+       "w": "degrees,",
+       "start": 28.7,
+       "end": 29.176
+      },
+      {
+       "w": "with",
+       "start": 29.176,
+       "end": 29.532
+      },
+      {
+       "w": "deadly",
+       "start": 29.532,
+       "end": 30.017
+      },
+      {
+       "w": "currents.",
+       "start": 30.017,
+       "end": 30.632
+      }
+     ]
+    },
+    {
+     "text": "The guards said nobody could make it.",
+     "start": 30.841,
+     "end": 32.624,
+     "words": [
+      {
+       "w": "The",
+       "start": 30.841,
+       "end": 31.039
+      },
+      {
+       "w": "guards",
+       "start": 31.039,
+       "end": 31.369
+      },
+      {
+       "w": "said",
+       "start": 31.369,
+       "end": 31.611
+      },
+      {
+       "w": "nobody",
+       "start": 31.611,
+       "end": 31.942
+      },
+      {
+       "w": "could",
+       "start": 31.942,
+       "end": 32.228
+      },
+      {
+       "w": "make",
+       "start": 32.228,
+       "end": 32.47
+      },
+      {
+       "w": "it.",
+       "start": 32.47,
+       "end": 32.624
+      }
+     ]
+    },
+    {
+     "text": "But the tide turns every few hours, and that changes everything.",
+     "start": 32.832,
+     "end": 36.968,
+     "words": [
+      {
+       "w": "But",
+       "start": 32.832,
+       "end": 33.086
+      },
+      {
+       "w": "the",
+       "start": 33.086,
+       "end": 33.341
+      },
+      {
+       "w": "tide",
+       "start": 33.341,
+       "end": 33.652
+      },
+      {
+       "w": "turns",
+       "start": 33.652,
+       "end": 34.019
+      },
+      {
+       "w": "every",
+       "start": 34.019,
+       "end": 34.386
+      },
+      {
+       "w": "few",
+       "start": 34.386,
+       "end": 34.641
+      },
+      {
+       "w": "hours,",
+       "start": 34.641,
+       "end": 35.008
+      },
+      {
+       "w": "and",
+       "start": 35.244,
+       "end": 35.503
+      },
+      {
+       "w": "that",
+       "start": 35.503,
+       "end": 35.819
+      },
+      {
+       "w": "changes",
+       "start": 35.819,
+       "end": 36.307
+      },
+      {
+       "w": "everything.",
+       "start": 36.307,
+       "end": 36.968
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "alcatraz2/vo/line4.mp3",
+   "start": 37.326,
+   "dur": 16.3,
+   "sentences": [
+    {
+     "text": "In 2014, scientists in the Netherlands rebuilt that night's tides.",
+     "start": 37.326,
+     "end": 41.845,
+     "words": [
+      {
+       "w": "In",
+       "start": 37.326,
+       "end": 37.539
+      },
+      {
+       "w": "2014,",
+       "start": 37.539,
+       "end": 38.481
+      },
+      {
+       "w": "scientists",
+       "start": 38.714,
+       "end": 39.314
+      },
+      {
+       "w": "in",
+       "start": 39.314,
+       "end": 39.497
+      },
+      {
+       "w": "the",
+       "start": 39.497,
+       "end": 39.732
+      },
+      {
+       "w": "Netherlands",
+       "start": 39.732,
+       "end": 40.384
+      },
+      {
+       "w": "rebuilt",
+       "start": 40.384,
+       "end": 40.827
+      },
+      {
+       "w": "that",
+       "start": 40.827,
+       "end": 41.114
+      },
+      {
+       "w": "night's",
+       "start": 41.114,
+       "end": 41.506
+      },
+      {
+       "w": "tides.",
+       "start": 41.506,
+       "end": 41.845
+      }
+     ]
+    },
+    {
+     "text": "They launched virtual rafts every half hour.",
+     "start": 42.082,
+     "end": 44.553,
+     "words": [
+      {
+       "w": "They",
+       "start": 42.082,
+       "end": 42.368
+      },
+      {
+       "w": "launched",
+       "start": 42.368,
+       "end": 42.862
+      },
+      {
+       "w": "virtual",
+       "start": 42.862,
+       "end": 43.304
+      },
+      {
+       "w": "rafts",
+       "start": 43.304,
+       "end": 43.642
+      },
+      {
+       "w": "every",
+       "start": 43.642,
+       "end": 43.98
+      },
+      {
+       "w": "half",
+       "start": 43.98,
+       "end": 44.267
+      },
+      {
+       "w": "hour.",
+       "start": 44.267,
+       "end": 44.553
+      }
+     ]
+    },
+    {
+     "text": "Leave before 11:30, and the bay sweeps you into the Pacific.",
+     "start": 44.803,
+     "end": 48.5,
+     "words": [
+      {
+       "w": "Leave",
+       "start": 44.803,
+       "end": 45.139
+      },
+      {
+       "w": "before",
+       "start": 45.139,
+       "end": 45.527
+      },
+      {
+       "w": "11:30,",
+       "start": 45.527,
+       "end": 46.225
+      },
+      {
+       "w": "and",
+       "start": 46.225,
+       "end": 46.458
+      },
+      {
+       "w": "the",
+       "start": 46.458,
+       "end": 46.69
+      },
+      {
+       "w": "bay",
+       "start": 46.69,
+       "end": 46.923
+      },
+      {
+       "w": "sweeps",
+       "start": 46.923,
+       "end": 47.311
+      },
+      {
+       "w": "you",
+       "start": 47.311,
+       "end": 47.543
+      },
+      {
+       "w": "into",
+       "start": 47.543,
+       "end": 47.828
+      },
+      {
+       "w": "the",
+       "start": 47.828,
+       "end": 48.06
+      },
+      {
+       "w": "Pacific.",
+       "start": 48.06,
+       "end": 48.5
+      }
+     ]
+    },
+    {
+     "text": "Leave between 11:30 and midnight, and you land just north of the Golden Gate Bridge.",
+     "start": 48.715,
+     "end": 53.397,
+     "words": [
+      {
+       "w": "Leave",
+       "start": 48.715,
+       "end": 49.023
+      },
+      {
+       "w": "between",
+       "start": 49.023,
+       "end": 49.427
+      },
+      {
+       "w": "11:30",
+       "start": 49.427,
+       "end": 50.068
+      },
+      {
+       "w": "and",
+       "start": 50.068,
+       "end": 50.281
+      },
+      {
+       "w": "midnight,",
+       "start": 50.281,
+       "end": 50.733
+      },
+      {
+       "w": "and",
+       "start": 50.952,
+       "end": 51.152
+      },
+      {
+       "w": "you",
+       "start": 51.152,
+       "end": 51.352
+      },
+      {
+       "w": "land",
+       "start": 51.352,
+       "end": 51.596
+      },
+      {
+       "w": "just",
+       "start": 51.596,
+       "end": 51.841
+      },
+      {
+       "w": "north",
+       "start": 51.841,
+       "end": 52.13
+      },
+      {
+       "w": "of",
+       "start": 52.13,
+       "end": 52.286
+      },
+      {
+       "w": "the",
+       "start": 52.286,
+       "end": 52.486
+      },
+      {
+       "w": "Golden",
+       "start": 52.486,
+       "end": 52.819
+      },
+      {
+       "w": "Gate",
+       "start": 52.819,
+       "end": 53.064
+      },
+      {
+       "w": "Bridge.",
+       "start": 53.064,
+       "end": 53.397
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "alcatraz2/vo/line5.mp3",
+   "start": 53.726,
+   "dur": 16.98,
+   "sentences": [
+    {
+     "text": "So when did they leave?",
+     "start": 53.726,
+     "end": 55.159,
+     "words": [
+      {
+       "w": "So",
+       "start": 53.726,
+       "end": 53.923
+      },
+      {
+       "w": "when",
+       "start": 53.923,
+       "end": 54.232
+      },
+      {
+       "w": "did",
+       "start": 54.232,
+       "end": 54.485
+      },
+      {
+       "w": "they",
+       "start": 54.485,
+       "end": 54.794
+      },
+      {
+       "w": "leave?",
+       "start": 54.794,
+       "end": 55.159
+      }
+     ]
+    },
+    {
+     "text": "The FBI's best guess was ten PM.",
+     "start": 55.389,
+     "end": 57.871,
+     "words": [
+      {
+       "w": "The",
+       "start": 55.389,
+       "end": 55.713
+      },
+      {
+       "w": "FBI's",
+       "start": 55.713,
+       "end": 56.108
+      },
+      {
+       "w": "best",
+       "start": 56.108,
+       "end": 56.504
+      },
+      {
+       "w": "guess",
+       "start": 56.504,
+       "end": 56.972
+      },
+      {
+       "w": "was",
+       "start": 56.972,
+       "end": 57.295
+      },
+      {
+       "w": "ten",
+       "start": 57.295,
+       "end": 57.619
+      },
+      {
+       "w": "PM.",
+       "start": 57.619,
+       "end": 57.871
+      }
+     ]
+    },
+    {
+     "text": "Too early.",
+     "start": 58.112,
+     "end": 58.961,
+     "words": [
+      {
+       "w": "Too",
+       "start": 58.112,
+       "end": 58.459
+      },
+      {
+       "w": "early.",
+       "start": 58.459,
+       "end": 58.961
+      }
+     ]
+    },
+    {
+     "text": "Then the bay started giving things back.",
+     "start": 59.169,
+     "end": 61.377,
+     "words": [
+      {
+       "w": "Then",
+       "start": 59.169,
+       "end": 59.448
+      },
+      {
+       "w": "the",
+       "start": 59.448,
+       "end": 59.677
+      },
+      {
+       "w": "bay",
+       "start": 59.677,
+       "end": 59.905
+      },
+      {
+       "w": "started",
+       "start": 59.905,
+       "end": 60.337
+      },
+      {
+       "w": "giving",
+       "start": 60.337,
+       "end": 60.717
+      },
+      {
+       "w": "things",
+       "start": 60.717,
+       "end": 61.098
+      },
+      {
+       "w": "back.",
+       "start": 61.098,
+       "end": 61.377
+      }
+     ]
+    },
+    {
+     "text": "A paddle.",
+     "start": 61.613,
+     "end": 62.146,
+     "words": [
+      {
+       "w": "A",
+       "start": 61.613,
+       "end": 61.746
+      },
+      {
+       "w": "paddle.",
+       "start": 61.746,
+       "end": 62.146
+      }
+     ]
+    },
+    {
+     "text": "Pieces of the life vests.",
+     "start": 62.376,
+     "end": 63.649,
+     "words": [
+      {
+       "w": "Pieces",
+       "start": 62.376,
+       "end": 62.723
+      },
+      {
+       "w": "of",
+       "start": 62.723,
+       "end": 62.885
+      },
+      {
+       "w": "the",
+       "start": 62.885,
+       "end": 63.094
+      },
+      {
+       "w": "life",
+       "start": 63.094,
+       "end": 63.348
+      },
+      {
+       "w": "vests.",
+       "start": 63.348,
+       "end": 63.649
+      }
+     ]
+    },
+    {
+     "text": "A sealed packet of the Anglin family's photos and addresses.",
+     "start": 63.872,
+     "end": 67.079,
+     "words": [
+      {
+       "w": "A",
+       "start": 63.872,
+       "end": 63.997
+      },
+      {
+       "w": "sealed",
+       "start": 63.997,
+       "end": 64.373
+      },
+      {
+       "w": "packet",
+       "start": 64.373,
+       "end": 64.749
+      },
+      {
+       "w": "of",
+       "start": 64.749,
+       "end": 64.924
+      },
+      {
+       "w": "the",
+       "start": 64.924,
+       "end": 65.149
+      },
+      {
+       "w": "Anglin",
+       "start": 65.149,
+       "end": 65.525
+      },
+      {
+       "w": "family's",
+       "start": 65.525,
+       "end": 65.951
+      },
+      {
+       "w": "photos",
+       "start": 65.951,
+       "end": 66.327
+      },
+      {
+       "w": "and",
+       "start": 66.327,
+       "end": 66.553
+      },
+      {
+       "w": "addresses.",
+       "start": 66.553,
+       "end": 67.079
+      }
+     ]
+    },
+    {
+     "text": "Why would a man lose the one thing he needed on the outside?",
+     "start": 67.314,
+     "end": 70.49,
+     "words": [
+      {
+       "w": "Why",
+       "start": 67.314,
+       "end": 67.529
+      },
+      {
+       "w": "would",
+       "start": 67.529,
+       "end": 67.839
+      },
+      {
+       "w": "a",
+       "start": 67.839,
+       "end": 67.959
+      },
+      {
+       "w": "man",
+       "start": 67.959,
+       "end": 68.174
+      },
+      {
+       "w": "lose",
+       "start": 68.174,
+       "end": 68.436
+      },
+      {
+       "w": "the",
+       "start": 68.436,
+       "end": 68.651
+      },
+      {
+       "w": "one",
+       "start": 68.651,
+       "end": 68.866
+      },
+      {
+       "w": "thing",
+       "start": 68.866,
+       "end": 69.177
+      },
+      {
+       "w": "he",
+       "start": 69.177,
+       "end": 69.344
+      },
+      {
+       "w": "needed",
+       "start": 69.344,
+       "end": 69.702
+      },
+      {
+       "w": "on",
+       "start": 69.702,
+       "end": 69.869
+      },
+      {
+       "w": "the",
+       "start": 69.869,
+       "end": 70.084
+      },
+      {
+       "w": "outside?",
+       "start": 70.084,
+       "end": 70.49
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "alcatraz2/vo/line6.mp3",
+   "start": 70.806,
+   "dur": 8.96,
+   "sentences": [
+    {
+     "text": "Weeks later, sailors on a freighter reported a body floating past the Golden Gate, in a dark pea coat.",
+     "start": 70.806,
+     "end": 77.161,
+     "words": [
+      {
+       "w": "Weeks",
+       "start": 70.806,
+       "end": 71.315
+      },
+      {
+       "w": "later,",
+       "start": 71.315,
+       "end": 71.824
+      },
+      {
+       "w": "sailors",
+       "start": 72.075,
+       "end": 72.502
+      },
+      {
+       "w": "on",
+       "start": 72.502,
+       "end": 72.678
+      },
+      {
+       "w": "a",
+       "start": 72.678,
+       "end": 72.803
+      },
+      {
+       "w": "freighter",
+       "start": 72.803,
+       "end": 73.331
+      },
+      {
+       "w": "reported",
+       "start": 73.331,
+       "end": 73.808
+      },
+      {
+       "w": "a",
+       "start": 73.808,
+       "end": 73.933
+      },
+      {
+       "w": "body",
+       "start": 73.933,
+       "end": 74.209
+      },
+      {
+       "w": "floating",
+       "start": 74.209,
+       "end": 74.686
+      },
+      {
+       "w": "past",
+       "start": 74.686,
+       "end": 74.962
+      },
+      {
+       "w": "the",
+       "start": 74.962,
+       "end": 75.188
+      },
+      {
+       "w": "Golden",
+       "start": 75.188,
+       "end": 75.565
+      },
+      {
+       "w": "Gate,",
+       "start": 75.565,
+       "end": 75.841
+      },
+      {
+       "w": "in",
+       "start": 76.052,
+       "end": 76.232
+      },
+      {
+       "w": "a",
+       "start": 76.232,
+       "end": 76.361
+      },
+      {
+       "w": "dark",
+       "start": 76.361,
+       "end": 76.645
+      },
+      {
+       "w": "pea",
+       "start": 76.645,
+       "end": 76.877
+      },
+      {
+       "w": "coat.",
+       "start": 76.877,
+       "end": 77.161
+      }
+     ]
+    },
+    {
+     "text": "It was never recovered.",
+     "start": 77.378,
+     "end": 78.42,
+     "words": [
+      {
+       "w": "It",
+       "start": 77.378,
+       "end": 77.524
+      },
+      {
+       "w": "was",
+       "start": 77.524,
+       "end": 77.711
+      },
+      {
+       "w": "never",
+       "start": 77.711,
+       "end": 77.982
+      },
+      {
+       "w": "recovered.",
+       "start": 77.982,
+       "end": 78.42
+      }
+     ]
+    },
+    {
+     "text": "Was it one of them?",
+     "start": 78.626,
+     "end": 79.539,
+     "words": [
+      {
+       "w": "Was",
+       "start": 78.626,
+       "end": 78.817
+      },
+      {
+       "w": "it",
+       "start": 78.817,
+       "end": 78.966
+      },
+      {
+       "w": "one",
+       "start": 78.966,
+       "end": 79.157
+      },
+      {
+       "w": "of",
+       "start": 79.157,
+       "end": 79.306
+      },
+      {
+       "w": "them?",
+       "start": 79.306,
+       "end": 79.539
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "alcatraz2/vo/line7.mp3",
+   "start": 79.866,
+   "dur": 9.691,
+   "sentences": [
+    {
+     "text": "No one will ever know.",
+     "start": 79.866,
+     "end": 81.228,
+     "words": [
+      {
+       "w": "No",
+       "start": 79.866,
+       "end": 80.06
+      },
+      {
+       "w": "one",
+       "start": 80.06,
+       "end": 80.311
+      },
+      {
+       "w": "will",
+       "start": 80.311,
+       "end": 80.616
+      },
+      {
+       "w": "ever",
+       "start": 80.616,
+       "end": 80.922
+      },
+      {
+       "w": "know.",
+       "start": 80.922,
+       "end": 81.228
+      }
+     ]
+    },
+    {
+     "text": "In 1979, the FBI closed the case.",
+     "start": 81.445,
+     "end": 84.661,
+     "words": [
+      {
+       "w": "In",
+       "start": 81.445,
+       "end": 81.639
+      },
+      {
+       "w": "1979,",
+       "start": 81.639,
+       "end": 82.777
+      },
+      {
+       "w": "the",
+       "start": 82.976,
+       "end": 83.262
+      },
+      {
+       "w": "FBI",
+       "start": 83.262,
+       "end": 83.548
+      },
+      {
+       "w": "closed",
+       "start": 83.548,
+       "end": 84.025
+      },
+      {
+       "w": "the",
+       "start": 84.025,
+       "end": 84.311
+      },
+      {
+       "w": "case.",
+       "start": 84.311,
+       "end": 84.661
+      }
+     ]
+    },
+    {
+     "text": "Most likely, it said, they drowned.",
+     "start": 84.878,
+     "end": 86.997,
+     "words": [
+      {
+       "w": "Most",
+       "start": 84.878,
+       "end": 85.202
+      },
+      {
+       "w": "likely,",
+       "start": 85.202,
+       "end": 85.643
+      },
+      {
+       "w": "it",
+       "start": 85.643,
+       "end": 85.857
+      },
+      {
+       "w": "said,",
+       "start": 85.857,
+       "end": 86.192
+      },
+      {
+       "w": "they",
+       "start": 86.416,
+       "end": 86.644
+      },
+      {
+       "w": "drowned.",
+       "start": 86.644,
+       "end": 86.997
+      }
+     ]
+    },
+    {
+     "text": "But the Anglin family never believed it.",
+     "start": 87.223,
+     "end": 89.308,
+     "words": [
+      {
+       "w": "But",
+       "start": 87.223,
+       "end": 87.439
+      },
+      {
+       "w": "the",
+       "start": 87.439,
+       "end": 87.654
+      },
+      {
+       "w": "Anglin",
+       "start": 87.654,
+       "end": 88.014
+      },
+      {
+       "w": "family",
+       "start": 88.014,
+       "end": 88.373
+      },
+      {
+       "w": "never",
+       "start": 88.373,
+       "end": 88.685
+      },
+      {
+       "w": "believed",
+       "start": 88.685,
+       "end": 89.14
+      },
+      {
+       "w": "it.",
+       "start": 89.14,
+       "end": 89.308
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "alcatraz2/vo/line8.mp3",
+   "start": 89.657,
+   "dur": 11.076,
+   "sentences": [
+    {
+     "text": "Their mother, the family says, got Christmas cards in her sons' handwriting.",
+     "start": 89.657,
+     "end": 95.051,
+     "words": [
+      {
+       "w": "Their",
+       "start": 89.657,
+       "end": 90.463
+      },
+      {
+       "w": "mother,",
+       "start": 90.463,
+       "end": 91.393
+      },
+      {
+       "w": "the",
+       "start": 91.666,
+       "end": 92.271
+      },
+      {
+       "w": "family",
+       "start": 92.271,
+       "end": 93.281
+      },
+      {
+       "w": "says,",
+       "start": 93.281,
+       "end": 94.021
+      },
+      {
+       "w": "got",
+       "start": 94.248,
+       "end": 94.324
+      },
+      {
+       "w": "Christmas",
+       "start": 94.324,
+       "end": 94.502
+      },
+      {
+       "w": "cards",
+       "start": 94.502,
+       "end": 94.611
+      },
+      {
+       "w": "in",
+       "start": 94.611,
+       "end": 94.671
+      },
+      {
+       "w": "her",
+       "start": 94.671,
+       "end": 94.747
+      },
+      {
+       "w": "sons'",
+       "start": 94.747,
+       "end": 94.84
+      },
+      {
+       "w": "handwriting.",
+       "start": 94.84,
+       "end": 95.051
+      }
+     ]
+    },
+    {
+     "text": "When she died, they say FBI agents watched her funeral, just in case.",
+     "start": 95.307,
+     "end": 99.067,
+     "words": [
+      {
+       "w": "When",
+       "start": 95.307,
+       "end": 95.588
+      },
+      {
+       "w": "she",
+       "start": 95.588,
+       "end": 95.819
+      },
+      {
+       "w": "died,",
+       "start": 95.819,
+       "end": 96.1
+      },
+      {
+       "w": "they",
+       "start": 96.1,
+       "end": 96.342
+      },
+      {
+       "w": "say",
+       "start": 96.342,
+       "end": 96.54
+      },
+      {
+       "w": "FBI",
+       "start": 96.54,
+       "end": 96.737
+      },
+      {
+       "w": "agents",
+       "start": 96.737,
+       "end": 97.067
+      },
+      {
+       "w": "watched",
+       "start": 97.067,
+       "end": 97.441
+      },
+      {
+       "w": "her",
+       "start": 97.441,
+       "end": 97.638
+      },
+      {
+       "w": "funeral,",
+       "start": 97.638,
+       "end": 98.012
+      },
+      {
+       "w": "just",
+       "start": 98.223,
+       "end": 98.543
+      },
+      {
+       "w": "in",
+       "start": 98.543,
+       "end": 98.747
+      },
+      {
+       "w": "case.",
+       "start": 98.747,
+       "end": 99.067
+      }
+     ]
+    },
+    {
+     "text": "Then came a photo.",
+     "start": 99.28,
+     "end": 100.501,
+     "words": [
+      {
+       "w": "Then",
+       "start": 99.28,
+       "end": 99.616
+      },
+      {
+       "w": "came",
+       "start": 99.616,
+       "end": 99.951
+      },
+      {
+       "w": "a",
+       "start": 99.951,
+       "end": 100.104
+      },
+      {
+       "w": "photo.",
+       "start": 100.104,
+       "end": 100.501
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "alcatraz2/vo/line9.mp3",
+   "start": 100.833,
+   "dur": 10.475,
+   "sentences": [
+    {
+     "text": "Brazil, 1975.",
+     "start": 100.833,
+     "end": 103.064,
+     "words": [
+      {
+       "w": "Brazil,",
+       "start": 100.833,
+       "end": 101.474
+      },
+      {
+       "w": "1975.",
+       "start": 101.763,
+       "end": 103.064
+      }
+     ]
+    },
+    {
+     "text": "Two men on a farm, said to be John and Clarence Anglin.",
+     "start": 103.291,
+     "end": 106.813,
+     "words": [
+      {
+       "w": "Two",
+       "start": 103.291,
+       "end": 103.53
+      },
+      {
+       "w": "men",
+       "start": 103.53,
+       "end": 103.77
+      },
+      {
+       "w": "on",
+       "start": 103.77,
+       "end": 103.956
+      },
+      {
+       "w": "a",
+       "start": 103.956,
+       "end": 104.089
+      },
+      {
+       "w": "farm,",
+       "start": 104.089,
+       "end": 104.382
+      },
+      {
+       "w": "said",
+       "start": 104.661,
+       "end": 104.96
+      },
+      {
+       "w": "to",
+       "start": 104.96,
+       "end": 105.151
+      },
+      {
+       "w": "be",
+       "start": 105.151,
+       "end": 105.342
+      },
+      {
+       "w": "John",
+       "start": 105.342,
+       "end": 105.641
+      },
+      {
+       "w": "and",
+       "start": 105.641,
+       "end": 105.887
+      },
+      {
+       "w": "Clarence",
+       "start": 105.887,
+       "end": 106.404
+      },
+      {
+       "w": "Anglin.",
+       "start": 106.404,
+       "end": 106.813
+      }
+     ]
+    },
+    {
+     "text": "One expert called it highly likely.",
+     "start": 107.032,
+     "end": 109.027,
+     "words": [
+      {
+       "w": "One",
+       "start": 107.032,
+       "end": 107.269
+      },
+      {
+       "w": "expert",
+       "start": 107.269,
+       "end": 107.662
+      },
+      {
+       "w": "called",
+       "start": 107.662,
+       "end": 108.056
+      },
+      {
+       "w": "it",
+       "start": 108.056,
+       "end": 108.24
+      },
+      {
+       "w": "highly",
+       "start": 108.24,
+       "end": 108.633
+      },
+      {
+       "w": "likely.",
+       "start": 108.633,
+       "end": 109.027
+      }
+     ]
+    },
+    {
+     "text": "Others say the faces don't match.",
+     "start": 109.226,
+     "end": 111.055,
+     "words": [
+      {
+       "w": "Others",
+       "start": 109.226,
+       "end": 109.618
+      },
+      {
+       "w": "say",
+       "start": 109.618,
+       "end": 109.853
+      },
+      {
+       "w": "the",
+       "start": 109.853,
+       "end": 110.088
+      },
+      {
+       "w": "faces",
+       "start": 110.088,
+       "end": 110.428
+      },
+      {
+       "w": "don't",
+       "start": 110.428,
+       "end": 110.715
+      },
+      {
+       "w": "match.",
+       "start": 110.715,
+       "end": 111.055
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "alcatraz2/vo/line10.mp3",
+   "start": 111.408,
+   "dur": 9.613,
+   "sentences": [
+    {
+     "text": "In 2013, San Francisco police got a letter.",
+     "start": 111.408,
+     "end": 114.71,
+     "words": [
+      {
+       "w": "In",
+       "start": 111.408,
+       "end": 111.62
+      },
+      {
+       "w": "2013,",
+       "start": 111.62,
+       "end": 112.556
+      },
+      {
+       "w": "San",
+       "start": 112.795,
+       "end": 113.028
+      },
+      {
+       "w": "Francisco",
+       "start": 113.028,
+       "end": 113.571
+      },
+      {
+       "w": "police",
+       "start": 113.571,
+       "end": 113.959
+      },
+      {
+       "w": "got",
+       "start": 113.959,
+       "end": 114.192
+      },
+      {
+       "w": "a",
+       "start": 114.192,
+       "end": 114.322
+      },
+      {
+       "w": "letter.",
+       "start": 114.322,
+       "end": 114.71
+      }
+     ]
+    },
+    {
+     "text": "My name is John Anglin.",
+     "start": 114.908,
+     "end": 116.184,
+     "words": [
+      {
+       "w": "My",
+       "start": 114.908,
+       "end": 115.083
+      },
+      {
+       "w": "name",
+       "start": 115.083,
+       "end": 115.358
+      },
+      {
+       "w": "is",
+       "start": 115.358,
+       "end": 115.533
+      },
+      {
+       "w": "John",
+       "start": 115.533,
+       "end": 115.808
+      },
+      {
+       "w": "Anglin.",
+       "start": 115.808,
+       "end": 116.184
+      }
+     ]
+    },
+    {
+     "text": "We all made it that night, but barely.",
+     "start": 116.396,
+     "end": 118.326,
+     "words": [
+      {
+       "w": "We",
+       "start": 116.396,
+       "end": 116.538
+      },
+      {
+       "w": "all",
+       "start": 116.538,
+       "end": 116.721
+      },
+      {
+       "w": "made",
+       "start": 116.721,
+       "end": 116.944
+      },
+      {
+       "w": "it",
+       "start": 116.944,
+       "end": 117.086
+      },
+      {
+       "w": "that",
+       "start": 117.086,
+       "end": 117.309
+      },
+      {
+       "w": "night,",
+       "start": 117.309,
+       "end": 117.573
+      },
+      {
+       "w": "but",
+       "start": 117.773,
+       "end": 117.98
+      },
+      {
+       "w": "barely.",
+       "start": 117.98,
+       "end": 118.326
+      }
+     ]
+    },
+    {
+     "text": "The FBI tested it.",
+     "start": 118.532,
+     "end": 119.813,
+     "words": [
+      {
+       "w": "The",
+       "start": 118.532,
+       "end": 118.82
+      },
+      {
+       "w": "FBI",
+       "start": 118.82,
+       "end": 119.108
+      },
+      {
+       "w": "tested",
+       "start": 119.108,
+       "end": 119.589
+      },
+      {
+       "w": "it.",
+       "start": 119.589,
+       "end": 119.813
+      }
+     ]
+    },
+    {
+     "text": "Inconclusive.",
+     "start": 120.018,
+     "end": 121.021,
+     "words": [
+      {
+       "w": "Inconclusive.",
+       "start": 120.018,
+       "end": 121.021
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "alcatraz2/vo/line11.mp3",
+   "start": 121.121,
+   "dur": 6.531,
+   "sentences": [
+    {
+     "text": "So which is it?",
+     "start": 121.121,
+     "end": 122.226,
+     "words": [
+      {
+       "w": "So",
+       "start": 121.121,
+       "end": 121.349
+      },
+      {
+       "w": "which",
+       "start": 121.349,
+       "end": 121.771
+      },
+      {
+       "w": "is",
+       "start": 121.771,
+       "end": 121.998
+      },
+      {
+       "w": "it?",
+       "start": 121.998,
+       "end": 122.226
+      }
+     ]
+    },
+    {
+     "text": "The tides say it was possible.",
+     "start": 122.486,
+     "end": 124.127,
+     "words": [
+      {
+       "w": "The",
+       "start": 122.486,
+       "end": 122.709
+      },
+      {
+       "w": "tides",
+       "start": 122.709,
+       "end": 123.033
+      },
+      {
+       "w": "say",
+       "start": 123.033,
+       "end": 123.257
+      },
+      {
+       "w": "it",
+       "start": 123.257,
+       "end": 123.431
+      },
+      {
+       "w": "was",
+       "start": 123.431,
+       "end": 123.654
+      },
+      {
+       "w": "possible.",
+       "start": 123.654,
+       "end": 124.127
+      }
+     ]
+    },
+    {
+     "text": "But not one of them was ever seen again, for certain.",
+     "start": 124.359,
+     "end": 127.43,
+     "words": [
+      {
+       "w": "But",
+       "start": 124.359,
+       "end": 124.581
+      },
+      {
+       "w": "not",
+       "start": 124.581,
+       "end": 124.802
+      },
+      {
+       "w": "one",
+       "start": 124.802,
+       "end": 125.024
+      },
+      {
+       "w": "of",
+       "start": 125.024,
+       "end": 125.197
+      },
+      {
+       "w": "them",
+       "start": 125.197,
+       "end": 125.468
+      },
+      {
+       "w": "was",
+       "start": 125.468,
+       "end": 125.69
+      },
+      {
+       "w": "ever",
+       "start": 125.69,
+       "end": 125.961
+      },
+      {
+       "w": "seen",
+       "start": 125.961,
+       "end": 126.232
+      },
+      {
+       "w": "again,",
+       "start": 126.232,
+       "end": 126.553
+      },
+      {
+       "w": "for",
+       "start": 126.796,
+       "end": 127.016
+      },
+      {
+       "w": "certain.",
+       "start": 127.016,
+       "end": 127.43
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "alcatraz2/vo/line12.mp3",
+   "start": 127.752,
+   "dur": 8.647,
+   "sentences": [
+    {
+     "text": "And here's the twist.",
+     "start": 127.752,
+     "end": 128.982,
+     "words": [
+      {
+       "w": "And",
+       "start": 127.752,
+       "end": 128.004
+      },
+      {
+       "w": "here's",
+       "start": 128.004,
+       "end": 128.367
+      },
+      {
+       "w": "the",
+       "start": 128.367,
+       "end": 128.619
+      },
+      {
+       "w": "twist.",
+       "start": 128.619,
+       "end": 128.982
+      }
+     ]
+    },
+    {
+     "text": "Less than a year after the escape, Alcatraz closed for good.",
+     "start": 129.203,
+     "end": 132.947,
+     "words": [
+      {
+       "w": "Less",
+       "start": 129.203,
+       "end": 129.474
+      },
+      {
+       "w": "than",
+       "start": 129.474,
+       "end": 129.745
+      },
+      {
+       "w": "a",
+       "start": 129.745,
+       "end": 129.868
+      },
+      {
+       "w": "year",
+       "start": 129.868,
+       "end": 130.139
+      },
+      {
+       "w": "after",
+       "start": 130.139,
+       "end": 130.459
+      },
+      {
+       "w": "the",
+       "start": 130.459,
+       "end": 130.68
+      },
+      {
+       "w": "escape,",
+       "start": 130.68,
+       "end": 131.05
+      },
+      {
+       "w": "Alcatraz",
+       "start": 131.284,
+       "end": 131.869
+      },
+      {
+       "w": "closed",
+       "start": 131.869,
+       "end": 132.331
+      },
+      {
+       "w": "for",
+       "start": 132.331,
+       "end": 132.608
+      },
+      {
+       "w": "good.",
+       "start": 132.608,
+       "end": 132.947
+      }
+     ]
+    },
+    {
+     "text": "Not because of them.",
+     "start": 133.169,
+     "end": 134.184,
+     "words": [
+      {
+       "w": "Not",
+       "start": 133.169,
+       "end": 133.376
+      },
+      {
+       "w": "because",
+       "start": 133.376,
+       "end": 133.769
+      },
+      {
+       "w": "of",
+       "start": 133.769,
+       "end": 133.93
+      },
+      {
+       "w": "them.",
+       "start": 133.93,
+       "end": 134.184
+      }
+     ]
+    },
+    {
+     "text": "It simply cost too much to run.",
+     "start": 134.415,
+     "end": 136.167,
+     "words": [
+      {
+       "w": "It",
+       "start": 134.415,
+       "end": 134.593
+      },
+      {
+       "w": "simply",
+       "start": 134.593,
+       "end": 134.974
+      },
+      {
+       "w": "cost",
+       "start": 134.974,
+       "end": 135.253
+      },
+      {
+       "w": "too",
+       "start": 135.253,
+       "end": 135.481
+      },
+      {
+       "w": "much",
+       "start": 135.481,
+       "end": 135.761
+      },
+      {
+       "w": "to",
+       "start": 135.761,
+       "end": 135.938
+      },
+      {
+       "w": "run.",
+       "start": 135.938,
+       "end": 136.167
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "alcatraz2/vo/line13.mp3",
+   "start": 136.499,
+   "dur": 11.233,
+   "sentences": [
+    {
+     "text": "So why is the government still hunting them?",
+     "start": 136.499,
+     "end": 139.101,
+     "words": [
+      {
+       "w": "So",
+       "start": 136.499,
+       "end": 136.688
+      },
+      {
+       "w": "why",
+       "start": 136.688,
+       "end": 136.932
+      },
+      {
+       "w": "is",
+       "start": 136.932,
+       "end": 137.122
+      },
+      {
+       "w": "the",
+       "start": 137.122,
+       "end": 137.366
+      },
+      {
+       "w": "government",
+       "start": 137.366,
+       "end": 137.99
+      },
+      {
+       "w": "still",
+       "start": 137.99,
+       "end": 138.342
+      },
+      {
+       "w": "hunting",
+       "start": 138.342,
+       "end": 138.803
+      },
+      {
+       "w": "them?",
+       "start": 138.803,
+       "end": 139.101
+      }
+     ]
+    },
+    {
+     "text": "The US Marshals took the case, and their rule is simple.",
+     "start": 139.313,
+     "end": 142.58,
+     "words": [
+      {
+       "w": "The",
+       "start": 139.313,
+       "end": 139.554
+      },
+      {
+       "w": "US",
+       "start": 139.554,
+       "end": 139.741
+      },
+      {
+       "w": "Marshals",
+       "start": 139.741,
+       "end": 140.251
+      },
+      {
+       "w": "took",
+       "start": 140.251,
+       "end": 140.546
+      },
+      {
+       "w": "the",
+       "start": 140.546,
+       "end": 140.787
+      },
+      {
+       "w": "case,",
+       "start": 140.787,
+       "end": 141.082
+      },
+      {
+       "w": "and",
+       "start": 141.251,
+       "end": 141.469
+      },
+      {
+       "w": "their",
+       "start": 141.469,
+       "end": 141.783
+      },
+      {
+       "w": "rule",
+       "start": 141.783,
+       "end": 142.049
+      },
+      {
+       "w": "is",
+       "start": 142.049,
+       "end": 142.218
+      },
+      {
+       "w": "simple.",
+       "start": 142.218,
+       "end": 142.58
+      }
+     ]
+    },
+    {
+     "text": "No body, no closing the case.",
+     "start": 142.806,
+     "end": 144.876,
+     "words": [
+      {
+       "w": "No",
+       "start": 142.806,
+       "end": 143.053
+      },
+      {
+       "w": "body,",
+       "start": 143.053,
+       "end": 143.441
+      },
+      {
+       "w": "no",
+       "start": 143.667,
+       "end": 143.859
+      },
+      {
+       "w": "closing",
+       "start": 143.859,
+       "end": 144.327
+      },
+      {
+       "w": "the",
+       "start": 144.327,
+       "end": 144.574
+      },
+      {
+       "w": "case.",
+       "start": 144.574,
+       "end": 144.876
+      }
+     ]
+    },
+    {
+     "text": "Frank Morris would be 100 this year.",
+     "start": 145.115,
+     "end": 147.53,
+     "words": [
+      {
+       "w": "Frank",
+       "start": 145.115,
+       "end": 145.452
+      },
+      {
+       "w": "Morris",
+       "start": 145.452,
+       "end": 145.842
+      },
+      {
+       "w": "would",
+       "start": 145.842,
+       "end": 146.18
+      },
+      {
+       "w": "be",
+       "start": 146.18,
+       "end": 146.361
+      },
+      {
+       "w": "100",
+       "start": 146.361,
+       "end": 146.959
+      },
+      {
+       "w": "this",
+       "start": 146.959,
+       "end": 147.244
+      },
+      {
+       "w": "year.",
+       "start": 147.244,
+       "end": 147.53
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "alcatraz2/vo/line14.mp3",
+   "start": 147.831,
+   "dur": 7.706,
+   "sentences": [
+    {
+     "text": "If they drowned, the bay kept all three.",
+     "start": 147.831,
+     "end": 150.405,
+     "words": [
+      {
+       "w": "If",
+       "start": 147.831,
+       "end": 148.041
+      },
+      {
+       "w": "they",
+       "start": 148.041,
+       "end": 148.37
+      },
+      {
+       "w": "drowned,",
+       "start": 148.37,
+       "end": 148.879
+      },
+      {
+       "w": "the",
+       "start": 148.879,
+       "end": 149.148
+      },
+      {
+       "w": "bay",
+       "start": 149.148,
+       "end": 149.417
+      },
+      {
+       "w": "kept",
+       "start": 149.417,
+       "end": 149.747
+      },
+      {
+       "w": "all",
+       "start": 149.747,
+       "end": 150.016
+      },
+      {
+       "w": "three.",
+       "start": 150.016,
+       "end": 150.405
+      }
+     ]
+    },
+    {
+     "text": "If they lived, they beat America's most famous prison, and never said a word.",
+     "start": 150.588,
+     "end": 155.273,
+     "words": [
+      {
+       "w": "If",
+       "start": 150.588,
+       "end": 150.762
+      },
+      {
+       "w": "they",
+       "start": 150.762,
+       "end": 151.035
+      },
+      {
+       "w": "lived,",
+       "start": 151.035,
+       "end": 151.358
+      },
+      {
+       "w": "they",
+       "start": 151.561,
+       "end": 151.875
+      },
+      {
+       "w": "beat",
+       "start": 151.875,
+       "end": 152.189
+      },
+      {
+       "w": "America's",
+       "start": 152.189,
+       "end": 152.732
+      },
+      {
+       "w": "most",
+       "start": 152.732,
+       "end": 153.046
+      },
+      {
+       "w": "famous",
+       "start": 153.046,
+       "end": 153.474
+      },
+      {
+       "w": "prison,",
+       "start": 153.474,
+       "end": 153.903
+      },
+      {
+       "w": "and",
+       "start": 154.122,
+       "end": 154.334
+      },
+      {
+       "w": "never",
+       "start": 154.334,
+       "end": 154.639
+      },
+      {
+       "w": "said",
+       "start": 154.639,
+       "end": 154.897
+      },
+      {
+       "w": "a",
+       "start": 154.897,
+       "end": 155.015
+      },
+      {
+       "w": "word.",
+       "start": 155.015,
+       "end": 155.273
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "alcatraz2/vo/line15.mp3",
+   "start": 155.637,
+   "dur": 6.322,
+   "sentences": [
+    {
+     "text": "How they got out is in my first Alcatraz Short.",
+     "start": 155.637,
+     "end": 158.3,
+     "words": [
+      {
+       "w": "How",
+       "start": 155.637,
+       "end": 155.868
+      },
+      {
+       "w": "they",
+       "start": 155.868,
+       "end": 156.149
+      },
+      {
+       "w": "got",
+       "start": 156.149,
+       "end": 156.38
+      },
+      {
+       "w": "out",
+       "start": 156.38,
+       "end": 156.61
+      },
+      {
+       "w": "is",
+       "start": 156.61,
+       "end": 156.789
+      },
+      {
+       "w": "in",
+       "start": 156.789,
+       "end": 156.969
+      },
+      {
+       "w": "my",
+       "start": 156.969,
+       "end": 157.148
+      },
+      {
+       "w": "first",
+       "start": 157.148,
+       "end": 157.481
+      },
+      {
+       "w": "Alcatraz",
+       "start": 157.481,
+       "end": 157.967
+      },
+      {
+       "w": "Short.",
+       "start": 157.967,
+       "end": 158.3
+      }
+     ]
+    },
+    {
+     "text": "Watch it next, and follow for a new mystery every day.",
+     "start": 158.535,
+     "end": 161.959,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 158.535,
+       "end": 158.847
+      },
+      {
+       "w": "it",
+       "start": 158.847,
+       "end": 159.016
+      },
+      {
+       "w": "next,",
+       "start": 159.016,
+       "end": 159.28
+      },
+      {
+       "w": "and",
+       "start": 159.465,
+       "end": 159.726
+      },
+      {
+       "w": "follow",
+       "start": 159.726,
+       "end": 160.161
+      },
+      {
+       "w": "for",
+       "start": 160.161,
+       "end": 160.422
+      },
+      {
+       "w": "a",
+       "start": 160.422,
+       "end": 160.567
+      },
+      {
+       "w": "new",
+       "start": 160.567,
+       "end": 160.828
+      },
+      {
+       "w": "mystery",
+       "start": 160.828,
+       "end": 161.321
+      },
+      {
+       "w": "every",
+       "start": 161.321,
+       "end": 161.698
+      },
+      {
+       "w": "day.",
+       "start": 161.698,
+       "end": 161.959
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

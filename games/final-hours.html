@@ -1,0 +1,181 @@
+<title>Final Hours game</title>
+<meta name="claude:search" content="A history decision game called FINAL HOURS: Could You Survive? from the Chronos Galaxy channel. Pick a real event (Titanic, Pompeii, Pearl Harbor, Apollo 13), make timed choices as the clock runs, then see what really happened. Navy case-file housing with paper cards, red stamps and drawn scenes. A choose-your-path history quiz.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a game, but a respectful history one
+   IDEA a classified case file on a desk, each event a folder, the clock always running
+   PICTURE a drawn scene of the event at the top of every card, with the event clock on it
+   COLOUR night navy housing, paper cards, red stamp, gold clock
+   TYPE Anton display + Inter text, JetBrains Mono only on the clock
+   LAYOUT one centred column (max 640px): header, scene, prompt, choices; phone the same, fits one screen */
+:root{color-scheme:dark;--nav:#0f1b2e;--nav2:#172a45;--paper:#f1e9d6;--paper2:#e4d8bd;--ink:#16181d;--mut:#5b5446;--red:#c8262b;--gold:#e3ae2c;--ok:#2f7d4f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--nav);color:var(--paper);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;background-image:radial-gradient(circle at 50% -10%,#24406a 0,transparent 60%)}
+.wrap{max-width:660px;margin:0 auto;padding-block:max(14px,env(safe-area-inset-top,0px)) 28px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.brand b{font:400 20px/1 Anton,Impact,sans-serif;letter-spacing:.02em}
+.brand b span{color:var(--gold)}
+.brand small{color:#a9b4c6;font-size:13px}
+h1{font:400 clamp(40px,10vw,64px)/1.0 Anton,Impact,sans-serif;margin:6px 0 4px;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--gold)}
+.lede{color:#c9d1de;margin:0 0 18px;max-width:34em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.case{all:unset;cursor:pointer;background:var(--paper);color:var(--ink);border-radius:6px;overflow:hidden;box-shadow:4px 4px 0 #0008;position:relative;display:flex;flex-direction:column;transition:transform .15s}
+.case:hover,.case:focus-visible{transform:translateY(-3px);outline:3px solid var(--gold)}
+.case svg{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.case .t{padding:10px 12px 12px}
+.case .t b{font:400 22px/1.05 Anton,Impact,sans-serif;display:block}
+.case .t span{font-size:13px;color:var(--mut)}
+.case .done{position:absolute;top:8px;right:8px;background:var(--red);color:#fff;font:400 14px/1 Anton,sans-serif;padding:5px 8px;transform:rotate(4deg);border-radius:3px}
+.card{background:var(--paper);color:var(--ink);border-radius:6px;box-shadow:5px 5px 0 #0009;overflow:hidden}
+.scene{position:relative;background:var(--nav2)}
+.scene svg{display:block;width:100%;height:auto;aspect-ratio:16/8}
+.clock{position:absolute;left:12px;top:12px;background:#000c;color:var(--gold);font:600 18px/1 'JetBrains Mono',monospace;padding:8px 10px;border-radius:4px;border:1px solid #e3ae2c66}
+.step{position:absolute;right:12px;top:12px;background:var(--red);color:#fff;font:400 15px/1 Anton,sans-serif;padding:7px 9px;border-radius:3px}
+.timer{height:6px;background:#0002}
+.timer i{display:block;height:100%;background:var(--red);width:100%;transform-origin:left}
+.body{padding:16px 18px 18px}
+.who{font-size:13px;color:var(--mut);font-weight:600;margin:0 0 4px}
+.q{font:800 19px/1.35 Inter,sans-serif;margin:0 0 14px}
+.opts{display:grid;gap:10px}
+.opt{all:unset;cursor:pointer;background:#fff;border:2px solid var(--ink);border-radius:6px;padding:12px 14px;font-weight:600;min-height:44px;display:flex;gap:10px;align-items:center;box-shadow:3px 3px 0 var(--ink)}
+.opt:hover,.opt:focus-visible{background:#fff6dc}
+.opt:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.opt .k{font:400 18px/1 Anton,sans-serif;color:var(--red);width:18px;flex:none}
+.opt.right{border-color:var(--ok);box-shadow:3px 3px 0 var(--ok);background:#e6f3ea}
+.opt.wrong{border-color:var(--red);box-shadow:3px 3px 0 var(--red);background:#f8e1e1}
+.opt[disabled]{cursor:default}
+.truth{margin-top:14px;border-top:2px dashed var(--paper2);padding-top:12px}
+.truth h3{font:400 22px/1 Anton,sans-serif;margin:0 0 6px;color:var(--red)}
+.truth h3.g{color:var(--ok)}
+.truth p{margin:0 0 12px}
+.go{all:unset;cursor:pointer;background:var(--red);color:#fff;font:400 20px/1 Anton,sans-serif;letter-spacing:.03em;padding:13px 18px;border-radius:5px;display:inline-block;box-shadow:3px 3px 0 var(--ink)}
+.go:focus-visible{outline:3px solid var(--gold)}
+.go.alt{background:var(--ink)}
+.end{text-align:left}
+.end .stamp{display:inline-block;border:4px solid var(--red);color:var(--red);font:400 clamp(30px,8vw,44px)/1 Anton,sans-serif;padding:8px 14px;transform:rotate(-4deg);margin:6px 0 12px;border-radius:4px}
+.end .stamp.g{border-color:var(--ok);color:var(--ok)}
+.score{font:400 56px/1 Anton,sans-serif}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.foot{color:#a9b4c6;font-size:13px;margin-top:16px}
+.tally{display:flex;gap:6px;margin:10px 0 14px}
+.tally i{width:28px;height:8px;border-radius:2px;background:var(--paper2)}
+.tally i.y{background:var(--ok)}.tally i.n{background:var(--red)}
+@media(max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}.case svg{aspect-ratio:16/7}.q{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="wrap" id="app"></div>
+
+<script>
+{
+const ART={
+titanic:`<svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sk1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1424"/><stop offset="1" stop-color="#1d3354"/></linearGradient></defs><rect width="320" height="160" fill="url(#sk1)"/>${Array.from({length:30},(_,i)=>`<circle cx="${(i*67)%320}" cy="${(i*29)%80}" r="${i%3?0.8:1.3}" fill="#fff" opacity=".7"/>`).join('')}<path d="M210 120 L236 62 L252 78 L262 56 L290 120Z" fill="#cfe3f0"/><path d="M236 62 L252 78 L246 120 L210 120Z" fill="#9dbbd0"/><rect y="118" width="320" height="42" fill="#0a1628"/><g transform="translate(26 84)"><path d="M0 26 L170 26 L160 44 L10 44Z" fill="#111"/><rect x="18" y="16" width="136" height="10" fill="#ece4d0"/>${[36,66,96,126].map(x=>`<rect x="${x}" y="-8" width="12" height="24" fill="#c47a26"/><rect x="${x}" y="-8" width="12" height="5" fill="#111"/>`).join('')}${Array.from({length:14},(_,i)=>`<rect x="${24+i*9}" y="19" width="3" height="3" fill="#ffd36a"/>`).join('')}</g><path d="M0 128 Q40 124 80 128 T160 128 T240 128 T320 128" stroke="#23406a" stroke-width="2" fill="none"/></svg>`,
+pompeii:`<svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a2a"/><stop offset="1" stop-color="#c46b3a"/></linearGradient></defs><rect width="320" height="160" fill="url(#sk2)"/><path d="M150 70 C120 40 130 10 170 6 C200 -2 240 10 236 36 C250 50 220 66 196 70Z" fill="#4b4040"/><path d="M158 70 C150 52 166 34 184 38 C204 32 214 52 196 70Z" fill="#6b5d5a"/><rect x="176" y="64" width="12" height="40" fill="#5a4c49"/><path d="M90 140 L164 78 L200 78 L276 140Z" fill="#2c2422"/><path d="M164 78 L200 78 L182 96Z" fill="#e2582a"/>${Array.from({length:40},(_,i)=>`<circle cx="${(i*53)%320}" cy="${(i*37)%130}" r="1.4" fill="#d8c8b6" opacity=".55"/>`).join('')}<rect y="132" width="320" height="28" fill="#1c1615"/>${[20,48,76,230,258,286].map((x,i)=>`<rect x="${x}" y="${116-i%2*6}" width="22" height="${18+i%2*6}" fill="#3a302c"/><path d="M${x-2} ${116-i%2*6} L${x+11} ${108-i%2*6} L${x+24} ${116-i%2*6}Z" fill="#8a4a32"/>`).join('')}</svg>`,
+pearl:`<svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sk3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb4cf"/><stop offset="1" stop-color="#e8d9b8"/></linearGradient></defs><rect width="320" height="160" fill="url(#sk3)"/><path d="M0 104 Q60 84 120 98 T240 92 T320 100 L320 112 L0 112Z" fill="#6f8a6a"/><rect y="110" width="320" height="50" fill="#355a7a"/>${[30,110,190].map(x=>`<g transform="translate(${x} 112)"><path d="M0 0 L92 0 L84 10 L8 10Z" fill="#59616b"/><rect x="26" y="-10" width="28" height="10" fill="#6c757f"/><rect x="36" y="-20" width="8" height="10" fill="#6c757f"/></g>`).join('')}<path d="M210 112 C204 90 224 70 214 40 C236 62 248 84 236 112Z" fill="#3a3535" opacity=".75"/>${Array.from({length:7},(_,i)=>`<g transform="translate(${40+i*36} ${22+(i%3)*12})"><path d="M0 4 L22 4 L26 6 L22 8 L0 8Z" fill="#2c2f36"/><path d="M8 0 L14 4 L14 8 L8 12Z" fill="#2c2f36"/></g>`).join('')}</svg>`,
+apollo:`<svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMid slice"><rect width="320" height="160" fill="#05070d"/>${Array.from({length:45},(_,i)=>`<circle cx="${(i*71)%320}" cy="${(i*43)%160}" r="${i%4?0.7:1.3}" fill="#fff" opacity=".8"/>`).join('')}<circle cx="262" cy="118" r="62" fill="#b9b4a8"/><circle cx="262" cy="118" r="62" fill="#000" opacity=".25" transform="translate(16 -8)"/>${[[240,100,8],[272,128,11],[286,92,6],[250,140,7]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#9a958a"/>`).join('')}<g transform="translate(70 62) rotate(-12)"><path d="M0 14 L22 0 L22 28Z" fill="#d9d9d9"/><rect x="22" y="0" width="70" height="28" fill="#c9c9c9"/><rect x="22" y="0" width="70" height="28" fill="#000" opacity=".12" transform="translate(0 14) scale(1 .5)"/><path d="M92 4 L104 0 L104 28 L92 24Z" fill="#888"/><path d="M60 0 L66 -6 L76 -2 L70 4Z" fill="#666"/></g><g fill="#e3ae2c" opacity=".9">${Array.from({length:9},(_,i)=>`<circle cx="${140+i*7}" cy="${54-i*3+(i%2)*4}" r="${2.4-i*.2}"/>`).join('')}</g></svg>`
+};
+const LEVELS=[
+{id:'titanic',name:'Titanic',when:'14–15 Apr 1912',role:'You are a passenger on the maiden voyage.',
+ end:'Of about 2,224 people aboard, roughly 710 survived. The Carpathia, 58 miles away, arrived at 4:10 AM. The ship sank at 2:20 AM.',
+ steps:[
+ {t:'11:40 PM',q:'A long shudder runs through the ship. The engines stop. Most people think it is nothing. What do you do?',o:['Go back to bed. It is the "unsinkable" ship.','Dress warmly and go up on deck.','Wait in your cabin for a steward.'],a:1,
+  r:'The ship had hit an iceberg on its starboard side, opening about five forward compartments. It could float with four flooded, not five. People who were on deck early had the best chance at a lifeboat.'},
+ {t:'12:45 AM',q:'The first lifeboat is being lowered. It is half empty, and the ship still feels steady. Do you get in?',o:['No. A small boat on a freezing sea looks more dangerous.','Yes. Get in now.'],a:1,
+  r:'Lifeboat 7, the first one lowered, left with about 28 people in 65 seats. Many refused to board because the Titanic felt safer. Later boats were full, and there were only 20 boats for about 1,178 people.'},
+ {t:'1:15 AM',q:'You see a ship’s lights on the horizon, maybe 10 miles away. Why isn’t it coming?',o:['Its radio operator had gone to bed.','It was an enemy ship.','It was too far to see the rockets.'],a:0,
+  r:'The SS Californian was close. Its wireless operator had switched off his set and gone to sleep shortly before the collision. Its crew saw the rockets but did not understand them.'},
+ {t:'2:15 AM',q:'The bow is under water and the stern is rising. The boats are gone. What gives you the best chance?',o:['Stay below decks where it is warm.','Find something that floats and get to a boat as fast as you can.','Wait on the stern until the very end.'],a:1,
+  r:'The water was about 28 °F (−2 °C). Most people in it died within minutes from the cold. Survivors from the water were mostly those who reached an overturned collapsible boat or were pulled into a lifeboat.'}
+ ]},
+{id:'pompeii',name:'Pompeii',when:'AD 79',role:'You live in Pompeii, about 6 miles from Vesuvius.',
+ end:'Most of the town’s people are thought to have left in time. The remains of about 1,150 people have been found in the excavated parts of Pompeii so far.',
+ steps:[
+ {t:'1:00 PM · Day 1',q:'A giant cloud shaped like a pine tree rises over Vesuvius. Nobody alive has seen it erupt before. What do you do?',o:['Pack the valuables first, then decide.','Leave town now, on foot, away from the mountain.','Stay home. It will blow over.'],a:1,
+  r:'Pliny the Younger, watching from across the bay, described the cloud as a pine tree. Leaving in the first hours was the single biggest factor in surviving. Many who stayed to collect belongings were caught later.'},
+ {t:'4:00 PM · Day 1',q:'Pumice stones are raining down. The sky is dark. Roofs are groaning under the weight. Where do you go?',o:['Stay under the roof. It keeps the stones off.','Go outside with a pillow tied over your head and keep moving.'],a:1,
+  r:'Pumice piled up about 6 inches an hour and many roofs collapsed. Pliny the Younger wrote that people tied pillows on their heads to protect themselves from falling stones.'},
+ {t:'Evening · Day 1',q:'The harbor is close. Could a boat get you out across the bay?',o:['Yes, sail out now.','No. The wind and the waves are blowing toward the shore.'],a:1,
+  r:'Pliny the Elder sailed across the bay to help, but the wind pinned the boats against the shore at Stabiae. He died there the next day. Escape by sea was nearly impossible.'},
+ {t:'7:00 AM · Day 2',q:'The stones have stopped. It feels over. Is it safe to go back for your house?',o:['Yes, the worst is over.','No. Get as far away as possible.'],a:1,
+  r:'This was the deadliest moment. After midnight the eruption column collapsed, and fast avalanches of hot gas and ash called pyroclastic surges reached Pompeii in the early morning. No one in the town survived them.'}
+ ]},
+{id:'pearl',name:'Pearl Harbor',when:'7 Dec 1941',role:'You are on duty in Hawaii on a quiet Sunday morning.',
+ end:'2,403 Americans died. But the US carriers were at sea, and the fuel tanks and repair yards were left untouched. Six of the eight battleships fought again.',
+ steps:[
+ {t:'6:53 AM',q:'The destroyer USS Ward reports it has fired on and sunk a submarine at the harbor entrance. What do you do?',o:['Treat it as a false alarm until it’s confirmed.','Raise the alarm across the base now.'],a:1,
+  r:'The Ward did sink a Japanese midget submarine at 6:45 AM, the first American shots of the Pacific war. Its report moved slowly up the chain of command and was still being checked when the bombs fell.'},
+ {t:'7:02 AM',q:'Two privates at the Opana radar station see the largest blip they have ever seen: 50+ planes, 132 miles north. You are the officer they call.',o:['"Don’t worry about it." It’s our bombers from California.','Report it as a possible attack.'],a:1,
+  r:'The officer on duty told them not to worry. A flight of B-17 bombers was due from California, and he assumed that was it. The blip was the first wave of 183 Japanese planes.'},
+ {t:'7:55 AM',q:'The first wave arrives. Where did the six Japanese carriers come from without being seen?',o:['From the south, near the islands.','Across the stormy North Pacific in radio silence.','From a secret base in Hawaii.'],a:1,
+  r:'The fleet left northern Japan on 26 November and took a northern route with few ships, keeping its radios silent. For eleven days nobody saw it.'},
+ {t:'8:40 AM',q:'You command the only battleship that manages to get under way. Bombers are targeting you in the narrow channel. What do you do?',o:['Run for the open sea at full speed.','Beach the ship so it can’t sink and block the channel.'],a:1,
+  r:'USS Nevada got under way and was ordered to beach at Hospital Point. Sinking in the channel would have trapped the whole fleet inside the harbor.'}
+ ]},
+{id:'apollo',name:'Apollo 13',when:'13–17 Apr 1970',role:'You are a flight controller in Houston.',
+ end:'Apollo 13 splashed down in the Pacific on 17 April 1970. All three astronauts came home alive. NASA called it a “successful failure”.',
+ steps:[
+ {t:'55:54 into mission',q:'A bang. Oxygen is venting into space, 200,000 miles from Earth. "Houston, we’ve had a problem." How do you bring them home?',o:['Fire the main engine and turn around right away.','Swing around the Moon and let its gravity sling them back.'],a:1,
+  r:'An oxygen tank had exploded, and the main engine sat right next to the damage. Mission Control chose the free-return path around the Moon instead of risking that engine.'},
+ {t:'Hour 58',q:'The command module is dying. Where do three men live for four days?',o:['In the lunar module, built for two men for two days.','Stay in the command module and turn everything off.'],a:0,
+  r:'The lunar module Aquarius became a lifeboat. The command module was powered down to save its batteries for re-entry.'},
+ {t:'Day 3',q:'Carbon dioxide is rising. The spare filters are square, but the lunar module needs round ones. What now?',o:['Build an adapter from what is on board.','Open the hatch to vent the cabin.','Hope it lasts.'],a:0,
+  r:'Engineers in Houston designed an adapter from plastic bags, cardboard, a sock and duct tape, using only items the crew had. The astronauts built it and CO₂ levels fell.'},
+ {t:'Day 5',q:'The frozen command module must come back to life for re-entry. It was never meant to be restarted in space.',o:['Write a new start-up procedure, step by step, and test it on the ground first.','Try the normal checklist and hope.'],a:0,
+  r:'Engineers and astronauts on the ground worked out a new power-up sequence in simulators that used very little power. It worked, and the crew reached the Pacific.'}
+ ]}
+];
+let S={view:'menu',lv:0,st:0,picked:null,ans:{},score:{}};
+let tick=null,left=0;const LIMIT=20;
+const app=document.getElementById('app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const head=`<div class="brand"><b>CHRONOS <span>GALAXY</span></b><small>FINAL HOURS · history game</small></div>`;
+
+function menu(){
+ const total=Object.values(S.score).reduce((a,b)=>a+b,0),played=Object.keys(S.score).length;
+ app.innerHTML=head+`<h1>Could you <em>survive</em> the final hours?</h1>
+ <p class="lede">Four real events. The clock is running and every choice has ${LIMIT} seconds. After each one, see what really happened.</p>
+ <div class="grid">${LEVELS.map((L,i)=>`<button class="case" data-i="${i}">${ART[L.id]}${S.score[L.id]!=null?`<span class="done">${S.score[L.id]}/${L.steps.length}</span>`:''}<div class="t"><b>${L.name}</b><span>${L.when}</span></div></button>`).join('')}</div>
+ <p class="foot">${played?`Your file so far: ${total} of ${played*4} right. `:''}Based on the FINAL HOURS Shorts on Chronos Galaxy (YouTube and Facebook).</p>`;
+ app.querySelectorAll('.case').forEach(b=>b.onclick=()=>{S.lv=+b.dataset.i;S.st=0;S.picked=null;S.ans[LEVELS[S.lv].id]=[];S.view='play';render()});
+}
+function play(){
+ const L=LEVELS[S.lv],P=L.steps[S.st],done=S.picked!==null;
+ const good=done&&S.picked===P.a;
+ app.innerHTML=head+`<div class="card"><div class="scene">${ART[L.id]}<div class="clock">${esc(P.t)}</div><div class="step">${L.name.toUpperCase()} · ${S.st+1}/${L.steps.length}</div></div>
+ <div class="timer"><i id="bar"></i></div><div class="body"><p class="who">${esc(L.role)}</p><p class="q">${esc(P.q)}</p>
+ <div class="opts">${P.o.map((o,i)=>`<button class="opt ${done?(i===P.a?'right':i===S.picked?'wrong':''):''}" data-i="${i}" ${done?'disabled':''}><span class="k">${'ABC'[i]}</span>${esc(o)}</button>`).join('')}</div>
+ ${done?`<div class="truth"><h3 class="${good?'g':''}">${S.picked===-1?'Time ran out':good?'Right call':'Not this time'}</h3><p><b>What really happened:</b> ${esc(P.r)}</p><button class="go" id="next">${S.st+1<L.steps.length?'Next ▸':'See your verdict ▸'}</button></div>`:''}
+ </div></div>`;
+ if(!done){app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>choose(+b.dataset.i));startTimer()}
+ else{const n=document.getElementById('next');n.onclick=()=>{S.st++;S.picked=null;if(S.st>=L.steps.length){S.score[L.id]=S.ans[L.id].filter(Boolean).length;S.view='end'}render()};n.focus({preventScroll:true})}
+}
+function startTimer(){
+ clearInterval(tick);left=LIMIT*10;const bar=document.getElementById('bar');
+ tick=setInterval(()=>{left--;if(bar)bar.style.transform=`scaleX(${left/(LIMIT*10)})`;if(left<=0)choose(-1)},100);
+}
+function choose(i){
+ clearInterval(tick);const L=LEVELS[S.lv];S.picked=i;(S.ans[L.id]=S.ans[L.id]||[])[S.st]=i===L.steps[S.st].a;render();
+}
+function end(){
+ const L=LEVELS[S.lv],sc=S.score[L.id],n=L.steps.length,win=sc>=3;
+ const rest=LEVELS.findIndex(x=>S.score[x.id]==null);
+ app.innerHTML=head+`<div class="card"><div class="scene">${ART[L.id]}<div class="clock">${esc(L.when)}</div></div><div class="body end">
+ <div class="stamp ${win?'g':''}">${L.id==='apollo'?(win?'CREW HOME':'MISSION LOST'):(win?'YOU SURVIVED':'YOU DIDN’T MAKE IT')}</div>
+ <div class="score">${sc}/${n}</div><div class="tally">${(S.ans[L.id]||[]).map(v=>`<i class="${v?'y':'n'}"></i>`).join('')}</div>
+ <p>${esc(L.end)}</p>
+ <div class="row">${rest>=0?`<button class="go" id="nx">Next case: ${LEVELS[rest].name} ▸</button>`:''}<button class="go alt" id="mn">All cases</button>${`<button class="go alt" id="rt">Replay</button>`}</div>
+ <p class="foot" style="color:var(--mut)">Watch the full story in the FINAL HOURS Shorts on Chronos Galaxy.</p></div></div>`;
+ if(rest>=0)document.getElementById('nx').onclick=()=>{S.lv=rest;S.st=0;S.picked=null;S.ans[LEVELS[rest].id]=[];S.view='play';render()};
+ document.getElementById('mn').onclick=()=>{S.view='menu';render()};
+ document.getElementById('rt').onclick=()=>{S.st=0;S.picked=null;S.ans[L.id]=[];S.view='play';render()};
+}
+function render(){clearInterval(tick);window.scrollTo({top:0});({menu,play,end})[S.view]()}
+function start(d){if(d&&d.view)S=Object.assign(S,d);if(S.view==='play'&&S.picked===null){}render()}
+window.claude?.hot?.snapshot?.(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>

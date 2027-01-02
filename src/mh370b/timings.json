@@ -1,0 +1,2001 @@
+{
+ "total": 126.03,
+ "lines": [
+  {
+   "index": 0,
+   "file": "mh370b/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.799,
+   "sentences": [
+    {
+     "text": "MH370 vanished from air traffic radar.",
+     "start": 0.41,
+     "end": 3.412,
+     "words": [
+      {
+       "w": "MH370",
+       "start": 0.41,
+       "end": 1.37
+      },
+      {
+       "w": "vanished",
+       "start": 1.53,
+       "end": 1.93
+      },
+      {
+       "w": "from",
+       "start": 2.01,
+       "end": 2.09
+      },
+      {
+       "w": "air",
+       "start": 2.17,
+       "end": 2.25
+      },
+      {
+       "w": "traffic",
+       "start": 2.41,
+       "end": 2.73
+      },
+      {
+       "w": "radar.",
+       "start": 2.81,
+       "end": 3.412
+      }
+     ]
+    },
+    {
+     "text": "One hour later, it came back online.",
+     "start": 3.554,
+     "end": 6.098,
+     "words": [
+      {
+       "w": "One",
+       "start": 3.554,
+       "end": 3.714
+      },
+      {
+       "w": "hour",
+       "start": 3.794,
+       "end": 3.954
+      },
+      {
+       "w": "later,",
+       "start": 4.034,
+       "end": 4.578
+      },
+      {
+       "w": "it",
+       "start": 4.658,
+       "end": 4.738
+      },
+      {
+       "w": "came",
+       "start": 4.818,
+       "end": 4.978
+      },
+      {
+       "w": "back",
+       "start": 5.058,
+       "end": 5.218
+      },
+      {
+       "w": "online.",
+       "start": 5.498,
+       "end": 6.098
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "mh370b/vo/line1.mp3",
+   "start": 6.189,
+   "dur": 6.896,
+   "sentences": [
+    {
+     "text": "No voice.",
+     "start": 6.189,
+     "end": 6.989,
+     "words": [
+      {
+       "w": "No",
+       "start": 6.189,
+       "end": 6.349
+      },
+      {
+       "w": "voice.",
+       "start": 6.429,
+       "end": 6.989
+      }
+     ]
+    },
+    {
+     "text": "No message.",
+     "start": 7.309,
+     "end": 8.029,
+     "words": [
+      {
+       "w": "No",
+       "start": 7.309,
+       "end": 7.389
+      },
+      {
+       "w": "message.",
+       "start": 7.469,
+       "end": 8.029
+      }
+     ]
+    },
+    {
+     "text": "But that one signal is why a ship is still searching an empty ocean today.",
+     "start": 8.244,
+     "end": 13.124,
+     "words": [
+      {
+       "w": "But",
+       "start": 8.244,
+       "end": 8.324
+      },
+      {
+       "w": "that",
+       "start": 8.404,
+       "end": 8.564
+      },
+      {
+       "w": "one",
+       "start": 8.724,
+       "end": 8.884
+      },
+      {
+       "w": "signal",
+       "start": 9.044,
+       "end": 9.444
+      },
+      {
+       "w": "is",
+       "start": 9.604,
+       "end": 9.684
+      },
+      {
+       "w": "why",
+       "start": 9.764,
+       "end": 9.924
+      },
+      {
+       "w": "a",
+       "start": 9.964,
+       "end": 10.004
+      },
+      {
+       "w": "ship",
+       "start": 10.084,
+       "end": 10.324
+      },
+      {
+       "w": "is",
+       "start": 10.404,
+       "end": 10.564
+      },
+      {
+       "w": "still",
+       "start": 10.724,
+       "end": 10.884
+      },
+      {
+       "w": "searching",
+       "start": 11.044,
+       "end": 11.364
+      },
+      {
+       "w": "an",
+       "start": 11.444,
+       "end": 11.524
+      },
+      {
+       "w": "empty",
+       "start": 11.684,
+       "end": 12.004
+      },
+      {
+       "w": "ocean",
+       "start": 12.084,
+       "end": 12.404
+      },
+      {
+       "w": "today.",
+       "start": 12.484,
+       "end": 13.124
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "mh370b/vo/line2.mp3",
+   "start": 13.226,
+   "dur": 6.504,
+   "sentences": [
+    {
+     "text": "March 8, 2014.",
+     "start": 13.226,
+     "end": 15.215,
+     "words": [
+      {
+       "w": "March",
+       "start": 13.226,
+       "end": 13.546
+      },
+      {
+       "w": "8,",
+       "start": 13.626,
+       "end": 14.106
+      },
+      {
+       "w": "2014.",
+       "start": 14.186,
+       "end": 15.215
+      }
+     ]
+    },
+    {
+     "text": "Two hundred and thirty-nine people are flying from Kuala Lumpur to Beijing.",
+     "start": 15.295,
+     "end": 19.775,
+     "words": [
+      {
+       "w": "Two",
+       "start": 15.295,
+       "end": 15.375
+      },
+      {
+       "w": "hundred",
+       "start": 15.455,
+       "end": 15.695
+      },
+      {
+       "w": "and",
+       "start": 15.815,
+       "end": 15.935
+      },
+      {
+       "w": "thirty-nine",
+       "start": 16.015,
+       "end": 16.415
+      },
+      {
+       "w": "people",
+       "start": 16.575,
+       "end": 16.895
+      },
+      {
+       "w": "are",
+       "start": 16.975,
+       "end": 17.135
+      },
+      {
+       "w": "flying",
+       "start": 17.215,
+       "end": 17.535
+      },
+      {
+       "w": "from",
+       "start": 17.615,
+       "end": 17.695
+      },
+      {
+       "w": "Kuala",
+       "start": 17.855,
+       "end": 18.095
+      },
+      {
+       "w": "Lumpur",
+       "start": 18.175,
+       "end": 18.655
+      },
+      {
+       "w": "to",
+       "start": 18.815,
+       "end": 18.895
+      },
+      {
+       "w": "Beijing.",
+       "start": 18.975,
+       "end": 19.775
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "mh370b/vo/line3.mp3",
+   "start": 19.87,
+   "dur": 7.837,
+   "sentences": [
+    {
+     "text": "At 1:19 AM, the last words: “Good night, Malaysian three seven zero”.",
+     "start": 19.87,
+     "end": 24.601,
+     "words": [
+      {
+       "w": "At",
+       "start": 19.87,
+       "end": 20.05
+      },
+      {
+       "w": "1:19",
+       "start": 20.11,
+       "end": 20.71
+      },
+      {
+       "w": "AM,",
+       "start": 20.75,
+       "end": 21.23
+      },
+      {
+       "w": "the",
+       "start": 21.481,
+       "end": 21.548
+      },
+      {
+       "w": "last",
+       "start": 21.561,
+       "end": 21.881
+      },
+      {
+       "w": "words:",
+       "start": 21.961,
+       "end": 22.515
+      },
+      {
+       "w": "“Good",
+       "start": 22.627,
+       "end": 22.707
+      },
+      {
+       "w": "night,",
+       "start": 22.787,
+       "end": 23.027
+      },
+      {
+       "w": "Malaysian",
+       "start": 23.107,
+       "end": 23.427
+      },
+      {
+       "w": "three",
+       "start": 23.507,
+       "end": 23.587
+      },
+      {
+       "w": "seven",
+       "start": 23.747,
+       "end": 23.987
+      },
+      {
+       "w": "zero”.",
+       "start": 24.067,
+       "end": 24.601
+      }
+     ]
+    },
+    {
+     "text": "Two minutes later, the plane drops off the screens.",
+     "start": 24.681,
+     "end": 27.751,
+     "words": [
+      {
+       "w": "Two",
+       "start": 24.681,
+       "end": 24.761
+      },
+      {
+       "w": "minutes",
+       "start": 24.841,
+       "end": 25.081
+      },
+      {
+       "w": "later,",
+       "start": 25.161,
+       "end": 25.671
+      },
+      {
+       "w": "the",
+       "start": 25.751,
+       "end": 25.831
+      },
+      {
+       "w": "plane",
+       "start": 25.991,
+       "end": 26.151
+      },
+      {
+       "w": "drops",
+       "start": 26.231,
+       "end": 26.551
+      },
+      {
+       "w": "off",
+       "start": 26.631,
+       "end": 26.711
+      },
+      {
+       "w": "the",
+       "start": 26.791,
+       "end": 26.831
+      },
+      {
+       "w": "screens.",
+       "start": 26.871,
+       "end": 27.751
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "mh370b/vo/line4.mp3",
+   "start": 27.847,
+   "dur": 9.691,
+   "sentences": [
+    {
+     "text": "But it was still flying.",
+     "start": 27.847,
+     "end": 29.4,
+     "words": [
+      {
+       "w": "But",
+       "start": 27.847,
+       "end": 28.007
+      },
+      {
+       "w": "it",
+       "start": 28.047,
+       "end": 28.087
+      },
+      {
+       "w": "was",
+       "start": 28.207,
+       "end": 28.327
+      },
+      {
+       "w": "still",
+       "start": 28.487,
+       "end": 28.647
+      },
+      {
+       "w": "flying.",
+       "start": 28.727,
+       "end": 29.4
+      }
+     ]
+    },
+    {
+     "text": "Military radar saw it turn around, cross back over Malaysia, and head out to sea.",
+     "start": 29.531,
+     "end": 34.593,
+     "words": [
+      {
+       "w": "Military",
+       "start": 29.531,
+       "end": 30.011
+      },
+      {
+       "w": "radar",
+       "start": 30.091,
+       "end": 30.491
+      },
+      {
+       "w": "saw",
+       "start": 30.571,
+       "end": 30.731
+      },
+      {
+       "w": "it",
+       "start": 30.811,
+       "end": 30.891
+      },
+      {
+       "w": "turn",
+       "start": 31.011,
+       "end": 31.131
+      },
+      {
+       "w": "around,",
+       "start": 31.371,
+       "end": 31.851
+      },
+      {
+       "w": "cross",
+       "start": 32.011,
+       "end": 32.171
+      },
+      {
+       "w": "back",
+       "start": 32.251,
+       "end": 32.491
+      },
+      {
+       "w": "over",
+       "start": 32.571,
+       "end": 32.651
+      },
+      {
+       "w": "Malaysia,",
+       "start": 32.731,
+       "end": 33.451
+      },
+      {
+       "w": "and",
+       "start": 33.531,
+       "end": 33.611
+      },
+      {
+       "w": "head",
+       "start": 33.691,
+       "end": 33.771
+      },
+      {
+       "w": "out",
+       "start": 33.851,
+       "end": 33.931
+      },
+      {
+       "w": "to",
+       "start": 34.011,
+       "end": 34.091
+      },
+      {
+       "w": "sea.",
+       "start": 34.171,
+       "end": 34.593
+      }
+     ]
+    },
+    {
+     "text": "At 2:22, radar lost it too.",
+     "start": 34.708,
+     "end": 37.588,
+     "words": [
+      {
+       "w": "At",
+       "start": 34.708,
+       "end": 34.868
+      },
+      {
+       "w": "2:22,",
+       "start": 34.948,
+       "end": 36.068
+      },
+      {
+       "w": "radar",
+       "start": 36.148,
+       "end": 36.468
+      },
+      {
+       "w": "lost",
+       "start": 36.548,
+       "end": 36.788
+      },
+      {
+       "w": "it",
+       "start": 36.868,
+       "end": 36.948
+      },
+      {
+       "w": "too.",
+       "start": 37.028,
+       "end": 37.588
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "mh370b/vo/line5.mp3",
+   "start": 37.678,
+   "dur": 6.713,
+   "sentences": [
+    {
+     "text": "Three minutes later, a small box on board, a bit like your home Wi-Fi router, logged back on to a satellite.",
+     "start": 37.678,
+     "end": 44.413,
+     "words": [
+      {
+       "w": "Three",
+       "start": 37.678,
+       "end": 37.918
+      },
+      {
+       "w": "minutes",
+       "start": 37.998,
+       "end": 38.238
+      },
+      {
+       "w": "later,",
+       "start": 38.318,
+       "end": 38.878
+      },
+      {
+       "w": "a",
+       "start": 38.958,
+       "end": 39.038
+      },
+      {
+       "w": "small",
+       "start": 39.198,
+       "end": 39.358
+      },
+      {
+       "w": "box",
+       "start": 39.438,
+       "end": 39.758
+      },
+      {
+       "w": "on",
+       "start": 39.838,
+       "end": 39.918
+      },
+      {
+       "w": "board,",
+       "start": 39.998,
+       "end": 40.478
+      },
+      {
+       "w": "a",
+       "start": 40.518,
+       "end": 40.558
+      },
+      {
+       "w": "bit",
+       "start": 40.638,
+       "end": 40.718
+      },
+      {
+       "w": "like",
+       "start": 40.798,
+       "end": 40.958
+      },
+      {
+       "w": "your",
+       "start": 41.038,
+       "end": 41.118
+      },
+      {
+       "w": "home",
+       "start": 41.238,
+       "end": 41.358
+      },
+      {
+       "w": "Wi-Fi",
+       "start": 41.438,
+       "end": 41.838
+      },
+      {
+       "w": "router,",
+       "start": 41.918,
+       "end": 42.413
+      },
+      {
+       "w": "logged",
+       "start": 42.493,
+       "end": 42.813
+      },
+      {
+       "w": "back",
+       "start": 42.893,
+       "end": 43.133
+      },
+      {
+       "w": "on",
+       "start": 43.213,
+       "end": 43.373
+      },
+      {
+       "w": "to",
+       "start": 43.413,
+       "end": 43.453
+      },
+      {
+       "w": "a",
+       "start": 43.533,
+       "end": 43.613
+      },
+      {
+       "w": "satellite.",
+       "start": 43.733,
+       "end": 44.413
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "mh370b/vo/line6.mp3",
+   "start": 44.532,
+   "dur": 5.433,
+   "sentences": [
+    {
+     "text": "Investigators think its power had been cut, and then came back.",
+     "start": 44.532,
+     "end": 48.293,
+     "words": [
+      {
+       "w": "Investigators",
+       "start": 44.532,
+       "end": 45.332
+      },
+      {
+       "w": "think",
+       "start": 45.412,
+       "end": 45.492
+      },
+      {
+       "w": "its",
+       "start": 45.612,
+       "end": 45.732
+      },
+      {
+       "w": "power",
+       "start": 45.932,
+       "end": 46.132
+      },
+      {
+       "w": "had",
+       "start": 46.212,
+       "end": 46.292
+      },
+      {
+       "w": "been",
+       "start": 46.412,
+       "end": 46.532
+      },
+      {
+       "w": "cut,",
+       "start": 46.692,
+       "end": 47.092
+      },
+      {
+       "w": "and",
+       "start": 47.172,
+       "end": 47.252
+      },
+      {
+       "w": "then",
+       "start": 47.332,
+       "end": 47.412
+      },
+      {
+       "w": "came",
+       "start": 47.492,
+       "end": 47.652
+      },
+      {
+       "w": "back.",
+       "start": 47.732,
+       "end": 48.293
+      }
+     ]
+    },
+    {
+     "text": "How?",
+     "start": 48.453,
+     "end": 48.808,
+     "words": [
+      {
+       "w": "How?",
+       "start": 48.453,
+       "end": 48.808
+      }
+     ]
+    },
+    {
+     "text": "Nobody knows.",
+     "start": 48.968,
+     "end": 50.008,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 48.968,
+       "end": 49.288
+      },
+      {
+       "w": "knows.",
+       "start": 49.368,
+       "end": 50.008
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "mh370b/vo/line7.mp3",
+   "start": 50.105,
+   "dur": 10.841,
+   "sentences": [
+    {
+     "text": "So guess.",
+     "start": 50.265,
+     "end": 51.116,
+     "words": [
+      {
+       "w": "So",
+       "start": 50.265,
+       "end": 50.425
+      },
+      {
+       "w": "guess.",
+       "start": 50.505,
+       "end": 51.116
+      }
+     ]
+    },
+    {
+     "text": "After that signal, how long did the plane keep flying?",
+     "start": 51.215,
+     "end": 54.444,
+     "words": [
+      {
+       "w": "After",
+       "start": 51.215,
+       "end": 51.455
+      },
+      {
+       "w": "that",
+       "start": 51.535,
+       "end": 51.695
+      },
+      {
+       "w": "signal,",
+       "start": 51.775,
+       "end": 52.415
+      },
+      {
+       "w": "how",
+       "start": 52.575,
+       "end": 52.735
+      },
+      {
+       "w": "long",
+       "start": 52.815,
+       "end": 52.975
+      },
+      {
+       "w": "did",
+       "start": 53.055,
+       "end": 53.135
+      },
+      {
+       "w": "the",
+       "start": 53.215,
+       "end": 53.295
+      },
+      {
+       "w": "plane",
+       "start": 53.415,
+       "end": 53.535
+      },
+      {
+       "w": "keep",
+       "start": 53.615,
+       "end": 53.775
+      },
+      {
+       "w": "flying?",
+       "start": 53.855,
+       "end": 54.444
+      }
+     ]
+    },
+    {
+     "text": "A, twenty minutes.",
+     "start": 54.573,
+     "end": 56.132,
+     "words": [
+      {
+       "w": "A,",
+       "start": 54.573,
+       "end": 55.121
+      },
+      {
+       "w": "twenty",
+       "start": 55.281,
+       "end": 55.441
+      },
+      {
+       "w": "minutes.",
+       "start": 55.521,
+       "end": 56.132
+      }
+     ]
+    },
+    {
+     "text": "B, two hours.",
+     "start": 56.307,
+     "end": 57.794,
+     "words": [
+      {
+       "w": "B,",
+       "start": 56.307,
+       "end": 56.868
+      },
+      {
+       "w": "two",
+       "start": 56.948,
+       "end": 57.028
+      },
+      {
+       "w": "hours.",
+       "start": 57.188,
+       "end": 57.794
+      }
+     ]
+    },
+    {
+     "text": "C, six hours.",
+     "start": 58.006,
+     "end": 59.726,
+     "words": [
+      {
+       "w": "C,",
+       "start": 58.006,
+       "end": 58.606
+      },
+      {
+       "w": "six",
+       "start": 58.686,
+       "end": 58.926
+      },
+      {
+       "w": "hours.",
+       "start": 59.006,
+       "end": 59.726
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "mh370b/vo/line8.mp3",
+   "start": 61.086,
+   "dur": 4.78,
+   "sentences": [
+    {
+     "text": "C. Almost six more hours.",
+     "start": 61.086,
+     "end": 63.647,
+     "words": [
+      {
+       "w": "C.",
+       "start": 61.086,
+       "end": 61.486
+      },
+      {
+       "w": "Almost",
+       "start": 61.653,
+       "end": 62.192
+      },
+      {
+       "w": "six",
+       "start": 62.352,
+       "end": 62.592
+      },
+      {
+       "w": "more",
+       "start": 62.672,
+       "end": 62.912
+      },
+      {
+       "w": "hours.",
+       "start": 63.192,
+       "end": 63.647
+      }
+     ]
+    },
+    {
+     "text": "Through the night, and into the morning.",
+     "start": 63.778,
+     "end": 65.938,
+     "words": [
+      {
+       "w": "Through",
+       "start": 63.778,
+       "end": 63.938
+      },
+      {
+       "w": "the",
+       "start": 64.018,
+       "end": 64.098
+      },
+      {
+       "w": "night,",
+       "start": 64.178,
+       "end": 64.578
+      },
+      {
+       "w": "and",
+       "start": 64.658,
+       "end": 64.738
+      },
+      {
+       "w": "into",
+       "start": 64.818,
+       "end": 65.058
+      },
+      {
+       "w": "the",
+       "start": 65.098,
+       "end": 65.138
+      },
+      {
+       "w": "morning.",
+       "start": 65.218,
+       "end": 65.938
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "mh370b/vo/line9.mp3",
+   "start": 66.006,
+   "dur": 4.415,
+   "sentences": [
+    {
+     "text": "Twice, the airline called the plane's satellite phone.",
+     "start": 66.006,
+     "end": 69.073,
+     "words": [
+      {
+       "w": "Twice,",
+       "start": 66.006,
+       "end": 66.806
+      },
+      {
+       "w": "the",
+       "start": 66.886,
+       "end": 66.966
+      },
+      {
+       "w": "airline",
+       "start": 67.086,
+       "end": 67.446
+      },
+      {
+       "w": "called",
+       "start": 67.566,
+       "end": 67.686
+      },
+      {
+       "w": "the",
+       "start": 67.726,
+       "end": 67.766
+      },
+      {
+       "w": "plane's",
+       "start": 67.846,
+       "end": 68.166
+      },
+      {
+       "w": "satellite",
+       "start": 68.246,
+       "end": 68.646
+      },
+      {
+       "w": "phone.",
+       "start": 68.726,
+       "end": 69.073
+      }
+     ]
+    },
+    {
+     "text": "Nobody answered.",
+     "start": 69.277,
+     "end": 70.477,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 69.277,
+       "end": 69.597
+      },
+      {
+       "w": "answered.",
+       "start": 69.677,
+       "end": 70.477
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "mh370b/vo/line10.mp3",
+   "start": 70.561,
+   "dur": 5.747,
+   "sentences": [
+    {
+     "text": "But about once an hour, the satellite asked: are you still there?",
+     "start": 70.561,
+     "end": 74.444,
+     "words": [
+      {
+       "w": "But",
+       "start": 70.561,
+       "end": 70.721
+      },
+      {
+       "w": "about",
+       "start": 70.881,
+       "end": 71.041
+      },
+      {
+       "w": "once",
+       "start": 71.121,
+       "end": 71.281
+      },
+      {
+       "w": "an",
+       "start": 71.361,
+       "end": 71.521
+      },
+      {
+       "w": "hour,",
+       "start": 71.601,
+       "end": 72.081
+      },
+      {
+       "w": "the",
+       "start": 72.121,
+       "end": 72.161
+      },
+      {
+       "w": "satellite",
+       "start": 72.241,
+       "end": 72.721
+      },
+      {
+       "w": "asked:",
+       "start": 72.881,
+       "end": 73.201
+      },
+      {
+       "w": "are",
+       "start": 73.375,
+       "end": 73.535
+      },
+      {
+       "w": "you",
+       "start": 73.615,
+       "end": 73.695
+      },
+      {
+       "w": "still",
+       "start": 73.815,
+       "end": 73.935
+      },
+      {
+       "w": "there?",
+       "start": 74.055,
+       "end": 74.444
+      }
+     ]
+    },
+    {
+     "text": "And the box answered: yes.",
+     "start": 74.484,
+     "end": 76.388,
+     "words": [
+      {
+       "w": "And",
+       "start": 74.484,
+       "end": 74.524
+      },
+      {
+       "w": "the",
+       "start": 74.604,
+       "end": 74.644
+      },
+      {
+       "w": "box",
+       "start": 74.684,
+       "end": 74.924
+      },
+      {
+       "w": "answered:",
+       "start": 75.004,
+       "end": 75.668
+      },
+      {
+       "w": "yes.",
+       "start": 75.868,
+       "end": 76.388
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "mh370b/vo/line11.mp3",
+   "start": 76.448,
+   "dur": 9.117,
+   "sentences": [
+    {
+     "text": "It never said where.",
+     "start": 76.448,
+     "end": 77.935,
+     "words": [
+      {
+       "w": "It",
+       "start": 76.448,
+       "end": 76.608
+      },
+      {
+       "w": "never",
+       "start": 76.688,
+       "end": 76.928
+      },
+      {
+       "w": "said",
+       "start": 77.008,
+       "end": 77.248
+      },
+      {
+       "w": "where.",
+       "start": 77.408,
+       "end": 77.935
+      }
+     ]
+    },
+    {
+     "text": "But each reply took a tiny moment to arrive, and that gave the distance.",
+     "start": 78.042,
+     "end": 82.676,
+     "words": [
+      {
+       "w": "But",
+       "start": 78.042,
+       "end": 78.202
+      },
+      {
+       "w": "each",
+       "start": 78.282,
+       "end": 78.442
+      },
+      {
+       "w": "reply",
+       "start": 78.722,
+       "end": 79.002
+      },
+      {
+       "w": "took",
+       "start": 79.082,
+       "end": 79.162
+      },
+      {
+       "w": "a",
+       "start": 79.242,
+       "end": 79.322
+      },
+      {
+       "w": "tiny",
+       "start": 79.522,
+       "end": 79.722
+      },
+      {
+       "w": "moment",
+       "start": 79.802,
+       "end": 80.122
+      },
+      {
+       "w": "to",
+       "start": 80.162,
+       "end": 80.202
+      },
+      {
+       "w": "arrive,",
+       "start": 80.282,
+       "end": 81.002
+      },
+      {
+       "w": "and",
+       "start": 81.122,
+       "end": 81.242
+      },
+      {
+       "w": "that",
+       "start": 81.402,
+       "end": 81.562
+      },
+      {
+       "w": "gave",
+       "start": 81.615,
+       "end": 81.722
+      },
+      {
+       "w": "the",
+       "start": 81.802,
+       "end": 81.882
+      },
+      {
+       "w": "distance.",
+       "start": 82.162,
+       "end": 82.676
+      }
+     ]
+    },
+    {
+     "text": "Like counting the seconds between lightning and thunder.",
+     "start": 82.796,
+     "end": 85.636,
+     "words": [
+      {
+       "w": "Like",
+       "start": 82.796,
+       "end": 82.916
+      },
+      {
+       "w": "counting",
+       "start": 83.036,
+       "end": 83.236
+      },
+      {
+       "w": "the",
+       "start": 83.316,
+       "end": 83.396
+      },
+      {
+       "w": "seconds",
+       "start": 83.596,
+       "end": 83.796
+      },
+      {
+       "w": "between",
+       "start": 83.876,
+       "end": 84.196
+      },
+      {
+       "w": "lightning",
+       "start": 84.276,
+       "end": 84.676
+      },
+      {
+       "w": "and",
+       "start": 84.756,
+       "end": 84.836
+      },
+      {
+       "w": "thunder.",
+       "start": 84.916,
+       "end": 85.636
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "mh370b/vo/line12.mp3",
+   "start": 85.705,
+   "dur": 7.21,
+   "sentences": [
+    {
+     "text": "8:19 AM.",
+     "start": 85.705,
+     "end": 87.105,
+     "words": [
+      {
+       "w": "8:19",
+       "start": 85.705,
+       "end": 86.465
+      },
+      {
+       "w": "AM.",
+       "start": 86.585,
+       "end": 87.105
+      }
+     ]
+    },
+    {
+     "text": "One last signal.",
+     "start": 87.274,
+     "end": 88.324,
+     "words": [
+      {
+       "w": "One",
+       "start": 87.274,
+       "end": 87.434
+      },
+      {
+       "w": "last",
+       "start": 87.514,
+       "end": 87.754
+      },
+      {
+       "w": "signal.",
+       "start": 87.834,
+       "end": 88.324
+      }
+     ]
+    },
+    {
+     "text": "Then, silence.",
+     "start": 88.431,
+     "end": 89.666,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 88.431,
+       "end": 88.883
+      },
+      {
+       "w": "silence.",
+       "start": 89.079,
+       "end": 89.666
+      }
+     ]
+    },
+    {
+     "text": "Investigators believe the fuel had run out.",
+     "start": 89.845,
+     "end": 92.405,
+     "words": [
+      {
+       "w": "Investigators",
+       "start": 89.845,
+       "end": 90.565
+      },
+      {
+       "w": "believe",
+       "start": 90.645,
+       "end": 90.965
+      },
+      {
+       "w": "the",
+       "start": 91.045,
+       "end": 91.125
+      },
+      {
+       "w": "fuel",
+       "start": 91.285,
+       "end": 91.445
+      },
+      {
+       "w": "had",
+       "start": 91.525,
+       "end": 91.605
+      },
+      {
+       "w": "run",
+       "start": 91.685,
+       "end": 91.845
+      },
+      {
+       "w": "out.",
+       "start": 92.005,
+       "end": 92.405
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "mh370b/vo/line13.mp3",
+   "start": 93.054,
+   "dur": 9.143,
+   "sentences": [
+    {
+     "text": "That last distance draws one long curve across the Indian Ocean.",
+     "start": 93.054,
+     "end": 97.503,
+     "words": [
+      {
+       "w": "That",
+       "start": 93.054,
+       "end": 93.294
+      },
+      {
+       "w": "last",
+       "start": 93.374,
+       "end": 93.694
+      },
+      {
+       "w": "distance",
+       "start": 93.774,
+       "end": 94.174
+      },
+      {
+       "w": "draws",
+       "start": 94.254,
+       "end": 94.654
+      },
+      {
+       "w": "one",
+       "start": 94.734,
+       "end": 94.974
+      },
+      {
+       "w": "long",
+       "start": 95.134,
+       "end": 95.374
+      },
+      {
+       "w": "curve",
+       "start": 95.534,
+       "end": 95.854
+      },
+      {
+       "w": "across",
+       "start": 95.934,
+       "end": 96.254
+      },
+      {
+       "w": "the",
+       "start": 96.334,
+       "end": 96.414
+      },
+      {
+       "w": "Indian",
+       "start": 96.574,
+       "end": 96.734
+      },
+      {
+       "w": "Ocean.",
+       "start": 96.814,
+       "end": 97.503
+      }
+     ]
+    },
+    {
+     "text": "Somewhere near that line, 239 people are still missing.",
+     "start": 97.583,
+     "end": 102.223,
+     "words": [
+      {
+       "w": "Somewhere",
+       "start": 97.583,
+       "end": 97.903
+      },
+      {
+       "w": "near",
+       "start": 97.983,
+       "end": 98.143
+      },
+      {
+       "w": "that",
+       "start": 98.223,
+       "end": 98.383
+      },
+      {
+       "w": "line,",
+       "start": 98.463,
+       "end": 99.103
+      },
+      {
+       "w": "239",
+       "start": 99.183,
+       "end": 100.303
+      },
+      {
+       "w": "people",
+       "start": 100.463,
+       "end": 100.783
+      },
+      {
+       "w": "are",
+       "start": 100.863,
+       "end": 101.103
+      },
+      {
+       "w": "still",
+       "start": 101.263,
+       "end": 101.423
+      },
+      {
+       "w": "missing.",
+       "start": 101.503,
+       "end": 102.223
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "mh370b/vo/line14.mp3",
+   "start": 102.337,
+   "dur": 6.949,
+   "sentences": [
+    {
+     "text": "Sixteen months later, a piece of the wing washed up on an island near Africa.",
+     "start": 102.337,
+     "end": 107.134,
+     "words": [
+      {
+       "w": "Sixteen",
+       "start": 102.337,
+       "end": 102.817
+      },
+      {
+       "w": "months",
+       "start": 102.897,
+       "end": 103.137
+      },
+      {
+       "w": "later,",
+       "start": 103.217,
+       "end": 103.777
+      },
+      {
+       "w": "a",
+       "start": 103.857,
+       "end": 103.937
+      },
+      {
+       "w": "piece",
+       "start": 104.017,
+       "end": 104.177
+      },
+      {
+       "w": "of",
+       "start": 104.257,
+       "end": 104.337
+      },
+      {
+       "w": "the",
+       "start": 104.377,
+       "end": 104.417
+      },
+      {
+       "w": "wing",
+       "start": 104.497,
+       "end": 104.817
+      },
+      {
+       "w": "washed",
+       "start": 104.897,
+       "end": 105.217
+      },
+      {
+       "w": "up",
+       "start": 105.297,
+       "end": 105.377
+      },
+      {
+       "w": "on",
+       "start": 105.457,
+       "end": 105.537
+      },
+      {
+       "w": "an",
+       "start": 105.617,
+       "end": 105.697
+      },
+      {
+       "w": "island",
+       "start": 105.777,
+       "end": 106.177
+      },
+      {
+       "w": "near",
+       "start": 106.257,
+       "end": 106.417
+      },
+      {
+       "w": "Africa.",
+       "start": 106.497,
+       "end": 107.134
+      }
+     ]
+    },
+    {
+     "text": "The rest of the plane?",
+     "start": 107.234,
+     "end": 108.114,
+     "words": [
+      {
+       "w": "The",
+       "start": 107.234,
+       "end": 107.274
+      },
+      {
+       "w": "rest",
+       "start": 107.314,
+       "end": 107.474
+      },
+      {
+       "w": "of",
+       "start": 107.554,
+       "end": 107.634
+      },
+      {
+       "w": "the",
+       "start": 107.674,
+       "end": 107.714
+      },
+      {
+       "w": "plane?",
+       "start": 107.794,
+       "end": 108.114
+      }
+     ]
+    },
+    {
+     "text": "Never found.",
+     "start": 108.302,
+     "end": 109.342,
+     "words": [
+      {
+       "w": "Never",
+       "start": 108.302,
+       "end": 108.542
+      },
+      {
+       "w": "found.",
+       "start": 108.622,
+       "end": 109.342
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "mh370b/vo/line15.mp3",
+   "start": 109.426,
+   "dur": 8.725,
+   "sentences": [
+    {
+     "text": "In December 2026, a ship went back to look.",
+     "start": 109.426,
+     "end": 112.96,
+     "words": [
+      {
+       "w": "In",
+       "start": 109.426,
+       "end": 109.586
+      },
+      {
+       "w": "December",
+       "start": 109.826,
+       "end": 110.066
+      },
+      {
+       "w": "2026,",
+       "start": 110.146,
+       "end": 111.426
+      },
+      {
+       "w": "a",
+       "start": 111.466,
+       "end": 111.506
+      },
+      {
+       "w": "ship",
+       "start": 111.666,
+       "end": 111.906
+      },
+      {
+       "w": "went",
+       "start": 112.026,
+       "end": 112.146
+      },
+      {
+       "w": "back",
+       "start": 112.266,
+       "end": 112.386
+      },
+      {
+       "w": "to",
+       "start": 112.426,
+       "end": 112.466
+      },
+      {
+       "w": "look.",
+       "start": 112.546,
+       "end": 112.96
+      }
+     ]
+    },
+    {
+     "text": "If it finds the plane, it earns seventy million dollars.",
+     "start": 113.1,
+     "end": 116.635,
+     "words": [
+      {
+       "w": "If",
+       "start": 113.1,
+       "end": 113.14
+      },
+      {
+       "w": "it",
+       "start": 113.18,
+       "end": 113.26
+      },
+      {
+       "w": "finds",
+       "start": 113.34,
+       "end": 113.62
+      },
+      {
+       "w": "the",
+       "start": 113.66,
+       "end": 113.7
+      },
+      {
+       "w": "plane,",
+       "start": 113.74,
+       "end": 114.3
+      },
+      {
+       "w": "it",
+       "start": 114.38,
+       "end": 114.46
+      },
+      {
+       "w": "earns",
+       "start": 114.54,
+       "end": 114.86
+      },
+      {
+       "w": "seventy",
+       "start": 114.94,
+       "end": 115.38
+      },
+      {
+       "w": "million",
+       "start": 115.5,
+       "end": 115.82
+      },
+      {
+       "w": "dollars.",
+       "start": 115.9,
+       "end": 116.635
+      }
+     ]
+    },
+    {
+     "text": "If not, nothing.",
+     "start": 116.715,
+     "end": 118.199,
+     "words": [
+      {
+       "w": "If",
+       "start": 116.715,
+       "end": 116.795
+      },
+      {
+       "w": "not,",
+       "start": 116.875,
+       "end": 117.399
+      },
+      {
+       "w": "nothing.",
+       "start": 117.479,
+       "end": 118.199
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "mh370b/vo/line16.mp3",
+   "start": 118.291,
+   "dur": 6.74,
+   "sentences": [
+    {
+     "text": "Now watch Part 1, and the turn nobody can explain.",
+     "start": 118.291,
+     "end": 122.046,
+     "words": [
+      {
+       "w": "Now",
+       "start": 118.291,
+       "end": 118.531
+      },
+      {
+       "w": "watch",
+       "start": 118.611,
+       "end": 118.851
+      },
+      {
+       "w": "Part",
+       "start": 118.931,
+       "end": 119.171
+      },
+      {
+       "w": "1,",
+       "start": 119.251,
+       "end": 119.752
+      },
+      {
+       "w": "and",
+       "start": 119.832,
+       "end": 119.912
+      },
+      {
+       "w": "the",
+       "start": 119.952,
+       "end": 119.992
+      },
+      {
+       "w": "turn",
+       "start": 120.072,
+       "end": 120.472
+      },
+      {
+       "w": "nobody",
+       "start": 120.712,
+       "end": 121.112
+      },
+      {
+       "w": "can",
+       "start": 121.192,
+       "end": 121.272
+      },
+      {
+       "w": "explain.",
+       "start": 121.352,
+       "end": 122.046
+      }
+     ]
+    },
+    {
+     "text": "Follow.",
+     "start": 122.192,
+     "end": 122.736,
+     "words": [
+      {
+       "w": "Follow.",
+       "start": 122.192,
+       "end": 122.736
+      }
+     ]
+    },
+    {
+     "text": "Every story here is true.",
+     "start": 122.879,
+     "end": 125.039,
+     "words": [
+      {
+       "w": "Every",
+       "start": 122.879,
+       "end": 123.119
+      },
+      {
+       "w": "story",
+       "start": 123.199,
+       "end": 123.599
+      },
+      {
+       "w": "here",
+       "start": 123.679,
+       "end": 123.999
+      },
+      {
+       "w": "is",
+       "start": 124.079,
+       "end": 124.239
+      },
+      {
+       "w": "true.",
+       "start": 124.399,
+       "end": 125.039
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

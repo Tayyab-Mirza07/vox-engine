@@ -1,0 +1,2519 @@
+{
+ "total": 168.802,
+ "lines": [
+  {
+   "index": 0,
+   "file": "bundyfinal/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 5.904,
+   "sentences": [
+    {
+     "text": "Outside the prison, hundreds of people were waiting for one man to die.",
+     "start": 0.25,
+     "end": 4.57,
+     "words": [
+      {
+       "w": "Outside",
+       "start": 0.25,
+       "end": 0.678
+      },
+      {
+       "w": "the",
+       "start": 0.678,
+       "end": 0.904
+      },
+      {
+       "w": "prison,",
+       "start": 0.904,
+       "end": 1.281
+      },
+      {
+       "w": "hundreds",
+       "start": 1.545,
+       "end": 2.058
+      },
+      {
+       "w": "of",
+       "start": 2.058,
+       "end": 2.247
+      },
+      {
+       "w": "people",
+       "start": 2.247,
+       "end": 2.652
+      },
+      {
+       "w": "were",
+       "start": 2.652,
+       "end": 2.949
+      },
+      {
+       "w": "waiting",
+       "start": 2.949,
+       "end": 3.408
+      },
+      {
+       "w": "for",
+       "start": 3.408,
+       "end": 3.651
+      },
+      {
+       "w": "one",
+       "start": 3.651,
+       "end": 3.895
+      },
+      {
+       "w": "man",
+       "start": 3.895,
+       "end": 4.138
+      },
+      {
+       "w": "to",
+       "start": 4.138,
+       "end": 4.327
+      },
+      {
+       "w": "die.",
+       "start": 4.327,
+       "end": 4.57
+      }
+     ]
+    },
+    {
+     "text": "And they were cheering.",
+     "start": 5.008,
+     "end": 6.154,
+     "words": [
+      {
+       "w": "And",
+       "start": 5.008,
+       "end": 5.214
+      },
+      {
+       "w": "they",
+       "start": 5.214,
+       "end": 5.466
+      },
+      {
+       "w": "were",
+       "start": 5.466,
+       "end": 5.718
+      },
+      {
+       "w": "cheering.",
+       "start": 5.718,
+       "end": 6.154
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "bundyfinal/vo/line1.mp3",
+   "start": 6.854,
+   "dur": 6.4,
+   "sentences": [
+    {
+     "text": "Inside, Ted Bundy had less than a day to live.",
+     "start": 6.854,
+     "end": 10.329,
+     "words": [
+      {
+       "w": "Inside,",
+       "start": 6.854,
+       "end": 7.496
+      },
+      {
+       "w": "Ted",
+       "start": 7.881,
+       "end": 8.14
+      },
+      {
+       "w": "Bundy",
+       "start": 8.14,
+       "end": 8.515
+      },
+      {
+       "w": "had",
+       "start": 8.515,
+       "end": 8.774
+      },
+      {
+       "w": "less",
+       "start": 8.774,
+       "end": 9.091
+      },
+      {
+       "w": "than",
+       "start": 9.091,
+       "end": 9.407
+      },
+      {
+       "w": "a",
+       "start": 9.407,
+       "end": 9.551
+      },
+      {
+       "w": "day",
+       "start": 9.551,
+       "end": 9.811
+      },
+      {
+       "w": "to",
+       "start": 9.811,
+       "end": 10.012
+      },
+      {
+       "w": "live.",
+       "start": 10.012,
+       "end": 10.329
+      }
+     ]
+    },
+    {
+     "text": "This is his final night.",
+     "start": 11.552,
+     "end": 13.254,
+     "words": [
+      {
+       "w": "This",
+       "start": 11.552,
+       "end": 11.906
+      },
+      {
+       "w": "is",
+       "start": 11.906,
+       "end": 12.13
+      },
+      {
+       "w": "his",
+       "start": 12.13,
+       "end": 12.419
+      },
+      {
+       "w": "final",
+       "start": 12.419,
+       "end": 12.836
+      },
+      {
+       "w": "night.",
+       "start": 12.836,
+       "end": 13.254
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "bundyfinal/vo/line2.mp3",
+   "start": 13.954,
+   "dur": 8.255,
+   "sentences": [
+    {
+     "text": "January 23rd, 1989.",
+     "start": 13.954,
+     "end": 16.625,
+     "words": [
+      {
+       "w": "January",
+       "start": 13.954,
+       "end": 14.484
+      },
+      {
+       "w": "23rd,",
+       "start": 14.484,
+       "end": 15.264
+      },
+      {
+       "w": "1989.",
+       "start": 15.518,
+       "end": 16.625
+      }
+     ]
+    },
+    {
+     "text": "Florida State Prison.",
+     "start": 17.111,
+     "end": 18.328,
+     "words": [
+      {
+       "w": "Florida",
+       "start": 17.111,
+       "end": 17.571
+      },
+      {
+       "w": "State",
+       "start": 17.571,
+       "end": 17.923
+      },
+      {
+       "w": "Prison.",
+       "start": 17.923,
+       "end": 18.328
+      }
+     ]
+    },
+    {
+     "text": "Bundy had been on death row for almost ten years.",
+     "start": 18.871,
+     "end": 22.208,
+     "words": [
+      {
+       "w": "Bundy",
+       "start": 18.871,
+       "end": 19.273
+      },
+      {
+       "w": "had",
+       "start": 19.273,
+       "end": 19.551
+      },
+      {
+       "w": "been",
+       "start": 19.551,
+       "end": 19.891
+      },
+      {
+       "w": "on",
+       "start": 19.891,
+       "end": 20.107
+      },
+      {
+       "w": "death",
+       "start": 20.107,
+       "end": 20.509
+      },
+      {
+       "w": "row",
+       "start": 20.509,
+       "end": 20.787
+      },
+      {
+       "w": "for",
+       "start": 20.787,
+       "end": 21.065
+      },
+      {
+       "w": "almost",
+       "start": 21.065,
+       "end": 21.528
+      },
+      {
+       "w": "ten",
+       "start": 21.528,
+       "end": 21.807
+      },
+      {
+       "w": "years.",
+       "start": 21.807,
+       "end": 22.208
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "bundyfinal/vo/line3.mp3",
+   "start": 22.908,
+   "dur": 5.747,
+   "sentences": [
+    {
+     "text": "His appeals had bought him time, again and again.",
+     "start": 22.908,
+     "end": 26.292,
+     "words": [
+      {
+       "w": "His",
+       "start": 22.908,
+       "end": 23.129
+      },
+      {
+       "w": "appeals",
+       "start": 23.129,
+       "end": 23.545
+      },
+      {
+       "w": "had",
+       "start": 23.545,
+       "end": 23.765
+      },
+      {
+       "w": "bought",
+       "start": 23.765,
+       "end": 24.133
+      },
+      {
+       "w": "him",
+       "start": 24.133,
+       "end": 24.353
+      },
+      {
+       "w": "time,",
+       "start": 24.353,
+       "end": 24.622
+      },
+      {
+       "w": "again",
+       "start": 24.947,
+       "end": 25.446
+      },
+      {
+       "w": "and",
+       "start": 25.446,
+       "end": 25.792
+      },
+      {
+       "w": "again.",
+       "start": 25.792,
+       "end": 26.292
+      }
+     ]
+    },
+    {
+     "text": "Now, there were none left.",
+     "start": 26.962,
+     "end": 28.655,
+     "words": [
+      {
+       "w": "Now,",
+       "start": 26.962,
+       "end": 27.382
+      },
+      {
+       "w": "there",
+       "start": 27.665,
+       "end": 27.945
+      },
+      {
+       "w": "were",
+       "start": 27.945,
+       "end": 28.182
+      },
+      {
+       "w": "none",
+       "start": 28.182,
+       "end": 28.419
+      },
+      {
+       "w": "left.",
+       "start": 28.419,
+       "end": 28.655
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "bundyfinal/vo/line4.mp3",
+   "start": 29.355,
+   "dur": 5.146,
+   "sentences": [
+    {
+     "text": "So in his final days, he tried something new.",
+     "start": 29.355,
+     "end": 32.464,
+     "words": [
+      {
+       "w": "So",
+       "start": 29.355,
+       "end": 29.622
+      },
+      {
+       "w": "in",
+       "start": 29.622,
+       "end": 29.889
+      },
+      {
+       "w": "his",
+       "start": 29.889,
+       "end": 30.233
+      },
+      {
+       "w": "final",
+       "start": 30.233,
+       "end": 30.729
+      },
+      {
+       "w": "days,",
+       "start": 30.729,
+       "end": 31.148
+      },
+      {
+       "w": "he",
+       "start": 31.347,
+       "end": 31.503
+      },
+      {
+       "w": "tried",
+       "start": 31.503,
+       "end": 31.794
+      },
+      {
+       "w": "something",
+       "start": 31.794,
+       "end": 32.263
+      },
+      {
+       "w": "new.",
+       "start": 32.263,
+       "end": 32.464
+      }
+     ]
+    },
+    {
+     "text": "He started to confess.",
+     "start": 33.145,
+     "end": 34.501,
+     "words": [
+      {
+       "w": "He",
+       "start": 33.145,
+       "end": 33.343
+      },
+      {
+       "w": "started",
+       "start": 33.343,
+       "end": 33.823
+      },
+      {
+       "w": "to",
+       "start": 33.823,
+       "end": 34.021
+      },
+      {
+       "w": "confess.",
+       "start": 34.021,
+       "end": 34.501
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "bundyfinal/vo/line5.mp3",
+   "start": 35.201,
+   "dur": 5.747,
+   "sentences": [
+    {
+     "text": "He told detectives about murders they had never solved.",
+     "start": 35.201,
+     "end": 38.192,
+     "words": [
+      {
+       "w": "He",
+       "start": 35.201,
+       "end": 35.377
+      },
+      {
+       "w": "told",
+       "start": 35.377,
+       "end": 35.654
+      },
+      {
+       "w": "detectives",
+       "start": 35.654,
+       "end": 36.232
+      },
+      {
+       "w": "about",
+       "start": 36.232,
+       "end": 36.559
+      },
+      {
+       "w": "murders",
+       "start": 36.559,
+       "end": 36.986
+      },
+      {
+       "w": "they",
+       "start": 36.986,
+       "end": 37.262
+      },
+      {
+       "w": "had",
+       "start": 37.262,
+       "end": 37.488
+      },
+      {
+       "w": "never",
+       "start": 37.488,
+       "end": 37.815
+      },
+      {
+       "w": "solved.",
+       "start": 37.815,
+       "end": 38.192
+      }
+     ]
+    },
+    {
+     "text": "And he hinted there were many more.",
+     "start": 38.62,
+     "end": 40.948,
+     "words": [
+      {
+       "w": "And",
+       "start": 38.62,
+       "end": 38.892
+      },
+      {
+       "w": "he",
+       "start": 38.892,
+       "end": 39.104
+      },
+      {
+       "w": "hinted",
+       "start": 39.104,
+       "end": 39.557
+      },
+      {
+       "w": "there",
+       "start": 39.557,
+       "end": 39.95
+      },
+      {
+       "w": "were",
+       "start": 39.95,
+       "end": 40.283
+      },
+      {
+       "w": "many",
+       "start": 40.283,
+       "end": 40.616
+      },
+      {
+       "w": "more.",
+       "start": 40.616,
+       "end": 40.948
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "bundyfinal/vo/line6.mp3",
+   "start": 41.648,
+   "dur": 6.609,
+   "sentences": [
+    {
+     "text": "But there was a catch.",
+     "start": 41.648,
+     "end": 42.914,
+     "words": [
+      {
+       "w": "But",
+       "start": 41.648,
+       "end": 41.881
+      },
+      {
+       "w": "there",
+       "start": 41.881,
+       "end": 42.217
+      },
+      {
+       "w": "was",
+       "start": 42.217,
+       "end": 42.449
+      },
+      {
+       "w": "a",
+       "start": 42.449,
+       "end": 42.578
+      },
+      {
+       "w": "catch.",
+       "start": 42.578,
+       "end": 42.914
+      }
+     ]
+    },
+    {
+     "text": "He would tell them everything, only if they gave him more time.",
+     "start": 43.4,
+     "end": 48.257,
+     "words": [
+      {
+       "w": "He",
+       "start": 43.4,
+       "end": 43.507
+      },
+      {
+       "w": "would",
+       "start": 43.507,
+       "end": 43.706
+      },
+      {
+       "w": "tell",
+       "start": 43.706,
+       "end": 43.874
+      },
+      {
+       "w": "them",
+       "start": 43.874,
+       "end": 44.042
+      },
+      {
+       "w": "everything,",
+       "start": 44.042,
+       "end": 44.393
+      },
+      {
+       "w": "only",
+       "start": 44.639,
+       "end": 45.199
+      },
+      {
+       "w": "if",
+       "start": 45.199,
+       "end": 45.556
+      },
+      {
+       "w": "they",
+       "start": 45.556,
+       "end": 46.117
+      },
+      {
+       "w": "gave",
+       "start": 46.117,
+       "end": 46.677
+      },
+      {
+       "w": "him",
+       "start": 46.677,
+       "end": 47.136
+      },
+      {
+       "w": "more",
+       "start": 47.136,
+       "end": 47.697
+      },
+      {
+       "w": "time.",
+       "start": 47.697,
+       "end": 48.257
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "bundyfinal/vo/line7.mp3",
+   "start": 48.957,
+   "dur": 7.549,
+   "sentences": [
+    {
+     "text": "Florida's governor refused.",
+     "start": 48.957,
+     "end": 50.657,
+     "words": [
+      {
+       "w": "Florida's",
+       "start": 48.957,
+       "end": 49.545
+      },
+      {
+       "w": "governor",
+       "start": 49.545,
+       "end": 50.132
+      },
+      {
+       "w": "refused.",
+       "start": 50.132,
+       "end": 50.657
+      }
+     ]
+    },
+    {
+     "text": "There would be no deal.",
+     "start": 51.063,
+     "end": 52.284,
+     "words": [
+      {
+       "w": "There",
+       "start": 51.063,
+       "end": 51.375
+      },
+      {
+       "w": "would",
+       "start": 51.375,
+       "end": 51.686
+      },
+      {
+       "w": "be",
+       "start": 51.686,
+       "end": 51.853
+      },
+      {
+       "w": "no",
+       "start": 51.853,
+       "end": 52.021
+      },
+      {
+       "w": "deal.",
+       "start": 52.021,
+       "end": 52.284
+      }
+     ]
+    },
+    {
+     "text": "And that same day, the Supreme Court refused to stop it.",
+     "start": 52.872,
+     "end": 56.265,
+     "words": [
+      {
+       "w": "And",
+       "start": 52.872,
+       "end": 53.106
+      },
+      {
+       "w": "that",
+       "start": 53.106,
+       "end": 53.391
+      },
+      {
+       "w": "same",
+       "start": 53.391,
+       "end": 53.676
+      },
+      {
+       "w": "day,",
+       "start": 53.676,
+       "end": 53.909
+      },
+      {
+       "w": "the",
+       "start": 54.118,
+       "end": 54.357
+      },
+      {
+       "w": "Supreme",
+       "start": 54.357,
+       "end": 54.807
+      },
+      {
+       "w": "Court",
+       "start": 54.807,
+       "end": 55.152
+      },
+      {
+       "w": "refused",
+       "start": 55.152,
+       "end": 55.602
+      },
+      {
+       "w": "to",
+       "start": 55.602,
+       "end": 55.788
+      },
+      {
+       "w": "stop",
+       "start": 55.788,
+       "end": 56.079
+      },
+      {
+       "w": "it.",
+       "start": 56.079,
+       "end": 56.265
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "bundyfinal/vo/line8.mp3",
+   "start": 57.207,
+   "dur": 6.217,
+   "sentences": [
+    {
+     "text": "With hours left, he gave one last interview, and blamed violent pornography for what he had become.",
+     "start": 57.207,
+     "end": 63.424,
+     "words": [
+      {
+       "w": "With",
+       "start": 57.207,
+       "end": 57.558
+      },
+      {
+       "w": "hours",
+       "start": 57.558,
+       "end": 57.973
+      },
+      {
+       "w": "left,",
+       "start": 57.973,
+       "end": 58.324
+      },
+      {
+       "w": "he",
+       "start": 58.557,
+       "end": 58.747
+      },
+      {
+       "w": "gave",
+       "start": 58.747,
+       "end": 59.046
+      },
+      {
+       "w": "one",
+       "start": 59.046,
+       "end": 59.291
+      },
+      {
+       "w": "last",
+       "start": 59.291,
+       "end": 59.59
+      },
+      {
+       "w": "interview,",
+       "start": 59.59,
+       "end": 60.161
+      },
+      {
+       "w": "and",
+       "start": 60.463,
+       "end": 60.69
+      },
+      {
+       "w": "blamed",
+       "start": 60.69,
+       "end": 61.07
+      },
+      {
+       "w": "violent",
+       "start": 61.07,
+       "end": 61.5
+      },
+      {
+       "w": "pornography",
+       "start": 61.5,
+       "end": 62.133
+      },
+      {
+       "w": "for",
+       "start": 62.133,
+       "end": 62.361
+      },
+      {
+       "w": "what",
+       "start": 62.361,
+       "end": 62.639
+      },
+      {
+       "w": "he",
+       "start": 62.639,
+       "end": 62.816
+      },
+      {
+       "w": "had",
+       "start": 62.816,
+       "end": 63.044
+      },
+      {
+       "w": "become.",
+       "start": 63.044,
+       "end": 63.424
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "bundyfinal/vo/line9.mp3",
+   "start": 64.124,
+   "dur": 4.049,
+   "sentences": [
+    {
+     "text": "Then night fell.",
+     "start": 64.124,
+     "end": 65.551,
+     "words": [
+      {
+       "w": "Then",
+       "start": 64.124,
+       "end": 64.572
+      },
+      {
+       "w": "night",
+       "start": 64.572,
+       "end": 65.103
+      },
+      {
+       "w": "fell.",
+       "start": 65.103,
+       "end": 65.551
+      }
+     ]
+    },
+    {
+     "text": "And the clock started to move faster.",
+     "start": 66.027,
+     "end": 68.173,
+     "words": [
+      {
+       "w": "And",
+       "start": 66.027,
+       "end": 66.265
+      },
+      {
+       "w": "the",
+       "start": 66.265,
+       "end": 66.503
+      },
+      {
+       "w": "clock",
+       "start": 66.503,
+       "end": 66.848
+      },
+      {
+       "w": "started",
+       "start": 66.848,
+       "end": 67.298
+      },
+      {
+       "w": "to",
+       "start": 67.298,
+       "end": 67.484
+      },
+      {
+       "w": "move",
+       "start": 67.484,
+       "end": 67.775
+      },
+      {
+       "w": "faster.",
+       "start": 67.775,
+       "end": 68.173
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "bundyfinal/vo/line10.mp3",
+   "start": 68.873,
+   "dur": 5.172,
+   "sentences": [
+    {
+     "text": "A minister sat outside his cell through the night.",
+     "start": 68.873,
+     "end": 71.513,
+     "words": [
+      {
+       "w": "A",
+       "start": 68.873,
+       "end": 68.994
+      },
+      {
+       "w": "minister",
+       "start": 68.994,
+       "end": 69.454
+      },
+      {
+       "w": "sat",
+       "start": 69.454,
+       "end": 69.672
+      },
+      {
+       "w": "outside",
+       "start": 69.672,
+       "end": 70.084
+      },
+      {
+       "w": "his",
+       "start": 70.084,
+       "end": 70.302
+      },
+      {
+       "w": "cell",
+       "start": 70.302,
+       "end": 70.568
+      },
+      {
+       "w": "through",
+       "start": 70.568,
+       "end": 70.98
+      },
+      {
+       "w": "the",
+       "start": 70.98,
+       "end": 71.198
+      },
+      {
+       "w": "night.",
+       "start": 71.198,
+       "end": 71.513
+      }
+     ]
+    },
+    {
+     "text": "Bundy wept, and prayed.",
+     "start": 72.209,
+     "end": 74.045,
+     "words": [
+      {
+       "w": "Bundy",
+       "start": 72.209,
+       "end": 72.673
+      },
+      {
+       "w": "wept,",
+       "start": 72.673,
+       "end": 73.065
+      },
+      {
+       "w": "and",
+       "start": 73.342,
+       "end": 73.606
+      },
+      {
+       "w": "prayed.",
+       "start": 73.606,
+       "end": 74.045
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "bundyfinal/vo/line11.mp3",
+   "start": 74.745,
+   "dur": 3.866,
+   "sentences": [
+    {
+     "text": "Before dawn, he called his mother.",
+     "start": 74.745,
+     "end": 76.912,
+     "words": [
+      {
+       "w": "Before",
+       "start": 74.745,
+       "end": 75.252
+      },
+      {
+       "w": "dawn,",
+       "start": 75.252,
+       "end": 75.623
+      },
+      {
+       "w": "he",
+       "start": 75.911,
+       "end": 76.063
+      },
+      {
+       "w": "called",
+       "start": 76.063,
+       "end": 76.39
+      },
+      {
+       "w": "his",
+       "start": 76.39,
+       "end": 76.586
+      },
+      {
+       "w": "mother.",
+       "start": 76.586,
+       "end": 76.912
+      }
+     ]
+    },
+    {
+     "text": "Twice.",
+     "start": 77.979,
+     "end": 78.611,
+     "words": [
+      {
+       "w": "Twice.",
+       "start": 77.979,
+       "end": 78.611
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "bundyfinal/vo/line12.mp3",
+   "start": 79.311,
+   "dur": 4.885,
+   "sentences": [
+    {
+     "text": "At the end of the second call, she told him, you'll always be my precious son.",
+     "start": 79.311,
+     "end": 84.196,
+     "words": [
+      {
+       "w": "At",
+       "start": 79.311,
+       "end": 79.466
+      },
+      {
+       "w": "the",
+       "start": 79.466,
+       "end": 79.664
+      },
+      {
+       "w": "end",
+       "start": 79.664,
+       "end": 79.862
+      },
+      {
+       "w": "of",
+       "start": 79.862,
+       "end": 80.017
+      },
+      {
+       "w": "the",
+       "start": 80.017,
+       "end": 80.215
+      },
+      {
+       "w": "second",
+       "start": 80.215,
+       "end": 80.546
+      },
+      {
+       "w": "call,",
+       "start": 80.546,
+       "end": 80.788
+      },
+      {
+       "w": "she",
+       "start": 80.958,
+       "end": 81.175
+      },
+      {
+       "w": "told",
+       "start": 81.175,
+       "end": 81.44
+      },
+      {
+       "w": "him,",
+       "start": 81.44,
+       "end": 81.657
+      },
+      {
+       "w": "you'll",
+       "start": 82.226,
+       "end": 82.592
+      },
+      {
+       "w": "always",
+       "start": 82.592,
+       "end": 83.014
+      },
+      {
+       "w": "be",
+       "start": 83.014,
+       "end": 83.211
+      },
+      {
+       "w": "my",
+       "start": 83.211,
+       "end": 83.408
+      },
+      {
+       "w": "precious",
+       "start": 83.408,
+       "end": 83.943
+      },
+      {
+       "w": "son.",
+       "start": 83.943,
+       "end": 84.196
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "bundyfinal/vo/line13.mp3",
+   "start": 84.896,
+   "dur": 8.568,
+   "sentences": [
+    {
+     "text": "Then came his last meal.",
+     "start": 84.896,
+     "end": 86.448,
+     "words": [
+      {
+       "w": "Then",
+       "start": 84.896,
+       "end": 85.218
+      },
+      {
+       "w": "came",
+       "start": 85.218,
+       "end": 85.54
+      },
+      {
+       "w": "his",
+       "start": 85.54,
+       "end": 85.804
+      },
+      {
+       "w": "last",
+       "start": 85.804,
+       "end": 86.126
+      },
+      {
+       "w": "meal.",
+       "start": 86.126,
+       "end": 86.448
+      }
+     ]
+    },
+    {
+     "text": "He never asked for anything special, so they brought the standard.",
+     "start": 87.001,
+     "end": 90.197,
+     "words": [
+      {
+       "w": "He",
+       "start": 87.001,
+       "end": 87.16
+      },
+      {
+       "w": "never",
+       "start": 87.16,
+       "end": 87.455
+      },
+      {
+       "w": "asked",
+       "start": 87.455,
+       "end": 87.749
+      },
+      {
+       "w": "for",
+       "start": 87.749,
+       "end": 87.953
+      },
+      {
+       "w": "anything",
+       "start": 87.953,
+       "end": 88.384
+      },
+      {
+       "w": "special,",
+       "start": 88.384,
+       "end": 88.769
+      },
+      {
+       "w": "so",
+       "start": 88.769,
+       "end": 88.928
+      },
+      {
+       "w": "they",
+       "start": 88.928,
+       "end": 89.177
+      },
+      {
+       "w": "brought",
+       "start": 89.177,
+       "end": 89.562
+      },
+      {
+       "w": "the",
+       "start": 89.562,
+       "end": 89.766
+      },
+      {
+       "w": "standard.",
+       "start": 89.766,
+       "end": 90.197
+      }
+     ]
+    },
+    {
+     "text": "Steak, eggs, hash browns, and toast.",
+     "start": 90.586,
+     "end": 93.464,
+     "words": [
+      {
+       "w": "Steak,",
+       "start": 90.586,
+       "end": 91.02
+      },
+      {
+       "w": "eggs,",
+       "start": 91.313,
+       "end": 91.745
+      },
+      {
+       "w": "hash",
+       "start": 91.932,
+       "end": 92.208
+      },
+      {
+       "w": "browns,",
+       "start": 92.208,
+       "end": 92.585
+      },
+      {
+       "w": "and",
+       "start": 92.585,
+       "end": 92.945
+      },
+      {
+       "w": "toast.",
+       "start": 92.945,
+       "end": 93.464
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "bundyfinal/vo/line14.mp3",
+   "start": 94.164,
+   "dur": 1.071,
+   "sentences": [
+    {
+     "text": "He didn't touch it.",
+     "start": 94.164,
+     "end": 95.235,
+     "words": [
+      {
+       "w": "He",
+       "start": 94.164,
+       "end": 94.352
+      },
+      {
+       "w": "didn't",
+       "start": 94.352,
+       "end": 94.7
+      },
+      {
+       "w": "touch",
+       "start": 94.7,
+       "end": 95.048
+      },
+      {
+       "w": "it.",
+       "start": 95.048,
+       "end": 95.235
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "bundyfinal/vo/line15.mp3",
+   "start": 95.935,
+   "dur": 10.371,
+   "sentences": [
+    {
+     "text": "Outside, the crowd kept growing.",
+     "start": 95.935,
+     "end": 98.176,
+     "words": [
+      {
+       "w": "Outside,",
+       "start": 95.935,
+       "end": 96.592
+      },
+      {
+       "w": "the",
+       "start": 96.783,
+       "end": 97.034
+      },
+      {
+       "w": "crowd",
+       "start": 97.034,
+       "end": 97.396
+      },
+      {
+       "w": "kept",
+       "start": 97.396,
+       "end": 97.702
+      },
+      {
+       "w": "growing.",
+       "start": 97.702,
+       "end": 98.176
+      }
+     ]
+    },
+    {
+     "text": "People camped in a field across the road.",
+     "start": 98.703,
+     "end": 100.742,
+     "words": [
+      {
+       "w": "People",
+       "start": 98.703,
+       "end": 99.043
+      },
+      {
+       "w": "camped",
+       "start": 99.043,
+       "end": 99.383
+      },
+      {
+       "w": "in",
+       "start": 99.383,
+       "end": 99.541
+      },
+      {
+       "w": "a",
+       "start": 99.541,
+       "end": 99.654
+      },
+      {
+       "w": "field",
+       "start": 99.654,
+       "end": 99.949
+      },
+      {
+       "w": "across",
+       "start": 99.949,
+       "end": 100.289
+      },
+      {
+       "w": "the",
+       "start": 100.289,
+       "end": 100.493
+      },
+      {
+       "w": "road.",
+       "start": 100.493,
+       "end": 100.742
+      }
+     ]
+    },
+    {
+     "text": "Some wore shirts that said burn Bundy burn.",
+     "start": 101.188,
+     "end": 104.17,
+     "words": [
+      {
+       "w": "Some",
+       "start": 101.188,
+       "end": 101.537
+      },
+      {
+       "w": "wore",
+       "start": 101.537,
+       "end": 101.886
+      },
+      {
+       "w": "shirts",
+       "start": 101.886,
+       "end": 102.361
+      },
+      {
+       "w": "that",
+       "start": 102.361,
+       "end": 102.71
+      },
+      {
+       "w": "said",
+       "start": 102.71,
+       "end": 103.059
+      },
+      {
+       "w": "burn",
+       "start": 103.059,
+       "end": 103.408
+      },
+      {
+       "w": "Bundy",
+       "start": 103.408,
+       "end": 103.821
+      },
+      {
+       "w": "burn.",
+       "start": 103.821,
+       "end": 104.17
+      }
+     ]
+    },
+    {
+     "text": "Some banged frying pans.",
+     "start": 104.633,
+     "end": 106.306,
+     "words": [
+      {
+       "w": "Some",
+       "start": 104.633,
+       "end": 104.987
+      },
+      {
+       "w": "banged",
+       "start": 104.987,
+       "end": 105.469
+      },
+      {
+       "w": "frying",
+       "start": 105.469,
+       "end": 105.952
+      },
+      {
+       "w": "pans.",
+       "start": 105.952,
+       "end": 106.306
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "bundyfinal/vo/line16.mp3",
+   "start": 107.006,
+   "dur": 3.082,
+   "sentences": [
+    {
+     "text": "A few minutes before seven, the guards came for him.",
+     "start": 107.006,
+     "end": 110.088,
+     "words": [
+      {
+       "w": "A",
+       "start": 107.006,
+       "end": 107.139
+      },
+      {
+       "w": "few",
+       "start": 107.139,
+       "end": 107.378
+      },
+      {
+       "w": "minutes",
+       "start": 107.378,
+       "end": 107.831
+      },
+      {
+       "w": "before",
+       "start": 107.831,
+       "end": 108.23
+      },
+      {
+       "w": "seven,",
+       "start": 108.23,
+       "end": 108.576
+      },
+      {
+       "w": "the",
+       "start": 108.833,
+       "end": 109.046
+      },
+      {
+       "w": "guards",
+       "start": 109.046,
+       "end": 109.401
+      },
+      {
+       "w": "came",
+       "start": 109.401,
+       "end": 109.662
+      },
+      {
+       "w": "for",
+       "start": 109.662,
+       "end": 109.875
+      },
+      {
+       "w": "him.",
+       "start": 109.875,
+       "end": 110.088
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "bundyfinal/vo/line17.mp3",
+   "start": 110.788,
+   "dur": 5.538,
+   "sentences": [
+    {
+     "text": "He was led into the execution chamber.",
+     "start": 110.788,
+     "end": 112.905,
+     "words": [
+      {
+       "w": "He",
+       "start": 110.788,
+       "end": 110.967
+      },
+      {
+       "w": "was",
+       "start": 110.967,
+       "end": 111.196
+      },
+      {
+       "w": "led",
+       "start": 111.196,
+       "end": 111.426
+      },
+      {
+       "w": "into",
+       "start": 111.426,
+       "end": 111.706
+      },
+      {
+       "w": "the",
+       "start": 111.706,
+       "end": 111.936
+      },
+      {
+       "w": "execution",
+       "start": 111.936,
+       "end": 112.472
+      },
+      {
+       "w": "chamber.",
+       "start": 112.472,
+       "end": 112.905
+      }
+     ]
+    },
+    {
+     "text": "Behind the glass sat 42 witnesses.",
+     "start": 113.555,
+     "end": 116.326,
+     "words": [
+      {
+       "w": "Behind",
+       "start": 113.555,
+       "end": 114.039
+      },
+      {
+       "w": "the",
+       "start": 114.039,
+       "end": 114.329
+      },
+      {
+       "w": "glass",
+       "start": 114.329,
+       "end": 114.748
+      },
+      {
+       "w": "sat",
+       "start": 114.748,
+       "end": 115.037
+      },
+      {
+       "w": "42",
+       "start": 115.037,
+       "end": 115.65
+      },
+      {
+       "w": "witnesses.",
+       "start": 115.65,
+       "end": 116.326
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "bundyfinal/vo/line18.mp3",
+   "start": 117.026,
+   "dur": 3.344,
+   "sentences": [
+    {
+     "text": "The superintendent asked if he had any last words.",
+     "start": 117.026,
+     "end": 120.139,
+     "words": [
+      {
+       "w": "The",
+       "start": 117.026,
+       "end": 117.283
+      },
+      {
+       "w": "superintendent",
+       "start": 117.283,
+       "end": 118.168
+      },
+      {
+       "w": "asked",
+       "start": 118.168,
+       "end": 118.54
+      },
+      {
+       "w": "if",
+       "start": 118.54,
+       "end": 118.739
+      },
+      {
+       "w": "he",
+       "start": 118.739,
+       "end": 118.939
+      },
+      {
+       "w": "had",
+       "start": 118.939,
+       "end": 119.196
+      },
+      {
+       "w": "any",
+       "start": 119.196,
+       "end": 119.453
+      },
+      {
+       "w": "last",
+       "start": 119.453,
+       "end": 119.767
+      },
+      {
+       "w": "words.",
+       "start": 119.767,
+       "end": 120.139
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "bundyfinal/vo/line19.mp3",
+   "start": 121.07,
+   "dur": 8.438,
+   "sentences": [
+    {
+     "text": "He hesitated.",
+     "start": 121.07,
+     "end": 121.899,
+     "words": [
+      {
+       "w": "He",
+       "start": 121.07,
+       "end": 121.277
+      },
+      {
+       "w": "hesitated.",
+       "start": 121.277,
+       "end": 121.899
+      }
+     ]
+    },
+    {
+     "text": "Then he turned to his lawyer and his minister.",
+     "start": 122.516,
+     "end": 124.943,
+     "words": [
+      {
+       "w": "Then",
+       "start": 122.516,
+       "end": 122.78
+      },
+      {
+       "w": "he",
+       "start": 122.78,
+       "end": 122.949
+      },
+      {
+       "w": "turned",
+       "start": 122.949,
+       "end": 123.309
+      },
+      {
+       "w": "to",
+       "start": 123.309,
+       "end": 123.477
+      },
+      {
+       "w": "his",
+       "start": 123.477,
+       "end": 123.694
+      },
+      {
+       "w": "lawyer",
+       "start": 123.694,
+       "end": 124.054
+      },
+      {
+       "w": "and",
+       "start": 124.054,
+       "end": 124.27
+      },
+      {
+       "w": "his",
+       "start": 124.27,
+       "end": 124.487
+      },
+      {
+       "w": "minister.",
+       "start": 124.487,
+       "end": 124.943
+      }
+     ]
+    },
+    {
+     "text": "Jim and Fred, I'd like you to give my love to my family and friends.",
+     "start": 125.514,
+     "end": 129.508,
+     "words": [
+      {
+       "w": "Jim",
+       "start": 125.514,
+       "end": 125.774
+      },
+      {
+       "w": "and",
+       "start": 125.774,
+       "end": 126.034
+      },
+      {
+       "w": "Fred,",
+       "start": 126.034,
+       "end": 126.352
+      },
+      {
+       "w": "I'd",
+       "start": 126.942,
+       "end": 127.095
+      },
+      {
+       "w": "like",
+       "start": 127.095,
+       "end": 127.334
+      },
+      {
+       "w": "you",
+       "start": 127.334,
+       "end": 127.529
+      },
+      {
+       "w": "to",
+       "start": 127.529,
+       "end": 127.682
+      },
+      {
+       "w": "give",
+       "start": 127.682,
+       "end": 127.921
+      },
+      {
+       "w": "my",
+       "start": 127.921,
+       "end": 128.073
+      },
+      {
+       "w": "love",
+       "start": 128.073,
+       "end": 128.312
+      },
+      {
+       "w": "to",
+       "start": 128.312,
+       "end": 128.464
+      },
+      {
+       "w": "my",
+       "start": 128.464,
+       "end": 128.616
+      },
+      {
+       "w": "family",
+       "start": 128.616,
+       "end": 128.942
+      },
+      {
+       "w": "and",
+       "start": 128.942,
+       "end": 129.138
+      },
+      {
+       "w": "friends.",
+       "start": 129.138,
+       "end": 129.508
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "bundyfinal/vo/line20.mp3",
+   "start": 130.208,
+   "dur": 3.971,
+   "sentences": [
+    {
+     "text": "At 7:16 that morning, Ted Bundy was pronounced dead.",
+     "start": 130.208,
+     "end": 134.178,
+     "words": [
+      {
+       "w": "At",
+       "start": 130.208,
+       "end": 130.396
+      },
+      {
+       "w": "7:16",
+       "start": 130.396,
+       "end": 131.122
+      },
+      {
+       "w": "that",
+       "start": 131.122,
+       "end": 131.418
+      },
+      {
+       "w": "morning,",
+       "start": 131.418,
+       "end": 131.875
+      },
+      {
+       "w": "Ted",
+       "start": 132.278,
+       "end": 132.541
+      },
+      {
+       "w": "Bundy",
+       "start": 132.541,
+       "end": 132.921
+      },
+      {
+       "w": "was",
+       "start": 132.921,
+       "end": 133.184
+      },
+      {
+       "w": "pronounced",
+       "start": 133.184,
+       "end": 133.857
+      },
+      {
+       "w": "dead.",
+       "start": 133.857,
+       "end": 134.178
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "bundyfinal/vo/line21.mp3",
+   "start": 134.878,
+   "dur": 8.098,
+   "sentences": [
+    {
+     "text": "Outside, someone waved a scarf from the prison door.",
+     "start": 134.878,
+     "end": 138.054,
+     "words": [
+      {
+       "w": "Outside,",
+       "start": 134.878,
+       "end": 135.521
+      },
+      {
+       "w": "someone",
+       "start": 135.763,
+       "end": 136.177
+      },
+      {
+       "w": "waved",
+       "start": 136.177,
+       "end": 136.494
+      },
+      {
+       "w": "a",
+       "start": 136.494,
+       "end": 136.616
+      },
+      {
+       "w": "scarf",
+       "start": 136.616,
+       "end": 136.933
+      },
+      {
+       "w": "from",
+       "start": 136.933,
+       "end": 137.201
+      },
+      {
+       "w": "the",
+       "start": 137.201,
+       "end": 137.421
+      },
+      {
+       "w": "prison",
+       "start": 137.421,
+       "end": 137.786
+      },
+      {
+       "w": "door.",
+       "start": 137.786,
+       "end": 138.054
+      }
+     ]
+    },
+    {
+     "text": "And the crowd erupted.",
+     "start": 138.479,
+     "end": 140.106,
+     "words": [
+      {
+       "w": "And",
+       "start": 138.479,
+       "end": 138.784
+      },
+      {
+       "w": "the",
+       "start": 138.784,
+       "end": 139.089
+      },
+      {
+       "w": "crowd",
+       "start": 139.089,
+       "end": 139.53
+      },
+      {
+       "w": "erupted.",
+       "start": 139.53,
+       "end": 140.106
+      }
+     ]
+    },
+    {
+     "text": "Fireworks went up into the morning sky.",
+     "start": 140.448,
+     "end": 142.976,
+     "words": [
+      {
+       "w": "Fireworks",
+       "start": 140.448,
+       "end": 141.073
+      },
+      {
+       "w": "went",
+       "start": 141.073,
+       "end": 141.4
+      },
+      {
+       "w": "up",
+       "start": 141.4,
+       "end": 141.608
+      },
+      {
+       "w": "into",
+       "start": 141.608,
+       "end": 141.935
+      },
+      {
+       "w": "the",
+       "start": 141.935,
+       "end": 142.203
+      },
+      {
+       "w": "morning",
+       "start": 142.203,
+       "end": 142.708
+      },
+      {
+       "w": "sky.",
+       "start": 142.708,
+       "end": 142.976
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "file": "bundyfinal/vo/line22.mp3",
+   "start": 143.676,
+   "dur": 5.956,
+   "sentences": [
+    {
+     "text": "For the families of the women he killed, a nightmare that lasted fifteen years was finally over.",
+     "start": 143.676,
+     "end": 149.632,
+     "words": [
+      {
+       "w": "For",
+       "start": 143.676,
+       "end": 143.935
+      },
+      {
+       "w": "the",
+       "start": 143.935,
+       "end": 144.194
+      },
+      {
+       "w": "families",
+       "start": 144.194,
+       "end": 144.741
+      },
+      {
+       "w": "of",
+       "start": 144.741,
+       "end": 144.942
+      },
+      {
+       "w": "the",
+       "start": 144.942,
+       "end": 145.201
+      },
+      {
+       "w": "women",
+       "start": 145.201,
+       "end": 145.575
+      },
+      {
+       "w": "he",
+       "start": 145.575,
+       "end": 145.777
+      },
+      {
+       "w": "killed,",
+       "start": 145.777,
+       "end": 146.208
+      },
+      {
+       "w": "a",
+       "start": 146.208,
+       "end": 146.352
+      },
+      {
+       "w": "nightmare",
+       "start": 146.352,
+       "end": 146.956
+      },
+      {
+       "w": "that",
+       "start": 146.956,
+       "end": 147.273
+      },
+      {
+       "w": "lasted",
+       "start": 147.273,
+       "end": 147.704
+      },
+      {
+       "w": "fifteen",
+       "start": 147.704,
+       "end": 148.193
+      },
+      {
+       "w": "years",
+       "start": 148.193,
+       "end": 148.567
+      },
+      {
+       "w": "was",
+       "start": 148.567,
+       "end": 148.826
+      },
+      {
+       "w": "finally",
+       "start": 148.826,
+       "end": 149.316
+      },
+      {
+       "w": "over.",
+       "start": 149.316,
+       "end": 149.632
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "file": "bundyfinal/vo/line23.mp3",
+   "start": 150.332,
+   "dur": 6.87,
+   "sentences": [
+    {
+     "text": "He spent his final days trying to buy more time.",
+     "start": 150.332,
+     "end": 153.201,
+     "words": [
+      {
+       "w": "He",
+       "start": 150.332,
+       "end": 150.521
+      },
+      {
+       "w": "spent",
+       "start": 150.521,
+       "end": 150.873
+      },
+      {
+       "w": "his",
+       "start": 150.873,
+       "end": 151.117
+      },
+      {
+       "w": "final",
+       "start": 151.117,
+       "end": 151.469
+      },
+      {
+       "w": "days",
+       "start": 151.469,
+       "end": 151.766
+      },
+      {
+       "w": "trying",
+       "start": 151.766,
+       "end": 152.172
+      },
+      {
+       "w": "to",
+       "start": 152.172,
+       "end": 152.362
+      },
+      {
+       "w": "buy",
+       "start": 152.362,
+       "end": 152.605
+      },
+      {
+       "w": "more",
+       "start": 152.605,
+       "end": 152.903
+      },
+      {
+       "w": "time.",
+       "start": 152.903,
+       "end": 153.201
+      }
+     ]
+    },
+    {
+     "text": "In the end, time was the one thing he could not escape.",
+     "start": 153.76,
+     "end": 157.202,
+     "words": [
+      {
+       "w": "In",
+       "start": 153.76,
+       "end": 153.939
+      },
+      {
+       "w": "the",
+       "start": 153.939,
+       "end": 154.168
+      },
+      {
+       "w": "end,",
+       "start": 154.168,
+       "end": 154.397
+      },
+      {
+       "w": "time",
+       "start": 154.73,
+       "end": 155.016
+      },
+      {
+       "w": "was",
+       "start": 155.016,
+       "end": 155.251
+      },
+      {
+       "w": "the",
+       "start": 155.251,
+       "end": 155.485
+      },
+      {
+       "w": "one",
+       "start": 155.485,
+       "end": 155.719
+      },
+      {
+       "w": "thing",
+       "start": 155.719,
+       "end": 156.057
+      },
+      {
+       "w": "he",
+       "start": 156.057,
+       "end": 156.239
+      },
+      {
+       "w": "could",
+       "start": 156.239,
+       "end": 156.578
+      },
+      {
+       "w": "not",
+       "start": 156.578,
+       "end": 156.812
+      },
+      {
+       "w": "escape.",
+       "start": 156.812,
+       "end": 157.202
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "file": "bundyfinal/vo/line24.mp3",
+   "start": 157.902,
+   "dur": 9.3,
+   "sentences": [
+    {
+     "text": "Was that justice?",
+     "start": 157.902,
+     "end": 159.014,
+     "words": [
+      {
+       "w": "Was",
+       "start": 157.902,
+       "end": 158.173
+      },
+      {
+       "w": "that",
+       "start": 158.173,
+       "end": 158.503
+      },
+      {
+       "w": "justice?",
+       "start": 158.503,
+       "end": 159.014
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 159.464,
+     "end": 160.462,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 159.464,
+       "end": 159.671
+      },
+      {
+       "w": "me",
+       "start": 159.671,
+       "end": 159.803
+      },
+      {
+       "w": "in",
+       "start": 159.803,
+       "end": 159.935
+      },
+      {
+       "w": "the",
+       "start": 159.935,
+       "end": 160.104
+      },
+      {
+       "w": "comments.",
+       "start": 160.104,
+       "end": 160.462
+      }
+     ]
+    },
+    {
+     "text": "Then watch ESCAPED number five, how he escaped twice.",
+     "start": 160.849,
+     "end": 164.73,
+     "words": [
+      {
+       "w": "Then",
+       "start": 160.849,
+       "end": 161.195
+      },
+      {
+       "w": "watch",
+       "start": 161.195,
+       "end": 161.603
+      },
+      {
+       "w": "ESCAPED",
+       "start": 161.603,
+       "end": 162.137
+      },
+      {
+       "w": "number",
+       "start": 162.137,
+       "end": 162.609
+      },
+      {
+       "w": "five,",
+       "start": 162.609,
+       "end": 162.954
+      },
+      {
+       "w": "how",
+       "start": 163.285,
+       "end": 163.568
+      },
+      {
+       "w": "he",
+       "start": 163.568,
+       "end": 163.788
+      },
+      {
+       "w": "escaped",
+       "start": 163.788,
+       "end": 164.322
+      },
+      {
+       "w": "twice.",
+       "start": 164.322,
+       "end": 164.73
+      }
+     ]
+    },
+    {
+     "text": "And follow for more final hours.",
+     "start": 165.08,
+     "end": 167.202,
+     "words": [
+      {
+       "w": "And",
+       "start": 165.08,
+       "end": 165.353
+      },
+      {
+       "w": "follow",
+       "start": 165.353,
+       "end": 165.808
+      },
+      {
+       "w": "for",
+       "start": 165.808,
+       "end": 166.081
+      },
+      {
+       "w": "more",
+       "start": 166.081,
+       "end": 166.414
+      },
+      {
+       "w": "final",
+       "start": 166.414,
+       "end": 166.808
+      },
+      {
+       "w": "hours.",
+       "start": 166.808,
+       "end": 167.202
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

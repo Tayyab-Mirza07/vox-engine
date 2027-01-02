@@ -1,0 +1,2538 @@
+{
+ "total": 159.452,
+ "lines": [
+  {
+   "index": 0,
+   "file": "hitler/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 6.034,
+   "sentences": [
+    {
+     "text": "He never won a majority.",
+     "start": 0.25,
+     "end": 1.716,
+     "words": [
+      {
+       "w": "He",
+       "start": 0.25,
+       "end": 0.444
+      },
+      {
+       "w": "never",
+       "start": 0.444,
+       "end": 0.803
+      },
+      {
+       "w": "won",
+       "start": 0.803,
+       "end": 1.052
+      },
+      {
+       "w": "a",
+       "start": 1.052,
+       "end": 1.19
+      },
+      {
+       "w": "majority.",
+       "start": 1.19,
+       "end": 1.716
+      }
+     ]
+    },
+    {
+     "text": "Yet in less than two months, Adolf Hitler took control of Germany.",
+     "start": 1.935,
+     "end": 6.052,
+     "words": [
+      {
+       "w": "Yet",
+       "start": 1.935,
+       "end": 2.187
+      },
+      {
+       "w": "in",
+       "start": 2.187,
+       "end": 2.383
+      },
+      {
+       "w": "less",
+       "start": 2.383,
+       "end": 2.691
+      },
+      {
+       "w": "than",
+       "start": 2.691,
+       "end": 2.999
+      },
+      {
+       "w": "two",
+       "start": 2.999,
+       "end": 3.252
+      },
+      {
+       "w": "months,",
+       "start": 3.252,
+       "end": 3.672
+      },
+      {
+       "w": "Adolf",
+       "start": 3.91,
+       "end": 4.258
+      },
+      {
+       "w": "Hitler",
+       "start": 4.258,
+       "end": 4.66
+      },
+      {
+       "w": "took",
+       "start": 4.66,
+       "end": 4.954
+      },
+      {
+       "w": "control",
+       "start": 4.954,
+       "end": 5.409
+      },
+      {
+       "w": "of",
+       "start": 5.409,
+       "end": 5.597
+      },
+      {
+       "w": "Germany.",
+       "start": 5.597,
+       "end": 6.052
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "hitler/vo/line1.mp3",
+   "start": 6.404,
+   "dur": 8.02,
+   "sentences": [
+    {
+     "text": "And the strangest part?",
+     "start": 6.404,
+     "end": 7.576,
+     "words": [
+      {
+       "w": "And",
+       "start": 6.404,
+       "end": 6.615
+      },
+      {
+       "w": "the",
+       "start": 6.615,
+       "end": 6.826
+      },
+      {
+       "w": "strangest",
+       "start": 6.826,
+       "end": 7.318
+      },
+      {
+       "w": "part?",
+       "start": 7.318,
+       "end": 7.576
+      }
+     ]
+    },
+    {
+     "text": "Germany's own parliament voted to give him that power.",
+     "start": 7.797,
+     "end": 11.136,
+     "words": [
+      {
+       "w": "Germany's",
+       "start": 7.797,
+       "end": 8.349
+      },
+      {
+       "w": "own",
+       "start": 8.349,
+       "end": 8.61
+      },
+      {
+       "w": "parliament",
+       "start": 8.61,
+       "end": 9.278
+      },
+      {
+       "w": "voted",
+       "start": 9.278,
+       "end": 9.655
+      },
+      {
+       "w": "to",
+       "start": 9.655,
+       "end": 9.859
+      },
+      {
+       "w": "give",
+       "start": 9.859,
+       "end": 10.178
+      },
+      {
+       "w": "him",
+       "start": 10.178,
+       "end": 10.439
+      },
+      {
+       "w": "that",
+       "start": 10.439,
+       "end": 10.759
+      },
+      {
+       "w": "power.",
+       "start": 10.759,
+       "end": 11.136
+      }
+     ]
+    },
+    {
+     "text": "How does a democracy vote itself away?",
+     "start": 11.37,
+     "end": 14.21,
+     "words": [
+      {
+       "w": "How",
+       "start": 11.37,
+       "end": 11.678
+      },
+      {
+       "w": "does",
+       "start": 11.678,
+       "end": 12.055
+      },
+      {
+       "w": "a",
+       "start": 12.055,
+       "end": 12.226
+      },
+      {
+       "w": "democracy",
+       "start": 12.226,
+       "end": 12.944
+      },
+      {
+       "w": "vote",
+       "start": 12.944,
+       "end": 13.321
+      },
+      {
+       "w": "itself",
+       "start": 13.321,
+       "end": 13.834
+      },
+      {
+       "w": "away?",
+       "start": 13.834,
+       "end": 14.21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "hitler/vo/line2.mp3",
+   "start": 14.544,
+   "dur": 8.908,
+   "sentences": [
+    {
+     "text": "Ten years earlier, in 1923, he tried to seize power by force, in a Munich beer hall.",
+     "start": 14.544,
+     "end": 20.651,
+     "words": [
+      {
+       "w": "Ten",
+       "start": 14.544,
+       "end": 14.806
+      },
+      {
+       "w": "years",
+       "start": 14.806,
+       "end": 15.184
+      },
+      {
+       "w": "earlier,",
+       "start": 15.184,
+       "end": 15.678
+      },
+      {
+       "w": "in",
+       "start": 15.871,
+       "end": 16.346
+      },
+      {
+       "w": "1923,",
+       "start": 16.346,
+       "end": 17.092
+      },
+      {
+       "w": "he",
+       "start": 17.302,
+       "end": 17.463
+      },
+      {
+       "w": "tried",
+       "start": 17.463,
+       "end": 17.762
+      },
+      {
+       "w": "to",
+       "start": 17.762,
+       "end": 17.923
+      },
+      {
+       "w": "seize",
+       "start": 17.923,
+       "end": 18.221
+      },
+      {
+       "w": "power",
+       "start": 18.221,
+       "end": 18.52
+      },
+      {
+       "w": "by",
+       "start": 18.52,
+       "end": 18.681
+      },
+      {
+       "w": "force,",
+       "start": 18.681,
+       "end": 18.979
+      },
+      {
+       "w": "in",
+       "start": 18.979,
+       "end": 19.218
+      },
+      {
+       "w": "a",
+       "start": 19.218,
+       "end": 19.389
+      },
+      {
+       "w": "Munich",
+       "start": 19.389,
+       "end": 19.901
+      },
+      {
+       "w": "beer",
+       "start": 19.901,
+       "end": 20.276
+      },
+      {
+       "w": "hall.",
+       "start": 20.276,
+       "end": 20.651
+      }
+     ]
+    },
+    {
+     "text": "It failed in a day.",
+     "start": 20.857,
+     "end": 22.158,
+     "words": [
+      {
+       "w": "It",
+       "start": 20.857,
+       "end": 21.069
+      },
+      {
+       "w": "failed",
+       "start": 21.069,
+       "end": 21.523
+      },
+      {
+       "w": "in",
+       "start": 21.523,
+       "end": 21.734
+      },
+      {
+       "w": "a",
+       "start": 21.734,
+       "end": 21.886
+      },
+      {
+       "w": "day.",
+       "start": 21.886,
+       "end": 22.158
+      }
+     ]
+    },
+    {
+     "text": "He went to prison.",
+     "start": 22.37,
+     "end": 23.197,
+     "words": [
+      {
+       "w": "He",
+       "start": 22.37,
+       "end": 22.514
+      },
+      {
+       "w": "went",
+       "start": 22.514,
+       "end": 22.742
+      },
+      {
+       "w": "to",
+       "start": 22.742,
+       "end": 22.887
+      },
+      {
+       "w": "prison.",
+       "start": 22.887,
+       "end": 23.197
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "hitler/vo/line3.mp3",
+   "start": 23.572,
+   "dur": 5.669,
+   "sentences": [
+    {
+     "text": "In his cell, he made a decision.",
+     "start": 23.572,
+     "end": 25.625,
+     "words": [
+      {
+       "w": "In",
+       "start": 23.572,
+       "end": 23.795
+      },
+      {
+       "w": "his",
+       "start": 23.795,
+       "end": 24.083
+      },
+      {
+       "w": "cell,",
+       "start": 24.083,
+       "end": 24.434
+      },
+      {
+       "w": "he",
+       "start": 24.656,
+       "end": 24.817
+      },
+      {
+       "w": "made",
+       "start": 24.817,
+       "end": 25.071
+      },
+      {
+       "w": "a",
+       "start": 25.071,
+       "end": 25.186
+      },
+      {
+       "w": "decision.",
+       "start": 25.186,
+       "end": 25.625
+      }
+     ]
+    },
+    {
+     "text": "Next time, he would not break the law.",
+     "start": 25.832,
+     "end": 28.001,
+     "words": [
+      {
+       "w": "Next",
+       "start": 25.832,
+       "end": 26.188
+      },
+      {
+       "w": "time,",
+       "start": 26.188,
+       "end": 26.545
+      },
+      {
+       "w": "he",
+       "start": 26.78,
+       "end": 26.922
+      },
+      {
+       "w": "would",
+       "start": 26.922,
+       "end": 27.187
+      },
+      {
+       "w": "not",
+       "start": 27.187,
+       "end": 27.37
+      },
+      {
+       "w": "break",
+       "start": 27.37,
+       "end": 27.635
+      },
+      {
+       "w": "the",
+       "start": 27.635,
+       "end": 27.818
+      },
+      {
+       "w": "law.",
+       "start": 27.818,
+       "end": 28.001
+      }
+     ]
+    },
+    {
+     "text": "He would use it.",
+     "start": 28.216,
+     "end": 29.24,
+     "words": [
+      {
+       "w": "He",
+       "start": 28.216,
+       "end": 28.415
+      },
+      {
+       "w": "would",
+       "start": 28.415,
+       "end": 28.785
+      },
+      {
+       "w": "use",
+       "start": 28.785,
+       "end": 29.041
+      },
+      {
+       "w": "it.",
+       "start": 29.041,
+       "end": 29.24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "hitler/vo/line4.mp3",
+   "start": 29.36,
+   "dur": 10.188,
+   "sentences": [
+    {
+     "text": "By 1932, Germany was desperate.",
+     "start": 29.36,
+     "end": 32.427,
+     "words": [
+      {
+       "w": "By",
+       "start": 29.36,
+       "end": 29.586
+      },
+      {
+       "w": "1932,",
+       "start": 29.586,
+       "end": 30.782
+      },
+      {
+       "w": "Germany",
+       "start": 30.966,
+       "end": 31.495
+      },
+      {
+       "w": "was",
+       "start": 31.495,
+       "end": 31.774
+      },
+      {
+       "w": "desperate.",
+       "start": 31.774,
+       "end": 32.427
+      }
+     ]
+    },
+    {
+     "text": "Six million people out of work, fights in the streets every week.",
+     "start": 32.665,
+     "end": 36.715,
+     "words": [
+      {
+       "w": "Six",
+       "start": 32.665,
+       "end": 32.932
+      },
+      {
+       "w": "million",
+       "start": 32.932,
+       "end": 33.438
+      },
+      {
+       "w": "people",
+       "start": 33.438,
+       "end": 33.884
+      },
+      {
+       "w": "out",
+       "start": 33.884,
+       "end": 34.151
+      },
+      {
+       "w": "of",
+       "start": 34.151,
+       "end": 34.359
+      },
+      {
+       "w": "work,",
+       "start": 34.359,
+       "end": 34.686
+      },
+      {
+       "w": "fights",
+       "start": 34.908,
+       "end": 35.285
+      },
+      {
+       "w": "in",
+       "start": 35.285,
+       "end": 35.46
+      },
+      {
+       "w": "the",
+       "start": 35.46,
+       "end": 35.686
+      },
+      {
+       "w": "streets",
+       "start": 35.686,
+       "end": 36.113
+      },
+      {
+       "w": "every",
+       "start": 36.113,
+       "end": 36.439
+      },
+      {
+       "w": "week.",
+       "start": 36.439,
+       "end": 36.715
+      }
+     ]
+    },
+    {
+     "text": "His party grew into the biggest in parliament.",
+     "start": 36.921,
+     "end": 39.298,
+     "words": [
+      {
+       "w": "His",
+       "start": 36.921,
+       "end": 37.135
+      },
+      {
+       "w": "party",
+       "start": 37.135,
+       "end": 37.444
+      },
+      {
+       "w": "grew",
+       "start": 37.444,
+       "end": 37.705
+      },
+      {
+       "w": "into",
+       "start": 37.705,
+       "end": 37.966
+      },
+      {
+       "w": "the",
+       "start": 37.966,
+       "end": 38.18
+      },
+      {
+       "w": "biggest",
+       "start": 38.18,
+       "end": 38.584
+      },
+      {
+       "w": "in",
+       "start": 38.584,
+       "end": 38.751
+      },
+      {
+       "w": "parliament.",
+       "start": 38.751,
+       "end": 39.298
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "hitler/vo/line5.mp3",
+   "start": 39.668,
+   "dur": 15.673,
+   "sentences": [
+    {
+     "text": "But here is your guess.",
+     "start": 39.668,
+     "end": 40.898,
+     "words": [
+      {
+       "w": "But",
+       "start": 39.668,
+       "end": 39.885
+      },
+      {
+       "w": "here",
+       "start": 39.885,
+       "end": 40.15
+      },
+      {
+       "w": "is",
+       "start": 40.15,
+       "end": 40.319
+      },
+      {
+       "w": "your",
+       "start": 40.319,
+       "end": 40.585
+      },
+      {
+       "w": "guess.",
+       "start": 40.585,
+       "end": 40.898
+      }
+     ]
+    },
+    {
+     "text": "In the last free election, in November 1932, what share of the vote did his party get?",
+     "start": 41.119,
+     "end": 47.371,
+     "words": [
+      {
+       "w": "In",
+       "start": 41.119,
+       "end": 41.295
+      },
+      {
+       "w": "the",
+       "start": 41.295,
+       "end": 41.523
+      },
+      {
+       "w": "last",
+       "start": 41.523,
+       "end": 41.8
+      },
+      {
+       "w": "free",
+       "start": 41.8,
+       "end": 42.078
+      },
+      {
+       "w": "election,",
+       "start": 42.078,
+       "end": 42.557
+      },
+      {
+       "w": "in",
+       "start": 42.74,
+       "end": 42.939
+      },
+      {
+       "w": "November",
+       "start": 42.939,
+       "end": 43.481
+      },
+      {
+       "w": "1932,",
+       "start": 43.481,
+       "end": 44.535
+      },
+      {
+       "w": "what",
+       "start": 44.75,
+       "end": 45.067
+      },
+      {
+       "w": "share",
+       "start": 45.067,
+       "end": 45.442
+      },
+      {
+       "w": "of",
+       "start": 45.442,
+       "end": 45.643
+      },
+      {
+       "w": "the",
+       "start": 45.643,
+       "end": 45.903
+      },
+      {
+       "w": "vote",
+       "start": 45.903,
+       "end": 46.219
+      },
+      {
+       "w": "did",
+       "start": 46.219,
+       "end": 46.479
+      },
+      {
+       "w": "his",
+       "start": 46.479,
+       "end": 46.738
+      },
+      {
+       "w": "party",
+       "start": 46.738,
+       "end": 47.112
+      },
+      {
+       "w": "get?",
+       "start": 47.112,
+       "end": 47.371
+      }
+     ]
+    },
+    {
+     "text": "A, thirty-three percent.",
+     "start": 47.596,
+     "end": 49.325,
+     "words": [
+      {
+       "w": "A,",
+       "start": 47.596,
+       "end": 48.696
+      },
+      {
+       "w": "thirty-three",
+       "start": 48.914,
+       "end": 49.159
+      },
+      {
+       "w": "percent.",
+       "start": 49.159,
+       "end": 49.325
+      }
+     ]
+    },
+    {
+     "text": "B, fifty-one percent.",
+     "start": 49.574,
+     "end": 50.645,
+     "words": [
+      {
+       "w": "B,",
+       "start": 49.574,
+       "end": 49.704
+      },
+      {
+       "w": "fifty-one",
+       "start": 49.704,
+       "end": 50.201
+      },
+      {
+       "w": "percent.",
+       "start": 50.201,
+       "end": 50.645
+      }
+     ]
+    },
+    {
+     "text": "C, seventy percent.",
+     "start": 50.865,
+     "end": 52.454,
+     "words": [
+      {
+       "w": "C,",
+       "start": 50.865,
+       "end": 51.311
+      },
+      {
+       "w": "seventy",
+       "start": 51.511,
+       "end": 51.982
+      },
+      {
+       "w": "percent.",
+       "start": 51.982,
+       "end": 52.454
+      }
+     ]
+    },
+    {
+     "text": "Comment your answer.",
+     "start": 52.665,
+     "end": 53.54,
+     "words": [
+      {
+       "w": "Comment",
+       "start": 52.665,
+       "end": 53.011
+      },
+      {
+       "w": "your",
+       "start": 53.011,
+       "end": 53.235
+      },
+      {
+       "w": "answer.",
+       "start": 53.235,
+       "end": 53.54
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "hitler/vo/line6.mp3",
+   "start": 55.461,
+   "dur": 7.915,
+   "sentences": [
+    {
+     "text": "The answer is A. Just one voter in three.",
+     "start": 55.461,
+     "end": 58.797,
+     "words": [
+      {
+       "w": "The",
+       "start": 55.461,
+       "end": 55.799
+      },
+      {
+       "w": "answer",
+       "start": 55.799,
+       "end": 56.361
+      },
+      {
+       "w": "is",
+       "start": 56.361,
+       "end": 56.623
+      },
+      {
+       "w": "A.",
+       "start": 56.623,
+       "end": 56.811
+      },
+      {
+       "w": "Just",
+       "start": 56.811,
+       "end": 57.223
+      },
+      {
+       "w": "one",
+       "start": 57.223,
+       "end": 57.56
+      },
+      {
+       "w": "voter",
+       "start": 57.56,
+       "end": 58.047
+      },
+      {
+       "w": "in",
+       "start": 58.047,
+       "end": 58.31
+      },
+      {
+       "w": "three.",
+       "start": 58.31,
+       "end": 58.797
+      }
+     ]
+    },
+    {
+     "text": "His party had even lost two million votes.",
+     "start": 59.004,
+     "end": 61.645,
+     "words": [
+      {
+       "w": "His",
+       "start": 59.004,
+       "end": 59.262
+      },
+      {
+       "w": "party",
+       "start": 59.262,
+       "end": 59.636
+      },
+      {
+       "w": "had",
+       "start": 59.636,
+       "end": 59.894
+      },
+      {
+       "w": "even",
+       "start": 59.894,
+       "end": 60.21
+      },
+      {
+       "w": "lost",
+       "start": 60.21,
+       "end": 60.525
+      },
+      {
+       "w": "two",
+       "start": 60.525,
+       "end": 60.784
+      },
+      {
+       "w": "million",
+       "start": 60.784,
+       "end": 61.272
+      },
+      {
+       "w": "votes.",
+       "start": 61.272,
+       "end": 61.645
+      }
+     ]
+    },
+    {
+     "text": "Many thought he was finished.",
+     "start": 61.843,
+     "end": 63.172,
+     "words": [
+      {
+       "w": "Many",
+       "start": 61.843,
+       "end": 62.075
+      },
+      {
+       "w": "thought",
+       "start": 62.075,
+       "end": 62.434
+      },
+      {
+       "w": "he",
+       "start": 62.434,
+       "end": 62.581
+      },
+      {
+       "w": "was",
+       "start": 62.581,
+       "end": 62.771
+      },
+      {
+       "w": "finished.",
+       "start": 62.771,
+       "end": 63.172
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "hitler/vo/line7.mp3",
+   "start": 63.497,
+   "dur": 6.896,
+   "sentences": [
+    {
+     "text": "So who handed him power?",
+     "start": 63.497,
+     "end": 65.241,
+     "words": [
+      {
+       "w": "So",
+       "start": 63.497,
+       "end": 63.727
+      },
+      {
+       "w": "who",
+       "start": 63.727,
+       "end": 64.023
+      },
+      {
+       "w": "handed",
+       "start": 64.023,
+       "end": 64.517
+      },
+      {
+       "w": "him",
+       "start": 64.517,
+       "end": 64.813
+      },
+      {
+       "w": "power?",
+       "start": 64.813,
+       "end": 65.241
+      }
+     ]
+    },
+    {
+     "text": "Not the voters.",
+     "start": 65.467,
+     "end": 66.468,
+     "words": [
+      {
+       "w": "Not",
+       "start": 65.467,
+       "end": 65.74
+      },
+      {
+       "w": "the",
+       "start": 65.74,
+       "end": 66.013
+      },
+      {
+       "w": "voters.",
+       "start": 66.013,
+       "end": 66.468
+      }
+     ]
+    },
+    {
+     "text": "A few old politicians, who believed they could control him.",
+     "start": 66.714,
+     "end": 70.393,
+     "words": [
+      {
+       "w": "A",
+       "start": 66.714,
+       "end": 66.887
+      },
+      {
+       "w": "few",
+       "start": 66.887,
+       "end": 67.199
+      },
+      {
+       "w": "old",
+       "start": 67.199,
+       "end": 67.511
+      },
+      {
+       "w": "politicians,",
+       "start": 67.511,
+       "end": 68.376
+      },
+      {
+       "w": "who",
+       "start": 68.606,
+       "end": 68.812
+      },
+      {
+       "w": "believed",
+       "start": 68.812,
+       "end": 69.247
+      },
+      {
+       "w": "they",
+       "start": 69.247,
+       "end": 69.499
+      },
+      {
+       "w": "could",
+       "start": 69.499,
+       "end": 69.797
+      },
+      {
+       "w": "control",
+       "start": 69.797,
+       "end": 70.187
+      },
+      {
+       "w": "him.",
+       "start": 70.187,
+       "end": 70.393
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "hitler/vo/line8.mp3",
+   "start": 70.513,
+   "dur": 11.598,
+   "sentences": [
+    {
+     "text": "On January 30th, 1933, President Hindenburg, eighty-five years old, made Hitler chancellor.",
+     "start": 70.513,
+     "end": 75.804,
+     "words": [
+      {
+       "w": "On",
+       "start": 70.513,
+       "end": 70.714
+      },
+      {
+       "w": "January",
+       "start": 70.714,
+       "end": 71.203
+      },
+      {
+       "w": "30th,",
+       "start": 71.203,
+       "end": 71.519
+      },
+      {
+       "w": "1933,",
+       "start": 71.519,
+       "end": 71.836
+      },
+      {
+       "w": "President",
+       "start": 71.836,
+       "end": 72.44
+      },
+      {
+       "w": "Hindenburg,",
+       "start": 72.44,
+       "end": 73.101
+      },
+      {
+       "w": "eighty-five",
+       "start": 73.317,
+       "end": 73.872
+      },
+      {
+       "w": "years",
+       "start": 73.872,
+       "end": 74.186
+      },
+      {
+       "w": "old,",
+       "start": 74.186,
+       "end": 74.404
+      },
+      {
+       "w": "made",
+       "start": 74.623,
+       "end": 74.888
+      },
+      {
+       "w": "Hitler",
+       "start": 74.888,
+       "end": 75.25
+      },
+      {
+       "w": "chancellor.",
+       "start": 75.25,
+       "end": 75.804
+      }
+     ]
+    },
+    {
+     "text": "One of the men around him boasted: in two months, we will push him into a corner.",
+     "start": 76.066,
+     "end": 81.864,
+     "words": [
+      {
+       "w": "One",
+       "start": 76.066,
+       "end": 76.214
+      },
+      {
+       "w": "of",
+       "start": 76.214,
+       "end": 76.329
+      },
+      {
+       "w": "the",
+       "start": 76.329,
+       "end": 76.477
+      },
+      {
+       "w": "men",
+       "start": 76.477,
+       "end": 76.625
+      },
+      {
+       "w": "around",
+       "start": 76.625,
+       "end": 76.871
+      },
+      {
+       "w": "him",
+       "start": 76.871,
+       "end": 77.019
+      },
+      {
+       "w": "boasted:",
+       "start": 77.019,
+       "end": 77.298
+      },
+      {
+       "w": "in",
+       "start": 77.506,
+       "end": 77.866
+      },
+      {
+       "w": "two",
+       "start": 77.866,
+       "end": 78.33
+      },
+      {
+       "w": "months,",
+       "start": 78.33,
+       "end": 79.103
+      },
+      {
+       "w": "we",
+       "start": 79.343,
+       "end": 79.599
+      },
+      {
+       "w": "will",
+       "start": 79.599,
+       "end": 80.001
+      },
+      {
+       "w": "push",
+       "start": 80.001,
+       "end": 80.403
+      },
+      {
+       "w": "him",
+       "start": 80.403,
+       "end": 80.731
+      },
+      {
+       "w": "into",
+       "start": 80.731,
+       "end": 81.133
+      },
+      {
+       "w": "a",
+       "start": 81.133,
+       "end": 81.316
+      },
+      {
+       "w": "corner.",
+       "start": 81.316,
+       "end": 81.864
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "hitler/vo/line9.mp3",
+   "start": 82.231,
+   "dur": 7.314,
+   "sentences": [
+    {
+     "text": "They had four weeks.",
+     "start": 82.231,
+     "end": 83.605,
+     "words": [
+      {
+       "w": "They",
+       "start": 82.231,
+       "end": 82.575
+      },
+      {
+       "w": "had",
+       "start": 82.575,
+       "end": 82.855
+      },
+      {
+       "w": "four",
+       "start": 82.855,
+       "end": 83.199
+      },
+      {
+       "w": "weeks.",
+       "start": 83.199,
+       "end": 83.605
+      }
+     ]
+    },
+    {
+     "text": "On February 27th, the parliament building burned.",
+     "start": 83.819,
+     "end": 87.073,
+     "words": [
+      {
+       "w": "On",
+       "start": 83.819,
+       "end": 84.106
+      },
+      {
+       "w": "February",
+       "start": 84.106,
+       "end": 84.884
+      },
+      {
+       "w": "27th,",
+       "start": 84.884,
+       "end": 85.334
+      },
+      {
+       "w": "the",
+       "start": 85.567,
+       "end": 85.773
+      },
+      {
+       "w": "parliament",
+       "start": 85.773,
+       "end": 86.297
+      },
+      {
+       "w": "building",
+       "start": 86.297,
+       "end": 86.731
+      },
+      {
+       "w": "burned.",
+       "start": 86.731,
+       "end": 87.073
+      }
+     ]
+    },
+    {
+     "text": "Hitler called it a communist plot.",
+     "start": 87.299,
+     "end": 89.324,
+     "words": [
+      {
+       "w": "Hitler",
+       "start": 87.299,
+       "end": 87.71
+      },
+      {
+       "w": "called",
+       "start": 87.71,
+       "end": 88.12
+      },
+      {
+       "w": "it",
+       "start": 88.12,
+       "end": 88.312
+      },
+      {
+       "w": "a",
+       "start": 88.312,
+       "end": 88.449
+      },
+      {
+       "w": "communist",
+       "start": 88.449,
+       "end": 89.023
+      },
+      {
+       "w": "plot.",
+       "start": 89.023,
+       "end": 89.324
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "hitler/vo/line10.mp3",
+   "start": 89.666,
+   "dur": 8.803,
+   "sentences": [
+    {
+     "text": "The next day, a decree took away free speech, a free press, and protection from arrest without trial.",
+     "start": 89.666,
+     "end": 96.027,
+     "words": [
+      {
+       "w": "The",
+       "start": 89.666,
+       "end": 89.909
+      },
+      {
+       "w": "next",
+       "start": 89.909,
+       "end": 90.207
+      },
+      {
+       "w": "day,",
+       "start": 90.207,
+       "end": 90.451
+      },
+      {
+       "w": "a",
+       "start": 90.678,
+       "end": 90.819
+      },
+      {
+       "w": "decree",
+       "start": 90.819,
+       "end": 91.242
+      },
+      {
+       "w": "took",
+       "start": 91.242,
+       "end": 91.551
+      },
+      {
+       "w": "away",
+       "start": 91.551,
+       "end": 91.861
+      },
+      {
+       "w": "free",
+       "start": 91.861,
+       "end": 92.171
+      },
+      {
+       "w": "speech,",
+       "start": 92.171,
+       "end": 92.594
+      },
+      {
+       "w": "a",
+       "start": 92.827,
+       "end": 92.979
+      },
+      {
+       "w": "free",
+       "start": 92.979,
+       "end": 93.312
+      },
+      {
+       "w": "press,",
+       "start": 93.312,
+       "end": 93.707
+      },
+      {
+       "w": "and",
+       "start": 93.884,
+       "end": 94.103
+      },
+      {
+       "w": "protection",
+       "start": 94.103,
+       "end": 94.663
+      },
+      {
+       "w": "from",
+       "start": 94.663,
+       "end": 94.931
+      },
+      {
+       "w": "arrest",
+       "start": 94.931,
+       "end": 95.297
+      },
+      {
+       "w": "without",
+       "start": 95.297,
+       "end": 95.711
+      },
+      {
+       "w": "trial.",
+       "start": 95.711,
+       "end": 96.027
+      }
+     ]
+    },
+    {
+     "text": "Thousands of opponents were locked up.",
+     "start": 96.23,
+     "end": 98.469,
+     "words": [
+      {
+       "w": "Thousands",
+       "start": 96.23,
+       "end": 96.803
+      },
+      {
+       "w": "of",
+       "start": 96.803,
+       "end": 96.994
+      },
+      {
+       "w": "opponents",
+       "start": 96.994,
+       "end": 97.568
+      },
+      {
+       "w": "were",
+       "start": 97.568,
+       "end": 97.868
+      },
+      {
+       "w": "locked",
+       "start": 97.868,
+       "end": 98.278
+      },
+      {
+       "w": "up.",
+       "start": 98.278,
+       "end": 98.469
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "hitler/vo/line11.mp3",
+   "start": 98.589,
+   "dur": 7.393,
+   "sentences": [
+    {
+     "text": "Then he asked parliament for one more law: the power to make laws without parliament at all, for four years.",
+     "start": 98.589,
+     "end": 105.685,
+     "words": [
+      {
+       "w": "Then",
+       "start": 98.589,
+       "end": 98.904
+      },
+      {
+       "w": "he",
+       "start": 98.904,
+       "end": 99.104
+      },
+      {
+       "w": "asked",
+       "start": 99.104,
+       "end": 99.476
+      },
+      {
+       "w": "parliament",
+       "start": 99.476,
+       "end": 100.134
+      },
+      {
+       "w": "for",
+       "start": 100.134,
+       "end": 100.391
+      },
+      {
+       "w": "one",
+       "start": 100.391,
+       "end": 100.649
+      },
+      {
+       "w": "more",
+       "start": 100.649,
+       "end": 100.964
+      },
+      {
+       "w": "law:",
+       "start": 100.964,
+       "end": 101.221
+      },
+      {
+       "w": "the",
+       "start": 101.454,
+       "end": 101.697
+      },
+      {
+       "w": "power",
+       "start": 101.697,
+       "end": 102.047
+      },
+      {
+       "w": "to",
+       "start": 102.047,
+       "end": 102.236
+      },
+      {
+       "w": "make",
+       "start": 102.236,
+       "end": 102.533
+      },
+      {
+       "w": "laws",
+       "start": 102.533,
+       "end": 102.829
+      },
+      {
+       "w": "without",
+       "start": 102.829,
+       "end": 103.288
+      },
+      {
+       "w": "parliament",
+       "start": 103.288,
+       "end": 103.908
+      },
+      {
+       "w": "at",
+       "start": 103.908,
+       "end": 104.097
+      },
+      {
+       "w": "all,",
+       "start": 104.097,
+       "end": 104.34
+      },
+      {
+       "w": "for",
+       "start": 104.59,
+       "end": 104.888
+      },
+      {
+       "w": "four",
+       "start": 104.888,
+       "end": 105.254
+      },
+      {
+       "w": "years.",
+       "start": 105.254,
+       "end": 105.685
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "hitler/vo/line12.mp3",
+   "start": 106.101,
+   "dur": 11.337,
+   "sentences": [
+    {
+     "text": "On March 23rd, the vote was held in an opera house.",
+     "start": 106.101,
+     "end": 109.437,
+     "words": [
+      {
+       "w": "On",
+       "start": 106.101,
+       "end": 106.367
+      },
+      {
+       "w": "March",
+       "start": 106.367,
+       "end": 106.861
+      },
+      {
+       "w": "23rd,",
+       "start": 106.861,
+       "end": 107.279
+      },
+      {
+       "w": "the",
+       "start": 107.49,
+       "end": 107.709
+      },
+      {
+       "w": "vote",
+       "start": 107.709,
+       "end": 107.977
+      },
+      {
+       "w": "was",
+       "start": 107.977,
+       "end": 108.196
+      },
+      {
+       "w": "held",
+       "start": 108.196,
+       "end": 108.464
+      },
+      {
+       "w": "in",
+       "start": 108.464,
+       "end": 108.634
+      },
+      {
+       "w": "an",
+       "start": 108.634,
+       "end": 108.804
+      },
+      {
+       "w": "opera",
+       "start": 108.804,
+       "end": 109.121
+      },
+      {
+       "w": "house.",
+       "start": 109.121,
+       "end": 109.437
+      }
+     ]
+    },
+    {
+     "text": "Armed storm troopers lined the walls.",
+     "start": 109.654,
+     "end": 111.872,
+     "words": [
+      {
+       "w": "Armed",
+       "start": 109.654,
+       "end": 110.014
+      },
+      {
+       "w": "storm",
+       "start": 110.014,
+       "end": 110.375
+      },
+      {
+       "w": "troopers",
+       "start": 110.375,
+       "end": 110.901
+      },
+      {
+       "w": "lined",
+       "start": 110.901,
+       "end": 111.262
+      },
+      {
+       "w": "the",
+       "start": 111.262,
+       "end": 111.511
+      },
+      {
+       "w": "walls.",
+       "start": 111.511,
+       "end": 111.872
+      }
+     ]
+    },
+    {
+     "text": "The Communist members were already banned.",
+     "start": 112.109,
+     "end": 114.275,
+     "words": [
+      {
+       "w": "The",
+       "start": 112.109,
+       "end": 112.325
+      },
+      {
+       "w": "Communist",
+       "start": 112.325,
+       "end": 112.831
+      },
+      {
+       "w": "members",
+       "start": 112.831,
+       "end": 113.24
+      },
+      {
+       "w": "were",
+       "start": 113.24,
+       "end": 113.504
+      },
+      {
+       "w": "already",
+       "start": 113.504,
+       "end": 113.914
+      },
+      {
+       "w": "banned.",
+       "start": 113.914,
+       "end": 114.275
+      }
+     ]
+    },
+    {
+     "text": "Some Social Democrats were already in custody.",
+     "start": 114.496,
+     "end": 117.205,
+     "words": [
+      {
+       "w": "Some",
+       "start": 114.496,
+       "end": 114.797
+      },
+      {
+       "w": "Social",
+       "start": 114.797,
+       "end": 115.207
+      },
+      {
+       "w": "Democrats",
+       "start": 115.207,
+       "end": 115.782
+      },
+      {
+       "w": "were",
+       "start": 115.782,
+       "end": 116.083
+      },
+      {
+       "w": "already",
+       "start": 116.083,
+       "end": 116.548
+      },
+      {
+       "w": "in",
+       "start": 116.548,
+       "end": 116.74
+      },
+      {
+       "w": "custody.",
+       "start": 116.74,
+       "end": 117.205
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "hitler/vo/line13.mp3",
+   "start": 117.559,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "One man stood up to say no.",
+     "start": 117.559,
+     "end": 119.445,
+     "words": [
+      {
+       "w": "One",
+       "start": 117.559,
+       "end": 117.837
+      },
+      {
+       "w": "man",
+       "start": 117.837,
+       "end": 118.115
+      },
+      {
+       "w": "stood",
+       "start": 118.115,
+       "end": 118.517
+      },
+      {
+       "w": "up",
+       "start": 118.517,
+       "end": 118.734
+      },
+      {
+       "w": "to",
+       "start": 118.734,
+       "end": 118.95
+      },
+      {
+       "w": "say",
+       "start": 118.95,
+       "end": 119.228
+      },
+      {
+       "w": "no.",
+       "start": 119.228,
+       "end": 119.445
+      }
+     ]
+    },
+    {
+     "text": "Otto Wels told them: you can take our freedom and our lives, but not our honor.",
+     "start": 119.672,
+     "end": 124.809,
+     "words": [
+      {
+       "w": "Otto",
+       "start": 119.672,
+       "end": 119.958
+      },
+      {
+       "w": "Wels",
+       "start": 119.958,
+       "end": 120.243
+      },
+      {
+       "w": "told",
+       "start": 120.243,
+       "end": 120.528
+      },
+      {
+       "w": "them:",
+       "start": 120.528,
+       "end": 120.813
+      },
+      {
+       "w": "you",
+       "start": 121.058,
+       "end": 121.301
+      },
+      {
+       "w": "can",
+       "start": 121.301,
+       "end": 121.544
+      },
+      {
+       "w": "take",
+       "start": 121.544,
+       "end": 121.841
+      },
+      {
+       "w": "our",
+       "start": 121.841,
+       "end": 122.084
+      },
+      {
+       "w": "freedom",
+       "start": 122.084,
+       "end": 122.543
+      },
+      {
+       "w": "and",
+       "start": 122.543,
+       "end": 122.786
+      },
+      {
+       "w": "our",
+       "start": 122.786,
+       "end": 123.029
+      },
+      {
+       "w": "lives,",
+       "start": 123.029,
+       "end": 123.38
+      },
+      {
+       "w": "but",
+       "start": 123.617,
+       "end": 123.885
+      },
+      {
+       "w": "not",
+       "start": 123.885,
+       "end": 124.153
+      },
+      {
+       "w": "our",
+       "start": 124.153,
+       "end": 124.422
+      },
+      {
+       "w": "honor.",
+       "start": 124.422,
+       "end": 124.809
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "hitler/vo/line14.mp3",
+   "start": 125.176,
+   "dur": 9.117,
+   "sentences": [
+    {
+     "text": "The count: four hundred forty-four to ninety-four.",
+     "start": 125.176,
+     "end": 128.262,
+     "words": [
+      {
+       "w": "The",
+       "start": 125.176,
+       "end": 125.414
+      },
+      {
+       "w": "count:",
+       "start": 125.414,
+       "end": 125.757
+      },
+      {
+       "w": "four",
+       "start": 125.989,
+       "end": 126.306
+      },
+      {
+       "w": "hundred",
+       "start": 126.306,
+       "end": 126.795
+      },
+      {
+       "w": "forty-four",
+       "start": 126.795,
+       "end": 127.399
+      },
+      {
+       "w": "to",
+       "start": 127.399,
+       "end": 127.6
+      },
+      {
+       "w": "ninety-four.",
+       "start": 127.6,
+       "end": 128.262
+      }
+     ]
+    },
+    {
+     "text": "Remember the question?",
+     "start": 128.485,
+     "end": 129.274,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 128.485,
+       "end": 128.804
+      },
+      {
+       "w": "the",
+       "start": 128.804,
+       "end": 128.955
+      },
+      {
+       "w": "question?",
+       "start": 128.955,
+       "end": 129.274
+      }
+     ]
+    },
+    {
+     "text": "This is how a democracy voted itself away.",
+     "start": 129.517,
+     "end": 132.045,
+     "words": [
+      {
+       "w": "This",
+       "start": 129.517,
+       "end": 129.819
+      },
+      {
+       "w": "is",
+       "start": 129.819,
+       "end": 130.012
+      },
+      {
+       "w": "how",
+       "start": 130.012,
+       "end": 130.259
+      },
+      {
+       "w": "a",
+       "start": 130.259,
+       "end": 130.397
+      },
+      {
+       "w": "democracy",
+       "start": 130.397,
+       "end": 130.974
+      },
+      {
+       "w": "voted",
+       "start": 130.974,
+       "end": 131.331
+      },
+      {
+       "w": "itself",
+       "start": 131.331,
+       "end": 131.743
+      },
+      {
+       "w": "away.",
+       "start": 131.743,
+       "end": 132.045
+      }
+     ]
+    },
+    {
+     "text": "Legally.",
+     "start": 132.272,
+     "end": 132.727,
+     "words": [
+      {
+       "w": "Legally.",
+       "start": 132.272,
+       "end": 132.727
+      }
+     ]
+    },
+    {
+     "text": "By its own hand.",
+     "start": 132.967,
+     "end": 134.012,
+     "words": [
+      {
+       "w": "By",
+       "start": 132.967,
+       "end": 133.17
+      },
+      {
+       "w": "its",
+       "start": 133.17,
+       "end": 133.432
+      },
+      {
+       "w": "own",
+       "start": 133.432,
+       "end": 133.693
+      },
+      {
+       "w": "hand.",
+       "start": 133.693,
+       "end": 134.012
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "hitler/vo/line15.mp3",
+   "start": 134.412,
+   "dur": 10.58,
+   "sentences": [
+    {
+     "text": "Seventeen months later, Hindenburg died.",
+     "start": 134.412,
+     "end": 136.968,
+     "words": [
+      {
+       "w": "Seventeen",
+       "start": 134.412,
+       "end": 134.998
+      },
+      {
+       "w": "months",
+       "start": 134.998,
+       "end": 135.416
+      },
+      {
+       "w": "later,",
+       "start": 135.416,
+       "end": 135.778
+      },
+      {
+       "w": "Hindenburg",
+       "start": 135.989,
+       "end": 136.651
+      },
+      {
+       "w": "died.",
+       "start": 136.651,
+       "end": 136.968
+      }
+     ]
+    },
+    {
+     "text": "That same day, Hitler took his office too.",
+     "start": 137.184,
+     "end": 139.755,
+     "words": [
+      {
+       "w": "That",
+       "start": 137.184,
+       "end": 137.52
+      },
+      {
+       "w": "same",
+       "start": 137.52,
+       "end": 137.855
+      },
+      {
+       "w": "day,",
+       "start": 137.855,
+       "end": 138.13
+      },
+      {
+       "w": "Hitler",
+       "start": 138.358,
+       "end": 138.713
+      },
+      {
+       "w": "took",
+       "start": 138.713,
+       "end": 138.974
+      },
+      {
+       "w": "his",
+       "start": 138.974,
+       "end": 139.187
+      },
+      {
+       "w": "office",
+       "start": 139.187,
+       "end": 139.542
+      },
+      {
+       "w": "too.",
+       "start": 139.542,
+       "end": 139.755
+      }
+     ]
+    },
+    {
+     "text": "And every soldier swore an oath, not to Germany, but to him personally.",
+     "start": 139.963,
+     "end": 144.713,
+     "words": [
+      {
+       "w": "And",
+       "start": 139.963,
+       "end": 140.22
+      },
+      {
+       "w": "every",
+       "start": 140.22,
+       "end": 140.592
+      },
+      {
+       "w": "soldier",
+       "start": 140.592,
+       "end": 141.078
+      },
+      {
+       "w": "swore",
+       "start": 141.078,
+       "end": 141.45
+      },
+      {
+       "w": "an",
+       "start": 141.45,
+       "end": 141.65
+      },
+      {
+       "w": "oath,",
+       "start": 141.65,
+       "end": 141.964
+      },
+      {
+       "w": "not",
+       "start": 142.196,
+       "end": 142.443
+      },
+      {
+       "w": "to",
+       "start": 142.443,
+       "end": 142.636
+      },
+      {
+       "w": "Germany,",
+       "start": 142.636,
+       "end": 143.104
+      },
+      {
+       "w": "but",
+       "start": 143.343,
+       "end": 143.6
+      },
+      {
+       "w": "to",
+       "start": 143.6,
+       "end": 143.799
+      },
+      {
+       "w": "him",
+       "start": 143.799,
+       "end": 144.056
+      },
+      {
+       "w": "personally.",
+       "start": 144.056,
+       "end": 144.713
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "hitler/vo/line16.mp3",
+   "start": 145.112,
+   "dur": 13.14,
+   "sentences": [
+    {
+     "text": "What followed was a world war, and the murder of six million Jews in the Holocaust.",
+     "start": 145.404,
+     "end": 150.82,
+     "words": [
+      {
+       "w": "What",
+       "start": 145.404,
+       "end": 145.756
+      },
+      {
+       "w": "followed",
+       "start": 145.756,
+       "end": 146.363
+      },
+      {
+       "w": "was",
+       "start": 146.363,
+       "end": 146.651
+      },
+      {
+       "w": "a",
+       "start": 146.651,
+       "end": 146.811
+      },
+      {
+       "w": "world",
+       "start": 146.811,
+       "end": 147.227
+      },
+      {
+       "w": "war,",
+       "start": 147.227,
+       "end": 147.515
+      },
+      {
+       "w": "and",
+       "start": 147.739,
+       "end": 147.982
+      },
+      {
+       "w": "the",
+       "start": 147.982,
+       "end": 148.225
+      },
+      {
+       "w": "murder",
+       "start": 148.225,
+       "end": 148.631
+      },
+      {
+       "w": "of",
+       "start": 148.631,
+       "end": 148.82
+      },
+      {
+       "w": "six",
+       "start": 148.82,
+       "end": 149.063
+      },
+      {
+       "w": "million",
+       "start": 149.063,
+       "end": 149.523
+      },
+      {
+       "w": "Jews",
+       "start": 149.523,
+       "end": 149.82
+      },
+      {
+       "w": "in",
+       "start": 149.82,
+       "end": 150.009
+      },
+      {
+       "w": "the",
+       "start": 150.009,
+       "end": 150.253
+      },
+      {
+       "w": "Holocaust.",
+       "start": 150.253,
+       "end": 150.82
+      }
+     ]
+    },
+    {
+     "text": "It began with a vote.",
+     "start": 151.037,
+     "end": 152.467,
+     "words": [
+      {
+       "w": "It",
+       "start": 151.037,
+       "end": 151.25
+      },
+      {
+       "w": "began",
+       "start": 151.25,
+       "end": 151.646
+      },
+      {
+       "w": "with",
+       "start": 151.646,
+       "end": 151.98
+      },
+      {
+       "w": "a",
+       "start": 151.98,
+       "end": 152.132
+      },
+      {
+       "w": "vote.",
+       "start": 152.132,
+       "end": 152.467
+      }
+     ]
+    },
+    {
+     "text": "Follow, every story here is true, and watch how his war ended, over Hiroshima.",
+     "start": 152.674,
+     "end": 157.943,
+     "words": [
+      {
+       "w": "Follow,",
+       "start": 152.674,
+       "end": 153.164
+      },
+      {
+       "w": "every",
+       "start": 153.456,
+       "end": 153.855
+      },
+      {
+       "w": "story",
+       "start": 153.855,
+       "end": 154.254
+      },
+      {
+       "w": "here",
+       "start": 154.254,
+       "end": 154.592
+      },
+      {
+       "w": "is",
+       "start": 154.592,
+       "end": 154.808
+      },
+      {
+       "w": "true,",
+       "start": 154.808,
+       "end": 155.146
+      },
+      {
+       "w": "and",
+       "start": 155.363,
+       "end": 155.577
+      },
+      {
+       "w": "watch",
+       "start": 155.577,
+       "end": 155.885
+      },
+      {
+       "w": "how",
+       "start": 155.885,
+       "end": 156.098
+      },
+      {
+       "w": "his",
+       "start": 156.098,
+       "end": 156.312
+      },
+      {
+       "w": "war",
+       "start": 156.312,
+       "end": 156.525
+      },
+      {
+       "w": "ended,",
+       "start": 156.525,
+       "end": 156.834
+      },
+      {
+       "w": "over",
+       "start": 157.056,
+       "end": 157.361
+      },
+      {
+       "w": "Hiroshima.",
+       "start": 157.361,
+       "end": 157.943
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

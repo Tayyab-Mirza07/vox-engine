@@ -1,0 +1,10 @@
+node_modules
+out
+public/gone/clips/
+public/joughin/3d/
+public/birdman/3d/
+public/battle/3d/
+public/scott/3d/
+public/colton/3d/
+__pycache__/
+public/cab/3d/film.mp4

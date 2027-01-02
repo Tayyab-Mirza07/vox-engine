@@ -1,0 +1,957 @@
+{
+  "total": 69.53,
+  "lines": [
+    {
+      "index": 0,
+      "who": "narrator",
+      "file": "lighthouse/vo/line0.mp3",
+      "start": 0.25,
+      "dur": 5.303,
+      "sentences": [
+        {
+          "text": "Is lighthouse ka bas ek niyam tha.",
+          "start": 0.25,
+          "end": 2.419,
+          "words": [
+            {
+              "w": "Is",
+              "start": 0.25,
+              "end": 0.523
+            },
+            {
+              "w": "lighthouse",
+              "start": 0.523,
+              "end": 1.138
+            },
+            {
+              "w": "ka",
+              "start": 1.138,
+              "end": 1.326
+            },
+            {
+              "w": "bas",
+              "start": 1.326,
+              "end": 1.599
+            },
+            {
+              "w": "ek",
+              "start": 1.599,
+              "end": 1.872
+            },
+            {
+              "w": "niyam",
+              "start": 1.872,
+              "end": 2.231
+            },
+            {
+              "w": "tha.",
+              "start": 2.231,
+              "end": 2.419
+            }
+          ]
+        },
+        {
+          "text": "Raat teen baje, darwaza mat kholna.",
+          "start": 2.759,
+          "end": 5.377,
+          "words": [
+            {
+              "w": "Raat",
+              "start": 2.759,
+              "end": 3.031
+            },
+            {
+              "w": "teen",
+              "start": 3.239,
+              "end": 3.523
+            },
+            {
+              "w": "baje,",
+              "start": 3.523,
+              "end": 3.808
+            },
+            {
+              "w": "darwaza",
+              "start": 4.148,
+              "end": 4.655
+            },
+            {
+              "w": "mat",
+              "start": 4.655,
+              "end": 4.967
+            },
+            {
+              "w": "kholna.",
+              "start": 4.967,
+              "end": 5.377
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "who": "narrator",
+      "file": "lighthouse/vo/line1.mp3",
+      "start": 5.877,
+      "dur": 5.825,
+      "sentences": [
+        {
+          "text": "Meera ki yahan pehli raat thi.",
+          "start": 5.877,
+          "end": 7.724,
+          "words": [
+            {
+              "w": "Meera",
+              "start": 5.877,
+              "end": 6.202
+            },
+            {
+              "w": "ki",
+              "start": 6.202,
+              "end": 6.425
+            },
+            {
+              "w": "yahan",
+              "start": 6.425,
+              "end": 6.75
+            },
+            {
+              "w": "pehli",
+              "start": 6.75,
+              "end": 7.176
+            },
+            {
+              "w": "raat",
+              "start": 7.176,
+              "end": 7.501
+            },
+            {
+              "w": "thi.",
+              "start": 7.501,
+              "end": 7.724
+            }
+          ]
+        },
+        {
+          "text": "Bahar toofan, aur andar wo bilkul akeli.",
+          "start": 8.064,
+          "end": 11.54,
+          "words": [
+            {
+              "w": "Bahar",
+              "start": 8.064,
+              "end": 8.557
+            },
+            {
+              "w": "toofan,",
+              "start": 8.557,
+              "end": 9.05
+            },
+            {
+              "w": "aur",
+              "start": 9.39,
+              "end": 9.628
+            },
+            {
+              "w": "andar",
+              "start": 9.628,
+              "end": 9.94
+            },
+            {
+              "w": "wo",
+              "start": 9.94,
+              "end": 10.103
+            },
+            {
+              "w": "bilkul",
+              "start": 10.38,
+              "end": 11.022
+            },
+            {
+              "w": "akeli.",
+              "start": 11.022,
+              "end": 11.54
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "who": "radio",
+      "file": "lighthouse/vo/line2.mp3",
+      "start": 12.19,
+      "dur": 6.139,
+      "sentences": [
+        {
+          "text": "Meera… main purana chowkidar bol raha hoon.",
+          "start": 12.19,
+          "end": 15.496,
+          "words": [
+            {
+              "w": "Meera…",
+              "start": 12.19,
+              "end": 12.96
+            },
+            {
+              "w": "main",
+              "start": 13.3,
+              "end": 13.67
+            },
+            {
+              "w": "purana",
+              "start": 13.885,
+              "end": 14.261
+            },
+            {
+              "w": "chowkidar",
+              "start": 14.261,
+              "end": 14.727
+            },
+            {
+              "w": "bol",
+              "start": 14.727,
+              "end": 15.013
+            },
+            {
+              "w": "raha",
+              "start": 15.013,
+              "end": 15.299
+            },
+            {
+              "w": "hoon.",
+              "start": 15.299,
+              "end": 15.496
+            }
+          ]
+        },
+        {
+          "text": "Koi bhi aaye, darwaza mat kholna.",
+          "start": 15.836,
+          "end": 18.168,
+          "words": [
+            {
+              "w": "Koi",
+              "start": 15.836,
+              "end": 16.126
+            },
+            {
+              "w": "bhi",
+              "start": 16.126,
+              "end": 16.325
+            },
+            {
+              "w": "aaye,",
+              "start": 16.325,
+              "end": 16.615
+            },
+            {
+              "w": "darwaza",
+              "start": 16.955,
+              "end": 17.456
+            },
+            {
+              "w": "mat",
+              "start": 17.456,
+              "end": 17.764
+            },
+            {
+              "w": "kholna.",
+              "start": 17.764,
+              "end": 18.168
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "who": "narrator",
+      "file": "lighthouse/vo/line3.mp3",
+      "start": 18.718,
+      "dur": 4.937,
+      "sentences": [
+        {
+          "text": "Tabhi roshni ghoomi, aur door chattan par koi khada dikha.",
+          "start": 18.718,
+          "end": 23.483,
+          "words": [
+            {
+              "w": "Tabhi",
+              "start": 18.718,
+              "end": 19.408
+            },
+            {
+              "w": "roshni",
+              "start": 19.408,
+              "end": 20.313
+            },
+            {
+              "w": "ghoomi,",
+              "start": 20.313,
+              "end": 21.002
+            },
+            {
+              "w": "aur",
+              "start": 21.206,
+              "end": 21.505
+            },
+            {
+              "w": "door",
+              "start": 21.505,
+              "end": 21.803
+            },
+            {
+              "w": "chattan",
+              "start": 21.803,
+              "end": 22.289
+            },
+            {
+              "w": "par",
+              "start": 22.289,
+              "end": 22.587
+            },
+            {
+              "w": "koi",
+              "start": 22.587,
+              "end": 22.886
+            },
+            {
+              "w": "khada",
+              "start": 22.886,
+              "end": 23.185
+            },
+            {
+              "w": "dikha.",
+              "start": 23.185,
+              "end": 23.483
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "who": "narrator",
+      "file": "lighthouse/vo/line4.mp3",
+      "start": 24.333,
+      "dur": 3.605,
+      "sentences": [
+        {
+          "text": "Roshni phir ghoomi.",
+          "start": 24.333,
+          "end": 25.886,
+          "words": [
+            {
+              "w": "Roshni",
+              "start": 24.333,
+              "end": 24.949
+            },
+            {
+              "w": "phir",
+              "start": 24.949,
+              "end": 25.417
+            },
+            {
+              "w": "ghoomi.",
+              "start": 25.417,
+              "end": 25.886
+            }
+          ]
+        },
+        {
+          "text": "Ab wo aur kareeb tha.",
+          "start": 26.085,
+          "end": 27.764,
+          "words": [
+            {
+              "w": "Ab",
+              "start": 26.085,
+              "end": 26.443
+            },
+            {
+              "w": "wo",
+              "start": 26.443,
+              "end": 26.689
+            },
+            {
+              "w": "aur",
+              "start": 26.689,
+              "end": 27.047
+            },
+            {
+              "w": "kareeb",
+              "start": 27.047,
+              "end": 27.517
+            },
+            {
+              "w": "tha.",
+              "start": 27.517,
+              "end": 27.764
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "who": "meera",
+      "file": "lighthouse/vo/line5.mp3",
+      "start": 28.214,
+      "dur": 2.482,
+      "sentences": [
+        {
+          "text": "Wahan… wahan koi hai!",
+          "start": 28.264,
+          "end": 30.477,
+          "words": [
+            {
+              "w": "Wahan…",
+              "start": 28.264,
+              "end": 29.171
+            },
+            {
+              "w": "wahan",
+              "start": 29.511,
+              "end": 29.871
+            },
+            {
+              "w": "koi",
+              "start": 29.871,
+              "end": 30.23
+            },
+            {
+              "w": "hai!",
+              "start": 30.23,
+              "end": 30.477
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "who": "narrator",
+      "file": "lighthouse/vo/line6.mp3",
+      "start": 31.027,
+      "dur": 3.135,
+      "sentences": [
+        {
+          "text": "Theek teen baje, darwaze par dastak hui.",
+          "start": 31.027,
+          "end": 33.993,
+          "words": [
+            {
+              "w": "Theek",
+              "start": 31.027,
+              "end": 31.439
+            },
+            {
+              "w": "teen",
+              "start": 31.439,
+              "end": 31.851
+            },
+            {
+              "w": "baje,",
+              "start": 31.851,
+              "end": 32.263
+            },
+            {
+              "w": "darwaze",
+              "start": 32.603,
+              "end": 33.033
+            },
+            {
+              "w": "par",
+              "start": 33.033,
+              "end": 33.298
+            },
+            {
+              "w": "dastak",
+              "start": 33.298,
+              "end": 33.728
+            },
+            {
+              "w": "hui.",
+              "start": 33.728,
+              "end": 33.993
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "who": "door",
+      "file": "lighthouse/vo/line7.mp3",
+      "start": 35.843,
+      "dur": 3.683,
+      "sentences": [
+        {
+          "text": "Meera!",
+          "start": 35.893,
+          "end": 36.384,
+          "words": [
+            {
+              "w": "Meera!",
+              "start": 35.893,
+              "end": 36.384
+            }
+          ]
+        },
+        {
+          "text": "Darwaza kholo!",
+          "start": 36.69,
+          "end": 37.547,
+          "words": [
+            {
+              "w": "Darwaza",
+              "start": 36.69,
+              "end": 37.22
+            },
+            {
+              "w": "kholo!",
+              "start": 37.22,
+              "end": 37.547
+            }
+          ]
+        },
+        {
+          "text": "Radio par main nahin hoon!",
+          "start": 37.887,
+          "end": 39.264,
+          "words": [
+            {
+              "w": "Radio",
+              "start": 37.887,
+              "end": 38.272
+            },
+            {
+              "w": "par",
+              "start": 38.272,
+              "end": 38.566
+            },
+            {
+              "w": "main",
+              "start": 38.566,
+              "end": 38.768
+            },
+            {
+              "w": "nahin",
+              "start": 38.768,
+              "end": 39.062
+            },
+            {
+              "w": "hoon!",
+              "start": 39.062,
+              "end": 39.264
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "who": "radio",
+      "file": "lighthouse/vo/line8.mp3",
+      "start": 39.914,
+      "dur": 3.553,
+      "sentences": [
+        {
+          "text": "Mat kholna, Meera.",
+          "start": 39.964,
+          "end": 41.515,
+          "words": [
+            {
+              "w": "Mat",
+              "start": 39.964,
+              "end": 40.432
+            },
+            {
+              "w": "kholna,",
+              "start": 40.432,
+              "end": 41.047
+            },
+            {
+              "w": "Meera.",
+              "start": 41.047,
+              "end": 41.515
+            }
+          ]
+        },
+        {
+          "text": "Wo jhooth bol raha hai.",
+          "start": 41.855,
+          "end": 43.302,
+          "words": [
+            {
+              "w": "Wo",
+              "start": 41.855,
+              "end": 42.083
+            },
+            {
+              "w": "jhooth",
+              "start": 42.083,
+              "end": 42.413
+            },
+            {
+              "w": "bol",
+              "start": 42.413,
+              "end": 42.744
+            },
+            {
+              "w": "raha",
+              "start": 42.744,
+              "end": 43.075
+            },
+            {
+              "w": "hai.",
+              "start": 43.075,
+              "end": 43.302
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "who": "narrator",
+      "file": "lighthouse/vo/line9.mp3",
+      "start": 43.902,
+      "dur": 3.37,
+      "sentences": [
+        {
+          "text": "Meera ne kaanpte hue, khidki se bahar dekha…",
+          "start": 43.952,
+          "end": 47.143,
+          "words": [
+            {
+              "w": "Meera",
+              "start": 43.952,
+              "end": 44.409
+            },
+            {
+              "w": "ne",
+              "start": 44.409,
+              "end": 44.724
+            },
+            {
+              "w": "kaanpte",
+              "start": 44.724,
+              "end": 45.324
+            },
+            {
+              "w": "hue,",
+              "start": 45.324,
+              "end": 45.781
+            },
+            {
+              "w": "khidki",
+              "start": 45.971,
+              "end": 46.327
+            },
+            {
+              "w": "se",
+              "start": 46.327,
+              "end": 46.514
+            },
+            {
+              "w": "bahar",
+              "start": 46.514,
+              "end": 46.871
+            },
+            {
+              "w": "dekha…",
+              "start": 46.871,
+              "end": 47.143
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "who": "narrator",
+      "file": "lighthouse/vo/line10.mp3",
+      "start": 50.543,
+      "dur": 5.512,
+      "sentences": [
+        {
+          "text": "Subah lighthouse khaali mila.",
+          "start": 50.543,
+          "end": 53.14,
+          "words": [
+            {
+              "w": "Subah",
+              "start": 50.543,
+              "end": 51.156
+            },
+            {
+              "w": "lighthouse",
+              "start": 51.156,
+              "end": 52.206
+            },
+            {
+              "w": "khaali",
+              "start": 52.206,
+              "end": 52.673
+            },
+            {
+              "w": "mila.",
+              "start": 52.673,
+              "end": 53.14
+            }
+          ]
+        },
+        {
+          "text": "Mez par bas ek logbook khuli thi.",
+          "start": 53.48,
+          "end": 55.901,
+          "words": [
+            {
+              "w": "Mez",
+              "start": 53.48,
+              "end": 53.798
+            },
+            {
+              "w": "par",
+              "start": 53.798,
+              "end": 54.115
+            },
+            {
+              "w": "bas",
+              "start": 54.115,
+              "end": 54.433
+            },
+            {
+              "w": "ek",
+              "start": 54.433,
+              "end": 54.75
+            },
+            {
+              "w": "logbook",
+              "start": 54.75,
+              "end": 55.365
+            },
+            {
+              "w": "khuli",
+              "start": 55.365,
+              "end": 55.683
+            },
+            {
+              "w": "thi.",
+              "start": 55.683,
+              "end": 55.901
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "who": "narrator",
+      "file": "lighthouse/vo/line11.mp3",
+      "start": 56.401,
+      "dur": 4.885,
+      "sentences": [
+        {
+          "text": "Aakhri panne par Meera ki likhai thi.",
+          "start": 56.401,
+          "end": 58.557,
+          "words": [
+            {
+              "w": "Aakhri",
+              "start": 56.401,
+              "end": 56.788
+            },
+            {
+              "w": "panne",
+              "start": 56.788,
+              "end": 57.175
+            },
+            {
+              "w": "par",
+              "start": 57.175,
+              "end": 57.47
+            },
+            {
+              "w": "Meera",
+              "start": 57.47,
+              "end": 57.765
+            },
+            {
+              "w": "ki",
+              "start": 57.765,
+              "end": 57.967
+            },
+            {
+              "w": "likhai",
+              "start": 57.967,
+              "end": 58.354
+            },
+            {
+              "w": "thi.",
+              "start": 58.354,
+              "end": 58.557
+            }
+          ]
+        },
+        {
+          "text": "Aur tareekh… das saal purani.",
+          "start": 58.897,
+          "end": 61.115,
+          "words": [
+            {
+              "w": "Aur",
+              "start": 58.897,
+              "end": 59.229
+            },
+            {
+              "w": "tareekh…",
+              "start": 59.229,
+              "end": 59.665
+            },
+            {
+              "w": "das",
+              "start": 60.005,
+              "end": 60.34
+            },
+            {
+              "w": "saal",
+              "start": 60.34,
+              "end": 60.675
+            },
+            {
+              "w": "purani.",
+              "start": 60.675,
+              "end": 61.115
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "who": "narrator",
+      "file": "lighthouse/vo/line12.mp3",
+      "start": 61.715,
+      "dur": 6.531,
+      "sentences": [
+        {
+          "text": "To sach kaun bol raha tha?",
+          "start": 61.715,
+          "end": 63.214,
+          "words": [
+            {
+              "w": "To",
+              "start": 61.715,
+              "end": 61.907
+            },
+            {
+              "w": "sach",
+              "start": 61.907,
+              "end": 62.185
+            },
+            {
+              "w": "kaun",
+              "start": 62.185,
+              "end": 62.464
+            },
+            {
+              "w": "bol",
+              "start": 62.464,
+              "end": 62.743
+            },
+            {
+              "w": "raha",
+              "start": 62.743,
+              "end": 63.022
+            },
+            {
+              "w": "tha?",
+              "start": 63.022,
+              "end": 63.214
+            }
+          ]
+        },
+        {
+          "text": "Radio, ya darwaza?",
+          "start": 63.554,
+          "end": 64.979,
+          "words": [
+            {
+              "w": "Radio,",
+              "start": 63.554,
+              "end": 63.998
+            },
+            {
+              "w": "ya",
+              "start": 64.338,
+              "end": 64.528
+            },
+            {
+              "w": "darwaza?",
+              "start": 64.528,
+              "end": 64.979
+            }
+          ]
+        },
+        {
+          "text": "Comment mein batao.",
+          "start": 65.319,
+          "end": 66.003,
+          "words": [
+            {
+              "w": "Comment",
+              "start": 65.319,
+              "end": 65.59
+            },
+            {
+              "w": "mein",
+              "start": 65.59,
+              "end": 65.732
+            },
+            {
+              "w": "batao.",
+              "start": 65.732,
+              "end": 66.003
+            }
+          ]
+        },
+        {
+          "text": "Aur Khaufzada ko follow karo.",
+          "start": 66.343,
+          "end": 68.074,
+          "words": [
+            {
+              "w": "Aur",
+              "start": 66.343,
+              "end": 66.651
+            },
+            {
+              "w": "Khaufzada",
+              "start": 66.651,
+              "end": 67.151
+            },
+            {
+              "w": "ko",
+              "start": 67.151,
+              "end": 67.362
+            },
+            {
+              "w": "follow",
+              "start": 67.362,
+              "end": 67.767
+            },
+            {
+              "w": "karo.",
+              "start": 67.767,
+              "end": 68.074
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

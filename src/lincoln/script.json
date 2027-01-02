@@ -1,0 +1,131 @@
+{
+ "title": "Lincoln's Guard Left His Post. Then Booth Walked In.",
+ "gap": 0.12,
+ "tail": 1.2,
+ "lines": [
+  "The night Abraham Lincoln was shot, the one guard outside his door had left. His chair was empty.",
+  "And the strangest part? During the war, the killer's own brother had saved Lincoln's son. How?",
+  "April 14th, 1865. Washington. Five days earlier, the South's main army had surrendered. The Civil War was almost over.",
+  "That morning, Lincoln told his cabinet about a dream he kept having: a strange ship, moving fast, toward a far, unknown shore. He said it always came before big news.",
+  "That night, he and his wife Mary would see a comedy at Ford's Theatre. General Grant was invited too. He said no.",
+  "Across town, a famous actor heard the news. John Wilkes Booth knew that theatre like his own home. And he hated Lincoln for winning the war.",
+  "Lincoln arrived late, around eight thirty. The band played Hail to the Chief, and the crowd stood up and cheered.",
+  "His guard that night was a police officer, John Parker. His job: sit outside the box. But there is evidence that at the break, he went next door for a drink. Nobody knows if he ever came back.",
+  "So the way was open. Booth knew the play by heart. He waited for one line, the biggest laugh of the night, to cover the sound.",
+  "Just after ten, Booth stepped into the box, and fired one shot into the back of Lincoln's head.",
+  "Then he jumped about twelve feet to the stage, caught his spur on a flag, and hurt his leg. Still, he got out the back door, to a waiting horse.",
+  "So here is your guess. Where did Lincoln die? A, in the theatre. B, at the White House. C, in a stranger's house across the street. Comment your answer.",
+  "The answer is C. Too weak for the ride home, he was carried across the street, into a boarding house. He was so tall, they laid him across the bed, at an angle.",
+  "Doctors stayed with him all night. He never woke up. At 7:22 the next morning, Abraham Lincoln died. He was fifty-six.",
+  "And it was a bigger plot. That same night, another man stabbed the Secretary of State at home. He survived. The man sent to kill the Vice President got drunk instead.",
+  "Twelve days later, soldiers trapped Booth in a Virginia barn. He was shot, and died at dawn. And the guard who left? He was never punished for that night.",
+  "So, remember Lincoln's son? During the war, Robert Lincoln slipped off a train platform in New Jersey. A stranger pulled him up by the collar. It was Edwin Booth, the killer's own brother.",
+  "Follow, every story here is true, and watch how JFK spent his last day, almost a hundred years later."
+ ],
+ "tts": [
+  "The night Abraham Lincoln was shot, the one guard outside his door had left. [serious] His chair was empty.",
+  "And the strangest part? [curious] During the war, the killer's own brother had saved Lincoln's son. How?",
+  "April fourteenth, eighteen sixty five. Washington. Five days earlier, the South's main army had surrendered. The Civil War was almost over.",
+  "That morning, Lincoln told his cabinet about a dream he kept having. [softly] A strange ship, moving fast, toward a far, unknown shore. He said it always came before big news.",
+  "That night, he and his wife Mary would see a comedy at Ford's Theatre. General Grant was invited too. He said no.",
+  "Across town, a famous actor heard the news. John Wilkes Booth knew that theatre like his own home. [serious] And he hated Lincoln for winning the war.",
+  "Lincoln arrived late, around eight thirty. The band played Hail to the Chief, and the crowd stood up and cheered.",
+  "His guard that night was a police officer, John Parker. His job: sit outside the box. But there is evidence that at the break, he went next door for a drink. [pause] Nobody knows if he ever came back.",
+  "So the way was open. Booth knew the play by heart. He waited for one line, the biggest laugh of the night, to cover the sound.",
+  "Just after ten, Booth stepped into the box, [serious] and fired one shot into the back of Lincoln's head.",
+  "Then he jumped about twelve feet to the stage, caught his spur on a flag, and hurt his leg. Still, he got out the back door, to a waiting horse.",
+  "So here is your guess. Where did Lincoln die? A, in the theatre. B, at the White House. C, in a stranger's house across the street. Comment your answer.",
+  "The answer is C. Too weak for the ride home, he was carried across the street, into a boarding house. He was so tall, they laid him across the bed, at an angle.",
+  "Doctors stayed with him all night. He never woke up. [softly] At seven twenty two the next morning, Abraham Lincoln died. He was fifty six.",
+  "And it was a bigger plot. That same night, another man stabbed the Secretary of State at home. He survived. The man sent to kill the Vice President got drunk instead.",
+  "Twelve days later, soldiers trapped Booth in a Virginia barn. He was shot, and died at dawn. And the guard who left? [serious] He was never punished for that night.",
+  "So, remember Lincoln's son? During the war, Robert Lincoln slipped off a train platform in New Jersey. A stranger pulled him up by the collar. [pause] It was Edwin Booth, the killer's own brother.",
+  "Follow, every story here is true, and watch how J F K spent his last day, almost a hundred years later."
+ ],
+ "spoken": {
+  "14th,": "fourteenth",
+  "1865.": "eighteen sixty five",
+  "7:22": "seven twenty two",
+  "JFK": "J F K"
+ },
+ "structure": {
+  "series": "FINAL HOURS #15 \u00b7 Lincoln's last day (14\u201315 Apr 1865)",
+  "oneLiner": "The night Lincoln was shot, the one guard at his door had left his chair.",
+  "hook": "The night Abraham Lincoln was shot, the one guard outside his door had left. His chair was empty.",
+  "hookCheck": {
+   "simple": "one idea, 18 words, no date first",
+   "stakes": "the President's life, no guard",
+   "subject": "'Abraham Lincoln' spoken in the first second; Lincoln portrait in frame 1",
+   "curiosityGap": "where did the guard go, and what happened next?"
+  },
+  "bigQuestion": "How did the killer's own brother save Lincoln's son?",
+  "loops": [
+   {
+    "opens": 0,
+    "question": "Where did the guard go?",
+    "closes": 7
+   },
+   {
+    "opens": 1,
+    "question": "How did the killer's brother save Lincoln's son? (master)",
+    "closes": 16
+   },
+   {
+    "opens": 3,
+    "question": "The dream came before big news: what news?",
+    "closes": 9
+   },
+   {
+    "opens": 5,
+    "question": "What will Booth do?",
+    "closes": 8
+   },
+   {
+    "opens": 8,
+    "question": "Waiting for one line: then what?",
+    "closes": 9
+   },
+   {
+    "opens": 11,
+    "question": "Quiz: where did he die?",
+    "closes": 12
+   },
+   {
+    "opens": 13,
+    "question": "Was it only Lincoln?",
+    "closes": 14
+   },
+   {
+    "opens": 15,
+    "question": "Guard never punished; remember the son?",
+    "closes": 16
+   },
+   {
+    "opens": 17,
+    "question": "CTA: JFK's last day",
+    "closes": null
+   }
+  ],
+  "quiz": {
+   "line": 11,
+   "question": "Where did Lincoln die?",
+   "options": [
+    "In the theatre",
+    "At the White House",
+    "In a stranger's house across the street"
+   ],
+   "answer": "C"
+  },
+  "legendVsTruth": "Parker's drink is supported by evidence but not proven (NPS); whether he returned is unknown. Edwin Booth rescue: Robert Lincoln's 1909 letter; date unknown (1863\u201364).",
+  "pinnedComment": "QUIZ: What did Lincoln say his recurring dream always came before? A) Bad weather B) Big news C) A death in the family \u2014 answer in the video! Follow \u2014 every story here is true.",
+  "cta": "JFK FINAL HOURS #12",
+  "sources": [
+   "Gideon Welles diary, 14 Apr 1865",
+   "NPS Ford's Theatre FAQ: The Assassination",
+   "Smithsonian: Lincoln's Missing Bodyguard",
+   "Robert T. Lincoln letter to Century Magazine, 1909",
+   "Dr. Charles Leale report",
+   "Michael Kauffman, American Brutus"
+  ]
+ }
+}

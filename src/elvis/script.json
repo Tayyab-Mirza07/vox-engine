@@ -1,0 +1,155 @@
+{
+ "title": "Elvis Presley's Final Day: One Day Before a Sold-Out Show",
+ "gap": 0.14,
+ "tail": 1.2,
+ "lines": [
+  "One day before a sold-out show, Elvis Presley was found dead in his own home.",
+  "And the fans already holding tickets to that show did something nobody expected. To see why, go back to his last night.",
+  "August 1977. Graceland, his mansion in Memphis, in the American South. Elvis is forty-two, and he has sold more records than almost anyone alive.",
+  "But he is tired and unwell. He has gained weight, his doctors prescribe him pills, and some critics say the King is finished.",
+  "Still, a new tour starts tomorrow. The first two shows, in Portland, Maine, are sold out.",
+  "Tonight he has one problem: a sore tooth. So late in the evening, he drives to his dentist.",
+  "He gets home after midnight with his fiancée, Ginger Alden. His daughter, Lisa Marie, nine years old, is visiting.",
+  "But Elvis doesn't go to bed. Guess what he was doing at four in the morning.",
+  "A, watching TV. B, playing racquetball. C, recording a new song. Comment your answer.",
+  "It's B. Just after four, he wakes his cousin Billy and plays racquetball in the court behind the house.",
+  "Then he sits down at the piano in the same building, and he sings.",
+  "His cousin remembered the last song: Blue Eyes Crying in the Rain. A sad country ballad, not even one of his own hits.",
+  "At dawn he goes to bed, but he can't sleep. Later that morning he picks up a book and says he is going to the bathroom to read.",
+  "Ginger tells him not to fall asleep. He says, okay, I won't. They are the last words anyone hears from him.",
+  "She sleeps until early afternoon. Around two, she finds him on the floor, not breathing.",
+  "Paramedics rush him to Baptist Memorial Hospital. At 3:30 PM, Elvis Presley is pronounced dead. He was forty-two.",
+  "The official cause was his heart. Later tests found many prescription drugs in his body, and doctors still argue how much they mattered.",
+  "That night, his plane was meant to fly him to Maine. Instead, the news flew around the world. President Carter said America had lost a part of itself.",
+  "Tens of thousands of fans crowded outside Graceland. Elvis was buried in a Memphis cemetery, next to his mother.",
+  "Two weeks later, police arrested three men near his grave. Officials said the plan was to steal his body. In the end, they were charged only with trespassing.",
+  "So his father moved him home. Since October 1977, Elvis has lain in the garden at Graceland.",
+  "And remember those fans in Maine? Many never asked for their fifteen dollars back. Some still keep the tickets, decades later, for a show that never happened.",
+  "Princess Diana's final night ended just as suddenly. Watch it next. Follow. Every story here is true."
+ ],
+ "tts": [
+  "[serious] One day before a sold-out show, Elvis Presley was found dead in his own home.",
+  "And the fans already holding tickets to that show did something nobody expected. [curious] To see why, go back to his last night.",
+  "August, nineteen seventy seven. Graceland, his mansion in Memphis, in the American South. Elvis is forty two, and he has sold more records than almost anyone alive.",
+  "But he is tired and unwell. He has gained weight, his doctors prescribe him pills, and some critics say the King is finished.",
+  "Still, a new tour starts tomorrow. The first two shows, in Portland, Maine, are sold out.",
+  "Tonight he has one problem: a sore tooth. So late in the evening, he drives to his dentist.",
+  "He gets home after midnight with his fiancée, Ginger Alden. His daughter, Lisa Marie, nine years old, is visiting.",
+  "But Elvis doesn't go to bed. [curious] Guess what he was doing at four in the morning.",
+  "A... watching TV. B... playing racquetball. C... recording a new song. Comment your answer.",
+  "It's B. Just after four, he wakes his cousin Billy and plays racquetball in the court behind the house.",
+  "Then he sits down at the piano in the same building... and he sings.",
+  "His cousin remembered the last song: Blue Eyes Crying in the Rain. [softly] A sad country ballad, not even one of his own hits.",
+  "At dawn he goes to bed, but he can't sleep. Later that morning he picks up a book and says he is going to the bathroom to read.",
+  "Ginger tells him not to fall asleep. He says, [softly] okay, I won't. They are the last words anyone hears from him.",
+  "She sleeps until early afternoon. [serious] Around two, she finds him on the floor... not breathing.",
+  "Paramedics rush him to Baptist Memorial Hospital. At three thirty P M, Elvis Presley is pronounced dead. He was forty two.",
+  "The official cause was his heart. Later tests found many prescription drugs in his body, and doctors still argue how much they mattered.",
+  "That night, his plane was meant to fly him to Maine. Instead, the news flew around the world. President Carter said America had lost a part of itself.",
+  "Tens of thousands of fans crowded outside Graceland. Elvis was buried in a Memphis cemetery, next to his mother.",
+  "Two weeks later, police arrested three men near his grave. Officials said the plan was to steal his body. In the end, they were charged only with trespassing.",
+  "So his father moved him home. Since October, nineteen seventy seven, Elvis has lain in the garden at Graceland.",
+  "And remember those fans in Maine? Many never asked for their fifteen dollars back. [softly] Some still keep the tickets, decades later... for a show that never happened.",
+  "Princess Diana's final night ended just as suddenly. Watch it next. Follow. Every story here is true."
+ ],
+ "spoken": {
+  "1977.": "nineteen seventy seven",
+  "forty-two,": "forty two",
+  "forty-two.": "forty two",
+  "3:30": "three thirty",
+  "PM,": "P M",
+  "1977,": "nineteen seventy seven",
+  "A,": "A",
+  "B,": "B",
+  "C,": "C",
+  "TV.": "T V"
+ },
+ "structure": {
+  "series": "FINAL HOURS #17 · Elvis Presley's last day (15–16 Aug 1977, Graceland, Memphis)",
+  "oneLiner": "One day before a sold-out show, Elvis Presley was found dead at home — and his fans kept the tickets.",
+  "hook": "One day before a sold-out show, Elvis Presley was found dead in his own home.",
+  "hookCheck": {
+   "simple": "one idea, 15 words, no date or name first",
+   "stakes": "his life, one day before a sold-out show",
+   "subject": "'Elvis Presley' spoken in ~1.5 s; his real photo fills frame 1 with poster ONE DAY / BEFORE THE SHOW.",
+   "curiosityGap": "how did it happen — and what did the ticket holders do?"
+  },
+  "bigQuestion": "What did the fans holding tickets do?",
+  "loops": [
+   {
+    "opens": 1,
+    "question": "What did the ticket holders do? (master)",
+    "closes": 21
+   },
+   {
+    "opens": 3,
+    "question": "Is the King finished?",
+    "closes": 4
+   },
+   {
+    "opens": 5,
+    "question": "One problem tonight?",
+    "closes": 5
+   },
+   {
+    "opens": 7,
+    "question": "What was he doing at 4 AM? (quiz)",
+    "closes": 9
+   },
+   {
+    "opens": 10,
+    "question": "What did he sing last?",
+    "closes": 11
+   },
+   {
+    "opens": 12,
+    "question": "Will he sleep?",
+    "closes": 14
+   },
+   {
+    "opens": 16,
+    "question": "What really killed him?",
+    "closes": "16 — stated as still debated"
+   },
+   {
+    "opens": 18,
+    "question": "Why is he not in the cemetery any more?",
+    "closes": 20
+   },
+   {
+    "opens": 22,
+    "question": "CTA → Diana FINAL HOURS #16",
+    "closes": "next Short"
+   }
+  ],
+  "quiz": {
+   "line": 8,
+   "question": "What was Elvis doing at four in the morning?",
+   "options": [
+    "Watching TV",
+    "Playing racquetball",
+    "Recording a new song"
+   ],
+   "answer": 1
+  },
+  "pinnedComment": "Quiz: What was the last song Elvis sang, at his piano, hours before he died? A) Can't Help Falling in Love B) Blue Eyes Crying in the Rain C) Hound Dog. The answer is in the video.",
+  "direction": {
+   "story": "beats: hook (0–8 s) → Graceland + tired King (8–35 s) → tour/tooth/home (35–55 s) → quiz 4 AM (55–75 s) → racquetball + piano, warm high point, last song (75–100 s) → quiet: bed, book, 'okay, I won't' → PEAK line 14 'not breathing' with ~0.6 s near-silence before it → hospital 3:30 → world news, Carter → crowds, cemetery → body-theft twist → garden home → payoff: kept tickets → CTA",
+   "movement": "ball bounces with squash/stretch and slow-in/slow-out; piano lamp breathes; candles and fountain spray never still; icons/badges overshoot then settle; ticket card slides in with ease-out and a small settle; captions pop",
+   "light": "one source per shot: warm porch lamps + cold blue night (A mansion), single warm lamp over the piano vs dark court glass (B), candles in the night garden (D), stage spot on empty seats (plate); brightest spot always where the story is; palette night blue, warm gold, one red accent",
+   "camera": "A slow push up the drive to the lit columns with handheld drift; B slow orbit round the piano, push in on the keys; D crane down over candles to the fountain; photos as alive dolly/drift; never locked",
+   "sound": "cicadas + distant thunder at Graceland, racquetball pops echo, soft piano notes under the last-song line (music dips), clock tick for the morning, near-silence ~0.6 s before line 14, one low hit, sirens far off for the hospital, typewriter/teletype for the news, crowd murmur, shovel/cemetery night wind, chime on the tickets payoff"
+  },
+  "respect": "his death scene, body, bathroom and coffin are never shown; drugs stated as findings without detail; Ginger Alden and Lisa Marie never pictured; the three arrested men not named; no AI likeness of Elvis",
+  "cta": "Diana FINAL HOURS #16",
+  "fiveW1H": {
+   "who": "Elvis Presley, fiancée Ginger Alden, cousin Billy Smith, daughter Lisa Marie, Portland ticket holders",
+   "what": "his last night and death; the body-theft arrests; kept tickets",
+   "when": "15–16 Aug 1977 (racquetball just after 4 AM, found ~2 PM, pronounced dead 3:30 PM); arrests 29 Aug; moved 2 Oct 1977",
+   "where": "Graceland, Memphis, Tennessee; Baptist Memorial Hospital; Forest Hill Cemetery; Portland, Maine",
+   "why": "official cause heart (cardiac arrhythmia); prescription drugs found, role still debated",
+   "how": "found on the floor after going to read; arrests near the mausoleum led Vernon Presley to move the graves to Graceland"
+  },
+  "sources": "History.com / CBS / Biography (timeline, 3:30 PM, Baptist Memorial); Guralnick 'Careless Love' via Far Out and Cheat Sheet (racquetball just after 4 AM with Billy Smith; 'Blue Eyes Crying in the Rain'); Ginger Alden accounts via the Express/AOL ('I won't'); Press Herald + AP 2017 'Elvis fans in Maine cling to tickets' (Portland 17–18 Aug, $15 tickets, many kept); American Songwriter / Daily Memphian (29 Aug 1977 arrests, trespassing, move to the Meditation Garden 2 Oct 1977); Carter statement 17 Aug 1977 (paraphrased)"
+ }
+}

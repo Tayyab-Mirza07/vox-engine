@@ -1,0 +1,2757 @@
+{
+ "total": 176.21,
+ "lines": [
+  {
+   "index": 0,
+   "file": "apollo13/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 10.188,
+   "sentences": [
+    {
+     "text": "An explosion rips through their spacecraft, 200,000 miles from Earth.",
+     "start": 0.25,
+     "end": 5.289,
+     "words": [
+      {
+       "w": "An",
+       "start": 0.25,
+       "end": 0.445
+      },
+      {
+       "w": "explosion",
+       "start": 0.445,
+       "end": 1.031
+      },
+      {
+       "w": "rips",
+       "start": 1.031,
+       "end": 1.338
+      },
+      {
+       "w": "through",
+       "start": 1.338,
+       "end": 1.812
+      },
+      {
+       "w": "their",
+       "start": 1.812,
+       "end": 2.175
+      },
+      {
+       "w": "spacecraft,",
+       "start": 2.175,
+       "end": 2.817
+      },
+      {
+       "w": "200,000",
+       "start": 2.984,
+       "end": 4.167
+      },
+      {
+       "w": "miles",
+       "start": 4.167,
+       "end": 4.561
+      },
+      {
+       "w": "from",
+       "start": 4.561,
+       "end": 4.895
+      },
+      {
+       "w": "Earth.",
+       "start": 4.895,
+       "end": 5.289
+      }
+     ]
+    },
+    {
+     "text": "Three men are on their way to the Moon, and their oxygen is pouring out into space.",
+     "start": 5.599,
+     "end": 10.201,
+     "words": [
+      {
+       "w": "Three",
+       "start": 5.599,
+       "end": 5.876
+      },
+      {
+       "w": "men",
+       "start": 5.876,
+       "end": 6.067
+      },
+      {
+       "w": "are",
+       "start": 6.067,
+       "end": 6.259
+      },
+      {
+       "w": "on",
+       "start": 6.259,
+       "end": 6.408
+      },
+      {
+       "w": "their",
+       "start": 6.408,
+       "end": 6.685
+      },
+      {
+       "w": "way",
+       "start": 6.685,
+       "end": 6.876
+      },
+      {
+       "w": "to",
+       "start": 6.876,
+       "end": 7.025
+      },
+      {
+       "w": "the",
+       "start": 7.025,
+       "end": 7.217
+      },
+      {
+       "w": "Moon,",
+       "start": 7.217,
+       "end": 7.451
+      },
+      {
+       "w": "and",
+       "start": 7.641,
+       "end": 7.886
+      },
+      {
+       "w": "their",
+       "start": 7.886,
+       "end": 8.24
+      },
+      {
+       "w": "oxygen",
+       "start": 8.24,
+       "end": 8.649
+      },
+      {
+       "w": "is",
+       "start": 8.649,
+       "end": 8.839
+      },
+      {
+       "w": "pouring",
+       "start": 8.839,
+       "end": 9.302
+      },
+      {
+       "w": "out",
+       "start": 9.302,
+       "end": 9.547
+      },
+      {
+       "w": "into",
+       "start": 9.547,
+       "end": 9.847
+      },
+      {
+       "w": "space.",
+       "start": 9.847,
+       "end": 10.201
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "apollo13/vo/line1.mp3",
+   "start": 10.558,
+   "dur": 8.255,
+   "sentences": [
+    {
+     "text": "How do you bring three men home in a broken ship?",
+     "start": 10.558,
+     "end": 13.432,
+     "words": [
+      {
+       "w": "How",
+       "start": 10.558,
+       "end": 10.795
+      },
+      {
+       "w": "do",
+       "start": 10.795,
+       "end": 10.98
+      },
+      {
+       "w": "you",
+       "start": 10.98,
+       "end": 11.217
+      },
+      {
+       "w": "bring",
+       "start": 11.217,
+       "end": 11.56
+      },
+      {
+       "w": "three",
+       "start": 11.56,
+       "end": 11.903
+      },
+      {
+       "w": "men",
+       "start": 11.903,
+       "end": 12.14
+      },
+      {
+       "w": "home",
+       "start": 12.14,
+       "end": 12.43
+      },
+      {
+       "w": "in",
+       "start": 12.43,
+       "end": 12.615
+      },
+      {
+       "w": "a",
+       "start": 12.615,
+       "end": 12.747
+      },
+      {
+       "w": "broken",
+       "start": 12.747,
+       "end": 13.142
+      },
+      {
+       "w": "ship?",
+       "start": 13.142,
+       "end": 13.432
+      }
+     ]
+    },
+    {
+     "text": "And how did this disaster set a record that no human could beat for 56 years?",
+     "start": 13.722,
+     "end": 18.812,
+     "words": [
+      {
+       "w": "And",
+       "start": 13.722,
+       "end": 13.974
+      },
+      {
+       "w": "how",
+       "start": 13.974,
+       "end": 14.225
+      },
+      {
+       "w": "did",
+       "start": 14.225,
+       "end": 14.477
+      },
+      {
+       "w": "this",
+       "start": 14.477,
+       "end": 14.785
+      },
+      {
+       "w": "disaster",
+       "start": 14.785,
+       "end": 15.316
+      },
+      {
+       "w": "set",
+       "start": 15.316,
+       "end": 15.568
+      },
+      {
+       "w": "a",
+       "start": 15.568,
+       "end": 15.708
+      },
+      {
+       "w": "record",
+       "start": 15.708,
+       "end": 16.127
+      },
+      {
+       "w": "that",
+       "start": 16.127,
+       "end": 16.435
+      },
+      {
+       "w": "no",
+       "start": 16.435,
+       "end": 16.631
+      },
+      {
+       "w": "human",
+       "start": 16.631,
+       "end": 16.994
+      },
+      {
+       "w": "could",
+       "start": 16.994,
+       "end": 17.358
+      },
+      {
+       "w": "beat",
+       "start": 17.358,
+       "end": 17.666
+      },
+      {
+       "w": "for",
+       "start": 17.666,
+       "end": 17.917
+      },
+      {
+       "w": "56",
+       "start": 17.917,
+       "end": 18.449
+      },
+      {
+       "w": "years?",
+       "start": 18.449,
+       "end": 18.812
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "apollo13/vo/line2.mp3",
+   "start": 18.932,
+   "dur": 10.449,
+   "sentences": [
+    {
+     "text": "April 1970: Apollo 13, NASA's third Moon landing.",
+     "start": 18.932,
+     "end": 21.79,
+     "words": [
+      {
+       "w": "April",
+       "start": 18.932,
+       "end": 19.304
+      },
+      {
+       "w": "1970:",
+       "start": 19.304,
+       "end": 19.618
+      },
+      {
+       "w": "Apollo",
+       "start": 19.618,
+       "end": 20.125
+      },
+      {
+       "w": "13,",
+       "start": 20.125,
+       "end": 20.362
+      },
+      {
+       "w": "NASA's",
+       "start": 20.661,
+       "end": 20.933
+      },
+      {
+       "w": "third",
+       "start": 20.933,
+       "end": 21.205
+      },
+      {
+       "w": "Moon",
+       "start": 21.205,
+       "end": 21.434
+      },
+      {
+       "w": "landing.",
+       "start": 21.434,
+       "end": 21.79
+      }
+     ]
+    },
+    {
+     "text": "The crew: Jim Lovell, Fred Haise, and Jack Swigert, who wasn't supposed to be there.",
+     "start": 22.075,
+     "end": 29.126,
+     "words": [
+      {
+       "w": "The",
+       "start": 22.075,
+       "end": 22.815
+      },
+      {
+       "w": "crew:",
+       "start": 22.815,
+       "end": 23.72
+      },
+      {
+       "w": "Jim",
+       "start": 23.985,
+       "end": 24.177
+      },
+      {
+       "w": "Lovell,",
+       "start": 24.177,
+       "end": 24.498
+      },
+      {
+       "w": "Fred",
+       "start": 24.778,
+       "end": 25.083
+      },
+      {
+       "w": "Haise,",
+       "start": 25.083,
+       "end": 25.443
+      },
+      {
+       "w": "and",
+       "start": 25.671,
+       "end": 25.85
+      },
+      {
+       "w": "Jack",
+       "start": 25.85,
+       "end": 26.068
+      },
+      {
+       "w": "Swigert,",
+       "start": 26.068,
+       "end": 26.406
+      },
+      {
+       "w": "who",
+       "start": 26.56,
+       "end": 26.899
+      },
+      {
+       "w": "wasn't",
+       "start": 26.899,
+       "end": 27.39
+      },
+      {
+       "w": "supposed",
+       "start": 27.39,
+       "end": 28.107
+      },
+      {
+       "w": "to",
+       "start": 28.107,
+       "end": 28.371
+      },
+      {
+       "w": "be",
+       "start": 28.371,
+       "end": 28.635
+      },
+      {
+       "w": "there.",
+       "start": 28.635,
+       "end": 29.126
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "apollo13/vo/line3.mp3",
+   "start": 29.501,
+   "dur": 9.979,
+   "sentences": [
+    {
+     "text": "Days before launch, the original pilot, Ken Mattingly, was exposed to German measles.",
+     "start": 29.501,
+     "end": 35.094,
+     "words": [
+      {
+       "w": "Days",
+       "start": 29.501,
+       "end": 29.836
+      },
+      {
+       "w": "before",
+       "start": 29.836,
+       "end": 30.291
+      },
+      {
+       "w": "launch,",
+       "start": 30.291,
+       "end": 30.747
+      },
+      {
+       "w": "the",
+       "start": 30.976,
+       "end": 31.205
+      },
+      {
+       "w": "original",
+       "start": 31.205,
+       "end": 31.69
+      },
+      {
+       "w": "pilot,",
+       "start": 31.69,
+       "end": 32.022
+      },
+      {
+       "w": "Ken",
+       "start": 32.26,
+       "end": 32.509
+      },
+      {
+       "w": "Mattingly,",
+       "start": 32.509,
+       "end": 33.089
+      },
+      {
+       "w": "was",
+       "start": 33.324,
+       "end": 33.569
+      },
+      {
+       "w": "exposed",
+       "start": 33.569,
+       "end": 34.032
+      },
+      {
+       "w": "to",
+       "start": 34.032,
+       "end": 34.223
+      },
+      {
+       "w": "German",
+       "start": 34.223,
+       "end": 34.631
+      },
+      {
+       "w": "measles.",
+       "start": 34.631,
+       "end": 35.094
+      }
+     ]
+    },
+    {
+     "text": "Swigert took his seat.",
+     "start": 35.391,
+     "end": 36.587,
+     "words": [
+      {
+       "w": "Swigert",
+       "start": 35.391,
+       "end": 35.814
+      },
+      {
+       "w": "took",
+       "start": 35.814,
+       "end": 36.088
+      },
+      {
+       "w": "his",
+       "start": 36.088,
+       "end": 36.313
+      },
+      {
+       "w": "seat.",
+       "start": 36.313,
+       "end": 36.587
+      }
+     ]
+    },
+    {
+     "text": "Mattingly never got sick.",
+     "start": 36.879,
+     "end": 38.337,
+     "words": [
+      {
+       "w": "Mattingly",
+       "start": 36.879,
+       "end": 37.446
+      },
+      {
+       "w": "never",
+       "start": 37.446,
+       "end": 37.797
+      },
+      {
+       "w": "got",
+       "start": 37.797,
+       "end": 38.04
+      },
+      {
+       "w": "sick.",
+       "start": 38.04,
+       "end": 38.337
+      }
+     ]
+    },
+    {
+     "text": "Remember him.",
+     "start": 38.603,
+     "end": 39.204,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 38.603,
+       "end": 39.011
+      },
+      {
+       "w": "him.",
+       "start": 39.011,
+       "end": 39.204
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "apollo13/vo/line4.mp3",
+   "start": 39.6,
+   "dur": 8.542,
+   "sentences": [
+    {
+     "text": "Fifty-six hours in, Houston asked for a routine job: stir the oxygen tanks.",
+     "start": 39.6,
+     "end": 45.025,
+     "words": [
+      {
+       "w": "Fifty-six",
+       "start": 39.6,
+       "end": 40.341
+      },
+      {
+       "w": "hours",
+       "start": 40.341,
+       "end": 40.848
+      },
+      {
+       "w": "in,",
+       "start": 40.848,
+       "end": 41.121
+      },
+      {
+       "w": "Houston",
+       "start": 41.352,
+       "end": 41.825
+      },
+      {
+       "w": "asked",
+       "start": 41.825,
+       "end": 42.187
+      },
+      {
+       "w": "for",
+       "start": 42.187,
+       "end": 42.437
+      },
+      {
+       "w": "a",
+       "start": 42.437,
+       "end": 42.576
+      },
+      {
+       "w": "routine",
+       "start": 42.576,
+       "end": 43.049
+      },
+      {
+       "w": "job:",
+       "start": 43.049,
+       "end": 43.299
+      },
+      {
+       "w": "stir",
+       "start": 43.583,
+       "end": 43.913
+      },
+      {
+       "w": "the",
+       "start": 43.913,
+       "end": 44.184
+      },
+      {
+       "w": "oxygen",
+       "start": 44.184,
+       "end": 44.635
+      },
+      {
+       "w": "tanks.",
+       "start": 44.635,
+       "end": 45.025
+      }
+     ]
+    },
+    {
+     "text": "Swigert flipped the switch, and the ship shook.",
+     "start": 45.321,
+     "end": 48.142,
+     "words": [
+      {
+       "w": "Swigert",
+       "start": 45.321,
+       "end": 45.726
+      },
+      {
+       "w": "flipped",
+       "start": 45.726,
+       "end": 46.13
+      },
+      {
+       "w": "the",
+       "start": 46.13,
+       "end": 46.344
+      },
+      {
+       "w": "switch,",
+       "start": 46.344,
+       "end": 46.7
+      },
+      {
+       "w": "and",
+       "start": 46.915,
+       "end": 47.178
+      },
+      {
+       "w": "the",
+       "start": 47.178,
+       "end": 47.441
+      },
+      {
+       "w": "ship",
+       "start": 47.441,
+       "end": 47.762
+      },
+      {
+       "w": "shook.",
+       "start": 47.762,
+       "end": 48.142
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "apollo13/vo/line5.mp3",
+   "start": 48.262,
+   "dur": 8.673,
+   "sentences": [
+    {
+     "text": "Then the famous words: \"Houston, we've had a problem\".",
+     "start": 48.262,
+     "end": 51.633,
+     "words": [
+      {
+       "w": "Then",
+       "start": 48.262,
+       "end": 48.595
+      },
+      {
+       "w": "the",
+       "start": 48.595,
+       "end": 48.868
+      },
+      {
+       "w": "famous",
+       "start": 48.868,
+       "end": 49.323
+      },
+      {
+       "w": "words:",
+       "start": 49.323,
+       "end": 49.716
+      },
+      {
+       "w": "\"Houston,",
+       "start": 49.967,
+       "end": 50.31
+      },
+      {
+       "w": "we've",
+       "start": 50.31,
+       "end": 50.656
+      },
+      {
+       "w": "had",
+       "start": 50.656,
+       "end": 50.94
+      },
+      {
+       "w": "a",
+       "start": 50.94,
+       "end": 51.097
+      },
+      {
+       "w": "problem\".",
+       "start": 51.097,
+       "end": 51.633
+      }
+     ]
+    },
+    {
+     "text": "One oxygen tank was gone, the other draining fast.",
+     "start": 51.919,
+     "end": 55.466,
+     "words": [
+      {
+       "w": "One",
+       "start": 51.919,
+       "end": 52.199
+      },
+      {
+       "w": "oxygen",
+       "start": 52.199,
+       "end": 52.665
+      },
+      {
+       "w": "tank",
+       "start": 52.665,
+       "end": 53.006
+      },
+      {
+       "w": "was",
+       "start": 53.006,
+       "end": 53.286
+      },
+      {
+       "w": "gone,",
+       "start": 53.286,
+       "end": 53.628
+      },
+      {
+       "w": "the",
+       "start": 53.913,
+       "end": 54.182
+      },
+      {
+       "w": "other",
+       "start": 54.182,
+       "end": 54.57
+      },
+      {
+       "w": "draining",
+       "start": 54.57,
+       "end": 55.138
+      },
+      {
+       "w": "fast.",
+       "start": 55.138,
+       "end": 55.466
+      }
+     ]
+    },
+    {
+     "text": "Why did that matter?",
+     "start": 55.737,
+     "end": 56.704,
+     "words": [
+      {
+       "w": "Why",
+       "start": 55.737,
+       "end": 55.935
+      },
+      {
+       "w": "did",
+       "start": 55.935,
+       "end": 56.133
+      },
+      {
+       "w": "that",
+       "start": 56.133,
+       "end": 56.374
+      },
+      {
+       "w": "matter?",
+       "start": 56.374,
+       "end": 56.704
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "apollo13/vo/line6.mp3",
+   "start": 57.055,
+   "dur": 7.889,
+   "sentences": [
+    {
+     "text": "That oxygen also made their power and water.",
+     "start": 57.055,
+     "end": 60.004,
+     "words": [
+      {
+       "w": "That",
+       "start": 57.055,
+       "end": 57.393
+      },
+      {
+       "w": "oxygen",
+       "start": 57.393,
+       "end": 57.854
+      },
+      {
+       "w": "also",
+       "start": 57.854,
+       "end": 58.192
+      },
+      {
+       "w": "made",
+       "start": 58.192,
+       "end": 58.529
+      },
+      {
+       "w": "their",
+       "start": 58.529,
+       "end": 58.929
+      },
+      {
+       "w": "power",
+       "start": 58.929,
+       "end": 59.328
+      },
+      {
+       "w": "and",
+       "start": 59.328,
+       "end": 59.605
+      },
+      {
+       "w": "water.",
+       "start": 59.605,
+       "end": 60.004
+      }
+     ]
+    },
+    {
+     "text": "Their only ride home was dying.",
+     "start": 60.274,
+     "end": 62.46,
+     "words": [
+      {
+       "w": "Their",
+       "start": 60.274,
+       "end": 60.692
+      },
+      {
+       "w": "only",
+       "start": 60.692,
+       "end": 61.046
+      },
+      {
+       "w": "ride",
+       "start": 61.046,
+       "end": 61.399
+      },
+      {
+       "w": "home",
+       "start": 61.399,
+       "end": 61.753
+      },
+      {
+       "w": "was",
+       "start": 61.753,
+       "end": 62.042
+      },
+      {
+       "w": "dying.",
+       "start": 62.042,
+       "end": 62.46
+      }
+     ]
+    },
+    {
+     "text": "So where could three men survive?",
+     "start": 62.745,
+     "end": 64.736,
+     "words": [
+      {
+       "w": "So",
+       "start": 62.745,
+       "end": 62.938
+      },
+      {
+       "w": "where",
+       "start": 62.938,
+       "end": 63.298
+      },
+      {
+       "w": "could",
+       "start": 63.298,
+       "end": 63.657
+      },
+      {
+       "w": "three",
+       "start": 63.657,
+       "end": 64.017
+      },
+      {
+       "w": "men",
+       "start": 64.017,
+       "end": 64.266
+      },
+      {
+       "w": "survive?",
+       "start": 64.266,
+       "end": 64.736
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "apollo13/vo/line7.mp3",
+   "start": 65.064,
+   "dur": 7.262,
+   "sentences": [
+    {
+     "text": "In the lunar lander, Aquarius.",
+     "start": 65.064,
+     "end": 67.181,
+     "words": [
+      {
+       "w": "In",
+       "start": 65.064,
+       "end": 65.232
+      },
+      {
+       "w": "the",
+       "start": 65.232,
+       "end": 65.449
+      },
+      {
+       "w": "lunar",
+       "start": 65.449,
+       "end": 65.761
+      },
+      {
+       "w": "lander,",
+       "start": 65.761,
+       "end": 66.122
+      },
+      {
+       "w": "Aquarius.",
+       "start": 66.403,
+       "end": 67.181
+      }
+     ]
+    },
+    {
+     "text": "They turned it into a lifeboat.",
+     "start": 67.468,
+     "end": 68.963,
+     "words": [
+      {
+       "w": "They",
+       "start": 67.468,
+       "end": 67.71
+      },
+      {
+       "w": "turned",
+       "start": 67.71,
+       "end": 68.04
+      },
+      {
+       "w": "it",
+       "start": 68.04,
+       "end": 68.194
+      },
+      {
+       "w": "into",
+       "start": 68.194,
+       "end": 68.435
+      },
+      {
+       "w": "a",
+       "start": 68.435,
+       "end": 68.545
+      },
+      {
+       "w": "lifeboat.",
+       "start": 68.545,
+       "end": 68.963
+      }
+     ]
+    },
+    {
+     "text": "But it was built for two men, for two days.",
+     "start": 69.254,
+     "end": 72.326,
+     "words": [
+      {
+       "w": "But",
+       "start": 69.254,
+       "end": 69.482
+      },
+      {
+       "w": "it",
+       "start": 69.482,
+       "end": 69.659
+      },
+      {
+       "w": "was",
+       "start": 69.659,
+       "end": 69.887
+      },
+      {
+       "w": "built",
+       "start": 69.887,
+       "end": 70.216
+      },
+      {
+       "w": "for",
+       "start": 70.216,
+       "end": 70.444
+      },
+      {
+       "w": "two",
+       "start": 70.444,
+       "end": 70.672
+      },
+      {
+       "w": "men,",
+       "start": 70.672,
+       "end": 70.9
+      },
+      {
+       "w": "for",
+       "start": 71.193,
+       "end": 71.545
+      },
+      {
+       "w": "two",
+       "start": 71.545,
+       "end": 71.896
+      },
+      {
+       "w": "days.",
+       "start": 71.896,
+       "end": 72.326
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "apollo13/vo/line8.mp3",
+   "start": 72.446,
+   "dur": 8.124,
+   "sentences": [
+    {
+     "text": "They needed four.",
+     "start": 72.446,
+     "end": 73.729,
+     "words": [
+      {
+       "w": "They",
+       "start": 72.446,
+       "end": 72.827
+      },
+      {
+       "w": "needed",
+       "start": 72.827,
+       "end": 73.348
+      },
+      {
+       "w": "four.",
+       "start": 73.348,
+       "end": 73.729
+      }
+     ]
+    },
+    {
+     "text": "So they shut almost everything down.",
+     "start": 74.01,
+     "end": 76.043,
+     "words": [
+      {
+       "w": "So",
+       "start": 74.01,
+       "end": 74.192
+      },
+      {
+       "w": "they",
+       "start": 74.192,
+       "end": 74.479
+      },
+      {
+       "w": "shut",
+       "start": 74.479,
+       "end": 74.766
+      },
+      {
+       "w": "almost",
+       "start": 74.766,
+       "end": 75.157
+      },
+      {
+       "w": "everything",
+       "start": 75.157,
+       "end": 75.756
+      },
+      {
+       "w": "down.",
+       "start": 75.756,
+       "end": 76.043
+      }
+     ]
+    },
+    {
+     "text": "The cabin fell to near freezing.",
+     "start": 76.352,
+     "end": 78.172,
+     "words": [
+      {
+       "w": "The",
+       "start": 76.352,
+       "end": 76.586
+      },
+      {
+       "w": "cabin",
+       "start": 76.586,
+       "end": 76.924
+      },
+      {
+       "w": "fell",
+       "start": 76.924,
+       "end": 77.21
+      },
+      {
+       "w": "to",
+       "start": 77.21,
+       "end": 77.392
+      },
+      {
+       "w": "near",
+       "start": 77.392,
+       "end": 77.678
+      },
+      {
+       "w": "freezing.",
+       "start": 77.678,
+       "end": 78.172
+      }
+     ]
+    },
+    {
+     "text": "Then a new killer appeared.",
+     "start": 78.445,
+     "end": 80.377,
+     "words": [
+      {
+       "w": "Then",
+       "start": 78.445,
+       "end": 78.805
+      },
+      {
+       "w": "a",
+       "start": 78.805,
+       "end": 78.969
+      },
+      {
+       "w": "new",
+       "start": 78.969,
+       "end": 79.263
+      },
+      {
+       "w": "killer",
+       "start": 79.263,
+       "end": 79.755
+      },
+      {
+       "w": "appeared.",
+       "start": 79.755,
+       "end": 80.377
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "apollo13/vo/line9.mp3",
+   "start": 80.69,
+   "dur": 8.516,
+   "sentences": [
+    {
+     "text": "Carbon dioxide.",
+     "start": 80.69,
+     "end": 81.797,
+     "words": [
+      {
+       "w": "Carbon",
+       "start": 80.69,
+       "end": 81.209
+      },
+      {
+       "w": "dioxide.",
+       "start": 81.209,
+       "end": 81.797
+      }
+     ]
+    },
+    {
+     "text": "The lander's air filters were running out, and the spares from the command module were square.",
+     "start": 82.12,
+     "end": 86.928,
+     "words": [
+      {
+       "w": "The",
+       "start": 82.12,
+       "end": 82.325
+      },
+      {
+       "w": "lander's",
+       "start": 82.325,
+       "end": 82.713
+      },
+      {
+       "w": "air",
+       "start": 82.713,
+       "end": 82.919
+      },
+      {
+       "w": "filters",
+       "start": 82.919,
+       "end": 83.307
+      },
+      {
+       "w": "were",
+       "start": 83.307,
+       "end": 83.558
+      },
+      {
+       "w": "running",
+       "start": 83.558,
+       "end": 83.946
+      },
+      {
+       "w": "out,",
+       "start": 83.946,
+       "end": 84.151
+      },
+      {
+       "w": "and",
+       "start": 84.432,
+       "end": 84.634
+      },
+      {
+       "w": "the",
+       "start": 84.634,
+       "end": 84.836
+      },
+      {
+       "w": "spares",
+       "start": 84.836,
+       "end": 85.174
+      },
+      {
+       "w": "from",
+       "start": 85.174,
+       "end": 85.421
+      },
+      {
+       "w": "the",
+       "start": 85.421,
+       "end": 85.623
+      },
+      {
+       "w": "command",
+       "start": 85.623,
+       "end": 86.006
+      },
+      {
+       "w": "module",
+       "start": 86.006,
+       "end": 86.343
+      },
+      {
+       "w": "were",
+       "start": 86.343,
+       "end": 86.59
+      },
+      {
+       "w": "square.",
+       "start": 86.59,
+       "end": 86.928
+      }
+     ]
+    },
+    {
+     "text": "The lander's holes were round.",
+     "start": 87.197,
+     "end": 88.93,
+     "words": [
+      {
+       "w": "The",
+       "start": 87.197,
+       "end": 87.444
+      },
+      {
+       "w": "lander's",
+       "start": 87.444,
+       "end": 87.912
+      },
+      {
+       "w": "holes",
+       "start": 87.912,
+       "end": 88.269
+      },
+      {
+       "w": "were",
+       "start": 88.269,
+       "end": 88.572
+      },
+      {
+       "w": "round.",
+       "start": 88.572,
+       "end": 88.93
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "apollo13/vo/line10.mp3",
+   "start": 89.326,
+   "dur": 10.266,
+   "sentences": [
+    {
+     "text": "In Houston, engineers emptied a box of what the crew had on board: plastic bags, cardboard, a hose, duct tape.",
+     "start": 89.326,
+     "end": 97.009,
+     "words": [
+      {
+       "w": "In",
+       "start": 89.326,
+       "end": 89.608
+      },
+      {
+       "w": "Houston,",
+       "start": 89.608,
+       "end": 90.293
+      },
+      {
+       "w": "engineers",
+       "start": 90.592,
+       "end": 91.093
+      },
+      {
+       "w": "emptied",
+       "start": 91.093,
+       "end": 91.499
+      },
+      {
+       "w": "a",
+       "start": 91.499,
+       "end": 91.618
+      },
+      {
+       "w": "box",
+       "start": 91.618,
+       "end": 91.833
+      },
+      {
+       "w": "of",
+       "start": 91.833,
+       "end": 92
+      },
+      {
+       "w": "what",
+       "start": 92,
+       "end": 92.263
+      },
+      {
+       "w": "the",
+       "start": 92.263,
+       "end": 92.477
+      },
+      {
+       "w": "crew",
+       "start": 92.477,
+       "end": 92.74
+      },
+      {
+       "w": "had",
+       "start": 92.74,
+       "end": 92.954
+      },
+      {
+       "w": "on",
+       "start": 92.954,
+       "end": 93.121
+      },
+      {
+       "w": "board:",
+       "start": 93.121,
+       "end": 93.432
+      },
+      {
+       "w": "plastic",
+       "start": 93.703,
+       "end": 94.514
+      },
+      {
+       "w": "bags,",
+       "start": 94.514,
+       "end": 95.038
+      },
+      {
+       "w": "cardboard,",
+       "start": 95.038,
+       "end": 95.74
+      },
+      {
+       "w": "a",
+       "start": 95.74,
+       "end": 95.907
+      },
+      {
+       "w": "hose,",
+       "start": 95.907,
+       "end": 96.274
+      },
+      {
+       "w": "duct",
+       "start": 96.274,
+       "end": 96.642
+      },
+      {
+       "w": "tape.",
+       "start": 96.642,
+       "end": 97.009
+      }
+     ]
+    },
+    {
+     "text": "Could a square peg fit a round hole?",
+     "start": 97.301,
+     "end": 99.374,
+     "words": [
+      {
+       "w": "Could",
+       "start": 97.301,
+       "end": 97.638
+      },
+      {
+       "w": "a",
+       "start": 97.638,
+       "end": 97.768
+      },
+      {
+       "w": "square",
+       "start": 97.768,
+       "end": 98.156
+      },
+      {
+       "w": "peg",
+       "start": 98.156,
+       "end": 98.39
+      },
+      {
+       "w": "fit",
+       "start": 98.39,
+       "end": 98.623
+      },
+      {
+       "w": "a",
+       "start": 98.623,
+       "end": 98.752
+      },
+      {
+       "w": "round",
+       "start": 98.752,
+       "end": 99.089
+      },
+      {
+       "w": "hole?",
+       "start": 99.089,
+       "end": 99.374
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "apollo13/vo/line11.mp3",
+   "start": 99.712,
+   "dur": 8.725,
+   "sentences": [
+    {
+     "text": "It could.",
+     "start": 99.712,
+     "end": 100.307,
+     "words": [
+      {
+       "w": "It",
+       "start": 99.712,
+       "end": 99.92
+      },
+      {
+       "w": "could.",
+       "start": 99.92,
+       "end": 100.307
+      }
+     ]
+    },
+    {
+     "text": "The crew built the \"mailbox\" from instructions read over the radio, and the carbon dioxide fell.",
+     "start": 100.571,
+     "end": 105.844,
+     "words": [
+      {
+       "w": "The",
+       "start": 100.571,
+       "end": 100.801
+      },
+      {
+       "w": "crew",
+       "start": 100.801,
+       "end": 101.083
+      },
+      {
+       "w": "built",
+       "start": 101.083,
+       "end": 101.415
+      },
+      {
+       "w": "the",
+       "start": 101.415,
+       "end": 101.646
+      },
+      {
+       "w": "\"mailbox\"",
+       "start": 101.646,
+       "end": 102.081
+      },
+      {
+       "w": "from",
+       "start": 102.081,
+       "end": 102.362
+      },
+      {
+       "w": "instructions",
+       "start": 102.362,
+       "end": 103.053
+      },
+      {
+       "w": "read",
+       "start": 103.053,
+       "end": 103.335
+      },
+      {
+       "w": "over",
+       "start": 103.335,
+       "end": 103.616
+      },
+      {
+       "w": "the",
+       "start": 103.616,
+       "end": 103.847
+      },
+      {
+       "w": "radio,",
+       "start": 103.847,
+       "end": 104.18
+      },
+      {
+       "w": "and",
+       "start": 104.363,
+       "end": 104.582
+      },
+      {
+       "w": "the",
+       "start": 104.582,
+       "end": 104.8
+      },
+      {
+       "w": "carbon",
+       "start": 104.8,
+       "end": 105.164
+      },
+      {
+       "w": "dioxide",
+       "start": 105.164,
+       "end": 105.577
+      },
+      {
+       "w": "fell.",
+       "start": 105.577,
+       "end": 105.844
+      }
+     ]
+    },
+    {
+     "text": "But how do you get home from the Moon?",
+     "start": 106.119,
+     "end": 108.161,
+     "words": [
+      {
+       "w": "But",
+       "start": 106.119,
+       "end": 106.335
+      },
+      {
+       "w": "how",
+       "start": 106.335,
+       "end": 106.552
+      },
+      {
+       "w": "do",
+       "start": 106.552,
+       "end": 106.72
+      },
+      {
+       "w": "you",
+       "start": 106.72,
+       "end": 106.936
+      },
+      {
+       "w": "get",
+       "start": 106.936,
+       "end": 107.152
+      },
+      {
+       "w": "home",
+       "start": 107.152,
+       "end": 107.417
+      },
+      {
+       "w": "from",
+       "start": 107.417,
+       "end": 107.681
+      },
+      {
+       "w": "the",
+       "start": 107.681,
+       "end": 107.897
+      },
+      {
+       "w": "Moon?",
+       "start": 107.897,
+       "end": 108.161
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "apollo13/vo/line12.mp3",
+   "start": 108.557,
+   "dur": 9.038,
+   "sentences": [
+    {
+     "text": "No turning around.",
+     "start": 108.557,
+     "end": 109.694,
+     "words": [
+      {
+       "w": "No",
+       "start": 108.557,
+       "end": 108.761
+      },
+      {
+       "w": "turning",
+       "start": 108.761,
+       "end": 109.257
+      },
+      {
+       "w": "around.",
+       "start": 109.257,
+       "end": 109.694
+      }
+     ]
+    },
+    {
+     "text": "They swung behind the Moon to slingshot back, and out there, they flew farther from Earth than any humans ever had.",
+     "start": 110.005,
+     "end": 117.359,
+     "words": [
+      {
+       "w": "They",
+       "start": 110.005,
+       "end": 110.297
+      },
+      {
+       "w": "swung",
+       "start": 110.297,
+       "end": 110.641
+      },
+      {
+       "w": "behind",
+       "start": 110.641,
+       "end": 111.039
+      },
+      {
+       "w": "the",
+       "start": 111.039,
+       "end": 111.277
+      },
+      {
+       "w": "Moon",
+       "start": 111.277,
+       "end": 111.568
+      },
+      {
+       "w": "to",
+       "start": 111.568,
+       "end": 111.754
+      },
+      {
+       "w": "slingshot",
+       "start": 111.754,
+       "end": 112.31
+      },
+      {
+       "w": "back,",
+       "start": 112.31,
+       "end": 112.601
+      },
+      {
+       "w": "and",
+       "start": 112.909,
+       "end": 113.134
+      },
+      {
+       "w": "out",
+       "start": 113.134,
+       "end": 113.359
+      },
+      {
+       "w": "there,",
+       "start": 113.359,
+       "end": 113.684
+      },
+      {
+       "w": "they",
+       "start": 113.954,
+       "end": 114.271
+      },
+      {
+       "w": "flew",
+       "start": 114.271,
+       "end": 114.589
+      },
+      {
+       "w": "farther",
+       "start": 114.589,
+       "end": 115.079
+      },
+      {
+       "w": "from",
+       "start": 115.079,
+       "end": 115.397
+      },
+      {
+       "w": "Earth",
+       "start": 115.397,
+       "end": 115.772
+      },
+      {
+       "w": "than",
+       "start": 115.772,
+       "end": 116.089
+      },
+      {
+       "w": "any",
+       "start": 116.089,
+       "end": 116.349
+      },
+      {
+       "w": "humans",
+       "start": 116.349,
+       "end": 116.782
+      },
+      {
+       "w": "ever",
+       "start": 116.782,
+       "end": 117.099
+      },
+      {
+       "w": "had.",
+       "start": 117.099,
+       "end": 117.359
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "apollo13/vo/line13.mp3",
+   "start": 117.715,
+   "dur": 6.818,
+   "sentences": [
+    {
+     "text": "But the command module had been dead for days.",
+     "start": 117.715,
+     "end": 120.397,
+     "words": [
+      {
+       "w": "But",
+       "start": 117.715,
+       "end": 117.954
+      },
+      {
+       "w": "the",
+       "start": 117.954,
+       "end": 118.193
+      },
+      {
+       "w": "command",
+       "start": 118.193,
+       "end": 118.645
+      },
+      {
+       "w": "module",
+       "start": 118.645,
+       "end": 119.043
+      },
+      {
+       "w": "had",
+       "start": 119.043,
+       "end": 119.282
+      },
+      {
+       "w": "been",
+       "start": 119.282,
+       "end": 119.574
+      },
+      {
+       "w": "dead",
+       "start": 119.574,
+       "end": 119.866
+      },
+      {
+       "w": "for",
+       "start": 119.866,
+       "end": 120.105
+      },
+      {
+       "w": "days.",
+       "start": 120.105,
+       "end": 120.397
+      }
+     ]
+    },
+    {
+     "text": "No one had ever restarted one in space.",
+     "start": 120.694,
+     "end": 122.961,
+     "words": [
+      {
+       "w": "No",
+       "start": 120.694,
+       "end": 120.879
+      },
+      {
+       "w": "one",
+       "start": 120.879,
+       "end": 121.116
+      },
+      {
+       "w": "had",
+       "start": 121.116,
+       "end": 121.353
+      },
+      {
+       "w": "ever",
+       "start": 121.353,
+       "end": 121.643
+      },
+      {
+       "w": "restarted",
+       "start": 121.643,
+       "end": 122.197
+      },
+      {
+       "w": "one",
+       "start": 122.197,
+       "end": 122.434
+      },
+      {
+       "w": "in",
+       "start": 122.434,
+       "end": 122.619
+      },
+      {
+       "w": "space.",
+       "start": 122.619,
+       "end": 122.961
+      }
+     ]
+    },
+    {
+     "text": "Who would work out how?",
+     "start": 123.264,
+     "end": 124.322,
+     "words": [
+      {
+       "w": "Who",
+       "start": 123.264,
+       "end": 123.451
+      },
+      {
+       "w": "would",
+       "start": 123.451,
+       "end": 123.72
+      },
+      {
+       "w": "work",
+       "start": 123.72,
+       "end": 123.949
+      },
+      {
+       "w": "out",
+       "start": 123.949,
+       "end": 124.135
+      },
+      {
+       "w": "how?",
+       "start": 124.135,
+       "end": 124.322
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "apollo13/vo/line14.mp3",
+   "start": 124.653,
+   "dur": 8.229,
+   "sentences": [
+    {
+     "text": "Engineers wrote the steps.",
+     "start": 124.653,
+     "end": 126.275,
+     "words": [
+      {
+       "w": "Engineers",
+       "start": 124.653,
+       "end": 125.261
+      },
+      {
+       "w": "wrote",
+       "start": 125.261,
+       "end": 125.638
+      },
+      {
+       "w": "the",
+       "start": 125.638,
+       "end": 125.898
+      },
+      {
+       "w": "steps.",
+       "start": 125.898,
+       "end": 126.275
+      }
+     ]
+    },
+    {
+     "text": "And remember Ken Mattingly, grounded for measles?",
+     "start": 126.559,
+     "end": 129.187,
+     "words": [
+      {
+       "w": "And",
+       "start": 126.559,
+       "end": 126.774
+      },
+      {
+       "w": "remember",
+       "start": 126.774,
+       "end": 127.227
+      },
+      {
+       "w": "Ken",
+       "start": 127.227,
+       "end": 127.442
+      },
+      {
+       "w": "Mattingly,",
+       "start": 127.442,
+       "end": 127.944
+      },
+      {
+       "w": "grounded",
+       "start": 128.164,
+       "end": 128.596
+      },
+      {
+       "w": "for",
+       "start": 128.596,
+       "end": 128.8
+      },
+      {
+       "w": "measles?",
+       "start": 128.8,
+       "end": 129.187
+      }
+     ]
+    },
+    {
+     "text": "He tested them in a simulator, again and again.",
+     "start": 129.472,
+     "end": 132.679,
+     "words": [
+      {
+       "w": "He",
+       "start": 129.472,
+       "end": 129.649
+      },
+      {
+       "w": "tested",
+       "start": 129.649,
+       "end": 130.028
+      },
+      {
+       "w": "them",
+       "start": 130.028,
+       "end": 130.306
+      },
+      {
+       "w": "in",
+       "start": 130.306,
+       "end": 130.483
+      },
+      {
+       "w": "a",
+       "start": 130.483,
+       "end": 130.61
+      },
+      {
+       "w": "simulator,",
+       "start": 130.61,
+       "end": 131.14
+      },
+      {
+       "w": "again",
+       "start": 131.426,
+       "end": 131.892
+      },
+      {
+       "w": "and",
+       "start": 131.892,
+       "end": 132.214
+      },
+      {
+       "w": "again.",
+       "start": 132.214,
+       "end": 132.679
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "apollo13/vo/line15.mp3",
+   "start": 133.002,
+   "dur": 11.572,
+   "sentences": [
+    {
+     "text": "On April 17th they hit the atmosphere.",
+     "start": 133.002,
+     "end": 135.623,
+     "words": [
+      {
+       "w": "On",
+       "start": 133.002,
+       "end": 133.191
+      },
+      {
+       "w": "April",
+       "start": 133.191,
+       "end": 133.542
+      },
+      {
+       "w": "17th",
+       "start": 133.542,
+       "end": 134.218
+      },
+      {
+       "w": "they",
+       "start": 134.218,
+       "end": 134.515
+      },
+      {
+       "w": "hit",
+       "start": 134.515,
+       "end": 134.758
+      },
+      {
+       "w": "the",
+       "start": 134.758,
+       "end": 135.001
+      },
+      {
+       "w": "atmosphere.",
+       "start": 135.001,
+       "end": 135.623
+      }
+     ]
+    },
+    {
+     "text": "Radio blackout usually lasts four minutes.",
+     "start": 135.889,
+     "end": 138.358,
+     "words": [
+      {
+       "w": "Radio",
+       "start": 135.889,
+       "end": 136.246
+      },
+      {
+       "w": "blackout",
+       "start": 136.246,
+       "end": 136.767
+      },
+      {
+       "w": "usually",
+       "start": 136.767,
+       "end": 137.233
+      },
+      {
+       "w": "lasts",
+       "start": 137.233,
+       "end": 137.59
+      },
+      {
+       "w": "four",
+       "start": 137.59,
+       "end": 137.892
+      },
+      {
+       "w": "minutes.",
+       "start": 137.892,
+       "end": 138.358
+      }
+     ]
+    },
+    {
+     "text": "Four passed.",
+     "start": 138.635,
+     "end": 139.367,
+     "words": [
+      {
+       "w": "Four",
+       "start": 138.635,
+       "end": 138.945
+      },
+      {
+       "w": "passed.",
+       "start": 138.945,
+       "end": 139.367
+      }
+     ]
+    },
+    {
+     "text": "Then five.",
+     "start": 139.662,
+     "end": 140.294,
+     "words": [
+      {
+       "w": "Then",
+       "start": 139.662,
+       "end": 139.978
+      },
+      {
+       "w": "five.",
+       "start": 139.978,
+       "end": 140.294
+      }
+     ]
+    },
+    {
+     "text": "Then six.",
+     "start": 140.591,
+     "end": 141.252,
+     "words": [
+      {
+       "w": "Then",
+       "start": 140.591,
+       "end": 140.955
+      },
+      {
+       "w": "six.",
+       "start": 140.955,
+       "end": 141.252
+      }
+     ]
+    },
+    {
+     "text": "Then: \"Okay, Joe\".",
+     "start": 141.545,
+     "end": 142.792,
+     "words": [
+      {
+       "w": "Then:",
+       "start": 141.545,
+       "end": 141.823
+      },
+      {
+       "w": "\"Okay,",
+       "start": 142.115,
+       "end": 142.43
+      },
+      {
+       "w": "Joe\".",
+       "start": 142.43,
+       "end": 142.792
+      }
+     ]
+    },
+    {
+     "text": "All three were alive.",
+     "start": 143.039,
+     "end": 144.298,
+     "words": [
+      {
+       "w": "All",
+       "start": 143.039,
+       "end": 143.286
+      },
+      {
+       "w": "three",
+       "start": 143.286,
+       "end": 143.641
+      },
+      {
+       "w": "were",
+       "start": 143.641,
+       "end": 143.942
+      },
+      {
+       "w": "alive.",
+       "start": 143.942,
+       "end": 144.298
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "apollo13/vo/line16.mp3",
+   "start": 144.694,
+   "dur": 8.359,
+   "sentences": [
+    {
+     "text": "Legend says the flight director said, \"Failure is not an option\".",
+     "start": 144.694,
+     "end": 148.849,
+     "words": [
+      {
+       "w": "Legend",
+       "start": 144.694,
+       "end": 145.1
+      },
+      {
+       "w": "says",
+       "start": 145.1,
+       "end": 145.398
+      },
+      {
+       "w": "the",
+       "start": 145.398,
+       "end": 145.642
+      },
+      {
+       "w": "flight",
+       "start": 145.642,
+       "end": 146.048
+      },
+      {
+       "w": "director",
+       "start": 146.048,
+       "end": 146.562
+      },
+      {
+       "w": "said,",
+       "start": 146.562,
+       "end": 146.86
+      },
+      {
+       "w": "\"Failure",
+       "start": 147.033,
+       "end": 147.594
+      },
+      {
+       "w": "is",
+       "start": 147.594,
+       "end": 147.826
+      },
+      {
+       "w": "not",
+       "start": 147.826,
+       "end": 148.123
+      },
+      {
+       "w": "an",
+       "start": 148.123,
+       "end": 148.354
+      },
+      {
+       "w": "option\".",
+       "start": 148.354,
+       "end": 148.849
+      }
+     ]
+    },
+    {
+     "text": "He never did.",
+     "start": 149.136,
+     "end": 149.819,
+     "words": [
+      {
+       "w": "He",
+       "start": 149.136,
+       "end": 149.301
+      },
+      {
+       "w": "never",
+       "start": 149.301,
+       "end": 149.607
+      },
+      {
+       "w": "did.",
+       "start": 149.607,
+       "end": 149.819
+      }
+     ]
+    },
+    {
+     "text": "That line was written for the 1995 movie.",
+     "start": 150.118,
+     "end": 152.721,
+     "words": [
+      {
+       "w": "That",
+       "start": 150.118,
+       "end": 150.36
+      },
+      {
+       "w": "line",
+       "start": 150.36,
+       "end": 150.603
+      },
+      {
+       "w": "was",
+       "start": 150.603,
+       "end": 150.802
+      },
+      {
+       "w": "written",
+       "start": 150.802,
+       "end": 151.177
+      },
+      {
+       "w": "for",
+       "start": 151.177,
+       "end": 151.375
+      },
+      {
+       "w": "the",
+       "start": 151.375,
+       "end": 151.574
+      },
+      {
+       "w": "1995",
+       "start": 151.574,
+       "end": 152.434
+      },
+      {
+       "w": "movie.",
+       "start": 152.434,
+       "end": 152.721
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "apollo13/vo/line17.mp3",
+   "start": 153.173,
+   "dur": 13.401,
+   "sentences": [
+    {
+     "text": "But the record was real: 248,655 miles from Earth, set by accident.",
+     "start": 153.173,
+     "end": 160.042,
+     "words": [
+      {
+       "w": "But",
+       "start": 153.173,
+       "end": 153.422
+      },
+      {
+       "w": "the",
+       "start": 153.422,
+       "end": 153.671
+      },
+      {
+       "w": "record",
+       "start": 153.671,
+       "end": 154.085
+      },
+      {
+       "w": "was",
+       "start": 154.085,
+       "end": 154.334
+      },
+      {
+       "w": "real:",
+       "start": 154.334,
+       "end": 154.638
+      },
+      {
+       "w": "248,655",
+       "start": 154.893,
+       "end": 157.69
+      },
+      {
+       "w": "miles",
+       "start": 157.69,
+       "end": 158.064
+      },
+      {
+       "w": "from",
+       "start": 158.064,
+       "end": 158.382
+      },
+      {
+       "w": "Earth,",
+       "start": 158.382,
+       "end": 158.756
+      },
+      {
+       "w": "set",
+       "start": 159.029,
+       "end": 159.29
+      },
+      {
+       "w": "by",
+       "start": 159.29,
+       "end": 159.492
+      },
+      {
+       "w": "accident.",
+       "start": 159.492,
+       "end": 160.042
+      }
+     ]
+    },
+    {
+     "text": "It stood for 56 years, until April 2026, when Artemis II flew farther.",
+     "start": 160.339,
+     "end": 166.315,
+     "words": [
+      {
+       "w": "It",
+       "start": 160.339,
+       "end": 160.573
+      },
+      {
+       "w": "stood",
+       "start": 160.573,
+       "end": 161.007
+      },
+      {
+       "w": "for",
+       "start": 161.007,
+       "end": 161.308
+      },
+      {
+       "w": "56",
+       "start": 161.308,
+       "end": 161.943
+      },
+      {
+       "w": "years,",
+       "start": 161.943,
+       "end": 162.377
+      },
+      {
+       "w": "until",
+       "start": 162.571,
+       "end": 163.21
+      },
+      {
+       "w": "April",
+       "start": 163.21,
+       "end": 163.849
+      },
+      {
+       "w": "2026,",
+       "start": 163.849,
+       "end": 164.389
+      },
+      {
+       "w": "when",
+       "start": 164.564,
+       "end": 164.87
+      },
+      {
+       "w": "Artemis",
+       "start": 164.87,
+       "end": 165.342
+      },
+      {
+       "w": "II",
+       "start": 165.342,
+       "end": 165.537
+      },
+      {
+       "w": "flew",
+       "start": 165.537,
+       "end": 165.842
+      },
+      {
+       "w": "farther.",
+       "start": 165.842,
+       "end": 166.315
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "apollo13/vo/line18.mp3",
+   "start": 166.694,
+   "dur": 8.516,
+   "sentences": [
+    {
+     "text": "A broken ship, and a crew that refused to quit.",
+     "start": 166.694,
+     "end": 169.85,
+     "words": [
+      {
+       "w": "A",
+       "start": 166.694,
+       "end": 166.859
+      },
+      {
+       "w": "broken",
+       "start": 166.859,
+       "end": 167.355
+      },
+      {
+       "w": "ship,",
+       "start": 167.355,
+       "end": 167.718
+      },
+      {
+       "w": "and",
+       "start": 167.931,
+       "end": 168.174
+      },
+      {
+       "w": "a",
+       "start": 168.174,
+       "end": 168.309
+      },
+      {
+       "w": "crew",
+       "start": 168.309,
+       "end": 168.607
+      },
+      {
+       "w": "that",
+       "start": 168.607,
+       "end": 168.904
+      },
+      {
+       "w": "refused",
+       "start": 168.904,
+       "end": 169.364
+      },
+      {
+       "w": "to",
+       "start": 169.364,
+       "end": 169.553
+      },
+      {
+       "w": "quit.",
+       "start": 169.553,
+       "end": 169.85
+      }
+     ]
+    },
+    {
+     "text": "Watch 28 men survive the Antarctic ice next, and follow for more.",
+     "start": 170.161,
+     "end": 174.904,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 170.161,
+       "end": 170.553
+      },
+      {
+       "w": "28",
+       "start": 170.553,
+       "end": 171.307
+      },
+      {
+       "w": "men",
+       "start": 171.307,
+       "end": 171.579
+      },
+      {
+       "w": "survive",
+       "start": 171.579,
+       "end": 172.092
+      },
+      {
+       "w": "the",
+       "start": 172.092,
+       "end": 172.363
+      },
+      {
+       "w": "Antarctic",
+       "start": 172.363,
+       "end": 172.997
+      },
+      {
+       "w": "ice",
+       "start": 172.997,
+       "end": 173.268
+      },
+      {
+       "w": "next,",
+       "start": 173.268,
+       "end": 173.6
+      },
+      {
+       "w": "and",
+       "start": 173.88,
+       "end": 174.09
+      },
+      {
+       "w": "follow",
+       "start": 174.09,
+       "end": 174.439
+      },
+      {
+       "w": "for",
+       "start": 174.439,
+       "end": 174.648
+      },
+      {
+       "w": "more.",
+       "start": 174.648,
+       "end": 174.904
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

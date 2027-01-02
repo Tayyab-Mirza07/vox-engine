@@ -1,0 +1,2525 @@
+{
+ "total": 160.473,
+ "lines": [
+  {
+   "index": 0,
+   "file": "chernobyl/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 7.784,
+   "sentences": [
+    {
+     "text": "At 1:23 in the morning, a safety test blew the roof off a nuclear reactor.",
+     "start": 0.25,
+     "end": 5.11,
+     "words": [
+      {
+       "w": "At",
+       "start": 0.25,
+       "end": 0.412
+      },
+      {
+       "w": "1:23",
+       "start": 0.412,
+       "end": 1.13
+      },
+      {
+       "w": "in",
+       "start": 1.13,
+       "end": 1.292
+      },
+      {
+       "w": "the",
+       "start": 1.292,
+       "end": 1.501
+      },
+      {
+       "w": "morning,",
+       "start": 1.501,
+       "end": 1.894
+      },
+      {
+       "w": "a",
+       "start": 2.049,
+       "end": 2.188
+      },
+      {
+       "w": "safety",
+       "start": 2.188,
+       "end": 2.605
+      },
+      {
+       "w": "test",
+       "start": 2.605,
+       "end": 2.911
+      },
+      {
+       "w": "blew",
+       "start": 2.911,
+       "end": 3.217
+      },
+      {
+       "w": "the",
+       "start": 3.217,
+       "end": 3.468
+      },
+      {
+       "w": "roof",
+       "start": 3.468,
+       "end": 3.774
+      },
+      {
+       "w": "off",
+       "start": 3.774,
+       "end": 4.025
+      },
+      {
+       "w": "a",
+       "start": 4.025,
+       "end": 4.164
+      },
+      {
+       "w": "nuclear",
+       "start": 4.164,
+       "end": 4.637
+      },
+      {
+       "w": "reactor.",
+       "start": 4.637,
+       "end": 5.11
+      }
+     ]
+    },
+    {
+     "text": "And the people living next door were not told.",
+     "start": 5.57,
+     "end": 8.034,
+     "words": [
+      {
+       "w": "And",
+       "start": 5.57,
+       "end": 5.79
+      },
+      {
+       "w": "the",
+       "start": 5.79,
+       "end": 6.009
+      },
+      {
+       "w": "people",
+       "start": 6.009,
+       "end": 6.375
+      },
+      {
+       "w": "living",
+       "start": 6.375,
+       "end": 6.741
+      },
+      {
+       "w": "next",
+       "start": 6.741,
+       "end": 7.01
+      },
+      {
+       "w": "door",
+       "start": 7.01,
+       "end": 7.278
+      },
+      {
+       "w": "were",
+       "start": 7.278,
+       "end": 7.547
+      },
+      {
+       "w": "not",
+       "start": 7.547,
+       "end": 7.766
+      },
+      {
+       "w": "told.",
+       "start": 7.766,
+       "end": 8.034
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "chernobyl/vo/line1.mp3",
+   "start": 8.634,
+   "dur": 2.09,
+   "sentences": [
+    {
+     "text": "This is Chernobyl's final night.",
+     "start": 8.634,
+     "end": 10.724,
+     "words": [
+      {
+       "w": "This",
+       "start": 8.634,
+       "end": 8.978
+      },
+      {
+       "w": "is",
+       "start": 8.978,
+       "end": 9.196
+      },
+      {
+       "w": "Chernobyl's",
+       "start": 9.196,
+       "end": 9.913
+      },
+      {
+       "w": "final",
+       "start": 9.913,
+       "end": 10.319
+      },
+      {
+       "w": "night.",
+       "start": 10.319,
+       "end": 10.724
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "chernobyl/vo/line2.mp3",
+   "start": 11.324,
+   "dur": 9.012,
+   "sentences": [
+    {
+     "text": "April 25th, 1986.",
+     "start": 11.324,
+     "end": 13.784,
+     "words": [
+      {
+       "w": "April",
+       "start": 11.324,
+       "end": 11.683
+      },
+      {
+       "w": "25th,",
+       "start": 11.683,
+       "end": 12.372
+      },
+      {
+       "w": "1986.",
+       "start": 12.584,
+       "end": 13.784
+      }
+     ]
+    },
+    {
+     "text": "The Chernobyl nuclear power plant, in Soviet Ukraine.",
+     "start": 14.278,
+     "end": 17.392,
+     "words": [
+      {
+       "w": "The",
+       "start": 14.278,
+       "end": 14.529
+      },
+      {
+       "w": "Chernobyl",
+       "start": 14.529,
+       "end": 15.112
+      },
+      {
+       "w": "nuclear",
+       "start": 15.112,
+       "end": 15.585
+      },
+      {
+       "w": "power",
+       "start": 15.585,
+       "end": 15.946
+      },
+      {
+       "w": "plant,",
+       "start": 15.946,
+       "end": 16.308
+      },
+      {
+       "w": "in",
+       "start": 16.308,
+       "end": 16.502
+      },
+      {
+       "w": "Soviet",
+       "start": 16.502,
+       "end": 16.919
+      },
+      {
+       "w": "Ukraine.",
+       "start": 16.919,
+       "end": 17.392
+      }
+     ]
+    },
+    {
+     "text": "Reactor number four was about to be tested.",
+     "start": 17.865,
+     "end": 20.337,
+     "words": [
+      {
+       "w": "Reactor",
+       "start": 17.865,
+       "end": 18.312
+      },
+      {
+       "w": "number",
+       "start": 18.312,
+       "end": 18.706
+      },
+      {
+       "w": "four",
+       "start": 18.706,
+       "end": 18.996
+      },
+      {
+       "w": "was",
+       "start": 18.996,
+       "end": 19.232
+      },
+      {
+       "w": "about",
+       "start": 19.232,
+       "end": 19.574
+      },
+      {
+       "w": "to",
+       "start": 19.574,
+       "end": 19.758
+      },
+      {
+       "w": "be",
+       "start": 19.758,
+       "end": 19.942
+      },
+      {
+       "w": "tested.",
+       "start": 19.942,
+       "end": 20.337
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "chernobyl/vo/line3.mp3",
+   "start": 20.937,
+   "dur": 6.557,
+   "sentences": [
+    {
+     "text": "The test was simple.",
+     "start": 20.937,
+     "end": 22.002,
+     "words": [
+      {
+       "w": "The",
+       "start": 20.937,
+       "end": 21.154
+      },
+      {
+       "w": "test",
+       "start": 21.154,
+       "end": 21.421
+      },
+      {
+       "w": "was",
+       "start": 21.421,
+       "end": 21.639
+      },
+      {
+       "w": "simple.",
+       "start": 21.639,
+       "end": 22.002
+      }
+     ]
+    },
+    {
+     "text": "If the power failed, could the spinning turbines keep the cooling pumps running for a few seconds?",
+     "start": 22.457,
+     "end": 27.493,
+     "words": [
+      {
+       "w": "If",
+       "start": 22.457,
+       "end": 22.63
+      },
+      {
+       "w": "the",
+       "start": 22.63,
+       "end": 22.852
+      },
+      {
+       "w": "power",
+       "start": 22.852,
+       "end": 23.173
+      },
+      {
+       "w": "failed,",
+       "start": 23.173,
+       "end": 23.543
+      },
+      {
+       "w": "could",
+       "start": 23.745,
+       "end": 24.037
+      },
+      {
+       "w": "the",
+       "start": 24.037,
+       "end": 24.239
+      },
+      {
+       "w": "spinning",
+       "start": 24.239,
+       "end": 24.666
+      },
+      {
+       "w": "turbines",
+       "start": 24.666,
+       "end": 25.092
+      },
+      {
+       "w": "keep",
+       "start": 25.092,
+       "end": 25.339
+      },
+      {
+       "w": "the",
+       "start": 25.339,
+       "end": 25.541
+      },
+      {
+       "w": "cooling",
+       "start": 25.541,
+       "end": 25.922
+      },
+      {
+       "w": "pumps",
+       "start": 25.922,
+       "end": 26.214
+      },
+      {
+       "w": "running",
+       "start": 26.214,
+       "end": 26.596
+      },
+      {
+       "w": "for",
+       "start": 26.596,
+       "end": 26.798
+      },
+      {
+       "w": "a",
+       "start": 26.798,
+       "end": 26.91
+      },
+      {
+       "w": "few",
+       "start": 26.91,
+       "end": 27.112
+      },
+      {
+       "w": "seconds?",
+       "start": 27.112,
+       "end": 27.493
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "chernobyl/vo/line4.mp3",
+   "start": 28.093,
+   "dur": 4.127,
+   "sentences": [
+    {
+     "text": "It was supposed to happen during the day.",
+     "start": 28.093,
+     "end": 30.106,
+     "words": [
+      {
+       "w": "It",
+       "start": 28.093,
+       "end": 28.25
+      },
+      {
+       "w": "was",
+       "start": 28.25,
+       "end": 28.451
+      },
+      {
+       "w": "supposed",
+       "start": 28.451,
+       "end": 28.876
+      },
+      {
+       "w": "to",
+       "start": 28.876,
+       "end": 29.033
+      },
+      {
+       "w": "happen",
+       "start": 29.033,
+       "end": 29.368
+      },
+      {
+       "w": "during",
+       "start": 29.368,
+       "end": 29.703
+      },
+      {
+       "w": "the",
+       "start": 29.703,
+       "end": 29.905
+      },
+      {
+       "w": "day.",
+       "start": 29.905,
+       "end": 30.106
+      }
+     ]
+    },
+    {
+     "text": "But it was delayed for hours.",
+     "start": 30.484,
+     "end": 32.221,
+     "words": [
+      {
+       "w": "But",
+       "start": 30.484,
+       "end": 30.728
+      },
+      {
+       "w": "it",
+       "start": 30.728,
+       "end": 30.918
+      },
+      {
+       "w": "was",
+       "start": 30.918,
+       "end": 31.162
+      },
+      {
+       "w": "delayed",
+       "start": 31.162,
+       "end": 31.624
+      },
+      {
+       "w": "for",
+       "start": 31.624,
+       "end": 31.868
+      },
+      {
+       "w": "hours.",
+       "start": 31.868,
+       "end": 32.221
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "chernobyl/vo/line5.mp3",
+   "start": 32.821,
+   "dur": 5.825,
+   "sentences": [
+    {
+     "text": "By the time it began, the night shift was in charge.",
+     "start": 32.821,
+     "end": 35.688,
+     "words": [
+      {
+       "w": "By",
+       "start": 32.821,
+       "end": 32.998
+      },
+      {
+       "w": "the",
+       "start": 32.998,
+       "end": 33.225
+      },
+      {
+       "w": "time",
+       "start": 33.225,
+       "end": 33.504
+      },
+      {
+       "w": "it",
+       "start": 33.504,
+       "end": 33.681
+      },
+      {
+       "w": "began,",
+       "start": 33.681,
+       "end": 34.01
+      },
+      {
+       "w": "the",
+       "start": 34.254,
+       "end": 34.449
+      },
+      {
+       "w": "night",
+       "start": 34.449,
+       "end": 34.732
+      },
+      {
+       "w": "shift",
+       "start": 34.732,
+       "end": 35.014
+      },
+      {
+       "w": "was",
+       "start": 35.014,
+       "end": 35.21
+      },
+      {
+       "w": "in",
+       "start": 35.21,
+       "end": 35.362
+      },
+      {
+       "w": "charge.",
+       "start": 35.362,
+       "end": 35.688
+      }
+     ]
+    },
+    {
+     "text": "Many of them had never been properly briefed.",
+     "start": 36.233,
+     "end": 38.646,
+     "words": [
+      {
+       "w": "Many",
+       "start": 36.233,
+       "end": 36.504
+      },
+      {
+       "w": "of",
+       "start": 36.504,
+       "end": 36.676
+      },
+      {
+       "w": "them",
+       "start": 36.676,
+       "end": 36.947
+      },
+      {
+       "w": "had",
+       "start": 36.947,
+       "end": 37.169
+      },
+      {
+       "w": "never",
+       "start": 37.169,
+       "end": 37.489
+      },
+      {
+       "w": "been",
+       "start": 37.489,
+       "end": 37.76
+      },
+      {
+       "w": "properly",
+       "start": 37.76,
+       "end": 38.227
+      },
+      {
+       "w": "briefed.",
+       "start": 38.227,
+       "end": 38.646
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "chernobyl/vo/line6.mp3",
+   "start": 39.246,
+   "dur": 3.474,
+   "sentences": [
+    {
+     "text": "And then, the reactor's power almost died.",
+     "start": 39.246,
+     "end": 42.72,
+     "words": [
+      {
+       "w": "And",
+       "start": 39.246,
+       "end": 39.605
+      },
+      {
+       "w": "then,",
+       "start": 39.605,
+       "end": 40.045
+      },
+      {
+       "w": "the",
+       "start": 40.045,
+       "end": 40.404
+      },
+      {
+       "w": "reactor's",
+       "start": 40.404,
+       "end": 41.163
+      },
+      {
+       "w": "power",
+       "start": 41.163,
+       "end": 41.682
+      },
+      {
+       "w": "almost",
+       "start": 41.682,
+       "end": 42.281
+      },
+      {
+       "w": "died.",
+       "start": 42.281,
+       "end": 42.72
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "chernobyl/vo/line7.mp3",
+   "start": 43.32,
+   "dur": 6.635,
+   "sentences": [
+    {
+     "text": "To bring it back, the operators pulled out most of the control rods.",
+     "start": 43.32,
+     "end": 47.183,
+     "words": [
+      {
+       "w": "To",
+       "start": 43.32,
+       "end": 43.472
+      },
+      {
+       "w": "bring",
+       "start": 43.472,
+       "end": 43.754
+      },
+      {
+       "w": "it",
+       "start": 43.754,
+       "end": 43.906
+      },
+      {
+       "w": "back,",
+       "start": 43.906,
+       "end": 44.145
+      },
+      {
+       "w": "the",
+       "start": 44.444,
+       "end": 44.67
+      },
+      {
+       "w": "operators",
+       "start": 44.67,
+       "end": 45.198
+      },
+      {
+       "w": "pulled",
+       "start": 45.198,
+       "end": 45.575
+      },
+      {
+       "w": "out",
+       "start": 45.575,
+       "end": 45.801
+      },
+      {
+       "w": "most",
+       "start": 45.801,
+       "end": 46.077
+      },
+      {
+       "w": "of",
+       "start": 46.077,
+       "end": 46.253
+      },
+      {
+       "w": "the",
+       "start": 46.253,
+       "end": 46.479
+      },
+      {
+       "w": "control",
+       "start": 46.479,
+       "end": 46.907
+      },
+      {
+       "w": "rods.",
+       "start": 46.907,
+       "end": 47.183
+      }
+     ]
+    },
+    {
+     "text": "The rods that keep a reactor under control.",
+     "start": 47.551,
+     "end": 49.955,
+     "words": [
+      {
+       "w": "The",
+       "start": 47.551,
+       "end": 47.781
+      },
+      {
+       "w": "rods",
+       "start": 47.781,
+       "end": 48.063
+      },
+      {
+       "w": "that",
+       "start": 48.063,
+       "end": 48.344
+      },
+      {
+       "w": "keep",
+       "start": 48.344,
+       "end": 48.625
+      },
+      {
+       "w": "a",
+       "start": 48.625,
+       "end": 48.753
+      },
+      {
+       "w": "reactor",
+       "start": 48.753,
+       "end": 49.188
+      },
+      {
+       "w": "under",
+       "start": 49.188,
+       "end": 49.521
+      },
+      {
+       "w": "control.",
+       "start": 49.521,
+       "end": 49.955
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "chernobyl/vo/line8.mp3",
+   "start": 50.555,
+   "dur": 5.042,
+   "sentences": [
+    {
+     "text": "The reactor was now in a dangerous state.",
+     "start": 50.555,
+     "end": 53.179,
+     "words": [
+      {
+       "w": "The",
+       "start": 50.555,
+       "end": 50.818
+      },
+      {
+       "w": "reactor",
+       "start": 50.818,
+       "end": 51.313
+      },
+      {
+       "w": "was",
+       "start": 51.313,
+       "end": 51.576
+      },
+      {
+       "w": "now",
+       "start": 51.576,
+       "end": 51.838
+      },
+      {
+       "w": "in",
+       "start": 51.838,
+       "end": 52.042
+      },
+      {
+       "w": "a",
+       "start": 52.042,
+       "end": 52.188
+      },
+      {
+       "w": "dangerous",
+       "start": 52.188,
+       "end": 52.8
+      },
+      {
+       "w": "state.",
+       "start": 52.8,
+       "end": 53.179
+      }
+     ]
+    },
+    {
+     "text": "And almost nobody in the room knew it.",
+     "start": 53.577,
+     "end": 55.597,
+     "words": [
+      {
+       "w": "And",
+       "start": 53.577,
+       "end": 53.793
+      },
+      {
+       "w": "almost",
+       "start": 53.793,
+       "end": 54.154
+      },
+      {
+       "w": "nobody",
+       "start": 54.154,
+       "end": 54.515
+      },
+      {
+       "w": "in",
+       "start": 54.515,
+       "end": 54.683
+      },
+      {
+       "w": "the",
+       "start": 54.683,
+       "end": 54.9
+      },
+      {
+       "w": "room",
+       "start": 54.9,
+       "end": 55.164
+      },
+      {
+       "w": "knew",
+       "start": 55.164,
+       "end": 55.429
+      },
+      {
+       "w": "it.",
+       "start": 55.429,
+       "end": 55.597
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "chernobyl/vo/line9.mp3",
+   "start": 56.197,
+   "dur": 3.5,
+   "sentences": [
+    {
+     "text": "At 1:23 and 4 seconds, the test began.",
+     "start": 56.197,
+     "end": 59.697,
+     "words": [
+      {
+       "w": "At",
+       "start": 56.197,
+       "end": 56.416
+      },
+      {
+       "w": "1:23",
+       "start": 56.416,
+       "end": 57.384
+      },
+      {
+       "w": "and",
+       "start": 57.384,
+       "end": 57.666
+      },
+      {
+       "w": "4",
+       "start": 57.666,
+       "end": 57.822
+      },
+      {
+       "w": "seconds,",
+       "start": 57.822,
+       "end": 58.353
+      },
+      {
+       "w": "the",
+       "start": 58.696,
+       "end": 58.969
+      },
+      {
+       "w": "test",
+       "start": 58.969,
+       "end": 59.303
+      },
+      {
+       "w": "began.",
+       "start": 59.303,
+       "end": 59.697
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "chernobyl/vo/line10.mp3",
+   "start": 60.297,
+   "dur": 7.236,
+   "sentences": [
+    {
+     "text": "Within seconds, the power started to climb.",
+     "start": 60.297,
+     "end": 62.831,
+     "words": [
+      {
+       "w": "Within",
+       "start": 60.297,
+       "end": 60.746
+      },
+      {
+       "w": "seconds,",
+       "start": 60.746,
+       "end": 61.255
+      },
+      {
+       "w": "the",
+       "start": 61.415,
+       "end": 61.631
+      },
+      {
+       "w": "power",
+       "start": 61.631,
+       "end": 61.943
+      },
+      {
+       "w": "started",
+       "start": 61.943,
+       "end": 62.351
+      },
+      {
+       "w": "to",
+       "start": 62.351,
+       "end": 62.519
+      },
+      {
+       "w": "climb.",
+       "start": 62.519,
+       "end": 62.831
+      }
+     ]
+    },
+    {
+     "text": "Someone pressed the emergency button.",
+     "start": 63.365,
+     "end": 64.938,
+     "words": [
+      {
+       "w": "Someone",
+       "start": 63.365,
+       "end": 63.704
+      },
+      {
+       "w": "pressed",
+       "start": 63.704,
+       "end": 64.042
+      },
+      {
+       "w": "the",
+       "start": 64.042,
+       "end": 64.221
+      },
+      {
+       "w": "emergency",
+       "start": 64.221,
+       "end": 64.64
+      },
+      {
+       "w": "button.",
+       "start": 64.64,
+       "end": 64.938
+      }
+     ]
+    },
+    {
+     "text": "AZ-5.",
+     "start": 65.462,
+     "end": 66.213,
+     "words": [
+      {
+       "w": "AZ-5.",
+       "start": 65.462,
+       "end": 66.213
+      }
+     ]
+    },
+    {
+     "text": "Shut it all down.",
+     "start": 66.488,
+     "end": 67.533,
+     "words": [
+      {
+       "w": "Shut",
+       "start": 66.488,
+       "end": 66.791
+      },
+      {
+       "w": "it",
+       "start": 66.791,
+       "end": 66.983
+      },
+      {
+       "w": "all",
+       "start": 66.983,
+       "end": 67.231
+      },
+      {
+       "w": "down.",
+       "start": 67.231,
+       "end": 67.533
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "chernobyl/vo/line11.mp3",
+   "start": 68.133,
+   "dur": 6.087,
+   "sentences": [
+    {
+     "text": "But the rods had a hidden flaw.",
+     "start": 68.133,
+     "end": 70.076,
+     "words": [
+      {
+       "w": "But",
+       "start": 68.133,
+       "end": 68.387
+      },
+      {
+       "w": "the",
+       "start": 68.387,
+       "end": 68.64
+      },
+      {
+       "w": "rods",
+       "start": 68.64,
+       "end": 68.95
+      },
+      {
+       "w": "had",
+       "start": 68.95,
+       "end": 69.203
+      },
+      {
+       "w": "a",
+       "start": 69.203,
+       "end": 69.344
+      },
+      {
+       "w": "hidden",
+       "start": 69.344,
+       "end": 69.766
+      },
+      {
+       "w": "flaw.",
+       "start": 69.766,
+       "end": 70.076
+      }
+     ]
+    },
+    {
+     "text": "As they went in, their tips made the power surge even more.",
+     "start": 70.571,
+     "end": 74.22,
+     "words": [
+      {
+       "w": "As",
+       "start": 70.571,
+       "end": 70.748
+      },
+      {
+       "w": "they",
+       "start": 70.748,
+       "end": 71.027
+      },
+      {
+       "w": "went",
+       "start": 71.027,
+       "end": 71.306
+      },
+      {
+       "w": "in,",
+       "start": 71.306,
+       "end": 71.483
+      },
+      {
+       "w": "their",
+       "start": 71.706,
+       "end": 72.061
+      },
+      {
+       "w": "tips",
+       "start": 72.061,
+       "end": 72.362
+      },
+      {
+       "w": "made",
+       "start": 72.362,
+       "end": 72.662
+      },
+      {
+       "w": "the",
+       "start": 72.662,
+       "end": 72.908
+      },
+      {
+       "w": "power",
+       "start": 72.908,
+       "end": 73.263
+      },
+      {
+       "w": "surge",
+       "start": 73.263,
+       "end": 73.619
+      },
+      {
+       "w": "even",
+       "start": 73.619,
+       "end": 73.919
+      },
+      {
+       "w": "more.",
+       "start": 73.919,
+       "end": 74.22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "chernobyl/vo/line12.mp3",
+   "start": 74.82,
+   "dur": 4.65,
+   "sentences": [
+    {
+     "text": "In a few seconds, the power shot far beyond anything the reactor was built for.",
+     "start": 74.82,
+     "end": 79.47,
+     "words": [
+      {
+       "w": "In",
+       "start": 74.82,
+       "end": 75.01
+      },
+      {
+       "w": "a",
+       "start": 75.01,
+       "end": 75.146
+      },
+      {
+       "w": "few",
+       "start": 75.146,
+       "end": 75.391
+      },
+      {
+       "w": "seconds,",
+       "start": 75.391,
+       "end": 75.853
+      },
+      {
+       "w": "the",
+       "start": 75.853,
+       "end": 76.098
+      },
+      {
+       "w": "power",
+       "start": 76.098,
+       "end": 76.451
+      },
+      {
+       "w": "shot",
+       "start": 76.451,
+       "end": 76.75
+      },
+      {
+       "w": "far",
+       "start": 76.75,
+       "end": 76.995
+      },
+      {
+       "w": "beyond",
+       "start": 76.995,
+       "end": 77.403
+      },
+      {
+       "w": "anything",
+       "start": 77.403,
+       "end": 77.92
+      },
+      {
+       "w": "the",
+       "start": 77.92,
+       "end": 78.164
+      },
+      {
+       "w": "reactor",
+       "start": 78.164,
+       "end": 78.627
+      },
+      {
+       "w": "was",
+       "start": 78.627,
+       "end": 78.871
+      },
+      {
+       "w": "built",
+       "start": 78.871,
+       "end": 79.225
+      },
+      {
+       "w": "for.",
+       "start": 79.225,
+       "end": 79.47
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "chernobyl/vo/line13.mp3",
+   "start": 80.07,
+   "dur": 6.766,
+   "sentences": [
+    {
+     "text": "Then, two explosions.",
+     "start": 80.07,
+     "end": 82.126,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 80.07,
+       "end": 80.507
+      },
+      {
+       "w": "two",
+       "start": 80.893,
+       "end": 81.239
+      },
+      {
+       "w": "explosions.",
+       "start": 81.239,
+       "end": 82.126
+      }
+     ]
+    },
+    {
+     "text": "A lid weighing around 1,000 tons was blasted into the air.",
+     "start": 82.629,
+     "end": 86.835,
+     "words": [
+      {
+       "w": "A",
+       "start": 82.629,
+       "end": 82.781
+      },
+      {
+       "w": "lid",
+       "start": 82.781,
+       "end": 83.053
+      },
+      {
+       "w": "weighing",
+       "start": 83.053,
+       "end": 83.628
+      },
+      {
+       "w": "around",
+       "start": 83.628,
+       "end": 84.082
+      },
+      {
+       "w": "1,000",
+       "start": 84.082,
+       "end": 84.838
+      },
+      {
+       "w": "tons",
+       "start": 84.838,
+       "end": 85.171
+      },
+      {
+       "w": "was",
+       "start": 85.171,
+       "end": 85.443
+      },
+      {
+       "w": "blasted",
+       "start": 85.443,
+       "end": 85.958
+      },
+      {
+       "w": "into",
+       "start": 85.958,
+       "end": 86.291
+      },
+      {
+       "w": "the",
+       "start": 86.291,
+       "end": 86.563
+      },
+      {
+       "w": "air.",
+       "start": 86.563,
+       "end": 86.835
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "chernobyl/vo/line14.mp3",
+   "start": 87.435,
+   "dur": 6.243,
+   "sentences": [
+    {
+     "text": "Burning graphite and radioactive fuel were thrown across the site.",
+     "start": 87.435,
+     "end": 91.24,
+     "words": [
+      {
+       "w": "Burning",
+       "start": 87.435,
+       "end": 87.891
+      },
+      {
+       "w": "graphite",
+       "start": 87.891,
+       "end": 88.4
+      },
+      {
+       "w": "and",
+       "start": 88.4,
+       "end": 88.641
+      },
+      {
+       "w": "radioactive",
+       "start": 88.641,
+       "end": 89.311
+      },
+      {
+       "w": "fuel",
+       "start": 89.311,
+       "end": 89.605
+      },
+      {
+       "w": "were",
+       "start": 89.605,
+       "end": 89.9
+      },
+      {
+       "w": "thrown",
+       "start": 89.9,
+       "end": 90.302
+      },
+      {
+       "w": "across",
+       "start": 90.302,
+       "end": 90.704
+      },
+      {
+       "w": "the",
+       "start": 90.704,
+       "end": 90.945
+      },
+      {
+       "w": "site.",
+       "start": 90.945,
+       "end": 91.24
+      }
+     ]
+    },
+    {
+     "text": "The core was open to the sky.",
+     "start": 91.79,
+     "end": 93.679,
+     "words": [
+      {
+       "w": "The",
+       "start": 91.79,
+       "end": 92.052
+      },
+      {
+       "w": "core",
+       "start": 92.052,
+       "end": 92.371
+      },
+      {
+       "w": "was",
+       "start": 92.371,
+       "end": 92.633
+      },
+      {
+       "w": "open",
+       "start": 92.633,
+       "end": 92.952
+      },
+      {
+       "w": "to",
+       "start": 92.952,
+       "end": 93.156
+      },
+      {
+       "w": "the",
+       "start": 93.156,
+       "end": 93.417
+      },
+      {
+       "w": "sky.",
+       "start": 93.417,
+       "end": 93.679
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "chernobyl/vo/line15.mp3",
+   "start": 94.279,
+   "dur": 6.792,
+   "sentences": [
+    {
+     "text": "Firefighters rushed in, with no idea what they were facing.",
+     "start": 94.279,
+     "end": 97.956,
+     "words": [
+      {
+       "w": "Firefighters",
+       "start": 94.279,
+       "end": 95.1
+      },
+      {
+       "w": "rushed",
+       "start": 95.1,
+       "end": 95.556
+      },
+      {
+       "w": "in,",
+       "start": 95.556,
+       "end": 95.769
+      },
+      {
+       "w": "with",
+       "start": 95.932,
+       "end": 96.221
+      },
+      {
+       "w": "no",
+       "start": 96.221,
+       "end": 96.405
+      },
+      {
+       "w": "idea",
+       "start": 96.405,
+       "end": 96.694
+      },
+      {
+       "w": "what",
+       "start": 96.694,
+       "end": 96.983
+      },
+      {
+       "w": "they",
+       "start": 96.983,
+       "end": 97.272
+      },
+      {
+       "w": "were",
+       "start": 97.272,
+       "end": 97.562
+      },
+      {
+       "w": "facing.",
+       "start": 97.562,
+       "end": 97.956
+      }
+     ]
+    },
+    {
+     "text": "Some climbed onto the roof to fight the flames.",
+     "start": 98.528,
+     "end": 101.07,
+     "words": [
+      {
+       "w": "Some",
+       "start": 98.528,
+       "end": 98.799
+      },
+      {
+       "w": "climbed",
+       "start": 98.799,
+       "end": 99.219
+      },
+      {
+       "w": "onto",
+       "start": 99.219,
+       "end": 99.49
+      },
+      {
+       "w": "the",
+       "start": 99.49,
+       "end": 99.713
+      },
+      {
+       "w": "roof",
+       "start": 99.713,
+       "end": 99.984
+      },
+      {
+       "w": "to",
+       "start": 99.984,
+       "end": 100.157
+      },
+      {
+       "w": "fight",
+       "start": 100.157,
+       "end": 100.478
+      },
+      {
+       "w": "the",
+       "start": 100.478,
+       "end": 100.7
+      },
+      {
+       "w": "flames.",
+       "start": 100.7,
+       "end": 101.07
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "chernobyl/vo/line16.mp3",
+   "start": 101.67,
+   "dur": 6.243,
+   "sentences": [
+    {
+     "text": "Two plant workers died that night.",
+     "start": 101.67,
+     "end": 103.905,
+     "words": [
+      {
+       "w": "Two",
+       "start": 101.67,
+       "end": 101.942
+      },
+      {
+       "w": "plant",
+       "start": 101.942,
+       "end": 102.335
+      },
+      {
+       "w": "workers",
+       "start": 102.335,
+       "end": 102.848
+      },
+      {
+       "w": "died",
+       "start": 102.848,
+       "end": 103.18
+      },
+      {
+       "w": "that",
+       "start": 103.18,
+       "end": 103.513
+      },
+      {
+       "w": "night.",
+       "start": 103.513,
+       "end": 103.905
+      }
+     ]
+    },
+    {
+     "text": "Within three months, about 30 workers and firefighters were dead.",
+     "start": 104.233,
+     "end": 107.914,
+     "words": [
+      {
+       "w": "Within",
+       "start": 104.233,
+       "end": 104.611
+      },
+      {
+       "w": "three",
+       "start": 104.611,
+       "end": 104.939
+      },
+      {
+       "w": "months,",
+       "start": 104.939,
+       "end": 105.317
+      },
+      {
+       "w": "about",
+       "start": 105.317,
+       "end": 105.644
+      },
+      {
+       "w": "30",
+       "start": 105.644,
+       "end": 106.023
+      },
+      {
+       "w": "workers",
+       "start": 106.023,
+       "end": 106.451
+      },
+      {
+       "w": "and",
+       "start": 106.451,
+       "end": 106.678
+      },
+      {
+       "w": "firefighters",
+       "start": 106.678,
+       "end": 107.359
+      },
+      {
+       "w": "were",
+       "start": 107.359,
+       "end": 107.636
+      },
+      {
+       "w": "dead.",
+       "start": 107.636,
+       "end": 107.914
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "chernobyl/vo/line17.mp3",
+   "start": 108.514,
+   "dur": 5.773,
+   "sentences": [
+    {
+     "text": "Three kilometers away, the town of Pripyat slept.",
+     "start": 108.514,
+     "end": 111.675,
+     "words": [
+      {
+       "w": "Three",
+       "start": 108.514,
+       "end": 108.878
+      },
+      {
+       "w": "kilometers",
+       "start": 108.878,
+       "end": 109.524
+      },
+      {
+       "w": "away,",
+       "start": 109.524,
+       "end": 109.832
+      },
+      {
+       "w": "the",
+       "start": 110.163,
+       "end": 110.401
+      },
+      {
+       "w": "town",
+       "start": 110.401,
+       "end": 110.693
+      },
+      {
+       "w": "of",
+       "start": 110.693,
+       "end": 110.879
+      },
+      {
+       "w": "Pripyat",
+       "start": 110.879,
+       "end": 111.33
+      },
+      {
+       "w": "slept.",
+       "start": 111.33,
+       "end": 111.675
+      }
+     ]
+    },
+    {
+     "text": "Nearly 50,000 people.",
+     "start": 112.257,
+     "end": 114.287,
+     "words": [
+      {
+       "w": "Nearly",
+       "start": 112.257,
+       "end": 112.773
+      },
+      {
+       "w": "50,000",
+       "start": 112.773,
+       "end": 113.771
+      },
+      {
+       "w": "people.",
+       "start": 113.771,
+       "end": 114.287
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "chernobyl/vo/line18.mp3",
+   "start": 114.887,
+   "dur": 5.616,
+   "sentences": [
+    {
+     "text": "The next morning was a normal Saturday.",
+     "start": 114.887,
+     "end": 116.9,
+     "words": [
+      {
+       "w": "The",
+       "start": 114.887,
+       "end": 115.1
+      },
+      {
+       "w": "next",
+       "start": 115.1,
+       "end": 115.361
+      },
+      {
+       "w": "morning",
+       "start": 115.361,
+       "end": 115.763
+      },
+      {
+       "w": "was",
+       "start": 115.763,
+       "end": 115.976
+      },
+      {
+       "w": "a",
+       "start": 115.976,
+       "end": 116.095
+      },
+      {
+       "w": "normal",
+       "start": 116.095,
+       "end": 116.45
+      },
+      {
+       "w": "Saturday.",
+       "start": 116.45,
+       "end": 116.9
+      }
+     ]
+    },
+    {
+     "text": "Children played outside.",
+     "start": 117.402,
+     "end": 118.635,
+     "words": [
+      {
+       "w": "Children",
+       "start": 117.402,
+       "end": 117.862
+      },
+      {
+       "w": "played",
+       "start": 117.862,
+       "end": 118.224
+      },
+      {
+       "w": "outside.",
+       "start": 118.224,
+       "end": 118.635
+      }
+     ]
+    },
+    {
+     "text": "Nobody told them anything.",
+     "start": 119.093,
+     "end": 120.503,
+     "words": [
+      {
+       "w": "Nobody",
+       "start": 119.093,
+       "end": 119.47
+      },
+      {
+       "w": "told",
+       "start": 119.47,
+       "end": 119.747
+      },
+      {
+       "w": "them",
+       "start": 119.747,
+       "end": 120.025
+      },
+      {
+       "w": "anything.",
+       "start": 120.025,
+       "end": 120.503
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "chernobyl/vo/line19.mp3",
+   "start": 121.103,
+   "dur": 5.486,
+   "sentences": [
+    {
+     "text": "Only after a day and a half did the buses come.",
+     "start": 121.103,
+     "end": 123.767,
+     "words": [
+      {
+       "w": "Only",
+       "start": 121.103,
+       "end": 121.382
+      },
+      {
+       "w": "after",
+       "start": 121.382,
+       "end": 121.712
+      },
+      {
+       "w": "a",
+       "start": 121.712,
+       "end": 121.839
+      },
+      {
+       "w": "day",
+       "start": 121.839,
+       "end": 122.067
+      },
+      {
+       "w": "and",
+       "start": 122.067,
+       "end": 122.296
+      },
+      {
+       "w": "a",
+       "start": 122.296,
+       "end": 122.422
+      },
+      {
+       "w": "half",
+       "start": 122.422,
+       "end": 122.702
+      },
+      {
+       "w": "did",
+       "start": 122.702,
+       "end": 122.93
+      },
+      {
+       "w": "the",
+       "start": 122.93,
+       "end": 123.158
+      },
+      {
+       "w": "buses",
+       "start": 123.158,
+       "end": 123.488
+      },
+      {
+       "w": "come.",
+       "start": 123.488,
+       "end": 123.767
+      }
+     ]
+    },
+    {
+     "text": "People were told to pack for three days.",
+     "start": 124.305,
+     "end": 126.589,
+     "words": [
+      {
+       "w": "People",
+       "start": 124.305,
+       "end": 124.694
+      },
+      {
+       "w": "were",
+       "start": 124.694,
+       "end": 124.979
+      },
+      {
+       "w": "told",
+       "start": 124.979,
+       "end": 125.265
+      },
+      {
+       "w": "to",
+       "start": 125.265,
+       "end": 125.447
+      },
+      {
+       "w": "pack",
+       "start": 125.447,
+       "end": 125.732
+      },
+      {
+       "w": "for",
+       "start": 125.732,
+       "end": 125.966
+      },
+      {
+       "w": "three",
+       "start": 125.966,
+       "end": 126.303
+      },
+      {
+       "w": "days.",
+       "start": 126.303,
+       "end": 126.589
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "file": "chernobyl/vo/line20.mp3",
+   "start": 127.189,
+   "dur": 1.463,
+   "sentences": [
+    {
+     "text": "They never came back.",
+     "start": 127.189,
+     "end": 128.367,
+     "words": [
+      {
+       "w": "They",
+       "start": 127.189,
+       "end": 127.471
+      },
+      {
+       "w": "never",
+       "start": 127.471,
+       "end": 127.804
+      },
+      {
+       "w": "came",
+       "start": 127.804,
+       "end": 128.085
+      },
+      {
+       "w": "back.",
+       "start": 128.085,
+       "end": 128.367
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "file": "chernobyl/vo/line21.mp3",
+   "start": 129.252,
+   "dur": 8.438,
+   "sentences": [
+    {
+     "text": "Two days later, alarms went off at a nuclear plant in Sweden, more than a thousand kilometers away.",
+     "start": 129.252,
+     "end": 135.234,
+     "words": [
+      {
+       "w": "Two",
+       "start": 129.252,
+       "end": 129.503
+      },
+      {
+       "w": "days",
+       "start": 129.503,
+       "end": 129.811
+      },
+      {
+       "w": "later,",
+       "start": 129.811,
+       "end": 130.174
+      },
+      {
+       "w": "alarms",
+       "start": 130.447,
+       "end": 130.841
+      },
+      {
+       "w": "went",
+       "start": 130.841,
+       "end": 131.13
+      },
+      {
+       "w": "off",
+       "start": 131.13,
+       "end": 131.366
+      },
+      {
+       "w": "at",
+       "start": 131.366,
+       "end": 131.55
+      },
+      {
+       "w": "a",
+       "start": 131.55,
+       "end": 131.681
+      },
+      {
+       "w": "nuclear",
+       "start": 131.681,
+       "end": 132.128
+      },
+      {
+       "w": "plant",
+       "start": 132.128,
+       "end": 132.469
+      },
+      {
+       "w": "in",
+       "start": 132.469,
+       "end": 132.653
+      },
+      {
+       "w": "Sweden,",
+       "start": 132.653,
+       "end": 133.047
+      },
+      {
+       "w": "more",
+       "start": 133.274,
+       "end": 133.544
+      },
+      {
+       "w": "than",
+       "start": 133.544,
+       "end": 133.813
+      },
+      {
+       "w": "a",
+       "start": 133.813,
+       "end": 133.936
+      },
+      {
+       "w": "thousand",
+       "start": 133.936,
+       "end": 134.401
+      },
+      {
+       "w": "kilometers",
+       "start": 134.401,
+       "end": 134.965
+      },
+      {
+       "w": "away.",
+       "start": 134.965,
+       "end": 135.234
+      }
+     ]
+    },
+    {
+     "text": "That is how the world found out.",
+     "start": 135.777,
+     "end": 137.689,
+     "words": [
+      {
+       "w": "That",
+       "start": 135.777,
+       "end": 136.074
+      },
+      {
+       "w": "is",
+       "start": 136.074,
+       "end": 136.262
+      },
+      {
+       "w": "how",
+       "start": 136.262,
+       "end": 136.504
+      },
+      {
+       "w": "the",
+       "start": 136.504,
+       "end": 136.747
+      },
+      {
+       "w": "world",
+       "start": 136.747,
+       "end": 137.097
+      },
+      {
+       "w": "found",
+       "start": 137.097,
+       "end": 137.447
+      },
+      {
+       "w": "out.",
+       "start": 137.447,
+       "end": 137.689
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "file": "chernobyl/vo/line22.mp3",
+   "start": 138.289,
+   "dur": 9.456,
+   "sentences": [
+    {
+     "text": "Today, a 30 kilometer zone around Chernobyl is still closed.",
+     "start": 138.289,
+     "end": 142.328,
+     "words": [
+      {
+       "w": "Today,",
+       "start": 138.289,
+       "end": 138.779
+      },
+      {
+       "w": "a",
+       "start": 138.988,
+       "end": 139.124
+      },
+      {
+       "w": "30",
+       "start": 139.124,
+       "end": 139.531
+      },
+      {
+       "w": "kilometer",
+       "start": 139.531,
+       "end": 140.102
+      },
+      {
+       "w": "zone",
+       "start": 140.102,
+       "end": 140.4
+      },
+      {
+       "w": "around",
+       "start": 140.4,
+       "end": 140.808
+      },
+      {
+       "w": "Chernobyl",
+       "start": 140.808,
+       "end": 141.378
+      },
+      {
+       "w": "is",
+       "start": 141.378,
+       "end": 141.568
+      },
+      {
+       "w": "still",
+       "start": 141.568,
+       "end": 141.921
+      },
+      {
+       "w": "closed.",
+       "start": 141.921,
+       "end": 142.328
+      }
+     ]
+    },
+    {
+     "text": "And the Ferris wheel in Pripyat, built for a May Day fair, never officially opened.",
+     "start": 142.846,
+     "end": 147.746,
+     "words": [
+      {
+       "w": "And",
+       "start": 142.846,
+       "end": 143.05
+      },
+      {
+       "w": "the",
+       "start": 143.05,
+       "end": 143.255
+      },
+      {
+       "w": "Ferris",
+       "start": 143.255,
+       "end": 143.595
+      },
+      {
+       "w": "wheel",
+       "start": 143.595,
+       "end": 143.891
+      },
+      {
+       "w": "in",
+       "start": 143.891,
+       "end": 144.05
+      },
+      {
+       "w": "Pripyat,",
+       "start": 144.05,
+       "end": 144.436
+      },
+      {
+       "w": "built",
+       "start": 144.621,
+       "end": 144.954
+      },
+      {
+       "w": "for",
+       "start": 144.954,
+       "end": 145.185
+      },
+      {
+       "w": "a",
+       "start": 145.185,
+       "end": 145.313
+      },
+      {
+       "w": "May",
+       "start": 145.313,
+       "end": 145.544
+      },
+      {
+       "w": "Day",
+       "start": 145.544,
+       "end": 145.775
+      },
+      {
+       "w": "fair,",
+       "start": 145.775,
+       "end": 146.057
+      },
+      {
+       "w": "never",
+       "start": 146.402,
+       "end": 146.745
+      },
+      {
+       "w": "officially",
+       "start": 146.745,
+       "end": 147.35
+      },
+      {
+       "w": "opened.",
+       "start": 147.35,
+       "end": 147.746
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "file": "chernobyl/vo/line23.mp3",
+   "start": 148.346,
+   "dur": 10.527,
+   "sentences": [
+    {
+     "text": "Who was to blame, the operators or the reactor?",
+     "start": 148.346,
+     "end": 151.305,
+     "words": [
+      {
+       "w": "Who",
+       "start": 148.346,
+       "end": 148.544
+      },
+      {
+       "w": "was",
+       "start": 148.544,
+       "end": 148.742
+      },
+      {
+       "w": "to",
+       "start": 148.742,
+       "end": 148.896
+      },
+      {
+       "w": "blame,",
+       "start": 148.896,
+       "end": 149.183
+      },
+      {
+       "w": "the",
+       "start": 149.599,
+       "end": 149.843
+      },
+      {
+       "w": "operators",
+       "start": 149.843,
+       "end": 150.411
+      },
+      {
+       "w": "or",
+       "start": 150.411,
+       "end": 150.601
+      },
+      {
+       "w": "the",
+       "start": 150.601,
+       "end": 150.845
+      },
+      {
+       "w": "reactor?",
+       "start": 150.845,
+       "end": 151.305
+      }
+     ]
+    },
+    {
+     "text": "Tell me in the comments.",
+     "start": 151.818,
+     "end": 152.778,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 151.818,
+       "end": 152.017
+      },
+      {
+       "w": "me",
+       "start": 152.017,
+       "end": 152.144
+      },
+      {
+       "w": "in",
+       "start": 152.144,
+       "end": 152.271
+      },
+      {
+       "w": "the",
+       "start": 152.271,
+       "end": 152.434
+      },
+      {
+       "w": "comments.",
+       "start": 152.434,
+       "end": 152.778
+      }
+     ]
+    },
+    {
+     "text": "Then watch FINAL HOURS number two, the Titanic.",
+     "start": 153.188,
+     "end": 156.544,
+     "words": [
+      {
+       "w": "Then",
+       "start": 153.188,
+       "end": 153.524
+      },
+      {
+       "w": "watch",
+       "start": 153.524,
+       "end": 153.922
+      },
+      {
+       "w": "FINAL",
+       "start": 153.922,
+       "end": 154.319
+      },
+      {
+       "w": "HOURS",
+       "start": 154.319,
+       "end": 154.717
+      },
+      {
+       "w": "number",
+       "start": 154.717,
+       "end": 155.175
+      },
+      {
+       "w": "two,",
+       "start": 155.175,
+       "end": 155.451
+      },
+      {
+       "w": "the",
+       "start": 155.775,
+       "end": 156.041
+      },
+      {
+       "w": "Titanic.",
+       "start": 156.041,
+       "end": 156.544
+      }
+     ]
+    },
+    {
+     "text": "And follow for more final hours.",
+     "start": 156.955,
+     "end": 158.873,
+     "words": [
+      {
+       "w": "And",
+       "start": 156.955,
+       "end": 157.201
+      },
+      {
+       "w": "follow",
+       "start": 157.201,
+       "end": 157.612
+      },
+      {
+       "w": "for",
+       "start": 157.612,
+       "end": 157.859
+      },
+      {
+       "w": "more",
+       "start": 157.859,
+       "end": 158.16
+      },
+      {
+       "w": "final",
+       "start": 158.16,
+       "end": 158.517
+      },
+      {
+       "w": "hours.",
+       "start": 158.517,
+       "end": 158.873
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

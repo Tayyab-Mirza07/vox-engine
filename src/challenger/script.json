@@ -1,0 +1,104 @@
+{
+  "title": "The Night Before Challenger",
+  "gap": 0.12,
+  "tail": 1.0,
+  "lines": [
+    "The night before Challenger exploded, an engineer told his wife: “It's going to blow up.”",
+    "He even knew which part would fail. But what divers found, weeks later, is harder to forget.",
+    "Florida, January 1986. Seven people are about to fly, one of them a schoolteacher. And the night is freezing.",
+    "Rubber seals hold the fire inside the rocket boosters. And in the cold, rubber goes stiff.",
+    "So the engineers tell NASA: don't launch. One manager snaps back: “When do you want me to launch, next April?”",
+    "Their bosses step away to decide. Your guess? A, they back the engineers. B, they overrule them. C, they ask for one more day.",
+    "It's B. One boss tells another: “Take off your engineering hat, and put on your management hat.”",
+    "Next morning, ice covers the launch tower. Challenger lifts off, and clears it. One engineer whispers: “We just dodged a bullet.”",
+    "But smoke had already leaked from the right booster. 73 seconds after liftoff… Challenger broke apart, on live television.",
+    "So what did the divers find? The crew cabin. It had come out of the fireball almost in one piece.",
+    "Inside, three emergency air packs had been switched on, by hand. One was the pilot's. His switch was behind his seat, so a crewmate probably reached it for him.",
+    "NASA concluded the crew probably survived the explosion itself. How long they stayed awake, nobody knows.",
+    "And the engineer who tried to warn them? He blamed himself for thirty years.",
+    "Follow. Every story here is true."
+  ],
+  "spoken": {
+    "1986.": "nineteen eighty six",
+    "1986": "nineteen eighty six",
+    "73": "seventy three",
+    "A,": "A",
+    "B,": "B",
+    "C,": "C"
+  },
+  "structure": {
+    "series": "FINAL HOURS #18 (length test: ~90 s)",
+    "oneLiner": "An engineer knew Challenger would blow up the night before, and nobody listened.",
+    "hook": "The night before Challenger exploded, an engineer told his wife: “It's going to blow up.”",
+    "hookCheck": {
+      "simple": "one idea, 15 words, everyday words",
+      "stakes": "a shuttle with people on it is about to explode, and someone knows",
+      "subject": "'Challenger' is the 4th word; real launch photo in frame 1",
+      "curiosity": "How did he know, and why did nobody stop it?"
+    },
+    "bigQuestion": "What did the divers find weeks later that is harder to forget?",
+    "loops": [
+      {
+        "opens": 0,
+        "question": "How did he know?",
+        "closes": 3
+      },
+      {
+        "opens": 1,
+        "question": "What did the divers find? (master loop)",
+        "closes": 10
+      },
+      {
+        "opens": 4,
+        "question": "Did the bosses listen?",
+        "closes": 6
+      },
+      {
+        "opens": 7,
+        "question": "Did they really dodge it?",
+        "closes": 8
+      },
+      {
+        "opens": 9,
+        "question": "Was the crew alive after the explosion?",
+        "closes": 11
+      },
+      {
+        "opens": 13,
+        "question": "Next: three men behind the Moon, one engine (Apollo 8 card)",
+        "closes": "Apollo 8 Short"
+      }
+    ],
+    "quiz": {
+      "line": 5,
+      "question": "What did the bosses decide?",
+      "options": [
+        "Back the engineers",
+        "Overrule them",
+        "Ask for one more day"
+      ],
+      "answer": "B"
+    },
+    "pinnedComment": "Quiz: how many seconds after liftoff did Challenger break apart? A) 13 B) 73 C) 173. Answer before the end!",
+    "direction": {
+      "story": "cold open on the warning -> master loop underwater -> freezing night -> seals -> refusal -> quiz -> overruled -> relief at liftoff -> smoke -> PEAK: 73 seconds, near silence -> divers -> three air packs -> the engineer alone -> CTA",
+      "movement": "handset slams down, seal springs back warm but not cold, ice drips, air-pack switches flip one by one, divers' light sweeps; nothing fully still",
+      "light": "one source per shot: cold blue night vs warm lamp; brightest spot on the story",
+      "camera": "push-ins, handheld drift, never locked",
+      "sound": "freezing wind, phone, seal creak, countdown ticks, launch roar, hard cut to near silence at 73 s, underwater drone, three switch clicks, one piano note at the end"
+    },
+    "respect": "No bodies, no wreck of the cabin with people, no crew names used in the cabin lines except the role 'pilot'; the breakup is the real NASA photo, held briefly, no slow motion. No invented last words.",
+    "cta": "Apollo 8 (SURVIVED #4)",
+    "fiveW1H": "who: Bob Ebeling and Thiokol engineers, the crew of seven; what: STS-51-L; when: 27-28 Jan 1986; where: Utah / Kennedy Space Center, Florida; why: stiff O-rings in the cold; how: overruled on a phone conference",
+    "sources": [
+      "NPR 28 Jan 2016, 25 Feb 2016, 21 Mar 2016, 25 Jan 2026 (Ebeling 'It's going to blow up'; 'dodged a bullet'; 30 years of guilt)",
+      "NASA Challenger Crew Report (Kerwin): 3 of 4 recovered air packs activated, not by water impact; one was the pilot's; crew probably survived breakup; loss of consciousness possible, not certain; cause of death not determined",
+      "Rogers Commission Report vol. 1 ch. 4-6, vol. 4-5 (53 F recommendation, smoke at 0.678 s, 'next April', 'management hat' testimony)"
+    ],
+    "skyscraper": {
+      "countable": "73 seconds; three air packs switched on, one by one",
+      "character": "Bob Ebeling, the engineer who told his wife the night before",
+      "bigger": "most Challenger Shorts stop at the explosion; ours goes on to what the divers found"
+    }
+  }
+}

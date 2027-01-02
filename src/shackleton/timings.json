@@ -1,0 +1,2566 @@
+{
+ "total": 164.753,
+ "lines": [
+  {
+   "index": 0,
+   "file": "shackleton/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 8.02,
+   "sentences": [
+    {
+     "text": "Their ship has just been crushed by the ice.",
+     "start": 0.25,
+     "end": 2.84,
+     "words": [
+      {
+       "w": "Their",
+       "start": 0.25,
+       "end": 0.597
+      },
+      {
+       "w": "ship",
+       "start": 0.597,
+       "end": 0.891
+      },
+      {
+       "w": "has",
+       "start": 0.891,
+       "end": 1.131
+      },
+      {
+       "w": "just",
+       "start": 1.131,
+       "end": 1.425
+      },
+      {
+       "w": "been",
+       "start": 1.425,
+       "end": 1.719
+      },
+      {
+       "w": "crushed",
+       "start": 1.719,
+       "end": 2.173
+      },
+      {
+       "w": "by",
+       "start": 2.173,
+       "end": 2.36
+      },
+      {
+       "w": "the",
+       "start": 2.36,
+       "end": 2.6
+      },
+      {
+       "w": "ice.",
+       "start": 2.6,
+       "end": 2.84
+      }
+     ]
+    },
+    {
+     "text": "28 men are stranded on a frozen sea, and nobody in the world knows where they are.",
+     "start": 3.115,
+     "end": 8.077,
+     "words": [
+      {
+       "w": "28",
+       "start": 3.115,
+       "end": 3.745
+      },
+      {
+       "w": "men",
+       "start": 3.745,
+       "end": 3.972
+      },
+      {
+       "w": "are",
+       "start": 3.972,
+       "end": 4.199
+      },
+      {
+       "w": "stranded",
+       "start": 4.199,
+       "end": 4.678
+      },
+      {
+       "w": "on",
+       "start": 4.678,
+       "end": 4.854
+      },
+      {
+       "w": "a",
+       "start": 4.854,
+       "end": 4.98
+      },
+      {
+       "w": "frozen",
+       "start": 4.98,
+       "end": 5.358
+      },
+      {
+       "w": "sea,",
+       "start": 5.358,
+       "end": 5.585
+      },
+      {
+       "w": "and",
+       "start": 5.808,
+       "end": 6.014
+      },
+      {
+       "w": "nobody",
+       "start": 6.014,
+       "end": 6.358
+      },
+      {
+       "w": "in",
+       "start": 6.358,
+       "end": 6.518
+      },
+      {
+       "w": "the",
+       "start": 6.518,
+       "end": 6.725
+      },
+      {
+       "w": "world",
+       "start": 6.725,
+       "end": 7.023
+      },
+      {
+       "w": "knows",
+       "start": 7.023,
+       "end": 7.321
+      },
+      {
+       "w": "where",
+       "start": 7.321,
+       "end": 7.619
+      },
+      {
+       "w": "they",
+       "start": 7.619,
+       "end": 7.871
+      },
+      {
+       "w": "are.",
+       "start": 7.871,
+       "end": 8.077
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "shackleton/vo/line1.mp3",
+   "start": 8.39,
+   "dur": 7.053,
+   "sentences": [
+    {
+     "text": "How do you rescue 28 men when no one is coming?",
+     "start": 8.39,
+     "end": 11.512,
+     "words": [
+      {
+       "w": "How",
+       "start": 8.39,
+       "end": 8.618
+      },
+      {
+       "w": "do",
+       "start": 8.618,
+       "end": 8.796
+      },
+      {
+       "w": "you",
+       "start": 8.796,
+       "end": 9.024
+      },
+      {
+       "w": "rescue",
+       "start": 9.024,
+       "end": 9.405
+      },
+      {
+       "w": "28",
+       "start": 9.405,
+       "end": 10.04
+      },
+      {
+       "w": "men",
+       "start": 10.04,
+       "end": 10.268
+      },
+      {
+       "w": "when",
+       "start": 10.268,
+       "end": 10.547
+      },
+      {
+       "w": "no",
+       "start": 10.547,
+       "end": 10.725
+      },
+      {
+       "w": "one",
+       "start": 10.725,
+       "end": 10.953
+      },
+      {
+       "w": "is",
+       "start": 10.953,
+       "end": 11.131
+      },
+      {
+       "w": "coming?",
+       "start": 11.131,
+       "end": 11.512
+      }
+     ]
+    },
+    {
+     "text": "And why would their ship turn up a century later, almost perfect?",
+     "start": 11.786,
+     "end": 15.443,
+     "words": [
+      {
+       "w": "And",
+       "start": 11.786,
+       "end": 12.021
+      },
+      {
+       "w": "why",
+       "start": 12.021,
+       "end": 12.256
+      },
+      {
+       "w": "would",
+       "start": 12.256,
+       "end": 12.596
+      },
+      {
+       "w": "their",
+       "start": 12.596,
+       "end": 12.935
+      },
+      {
+       "w": "ship",
+       "start": 12.935,
+       "end": 13.222
+      },
+      {
+       "w": "turn",
+       "start": 13.222,
+       "end": 13.51
+      },
+      {
+       "w": "up",
+       "start": 13.51,
+       "end": 13.693
+      },
+      {
+       "w": "a",
+       "start": 13.693,
+       "end": 13.823
+      },
+      {
+       "w": "century",
+       "start": 13.823,
+       "end": 14.267
+      },
+      {
+       "w": "later,",
+       "start": 14.267,
+       "end": 14.607
+      },
+      {
+       "w": "almost",
+       "start": 14.607,
+       "end": 14.999
+      },
+      {
+       "w": "perfect?",
+       "start": 14.999,
+       "end": 15.443
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "shackleton/vo/line2.mp3",
+   "start": 15.563,
+   "dur": 10.162,
+   "sentences": [
+    {
+     "text": "Their leader was Ernest Shackleton, a British explorer.",
+     "start": 15.563,
+     "end": 18.961,
+     "words": [
+      {
+       "w": "Their",
+       "start": 15.563,
+       "end": 15.926
+      },
+      {
+       "w": "leader",
+       "start": 15.926,
+       "end": 16.344
+      },
+      {
+       "w": "was",
+       "start": 16.344,
+       "end": 16.596
+      },
+      {
+       "w": "Ernest",
+       "start": 16.596,
+       "end": 17.014
+      },
+      {
+       "w": "Shackleton,",
+       "start": 17.014,
+       "end": 17.656
+      },
+      {
+       "w": "a",
+       "start": 17.919,
+       "end": 18.046
+      },
+      {
+       "w": "British",
+       "start": 18.046,
+       "end": 18.479
+      },
+      {
+       "w": "explorer.",
+       "start": 18.479,
+       "end": 18.961
+      }
+     ]
+    },
+    {
+     "text": "In 1914, his ship Endurance sailed south.",
+     "start": 19.258,
+     "end": 22.817,
+     "words": [
+      {
+       "w": "In",
+       "start": 19.258,
+       "end": 19.74
+      },
+      {
+       "w": "1914,",
+       "start": 19.74,
+       "end": 20.496
+      },
+      {
+       "w": "his",
+       "start": 20.688,
+       "end": 20.966
+      },
+      {
+       "w": "ship",
+       "start": 20.966,
+       "end": 21.305
+      },
+      {
+       "w": "Endurance",
+       "start": 21.305,
+       "end": 21.953
+      },
+      {
+       "w": "sailed",
+       "start": 21.953,
+       "end": 22.416
+      },
+      {
+       "w": "south.",
+       "start": 22.416,
+       "end": 22.817
+      }
+     ]
+    },
+    {
+     "text": "The plan: walk across Antarctica.",
+     "start": 23.097,
+     "end": 25.509,
+     "words": [
+      {
+       "w": "The",
+       "start": 23.097,
+       "end": 23.322
+      },
+      {
+       "w": "plan:",
+       "start": 23.322,
+       "end": 23.598
+      },
+      {
+       "w": "walk",
+       "start": 23.908,
+       "end": 24.267
+      },
+      {
+       "w": "across",
+       "start": 24.267,
+       "end": 24.757
+      },
+      {
+       "w": "Antarctica.",
+       "start": 24.757,
+       "end": 25.509
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "shackleton/vo/line3.mp3",
+   "start": 25.844,
+   "dur": 9.247,
+   "sentences": [
+    {
+     "text": "But a day's sail from land, the sea froze around them.",
+     "start": 25.844,
+     "end": 29.328,
+     "words": [
+      {
+       "w": "But",
+       "start": 25.844,
+       "end": 26.101
+      },
+      {
+       "w": "a",
+       "start": 26.101,
+       "end": 26.243
+      },
+      {
+       "w": "day's",
+       "start": 26.243,
+       "end": 26.556
+      },
+      {
+       "w": "sail",
+       "start": 26.556,
+       "end": 26.869
+      },
+      {
+       "w": "from",
+       "start": 26.869,
+       "end": 27.183
+      },
+      {
+       "w": "land,",
+       "start": 27.183,
+       "end": 27.496
+      },
+      {
+       "w": "the",
+       "start": 27.736,
+       "end": 27.988
+      },
+      {
+       "w": "sea",
+       "start": 27.988,
+       "end": 28.239
+      },
+      {
+       "w": "froze",
+       "start": 28.239,
+       "end": 28.602
+      },
+      {
+       "w": "around",
+       "start": 28.602,
+       "end": 29.021
+      },
+      {
+       "w": "them.",
+       "start": 29.021,
+       "end": 29.328
+      }
+     ]
+    },
+    {
+     "text": "The ship was trapped, and for ten months it drifted.",
+     "start": 29.629,
+     "end": 32.932,
+     "words": [
+      {
+       "w": "The",
+       "start": 29.629,
+       "end": 29.863
+      },
+      {
+       "w": "ship",
+       "start": 29.863,
+       "end": 30.149
+      },
+      {
+       "w": "was",
+       "start": 30.149,
+       "end": 30.383
+      },
+      {
+       "w": "trapped,",
+       "start": 30.383,
+       "end": 30.826
+      },
+      {
+       "w": "and",
+       "start": 31.114,
+       "end": 31.362
+      },
+      {
+       "w": "for",
+       "start": 31.362,
+       "end": 31.61
+      },
+      {
+       "w": "ten",
+       "start": 31.61,
+       "end": 31.857
+      },
+      {
+       "w": "months",
+       "start": 31.857,
+       "end": 32.271
+      },
+      {
+       "w": "it",
+       "start": 32.271,
+       "end": 32.463
+      },
+      {
+       "w": "drifted.",
+       "start": 32.463,
+       "end": 32.932
+      }
+     ]
+    },
+    {
+     "text": "So they waited for spring.",
+     "start": 33.177,
+     "end": 34.827,
+     "words": [
+      {
+       "w": "So",
+       "start": 33.177,
+       "end": 33.38
+      },
+      {
+       "w": "they",
+       "start": 33.38,
+       "end": 33.698
+      },
+      {
+       "w": "waited",
+       "start": 33.698,
+       "end": 34.132
+      },
+      {
+       "w": "for",
+       "start": 34.132,
+       "end": 34.393
+      },
+      {
+       "w": "spring.",
+       "start": 34.393,
+       "end": 34.827
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "shackleton/vo/line4.mp3",
+   "start": 35.212,
+   "dur": 7.184,
+   "sentences": [
+    {
+     "text": "Spring made it worse.",
+     "start": 35.212,
+     "end": 36.669,
+     "words": [
+      {
+       "w": "Spring",
+       "start": 35.212,
+       "end": 35.687
+      },
+      {
+       "w": "made",
+       "start": 35.687,
+       "end": 36.035
+      },
+      {
+       "w": "it",
+       "start": 36.035,
+       "end": 36.257
+      },
+      {
+       "w": "worse.",
+       "start": 36.257,
+       "end": 36.669
+      }
+     ]
+    },
+    {
+     "text": "The moving ice crushed her hull, and she sank.",
+     "start": 36.931,
+     "end": 39.707,
+     "words": [
+      {
+       "w": "The",
+       "start": 36.931,
+       "end": 37.162
+      },
+      {
+       "w": "moving",
+       "start": 37.162,
+       "end": 37.547
+      },
+      {
+       "w": "ice",
+       "start": 37.547,
+       "end": 37.777
+      },
+      {
+       "w": "crushed",
+       "start": 37.777,
+       "end": 38.213
+      },
+      {
+       "w": "her",
+       "start": 38.213,
+       "end": 38.444
+      },
+      {
+       "w": "hull,",
+       "start": 38.444,
+       "end": 38.726
+      },
+      {
+       "w": "and",
+       "start": 39.01,
+       "end": 39.226
+      },
+      {
+       "w": "she",
+       "start": 39.226,
+       "end": 39.442
+      },
+      {
+       "w": "sank.",
+       "start": 39.442,
+       "end": 39.707
+      }
+     ]
+    },
+    {
+     "text": "So where do 28 men live now?",
+     "start": 40.006,
+     "end": 42.078,
+     "words": [
+      {
+       "w": "So",
+       "start": 40.006,
+       "end": 40.185
+      },
+      {
+       "w": "where",
+       "start": 40.185,
+       "end": 40.518
+      },
+      {
+       "w": "do",
+       "start": 40.518,
+       "end": 40.697
+      },
+      {
+       "w": "28",
+       "start": 40.697,
+       "end": 41.336
+      },
+      {
+       "w": "men",
+       "start": 41.336,
+       "end": 41.566
+      },
+      {
+       "w": "live",
+       "start": 41.566,
+       "end": 41.848
+      },
+      {
+       "w": "now?",
+       "start": 41.848,
+       "end": 42.078
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "shackleton/vo/line5.mp3",
+   "start": 42.515,
+   "dur": 10.371,
+   "sentences": [
+    {
+     "text": "On the ice itself.",
+     "start": 42.515,
+     "end": 43.921,
+     "words": [
+      {
+       "w": "On",
+       "start": 42.515,
+       "end": 42.761
+      },
+      {
+       "w": "the",
+       "start": 42.761,
+       "end": 43.078
+      },
+      {
+       "w": "ice",
+       "start": 43.078,
+       "end": 43.394
+      },
+      {
+       "w": "itself.",
+       "start": 43.394,
+       "end": 43.921
+      }
+     ]
+    },
+    {
+     "text": "For months they camped on drifting floes, eating seals and penguins.",
+     "start": 44.218,
+     "end": 48.41,
+     "words": [
+      {
+       "w": "For",
+       "start": 44.218,
+       "end": 44.46
+      },
+      {
+       "w": "months",
+       "start": 44.46,
+       "end": 44.864
+      },
+      {
+       "w": "they",
+       "start": 44.864,
+       "end": 45.16
+      },
+      {
+       "w": "camped",
+       "start": 45.16,
+       "end": 45.564
+      },
+      {
+       "w": "on",
+       "start": 45.564,
+       "end": 45.752
+      },
+      {
+       "w": "drifting",
+       "start": 45.752,
+       "end": 46.264
+      },
+      {
+       "w": "floes,",
+       "start": 46.264,
+       "end": 46.614
+      },
+      {
+       "w": "eating",
+       "start": 46.83,
+       "end": 47.253
+      },
+      {
+       "w": "seals",
+       "start": 47.253,
+       "end": 47.62
+      },
+      {
+       "w": "and",
+       "start": 47.62,
+       "end": 47.874
+      },
+      {
+       "w": "penguins.",
+       "start": 47.874,
+       "end": 48.41
+      }
+     ]
+    },
+    {
+     "text": "Then, in April 1916, the floes began to break up.",
+     "start": 48.713,
+     "end": 52.626,
+     "words": [
+      {
+       "w": "Then,",
+       "start": 48.713,
+       "end": 49.11
+      },
+      {
+       "w": "in",
+       "start": 49.316,
+       "end": 49.671
+      },
+      {
+       "w": "April",
+       "start": 49.671,
+       "end": 50.329
+      },
+      {
+       "w": "1916,",
+       "start": 50.329,
+       "end": 50.887
+      },
+      {
+       "w": "the",
+       "start": 51.166,
+       "end": 51.378
+      },
+      {
+       "w": "floes",
+       "start": 51.378,
+       "end": 51.684
+      },
+      {
+       "w": "began",
+       "start": 51.684,
+       "end": 51.99
+      },
+      {
+       "w": "to",
+       "start": 51.99,
+       "end": 52.155
+      },
+      {
+       "w": "break",
+       "start": 52.155,
+       "end": 52.461
+      },
+      {
+       "w": "up.",
+       "start": 52.461,
+       "end": 52.626
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "shackleton/vo/line6.mp3",
+   "start": 53.006,
+   "dur": 9.665,
+   "sentences": [
+    {
+     "text": "They crammed into three small lifeboats.",
+     "start": 53.006,
+     "end": 55.452,
+     "words": [
+      {
+       "w": "They",
+       "start": 53.006,
+       "end": 53.319
+      },
+      {
+       "w": "crammed",
+       "start": 53.319,
+       "end": 53.802
+      },
+      {
+       "w": "into",
+       "start": 53.802,
+       "end": 54.115
+      },
+      {
+       "w": "three",
+       "start": 54.115,
+       "end": 54.485
+      },
+      {
+       "w": "small",
+       "start": 54.485,
+       "end": 54.855
+      },
+      {
+       "w": "lifeboats.",
+       "start": 54.855,
+       "end": 55.452
+      }
+     ]
+    },
+    {
+     "text": "Seven days later, they reached Elephant Island, their first solid ground in 497 days.",
+     "start": 55.73,
+     "end": 62.447,
+     "words": [
+      {
+       "w": "Seven",
+       "start": 55.73,
+       "end": 56.119
+      },
+      {
+       "w": "days",
+       "start": 56.119,
+       "end": 56.449
+      },
+      {
+       "w": "later,",
+       "start": 56.449,
+       "end": 56.839
+      },
+      {
+       "w": "they",
+       "start": 56.839,
+       "end": 57.097
+      },
+      {
+       "w": "reached",
+       "start": 57.097,
+       "end": 57.495
+      },
+      {
+       "w": "Elephant",
+       "start": 57.495,
+       "end": 57.94
+      },
+      {
+       "w": "Island,",
+       "start": 57.94,
+       "end": 58.292
+      },
+      {
+       "w": "their",
+       "start": 58.583,
+       "end": 58.985
+      },
+      {
+       "w": "first",
+       "start": 58.985,
+       "end": 59.387
+      },
+      {
+       "w": "solid",
+       "start": 59.387,
+       "end": 59.789
+      },
+      {
+       "w": "ground",
+       "start": 59.789,
+       "end": 60.252
+      },
+      {
+       "w": "in",
+       "start": 60.252,
+       "end": 60.469
+      },
+      {
+       "w": "497",
+       "start": 60.469,
+       "end": 62.107
+      },
+      {
+       "w": "days.",
+       "start": 62.107,
+       "end": 62.447
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "shackleton/vo/line7.mp3",
+   "start": 62.791,
+   "dur": 4.232,
+   "sentences": [
+    {
+     "text": "But no ship ever passed that island.",
+     "start": 62.957,
+     "end": 65.223,
+     "words": [
+      {
+       "w": "But",
+       "start": 62.957,
+       "end": 63.215
+      },
+      {
+       "w": "no",
+       "start": 63.215,
+       "end": 63.416
+      },
+      {
+       "w": "ship",
+       "start": 63.416,
+       "end": 63.732
+      },
+      {
+       "w": "ever",
+       "start": 63.732,
+       "end": 64.047
+      },
+      {
+       "w": "passed",
+       "start": 64.047,
+       "end": 64.477
+      },
+      {
+       "w": "that",
+       "start": 64.477,
+       "end": 64.793
+      },
+      {
+       "w": "island.",
+       "start": 64.793,
+       "end": 65.223
+      }
+     ]
+    },
+    {
+     "text": "So who would save them?",
+     "start": 65.484,
+     "end": 66.711,
+     "words": [
+      {
+       "w": "So",
+       "start": 65.484,
+       "end": 65.652
+      },
+      {
+       "w": "who",
+       "start": 65.652,
+       "end": 65.869
+      },
+      {
+       "w": "would",
+       "start": 65.869,
+       "end": 66.181
+      },
+      {
+       "w": "save",
+       "start": 66.181,
+       "end": 66.446
+      },
+      {
+       "w": "them?",
+       "start": 66.446,
+       "end": 66.711
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "shackleton/vo/line8.mp3",
+   "start": 67.143,
+   "dur": 8.882,
+   "sentences": [
+    {
+     "text": "Shackleton himself.",
+     "start": 67.143,
+     "end": 68.496,
+     "words": [
+      {
+       "w": "Shackleton",
+       "start": 67.143,
+       "end": 67.921
+      },
+      {
+       "w": "himself.",
+       "start": 67.921,
+       "end": 68.496
+      }
+     ]
+    },
+    {
+     "text": "With five men, he sailed a 22-foot lifeboat 800 miles across the most dangerous ocean on Earth.",
+     "start": 68.793,
+     "end": 76.025,
+     "words": [
+      {
+       "w": "With",
+       "start": 68.793,
+       "end": 69.135
+      },
+      {
+       "w": "five",
+       "start": 69.135,
+       "end": 69.477
+      },
+      {
+       "w": "men,",
+       "start": 69.477,
+       "end": 69.758
+      },
+      {
+       "w": "he",
+       "start": 69.941,
+       "end": 70.149
+      },
+      {
+       "w": "sailed",
+       "start": 70.149,
+       "end": 70.597
+      },
+      {
+       "w": "a",
+       "start": 70.597,
+       "end": 70.746
+      },
+      {
+       "w": "22-foot",
+       "start": 70.746,
+       "end": 71.611
+      },
+      {
+       "w": "lifeboat",
+       "start": 71.611,
+       "end": 72.177
+      },
+      {
+       "w": "800",
+       "start": 72.177,
+       "end": 72.983
+      },
+      {
+       "w": "miles",
+       "start": 72.983,
+       "end": 73.37
+      },
+      {
+       "w": "across",
+       "start": 73.37,
+       "end": 73.818
+      },
+      {
+       "w": "the",
+       "start": 73.818,
+       "end": 74.086
+      },
+      {
+       "w": "most",
+       "start": 74.086,
+       "end": 74.414
+      },
+      {
+       "w": "dangerous",
+       "start": 74.414,
+       "end": 75.041
+      },
+      {
+       "w": "ocean",
+       "start": 75.041,
+       "end": 75.428
+      },
+      {
+       "w": "on",
+       "start": 75.428,
+       "end": 75.637
+      },
+      {
+       "w": "Earth.",
+       "start": 75.637,
+       "end": 76.025
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "shackleton/vo/line9.mp3",
+   "start": 76.145,
+   "dur": 8.542,
+   "sentences": [
+    {
+     "text": "How do you steer that?",
+     "start": 76.145,
+     "end": 77.424,
+     "words": [
+      {
+       "w": "How",
+       "start": 76.145,
+       "end": 76.38
+      },
+      {
+       "w": "do",
+       "start": 76.38,
+       "end": 76.563
+      },
+      {
+       "w": "you",
+       "start": 76.563,
+       "end": 76.798
+      },
+      {
+       "w": "steer",
+       "start": 76.798,
+       "end": 77.137
+      },
+      {
+       "w": "that?",
+       "start": 77.137,
+       "end": 77.424
+      }
+     ]
+    },
+    {
+     "text": "Their navigator, Frank Worsley, used a sextant, and in over two weeks, he saw the sun just four times.",
+     "start": 77.697,
+     "end": 84.463,
+     "words": [
+      {
+       "w": "Their",
+       "start": 77.697,
+       "end": 78.106
+      },
+      {
+       "w": "navigator,",
+       "start": 78.106,
+       "end": 78.767
+      },
+      {
+       "w": "Frank",
+       "start": 78.767,
+       "end": 79.176
+      },
+      {
+       "w": "Worsley,",
+       "start": 79.176,
+       "end": 79.711
+      },
+      {
+       "w": "used",
+       "start": 79.711,
+       "end": 79.987
+      },
+      {
+       "w": "a",
+       "start": 79.987,
+       "end": 80.112
+      },
+      {
+       "w": "sextant,",
+       "start": 80.112,
+       "end": 80.538
+      },
+      {
+       "w": "and",
+       "start": 80.838,
+       "end": 81.076
+      },
+      {
+       "w": "in",
+       "start": 81.076,
+       "end": 81.262
+      },
+      {
+       "w": "over",
+       "start": 81.262,
+       "end": 81.554
+      },
+      {
+       "w": "two",
+       "start": 81.554,
+       "end": 81.792
+      },
+      {
+       "w": "weeks,",
+       "start": 81.792,
+       "end": 82.137
+      },
+      {
+       "w": "he",
+       "start": 82.322,
+       "end": 82.539
+      },
+      {
+       "w": "saw",
+       "start": 82.539,
+       "end": 82.818
+      },
+      {
+       "w": "the",
+       "start": 82.818,
+       "end": 83.098
+      },
+      {
+       "w": "sun",
+       "start": 83.098,
+       "end": 83.377
+      },
+      {
+       "w": "just",
+       "start": 83.377,
+       "end": 83.718
+      },
+      {
+       "w": "four",
+       "start": 83.718,
+       "end": 84.06
+      },
+      {
+       "w": "times.",
+       "start": 84.06,
+       "end": 84.463
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "shackleton/vo/line10.mp3",
+   "start": 84.807,
+   "dur": 7.576,
+   "sentences": [
+    {
+     "text": "And yet, he found it: South Georgia, a remote island in the South Atlantic.",
+     "start": 84.807,
+     "end": 89.747,
+     "words": [
+      {
+       "w": "And",
+       "start": 84.807,
+       "end": 85.076
+      },
+      {
+       "w": "yet,",
+       "start": 85.076,
+       "end": 85.345
+      },
+      {
+       "w": "he",
+       "start": 85.544,
+       "end": 85.706
+      },
+      {
+       "w": "found",
+       "start": 85.706,
+       "end": 86.007
+      },
+      {
+       "w": "it:",
+       "start": 86.007,
+       "end": 86.169
+      },
+      {
+       "w": "South",
+       "start": 86.459,
+       "end": 86.883
+      },
+      {
+       "w": "Georgia,",
+       "start": 86.883,
+       "end": 87.437
+      },
+      {
+       "w": "a",
+       "start": 87.735,
+       "end": 87.857
+      },
+      {
+       "w": "remote",
+       "start": 87.857,
+       "end": 88.22
+      },
+      {
+       "w": "island",
+       "start": 88.22,
+       "end": 88.583
+      },
+      {
+       "w": "in",
+       "start": 88.583,
+       "end": 88.753
+      },
+      {
+       "w": "the",
+       "start": 88.753,
+       "end": 88.971
+      },
+      {
+       "w": "South",
+       "start": 88.971,
+       "end": 89.286
+      },
+      {
+       "w": "Atlantic.",
+       "start": 89.286,
+       "end": 89.747
+      }
+     ]
+    },
+    {
+     "text": "But they had landed on the wrong side.",
+     "start": 90.041,
+     "end": 92.135,
+     "words": [
+      {
+       "w": "But",
+       "start": 90.041,
+       "end": 90.265
+      },
+      {
+       "w": "they",
+       "start": 90.265,
+       "end": 90.539
+      },
+      {
+       "w": "had",
+       "start": 90.539,
+       "end": 90.764
+      },
+      {
+       "w": "landed",
+       "start": 90.764,
+       "end": 91.138
+      },
+      {
+       "w": "on",
+       "start": 91.138,
+       "end": 91.312
+      },
+      {
+       "w": "the",
+       "start": 91.312,
+       "end": 91.537
+      },
+      {
+       "w": "wrong",
+       "start": 91.537,
+       "end": 91.861
+      },
+      {
+       "w": "side.",
+       "start": 91.861,
+       "end": 92.135
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "shackleton/vo/line11.mp3",
+   "start": 92.502,
+   "dur": 10.057,
+   "sentences": [
+    {
+     "text": "The whaling station was on the far side, behind mountains no one had crossed.",
+     "start": 92.502,
+     "end": 96.899,
+     "words": [
+      {
+       "w": "The",
+       "start": 92.502,
+       "end": 92.718
+      },
+      {
+       "w": "whaling",
+       "start": 92.718,
+       "end": 93.126
+      },
+      {
+       "w": "station",
+       "start": 93.126,
+       "end": 93.534
+      },
+      {
+       "w": "was",
+       "start": 93.534,
+       "end": 93.75
+      },
+      {
+       "w": "on",
+       "start": 93.75,
+       "end": 93.918
+      },
+      {
+       "w": "the",
+       "start": 93.918,
+       "end": 94.134
+      },
+      {
+       "w": "far",
+       "start": 94.134,
+       "end": 94.35
+      },
+      {
+       "w": "side,",
+       "start": 94.35,
+       "end": 94.614
+      },
+      {
+       "w": "behind",
+       "start": 94.882,
+       "end": 95.27
+      },
+      {
+       "w": "mountains",
+       "start": 95.27,
+       "end": 95.813
+      },
+      {
+       "w": "no",
+       "start": 95.813,
+       "end": 95.994
+      },
+      {
+       "w": "one",
+       "start": 95.994,
+       "end": 96.227
+      },
+      {
+       "w": "had",
+       "start": 96.227,
+       "end": 96.46
+      },
+      {
+       "w": "crossed.",
+       "start": 96.46,
+       "end": 96.899
+      }
+     ]
+    },
+    {
+     "text": "Shackleton and two men walked for 36 hours, screws in their boots for grip.",
+     "start": 97.19,
+     "end": 102.34,
+     "words": [
+      {
+       "w": "Shackleton",
+       "start": 97.19,
+       "end": 97.892
+      },
+      {
+       "w": "and",
+       "start": 97.892,
+       "end": 98.166
+      },
+      {
+       "w": "two",
+       "start": 98.166,
+       "end": 98.441
+      },
+      {
+       "w": "men",
+       "start": 98.441,
+       "end": 98.716
+      },
+      {
+       "w": "walked",
+       "start": 98.716,
+       "end": 99.173
+      },
+      {
+       "w": "for",
+       "start": 99.173,
+       "end": 99.448
+      },
+      {
+       "w": "36",
+       "start": 99.448,
+       "end": 100.089
+      },
+      {
+       "w": "hours,",
+       "start": 100.089,
+       "end": 100.485
+      },
+      {
+       "w": "screws",
+       "start": 100.724,
+       "end": 101.08
+      },
+      {
+       "w": "in",
+       "start": 101.08,
+       "end": 101.247
+      },
+      {
+       "w": "their",
+       "start": 101.247,
+       "end": 101.556
+      },
+      {
+       "w": "boots",
+       "start": 101.556,
+       "end": 101.865
+      },
+      {
+       "w": "for",
+       "start": 101.865,
+       "end": 102.079
+      },
+      {
+       "w": "grip.",
+       "start": 102.079,
+       "end": 102.34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "shackleton/vo/line12.mp3",
+   "start": 102.679,
+   "dur": 9.927,
+   "sentences": [
+    {
+     "text": "They staggered in, filthy and bearded.",
+     "start": 102.679,
+     "end": 105.289,
+     "words": [
+      {
+       "w": "They",
+       "start": 102.679,
+       "end": 102.983
+      },
+      {
+       "w": "staggered",
+       "start": 102.983,
+       "end": 103.564
+      },
+      {
+       "w": "in,",
+       "start": 103.564,
+       "end": 103.757
+      },
+      {
+       "w": "filthy",
+       "start": 103.958,
+       "end": 104.445
+      },
+      {
+       "w": "and",
+       "start": 104.445,
+       "end": 104.737
+      },
+      {
+       "w": "bearded.",
+       "start": 104.737,
+       "end": 105.289
+      }
+     ]
+    },
+    {
+     "text": "The manager had met Shackleton before, and didn't recognize him.",
+     "start": 105.578,
+     "end": 108.861,
+     "words": [
+      {
+       "w": "The",
+       "start": 105.578,
+       "end": 105.796
+      },
+      {
+       "w": "manager",
+       "start": 105.796,
+       "end": 106.21
+      },
+      {
+       "w": "had",
+       "start": 106.21,
+       "end": 106.429
+      },
+      {
+       "w": "met",
+       "start": 106.429,
+       "end": 106.647
+      },
+      {
+       "w": "Shackleton",
+       "start": 106.647,
+       "end": 107.206
+      },
+      {
+       "w": "before,",
+       "start": 107.206,
+       "end": 107.571
+      },
+      {
+       "w": "and",
+       "start": 107.743,
+       "end": 107.937
+      },
+      {
+       "w": "didn't",
+       "start": 107.937,
+       "end": 108.216
+      },
+      {
+       "w": "recognize",
+       "start": 108.216,
+       "end": 108.667
+      },
+      {
+       "w": "him.",
+       "start": 108.667,
+       "end": 108.861
+      }
+     ]
+    },
+    {
+     "text": "But 22 men were still waiting on Elephant Island.",
+     "start": 109.161,
+     "end": 112.4,
+     "words": [
+      {
+       "w": "But",
+       "start": 109.161,
+       "end": 109.402
+      },
+      {
+       "w": "22",
+       "start": 109.402,
+       "end": 109.964
+      },
+      {
+       "w": "men",
+       "start": 109.964,
+       "end": 110.205
+      },
+      {
+       "w": "were",
+       "start": 110.205,
+       "end": 110.5
+      },
+      {
+       "w": "still",
+       "start": 110.5,
+       "end": 110.848
+      },
+      {
+       "w": "waiting",
+       "start": 110.848,
+       "end": 111.303
+      },
+      {
+       "w": "on",
+       "start": 111.303,
+       "end": 111.49
+      },
+      {
+       "w": "Elephant",
+       "start": 111.49,
+       "end": 111.999
+      },
+      {
+       "w": "Island.",
+       "start": 111.999,
+       "end": 112.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "shackleton/vo/line13.mp3",
+   "start": 112.726,
+   "dur": 10.344,
+   "sentences": [
+    {
+     "text": "Three rescue ships turned back, blocked by ice.",
+     "start": 112.726,
+     "end": 115.891,
+     "words": [
+      {
+       "w": "Three",
+       "start": 112.726,
+       "end": 113.098
+      },
+      {
+       "w": "rescue",
+       "start": 113.098,
+       "end": 113.526
+      },
+      {
+       "w": "ships",
+       "start": 113.526,
+       "end": 113.898
+      },
+      {
+       "w": "turned",
+       "start": 113.898,
+       "end": 114.327
+      },
+      {
+       "w": "back,",
+       "start": 114.327,
+       "end": 114.641
+      },
+      {
+       "w": "blocked",
+       "start": 114.889,
+       "end": 115.405
+      },
+      {
+       "w": "by",
+       "start": 115.405,
+       "end": 115.617
+      },
+      {
+       "w": "ice.",
+       "start": 115.617,
+       "end": 115.891
+      }
+     ]
+    },
+    {
+     "text": "The fourth, a small Chilean tug called Yelcho, got through in August 1916.",
+     "start": 116.175,
+     "end": 121.56,
+     "words": [
+      {
+       "w": "The",
+       "start": 116.175,
+       "end": 116.403
+      },
+      {
+       "w": "fourth,",
+       "start": 116.403,
+       "end": 116.783
+      },
+      {
+       "w": "a",
+       "start": 117.001,
+       "end": 117.142
+      },
+      {
+       "w": "small",
+       "start": 117.142,
+       "end": 117.509
+      },
+      {
+       "w": "Chilean",
+       "start": 117.509,
+       "end": 117.988
+      },
+      {
+       "w": "tug",
+       "start": 117.988,
+       "end": 118.242
+      },
+      {
+       "w": "called",
+       "start": 118.242,
+       "end": 118.664
+      },
+      {
+       "w": "Yelcho,",
+       "start": 118.664,
+       "end": 119.087
+      },
+      {
+       "w": "got",
+       "start": 119.29,
+       "end": 119.636
+      },
+      {
+       "w": "through",
+       "start": 119.636,
+       "end": 120.29
+      },
+      {
+       "w": "in",
+       "start": 120.29,
+       "end": 120.559
+      },
+      {
+       "w": "August",
+       "start": 120.559,
+       "end": 121.137
+      },
+      {
+       "w": "1916.",
+       "start": 121.137,
+       "end": 121.56
+      }
+     ]
+    },
+    {
+     "text": "Were they still alive?",
+     "start": 121.83,
+     "end": 122.81,
+     "words": [
+      {
+       "w": "Were",
+       "start": 121.83,
+       "end": 122.055
+      },
+      {
+       "w": "they",
+       "start": 122.055,
+       "end": 122.28
+      },
+      {
+       "w": "still",
+       "start": 122.28,
+       "end": 122.545
+      },
+      {
+       "w": "alive?",
+       "start": 122.545,
+       "end": 122.81
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "shackleton/vo/line14.mp3",
+   "start": 123.19,
+   "dur": 8.411,
+   "sentences": [
+    {
+     "text": "Shackleton called out, 'Are you all well?",
+     "start": 123.19,
+     "end": 125.462,
+     "words": [
+      {
+       "w": "Shackleton",
+       "start": 123.19,
+       "end": 123.722
+      },
+      {
+       "w": "called",
+       "start": 123.722,
+       "end": 124.068
+      },
+      {
+       "w": "out,",
+       "start": 124.068,
+       "end": 124.276
+      },
+      {
+       "w": "'Are",
+       "start": 124.581,
+       "end": 124.79
+      },
+      {
+       "w": "you",
+       "start": 124.79,
+       "end": 124.999
+      },
+      {
+       "w": "all",
+       "start": 124.999,
+       "end": 125.207
+      },
+      {
+       "w": "well?",
+       "start": 125.207,
+       "end": 125.462
+      }
+     ]
+    },
+    {
+     "text": "' The answer came back: 'All safe, all well!",
+     "start": 125.748,
+     "end": 128.484,
+     "words": [
+      {
+       "w": "'",
+       "start": 125.748,
+       "end": 125.807
+      },
+      {
+       "w": "The",
+       "start": 125.807,
+       "end": 125.984
+      },
+      {
+       "w": "answer",
+       "start": 125.984,
+       "end": 126.28
+      },
+      {
+       "w": "came",
+       "start": 126.28,
+       "end": 126.497
+      },
+      {
+       "w": "back:",
+       "start": 126.497,
+       "end": 126.713
+      },
+      {
+       "w": "'All",
+       "start": 127.051,
+       "end": 127.325
+      },
+      {
+       "w": "safe,",
+       "start": 127.325,
+       "end": 127.659
+      },
+      {
+       "w": "all",
+       "start": 127.899,
+       "end": 128.162
+      },
+      {
+       "w": "well!",
+       "start": 128.162,
+       "end": 128.484
+      }
+     ]
+    },
+    {
+     "text": "' Every one of the 28 men survived.",
+     "start": 128.797,
+     "end": 131.366,
+     "words": [
+      {
+       "w": "'",
+       "start": 128.797,
+       "end": 128.879
+      },
+      {
+       "w": "Every",
+       "start": 128.879,
+       "end": 129.234
+      },
+      {
+       "w": "one",
+       "start": 129.234,
+       "end": 129.48
+      },
+      {
+       "w": "of",
+       "start": 129.48,
+       "end": 129.671
+      },
+      {
+       "w": "the",
+       "start": 129.671,
+       "end": 129.917
+      },
+      {
+       "w": "28",
+       "start": 129.917,
+       "end": 130.601
+      },
+      {
+       "w": "men",
+       "start": 130.601,
+       "end": 130.847
+      },
+      {
+       "w": "survived.",
+       "start": 130.847,
+       "end": 131.366
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "shackleton/vo/line15.mp3",
+   "start": 131.722,
+   "dur": 10.24,
+   "sentences": [
+    {
+     "text": "Even the legend grew.",
+     "start": 131.722,
+     "end": 133.191,
+     "words": [
+      {
+       "w": "Even",
+       "start": 131.722,
+       "end": 132.073
+      },
+      {
+       "w": "the",
+       "start": 132.073,
+       "end": 132.36
+      },
+      {
+       "w": "legend",
+       "start": 132.36,
+       "end": 132.839
+      },
+      {
+       "w": "grew.",
+       "start": 132.839,
+       "end": 133.191
+      }
+     ]
+    },
+    {
+     "text": "A famous ad, 'Men wanted for hazardous journey, safe return doubtful,' is still quoted today.",
+     "start": 133.44,
+     "end": 139.615,
+     "words": [
+      {
+       "w": "A",
+       "start": 133.44,
+       "end": 133.614
+      },
+      {
+       "w": "famous",
+       "start": 133.614,
+       "end": 134.138
+      },
+      {
+       "w": "ad,",
+       "start": 134.138,
+       "end": 134.383
+      },
+      {
+       "w": "'Men",
+       "start": 134.675,
+       "end": 134.912
+      },
+      {
+       "w": "wanted",
+       "start": 134.912,
+       "end": 135.307
+      },
+      {
+       "w": "for",
+       "start": 135.307,
+       "end": 135.544
+      },
+      {
+       "w": "hazardous",
+       "start": 135.544,
+       "end": 136.098
+      },
+      {
+       "w": "journey,",
+       "start": 136.098,
+       "end": 136.546
+      },
+      {
+       "w": "safe",
+       "start": 136.796,
+       "end": 137.129
+      },
+      {
+       "w": "return",
+       "start": 137.129,
+       "end": 137.584
+      },
+      {
+       "w": "doubtful,'",
+       "start": 137.584,
+       "end": 138.16
+      },
+      {
+       "w": "is",
+       "start": 138.16,
+       "end": 138.372
+      },
+      {
+       "w": "still",
+       "start": 138.372,
+       "end": 138.766
+      },
+      {
+       "w": "quoted",
+       "start": 138.766,
+       "end": 139.221
+      },
+      {
+       "w": "today.",
+       "start": 139.221,
+       "end": 139.615
+      }
+     ]
+    },
+    {
+     "text": "No copy has ever been found.",
+     "start": 139.897,
+     "end": 141.741,
+     "words": [
+      {
+       "w": "No",
+       "start": 139.897,
+       "end": 140.105
+      },
+      {
+       "w": "copy",
+       "start": 140.105,
+       "end": 140.432
+      },
+      {
+       "w": "has",
+       "start": 140.432,
+       "end": 140.7
+      },
+      {
+       "w": "ever",
+       "start": 140.7,
+       "end": 141.027
+      },
+      {
+       "w": "been",
+       "start": 141.027,
+       "end": 141.354
+      },
+      {
+       "w": "found.",
+       "start": 141.354,
+       "end": 141.741
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "shackleton/vo/line16.mp3",
+   "start": 142.082,
+   "dur": 11.755,
+   "sentences": [
+    {
+     "text": "And the ship?",
+     "start": 142.082,
+     "end": 142.847,
+     "words": [
+      {
+       "w": "And",
+       "start": 142.082,
+       "end": 142.319
+      },
+      {
+       "w": "the",
+       "start": 142.319,
+       "end": 142.557
+      },
+      {
+       "w": "ship?",
+       "start": 142.557,
+       "end": 142.847
+      }
+     ]
+    },
+    {
+     "text": "In 2022, searchers found Endurance 3,000 meters down, her name still on the stern.",
+     "start": 143.136,
+     "end": 149.203,
+     "words": [
+      {
+       "w": "In",
+       "start": 143.136,
+       "end": 143.359
+      },
+      {
+       "w": "2022,",
+       "start": 143.359,
+       "end": 143.711
+      },
+      {
+       "w": "searchers",
+       "start": 143.711,
+       "end": 144.413
+      },
+      {
+       "w": "found",
+       "start": 144.413,
+       "end": 144.849
+      },
+      {
+       "w": "Endurance",
+       "start": 144.849,
+       "end": 145.551
+      },
+      {
+       "w": "3,000",
+       "start": 145.551,
+       "end": 146.522
+      },
+      {
+       "w": "meters",
+       "start": 146.522,
+       "end": 147.024
+      },
+      {
+       "w": "down,",
+       "start": 147.024,
+       "end": 147.392
+      },
+      {
+       "w": "her",
+       "start": 147.636,
+       "end": 147.864
+      },
+      {
+       "w": "name",
+       "start": 147.864,
+       "end": 148.142
+      },
+      {
+       "w": "still",
+       "start": 148.142,
+       "end": 148.47
+      },
+      {
+       "w": "on",
+       "start": 148.47,
+       "end": 148.647
+      },
+      {
+       "w": "the",
+       "start": 148.647,
+       "end": 148.875
+      },
+      {
+       "w": "stern.",
+       "start": 148.875,
+       "end": 149.203
+      }
+     ]
+    },
+    {
+     "text": "Remember the navigator?",
+     "start": 149.484,
+     "end": 150.475,
+     "words": [
+      {
+       "w": "Remember",
+       "start": 149.484,
+       "end": 149.868
+      },
+      {
+       "w": "the",
+       "start": 149.868,
+       "end": 150.05
+      },
+      {
+       "w": "navigator?",
+       "start": 150.05,
+       "end": 150.475
+      }
+     ]
+    },
+    {
+     "text": "She lay just four miles from where he said she sank.",
+     "start": 150.765,
+     "end": 153.628,
+     "words": [
+      {
+       "w": "She",
+       "start": 150.765,
+       "end": 150.989
+      },
+      {
+       "w": "lay",
+       "start": 150.989,
+       "end": 151.213
+      },
+      {
+       "w": "just",
+       "start": 151.213,
+       "end": 151.487
+      },
+      {
+       "w": "four",
+       "start": 151.487,
+       "end": 151.761
+      },
+      {
+       "w": "miles",
+       "start": 151.761,
+       "end": 152.085
+      },
+      {
+       "w": "from",
+       "start": 152.085,
+       "end": 152.359
+      },
+      {
+       "w": "where",
+       "start": 152.359,
+       "end": 152.682
+      },
+      {
+       "w": "he",
+       "start": 152.682,
+       "end": 152.857
+      },
+      {
+       "w": "said",
+       "start": 152.857,
+       "end": 153.13
+      },
+      {
+       "w": "she",
+       "start": 153.13,
+       "end": 153.355
+      },
+      {
+       "w": "sank.",
+       "start": 153.355,
+       "end": 153.628
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "shackleton/vo/line17.mp3",
+   "start": 153.957,
+   "dur": 9.796,
+   "sentences": [
+    {
+     "text": "Two years earlier, another ship met the ice, and 1,500 people never came home.",
+     "start": 153.957,
+     "end": 159.595,
+     "words": [
+      {
+       "w": "Two",
+       "start": 153.957,
+       "end": 154.218
+      },
+      {
+       "w": "years",
+       "start": 154.218,
+       "end": 154.596
+      },
+      {
+       "w": "earlier,",
+       "start": 154.596,
+       "end": 155.09
+      },
+      {
+       "w": "another",
+       "start": 155.367,
+       "end": 155.812
+      },
+      {
+       "w": "ship",
+       "start": 155.812,
+       "end": 156.1
+      },
+      {
+       "w": "met",
+       "start": 156.1,
+       "end": 156.336
+      },
+      {
+       "w": "the",
+       "start": 156.336,
+       "end": 156.572
+      },
+      {
+       "w": "ice,",
+       "start": 156.572,
+       "end": 156.808
+      },
+      {
+       "w": "and",
+       "start": 157.053,
+       "end": 157.308
+      },
+      {
+       "w": "1,500",
+       "start": 157.308,
+       "end": 158.183
+      },
+      {
+       "w": "people",
+       "start": 158.183,
+       "end": 158.607
+      },
+      {
+       "w": "never",
+       "start": 158.607,
+       "end": 158.974
+      },
+      {
+       "w": "came",
+       "start": 158.974,
+       "end": 159.284
+      },
+      {
+       "w": "home.",
+       "start": 159.284,
+       "end": 159.595
+      }
+     ]
+    },
+    {
+     "text": "Watch the Titanic's final hours next, and follow for more.",
+     "start": 159.852,
+     "end": 163.56,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 159.852,
+       "end": 160.257
+      },
+      {
+       "w": "the",
+       "start": 160.257,
+       "end": 160.537
+      },
+      {
+       "w": "Titanic's",
+       "start": 160.537,
+       "end": 161.128
+      },
+      {
+       "w": "final",
+       "start": 161.128,
+       "end": 161.532
+      },
+      {
+       "w": "hours",
+       "start": 161.532,
+       "end": 161.937
+      },
+      {
+       "w": "next,",
+       "start": 161.937,
+       "end": 162.279
+      },
+      {
+       "w": "and",
+       "start": 162.563,
+       "end": 162.767
+      },
+      {
+       "w": "follow",
+       "start": 162.767,
+       "end": 163.107
+      },
+      {
+       "w": "for",
+       "start": 163.107,
+       "end": 163.311
+      },
+      {
+       "w": "more.",
+       "start": 163.311,
+       "end": 163.56
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

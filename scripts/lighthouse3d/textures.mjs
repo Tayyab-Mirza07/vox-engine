@@ -1,0 +1,21 @@
+// Hindi text textures (door sign, logbook page, clock face, radio dial) → public/lighthouse/3d/tex/*.png
+import {createRequire} from 'module'; import fs from 'fs'; import path from 'path';
+let pw; try { pw = createRequire('/')('playwright'); } catch { pw = createRequire('/opt/node22/lib/node_modules/')('playwright'); }
+const out = 'public/lighthouse/3d/tex'; fs.mkdirSync(out, {recursive: true});
+const b64 = (f) => fs.readFileSync(path.resolve('node_modules/@fontsource', f)).toString('base64');
+const font = (n, f, w) => `@font-face{font-family:${n};font-weight:${w};src:url(data:font/woff2;base64,${b64(f)})}`;
+const css = font('KalD', 'kalam/files/kalam-devanagari-400-normal.woff2', 400) + font('KalL', 'kalam/files/kalam-latin-400-normal.woff2', 400) + font('Roz', 'rozha-one/files/rozha-one-devanagari-400-normal.woff2', 400) + font('RozL', 'rozha-one/files/rozha-one-latin-400-normal.woff2', 400) + '*{margin:0;box-sizing:border-box}body{overflow:hidden}';
+const noise = '<svg style="position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:multiply;opacity:.55"><filter id=n><feTurbulence type=fractalNoise baseFrequency=".012 .02" numOctaves=5 /><feColorMatrix values="0 0 0 0 .35 0 0 0 0 .22 0 0 0 0 .1 1.6 0 0 0 -.55"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>';
+const lines = Array.from({length: 15}, (_, i) => `<div style="position:absolute;left:0;right:0;top:${212 + i * 78}px;height:2px;background:#7d93a855"></div>`).join('');
+const T = {
+  sign: [900, 520, `<body style="background:#cdb78c">${noise}<div style="position:absolute;inset:18px;border:9px solid #7a120b"></div><div style="font:118px/1.18 RozL,Roz;color:#8c140c;text-align:center;padding-top:62px">रात 3 बजे<br>मत खोलना</div>`],
+  page: [1000, 1400, `<body style="background:#d9c9a3">${noise}${lines}<div style="position:absolute;left:112px;top:0;bottom:0;width:3px;background:#a3443866"></div>
+   <div style="position:absolute;left:150px;top:92px;right:40px;font:78px/156px KalL,KalD;color:#14182e"><div style="font-size:96px;transform:rotate(-1.2deg)">14 जुलाई 2016</div>
+   <div style="font-size:66px">रात 2:58 – रेडियो कहता है,<br>दरवाज़ा मत खोलना।<br>रात 3:00 – दस्तक हुई।</div><div style="font-size:74px;transform:rotate(-1.5deg)">मैंने दरवाज़ा खोल दिया।</div><div style="font-size:96px;text-align:right;padding-right:70px;transform:rotate(-3deg)">– मीरा</div></div>`],
+  page2: [1000, 1400, `<body style="background:#d5c59e">${noise}${lines}<div style="position:absolute;left:90px;top:170px;right:90px;font:60px/78px KalL,KalD;color:#2a2c3acc">हवा तेज़, लहरें ऊँची।<br>लाइट ठीक चल रही है।<br><br>तेल भरा, शीशा साफ़ किया।<br>कोई जहाज़ नहीं दिखा।<br><br>रात को फिर किसी के<br>चलने की आवाज़ आई।</div>`],
+  clock: [900, 900, `<body style="background:#e4d9bd">${noise}${Array.from({length: 60}, (_, i) => `<div style="position:absolute;left:447px;top:30px;width:${i % 5 ? 4 : 11}px;height:${i % 5 ? 22 : 46}px;background:#1b1512;transform-origin:3px 420px;transform:rotate(${i * 6}deg)"></div>`).join('')}${Array.from({length: 12}, (_, i) => `<div style="position:absolute;left:${450 + 318 * Math.sin((i + 1) * Math.PI / 6) - 70}px;top:${450 - 318 * Math.cos((i + 1) * Math.PI / 6) - 62}px;width:140px;text-align:center;font:104px/124px RozL;color:#1b1512">${i + 1}</div>`).join('')}`],
+  dial: [1000, 420, `<body style="background:#f0a040"><div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 70%,#ffd98a,#e07a18 70%,#8a3606)"></div>${Array.from({length: 41}, (_, i) => `<div style="position:absolute;left:${50 + i * 22.5 - 2}px;top:${i % 5 ? 170 : 130}px;width:${i % 5 ? 4 : 7}px;height:${i % 5 ? 60 : 100}px;background:#2a0f03"></div>`).join('')}${[54, 60, 70, 80, 100, 120, 140, 160].map((n, i) => `<div style="position:absolute;left:${i * 129 + 5}px;top:250px;width:90px;text-align:center;font:62px RozL;color:#2a0f03">${n}</div>`).join('')}`],
+};
+const br = await pw.chromium.launch();
+for (const [k, [w, h, body]] of Object.entries(T)) { const p = await br.newPage({viewport: {width: w, height: h}}); await p.setContent(`<style>${css}</style>${body}`); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(200); await p.screenshot({path: `${out}/${k}.png`}); }
+await br.close();

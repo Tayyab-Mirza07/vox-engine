@@ -1,0 +1,2623 @@
+{
+ "total": 164.941,
+ "lines": [
+  {
+   "index": 0,
+   "file": "onoda/vo/line0.mp3",
+   "start": 0.25,
+   "dur": 9.064,
+   "sentences": [
+    {
+     "text": "March 1974.",
+     "start": 0.407,
+     "end": 2.108,
+     "words": [
+      {
+       "w": "March",
+       "start": 0.407,
+       "end": 1.329
+      },
+      {
+       "w": "1974.",
+       "start": 1.329,
+       "end": 2.108
+      }
+     ]
+    },
+    {
+     "text": "A Japanese soldier walks out of the jungle in the Philippines, rifle in hand.",
+     "start": 2.346,
+     "end": 6.498,
+     "words": [
+      {
+       "w": "A",
+       "start": 2.346,
+       "end": 2.458
+      },
+      {
+       "w": "Japanese",
+       "start": 2.458,
+       "end": 2.885
+      },
+      {
+       "w": "soldier",
+       "start": 2.885,
+       "end": 3.266
+      },
+      {
+       "w": "walks",
+       "start": 3.266,
+       "end": 3.558
+      },
+      {
+       "w": "out",
+       "start": 3.558,
+       "end": 3.76
+      },
+      {
+       "w": "of",
+       "start": 3.76,
+       "end": 3.917
+      },
+      {
+       "w": "the",
+       "start": 3.917,
+       "end": 4.12
+      },
+      {
+       "w": "jungle",
+       "start": 4.12,
+       "end": 4.456
+      },
+      {
+       "w": "in",
+       "start": 4.456,
+       "end": 4.614
+      },
+      {
+       "w": "the",
+       "start": 4.614,
+       "end": 4.816
+      },
+      {
+       "w": "Philippines,",
+       "start": 4.816,
+       "end": 5.377
+      },
+      {
+       "w": "rifle",
+       "start": 5.564,
+       "end": 5.956
+      },
+      {
+       "w": "in",
+       "start": 5.956,
+       "end": 6.167
+      },
+      {
+       "w": "hand.",
+       "start": 6.167,
+       "end": 6.498
+      }
+     ]
+    },
+    {
+     "text": "For him, World War Two never ended.",
+     "start": 6.744,
+     "end": 9.078,
+     "words": [
+      {
+       "w": "For",
+       "start": 6.744,
+       "end": 6.975
+      },
+      {
+       "w": "him,",
+       "start": 6.975,
+       "end": 7.207
+      },
+      {
+       "w": "World",
+       "start": 7.481,
+       "end": 7.845
+      },
+      {
+       "w": "War",
+       "start": 7.845,
+       "end": 8.097
+      },
+      {
+       "w": "Two",
+       "start": 8.097,
+       "end": 8.35
+      },
+      {
+       "w": "never",
+       "start": 8.35,
+       "end": 8.714
+      },
+      {
+       "w": "ended.",
+       "start": 8.714,
+       "end": 9.078
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "file": "onoda/vo/line1.mp3",
+   "start": 9.434,
+   "dur": 7.654,
+   "sentences": [
+    {
+     "text": "It had ended 29 years earlier.",
+     "start": 9.434,
+     "end": 11.835,
+     "words": [
+      {
+       "w": "It",
+       "start": 9.434,
+       "end": 9.639
+      },
+      {
+       "w": "had",
+       "start": 9.639,
+       "end": 9.903
+      },
+      {
+       "w": "ended",
+       "start": 9.903,
+       "end": 10.283
+      },
+      {
+       "w": "29",
+       "start": 10.283,
+       "end": 10.956
+      },
+      {
+       "w": "years",
+       "start": 10.956,
+       "end": 11.337
+      },
+      {
+       "w": "earlier.",
+       "start": 11.337,
+       "end": 11.835
+      }
+     ]
+    },
+    {
+     "text": "So why was he still fighting?",
+     "start": 12.067,
+     "end": 13.706,
+     "words": [
+      {
+       "w": "So",
+       "start": 12.067,
+       "end": 12.246
+      },
+      {
+       "w": "why",
+       "start": 12.246,
+       "end": 12.477
+      },
+      {
+       "w": "was",
+       "start": 12.477,
+       "end": 12.707
+      },
+      {
+       "w": "he",
+       "start": 12.707,
+       "end": 12.887
+      },
+      {
+       "w": "still",
+       "start": 12.887,
+       "end": 13.22
+      },
+      {
+       "w": "fighting?",
+       "start": 13.22,
+       "end": 13.706
+      }
+     ]
+    },
+    {
+     "text": "And why was the man who found him hunting for a yeti?",
+     "start": 13.966,
+     "end": 16.889,
+     "words": [
+      {
+       "w": "And",
+       "start": 13.966,
+       "end": 14.189
+      },
+      {
+       "w": "why",
+       "start": 14.189,
+       "end": 14.412
+      },
+      {
+       "w": "was",
+       "start": 14.412,
+       "end": 14.635
+      },
+      {
+       "w": "the",
+       "start": 14.635,
+       "end": 14.858
+      },
+      {
+       "w": "man",
+       "start": 14.858,
+       "end": 15.081
+      },
+      {
+       "w": "who",
+       "start": 15.081,
+       "end": 15.304
+      },
+      {
+       "w": "found",
+       "start": 15.304,
+       "end": 15.626
+      },
+      {
+       "w": "him",
+       "start": 15.626,
+       "end": 15.849
+      },
+      {
+       "w": "hunting",
+       "start": 15.849,
+       "end": 16.27
+      },
+      {
+       "w": "for",
+       "start": 16.27,
+       "end": 16.493
+      },
+      {
+       "w": "a",
+       "start": 16.493,
+       "end": 16.617
+      },
+      {
+       "w": "yeti?",
+       "start": 16.617,
+       "end": 16.889
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "file": "onoda/vo/line2.mp3",
+   "start": 17.208,
+   "dur": 8.647,
+   "sentences": [
+    {
+     "text": "Hiroo Onoda was a lieutenant trained in guerrilla war.",
+     "start": 17.208,
+     "end": 20.42,
+     "words": [
+      {
+       "w": "Hiroo",
+       "start": 17.208,
+       "end": 17.565
+      },
+      {
+       "w": "Onoda",
+       "start": 17.565,
+       "end": 17.922
+      },
+      {
+       "w": "was",
+       "start": 17.922,
+       "end": 18.169
+      },
+      {
+       "w": "a",
+       "start": 18.169,
+       "end": 18.306
+      },
+      {
+       "w": "lieutenant",
+       "start": 18.306,
+       "end": 18.938
+      },
+      {
+       "w": "trained",
+       "start": 18.938,
+       "end": 19.404
+      },
+      {
+       "w": "in",
+       "start": 19.404,
+       "end": 19.596
+      },
+      {
+       "w": "guerrilla",
+       "start": 19.596,
+       "end": 20.173
+      },
+      {
+       "w": "war.",
+       "start": 20.173,
+       "end": 20.42
+      }
+     ]
+    },
+    {
+     "text": "In 1944, Japan sent him to Lubang, a small island near Manila.",
+     "start": 20.711,
+     "end": 25.625,
+     "words": [
+      {
+       "w": "In",
+       "start": 20.711,
+       "end": 21.203
+      },
+      {
+       "w": "1944,",
+       "start": 21.203,
+       "end": 21.977
+      },
+      {
+       "w": "Japan",
+       "start": 22.211,
+       "end": 22.58
+      },
+      {
+       "w": "sent",
+       "start": 22.58,
+       "end": 22.893
+      },
+      {
+       "w": "him",
+       "start": 22.893,
+       "end": 23.148
+      },
+      {
+       "w": "to",
+       "start": 23.148,
+       "end": 23.347
+      },
+      {
+       "w": "Lubang,",
+       "start": 23.347,
+       "end": 23.773
+      },
+      {
+       "w": "a",
+       "start": 24.018,
+       "end": 24.154
+      },
+      {
+       "w": "small",
+       "start": 24.154,
+       "end": 24.508
+      },
+      {
+       "w": "island",
+       "start": 24.508,
+       "end": 24.917
+      },
+      {
+       "w": "near",
+       "start": 24.917,
+       "end": 25.216
+      },
+      {
+       "w": "Manila.",
+       "start": 25.216,
+       "end": 25.625
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "file": "onoda/vo/line3.mp3",
+   "start": 25.975,
+   "dur": 7.863,
+   "sentences": [
+    {
+     "text": "His orders: never surrender, never take your own life.",
+     "start": 25.975,
+     "end": 29.812,
+     "words": [
+      {
+       "w": "His",
+       "start": 25.975,
+       "end": 26.289
+      },
+      {
+       "w": "orders:",
+       "start": 26.289,
+       "end": 26.813
+      },
+      {
+       "w": "never",
+       "start": 27.101,
+       "end": 27.461
+      },
+      {
+       "w": "surrender,",
+       "start": 27.461,
+       "end": 28.043
+      },
+      {
+       "w": "never",
+       "start": 28.331,
+       "end": 28.681
+      },
+      {
+       "w": "take",
+       "start": 28.681,
+       "end": 28.977
+      },
+      {
+       "w": "your",
+       "start": 28.977,
+       "end": 29.273
+      },
+      {
+       "w": "own",
+       "start": 29.273,
+       "end": 29.515
+      },
+      {
+       "w": "life.",
+       "start": 29.515,
+       "end": 29.812
+      }
+     ]
+    },
+    {
+     "text": "His commander promised: whatever happens, we'll come back for you.",
+     "start": 30.027,
+     "end": 33.637,
+     "words": [
+      {
+       "w": "His",
+       "start": 30.027,
+       "end": 30.246
+      },
+      {
+       "w": "commander",
+       "start": 30.246,
+       "end": 30.756
+      },
+      {
+       "w": "promised:",
+       "start": 30.756,
+       "end": 31.218
+      },
+      {
+       "w": "whatever",
+       "start": 31.516,
+       "end": 32.005
+      },
+      {
+       "w": "happens,",
+       "start": 32.005,
+       "end": 32.443
+      },
+      {
+       "w": "we'll",
+       "start": 32.671,
+       "end": 32.88
+      },
+      {
+       "w": "come",
+       "start": 32.88,
+       "end": 33.088
+      },
+      {
+       "w": "back",
+       "start": 33.088,
+       "end": 33.296
+      },
+      {
+       "w": "for",
+       "start": 33.296,
+       "end": 33.466
+      },
+      {
+       "w": "you.",
+       "start": 33.466,
+       "end": 33.637
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "file": "onoda/vo/line4.mp3",
+   "start": 33.958,
+   "dur": 9.744,
+   "sentences": [
+    {
+     "text": "In 1945, American troops landed.",
+     "start": 33.958,
+     "end": 36.922,
+     "words": [
+      {
+       "w": "In",
+       "start": 33.958,
+       "end": 34.516
+      },
+      {
+       "w": "1945,",
+       "start": 34.516,
+       "end": 35.392
+      },
+      {
+       "w": "American",
+       "start": 35.607,
+       "end": 36.117
+      },
+      {
+       "w": "troops",
+       "start": 36.117,
+       "end": 36.519
+      },
+      {
+       "w": "landed.",
+       "start": 36.519,
+       "end": 36.922
+      }
+     ]
+    },
+    {
+     "text": "Onoda and three men fled into the hills.",
+     "start": 37.206,
+     "end": 39.757,
+     "words": [
+      {
+       "w": "Onoda",
+       "start": 37.206,
+       "end": 37.583
+      },
+      {
+       "w": "and",
+       "start": 37.583,
+       "end": 37.844
+      },
+      {
+       "w": "three",
+       "start": 37.844,
+       "end": 38.22
+      },
+      {
+       "w": "men",
+       "start": 38.22,
+       "end": 38.481
+      },
+      {
+       "w": "fled",
+       "start": 38.481,
+       "end": 38.8
+      },
+      {
+       "w": "into",
+       "start": 38.8,
+       "end": 39.119
+      },
+      {
+       "w": "the",
+       "start": 39.119,
+       "end": 39.38
+      },
+      {
+       "w": "hills.",
+       "start": 39.38,
+       "end": 39.757
+      }
+     ]
+    },
+    {
+     "text": "Months later, they found a leaflet: the war is over.",
+     "start": 40.041,
+     "end": 43.44,
+     "words": [
+      {
+       "w": "Months",
+       "start": 40.041,
+       "end": 40.44
+      },
+      {
+       "w": "later,",
+       "start": 40.44,
+       "end": 40.786
+      },
+      {
+       "w": "they",
+       "start": 41.017,
+       "end": 41.237
+      },
+      {
+       "w": "found",
+       "start": 41.237,
+       "end": 41.497
+      },
+      {
+       "w": "a",
+       "start": 41.497,
+       "end": 41.597
+      },
+      {
+       "w": "leaflet:",
+       "start": 41.597,
+       "end": 41.938
+      },
+      {
+       "w": "the",
+       "start": 42.209,
+       "end": 42.517
+      },
+      {
+       "w": "war",
+       "start": 42.517,
+       "end": 42.825
+      },
+      {
+       "w": "is",
+       "start": 42.825,
+       "end": 43.064
+      },
+      {
+       "w": "over.",
+       "start": 43.064,
+       "end": 43.44
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "file": "onoda/vo/line5.mp3",
+   "start": 43.821,
+   "dur": 7.497,
+   "sentences": [
+    {
+     "text": "They called it a trick.",
+     "start": 43.821,
+     "end": 45.097,
+     "words": [
+      {
+       "w": "They",
+       "start": 43.821,
+       "end": 44.097
+      },
+      {
+       "w": "called",
+       "start": 44.097,
+       "end": 44.472
+      },
+      {
+       "w": "it",
+       "start": 44.472,
+       "end": 44.647
+      },
+      {
+       "w": "a",
+       "start": 44.647,
+       "end": 44.772
+      },
+      {
+       "w": "trick.",
+       "start": 44.772,
+       "end": 45.097
+      }
+     ]
+    },
+    {
+     "text": "Then planes dropped the official surrender order.",
+     "start": 45.373,
+     "end": 48.142,
+     "words": [
+      {
+       "w": "Then",
+       "start": 45.373,
+       "end": 45.663
+      },
+      {
+       "w": "planes",
+       "start": 45.663,
+       "end": 46.059
+      },
+      {
+       "w": "dropped",
+       "start": 46.059,
+       "end": 46.507
+      },
+      {
+       "w": "the",
+       "start": 46.507,
+       "end": 46.744
+      },
+      {
+       "w": "official",
+       "start": 46.744,
+       "end": 47.246
+      },
+      {
+       "w": "surrender",
+       "start": 47.246,
+       "end": 47.799
+      },
+      {
+       "w": "order.",
+       "start": 47.799,
+       "end": 48.142
+      }
+     ]
+    },
+    {
+     "text": "Onoda found mistakes in it, and called it fake.",
+     "start": 48.435,
+     "end": 51.064,
+     "words": [
+      {
+       "w": "Onoda",
+       "start": 48.435,
+       "end": 48.756
+      },
+      {
+       "w": "found",
+       "start": 48.756,
+       "end": 49.076
+      },
+      {
+       "w": "mistakes",
+       "start": 49.076,
+       "end": 49.544
+      },
+      {
+       "w": "in",
+       "start": 49.544,
+       "end": 49.716
+      },
+      {
+       "w": "it,",
+       "start": 49.716,
+       "end": 49.889
+      },
+      {
+       "w": "and",
+       "start": 50.096,
+       "end": 50.304
+      },
+      {
+       "w": "called",
+       "start": 50.304,
+       "end": 50.649
+      },
+      {
+       "w": "it",
+       "start": 50.649,
+       "end": 50.811
+      },
+      {
+       "w": "fake.",
+       "start": 50.811,
+       "end": 51.064
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "file": "onoda/vo/line6.mp3",
+   "start": 51.439,
+   "dur": 6.426,
+   "sentences": [
+    {
+     "text": "So the war went on, year after year, on bananas, coconuts and stolen rice.",
+     "start": 51.439,
+     "end": 57.65,
+     "words": [
+      {
+       "w": "So",
+       "start": 51.439,
+       "end": 51.686
+      },
+      {
+       "w": "the",
+       "start": 51.686,
+       "end": 52.004
+      },
+      {
+       "w": "war",
+       "start": 52.004,
+       "end": 52.322
+      },
+      {
+       "w": "went",
+       "start": 52.322,
+       "end": 52.71
+      },
+      {
+       "w": "on,",
+       "start": 52.71,
+       "end": 52.958
+      },
+      {
+       "w": "year",
+       "start": 53.178,
+       "end": 53.572
+      },
+      {
+       "w": "after",
+       "start": 53.572,
+       "end": 54.037
+      },
+      {
+       "w": "year,",
+       "start": 54.037,
+       "end": 54.431
+      },
+      {
+       "w": "on",
+       "start": 54.7,
+       "end": 54.933
+      },
+      {
+       "w": "bananas,",
+       "start": 54.933,
+       "end": 55.5
+      },
+      {
+       "w": "coconuts",
+       "start": 55.5,
+       "end": 56.257
+      },
+      {
+       "w": "and",
+       "start": 56.257,
+       "end": 56.615
+      },
+      {
+       "w": "stolen",
+       "start": 56.615,
+       "end": 57.212
+      },
+      {
+       "w": "rice.",
+       "start": 57.212,
+       "end": 57.65
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "file": "onoda/vo/line7.mp3",
+   "start": 57.985,
+   "dur": 7.445,
+   "sentences": [
+    {
+     "text": "One man walked away and surrendered.",
+     "start": 57.985,
+     "end": 60.076,
+     "words": [
+      {
+       "w": "One",
+       "start": 57.985,
+       "end": 58.226
+      },
+      {
+       "w": "man",
+       "start": 58.226,
+       "end": 58.467
+      },
+      {
+       "w": "walked",
+       "start": 58.467,
+       "end": 58.869
+      },
+      {
+       "w": "away",
+       "start": 58.869,
+       "end": 59.164
+      },
+      {
+       "w": "and",
+       "start": 59.164,
+       "end": 59.405
+      },
+      {
+       "w": "surrendered.",
+       "start": 59.405,
+       "end": 60.076
+      }
+     ]
+    },
+    {
+     "text": "Another was shot dead.",
+     "start": 60.364,
+     "end": 61.815,
+     "words": [
+      {
+       "w": "Another",
+       "start": 60.364,
+       "end": 60.878
+      },
+      {
+       "w": "was",
+       "start": 60.878,
+       "end": 61.15
+      },
+      {
+       "w": "shot",
+       "start": 61.15,
+       "end": 61.483
+      },
+      {
+       "w": "dead.",
+       "start": 61.483,
+       "end": 61.815
+      }
+     ]
+    },
+    {
+     "text": "To Onoda, it proved the enemy was still out there.",
+     "start": 62.109,
+     "end": 65.147,
+     "words": [
+      {
+       "w": "To",
+       "start": 62.109,
+       "end": 62.331
+      },
+      {
+       "w": "Onoda,",
+       "start": 62.331,
+       "end": 62.745
+      },
+      {
+       "w": "it",
+       "start": 63.028,
+       "end": 63.197
+      },
+      {
+       "w": "proved",
+       "start": 63.197,
+       "end": 63.558
+      },
+      {
+       "w": "the",
+       "start": 63.558,
+       "end": 63.774
+      },
+      {
+       "w": "enemy",
+       "start": 63.774,
+       "end": 64.088
+      },
+      {
+       "w": "was",
+       "start": 64.088,
+       "end": 64.304
+      },
+      {
+       "w": "still",
+       "start": 64.304,
+       "end": 64.617
+      },
+      {
+       "w": "out",
+       "start": 64.617,
+       "end": 64.834
+      },
+      {
+       "w": "there.",
+       "start": 64.834,
+       "end": 65.147
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "file": "onoda/vo/line8.mp3",
+   "start": 65.55,
+   "dur": 7.053,
+   "sentences": [
+    {
+     "text": "Japan sent search teams and family letters.",
+     "start": 65.55,
+     "end": 68.348,
+     "words": [
+      {
+       "w": "Japan",
+       "start": 65.55,
+       "end": 65.941
+      },
+      {
+       "w": "sent",
+       "start": 65.941,
+       "end": 66.272
+      },
+      {
+       "w": "search",
+       "start": 66.272,
+       "end": 66.723
+      },
+      {
+       "w": "teams",
+       "start": 66.723,
+       "end": 67.114
+      },
+      {
+       "w": "and",
+       "start": 67.114,
+       "end": 67.385
+      },
+      {
+       "w": "family",
+       "start": 67.385,
+       "end": 67.836
+      },
+      {
+       "w": "letters.",
+       "start": 67.836,
+       "end": 68.348
+      }
+     ]
+    },
+    {
+     "text": "Then a loudspeaker called his name.",
+     "start": 68.631,
+     "end": 70.753,
+     "words": [
+      {
+       "w": "Then",
+       "start": 68.631,
+       "end": 68.938
+      },
+      {
+       "w": "a",
+       "start": 68.938,
+       "end": 69.077
+      },
+      {
+       "w": "loudspeaker",
+       "start": 69.077,
+       "end": 69.775
+      },
+      {
+       "w": "called",
+       "start": 69.775,
+       "end": 70.194
+      },
+      {
+       "w": "his",
+       "start": 70.194,
+       "end": 70.446
+      },
+      {
+       "w": "name.",
+       "start": 70.446,
+       "end": 70.753
+      }
+     ]
+    },
+    {
+     "text": "It was his own brother.",
+     "start": 71.048,
+     "end": 72.371,
+     "words": [
+      {
+       "w": "It",
+       "start": 71.048,
+       "end": 71.23
+      },
+      {
+       "w": "was",
+       "start": 71.23,
+       "end": 71.463
+      },
+      {
+       "w": "his",
+       "start": 71.463,
+       "end": 71.697
+      },
+      {
+       "w": "own",
+       "start": 71.697,
+       "end": 71.93
+      },
+      {
+       "w": "brother.",
+       "start": 71.93,
+       "end": 72.371
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "file": "onoda/vo/line9.mp3",
+   "start": 72.723,
+   "dur": 7.419,
+   "sentences": [
+    {
+     "text": "Onoda heard him, and stayed hidden.",
+     "start": 72.723,
+     "end": 74.794,
+     "words": [
+      {
+       "w": "Onoda",
+       "start": 72.723,
+       "end": 73.109
+      },
+      {
+       "w": "heard",
+       "start": 73.109,
+       "end": 73.495
+      },
+      {
+       "w": "him,",
+       "start": 73.495,
+       "end": 73.763
+      },
+      {
+       "w": "and",
+       "start": 73.981,
+       "end": 74.169
+      },
+      {
+       "w": "stayed",
+       "start": 74.169,
+       "end": 74.481
+      },
+      {
+       "w": "hidden.",
+       "start": 74.481,
+       "end": 74.794
+      }
+     ]
+    },
+    {
+     "text": "He thought it was an enemy trick.",
+     "start": 75.05,
+     "end": 76.544,
+     "words": [
+      {
+       "w": "He",
+       "start": 75.05,
+       "end": 75.193
+      },
+      {
+       "w": "thought",
+       "start": 75.193,
+       "end": 75.541
+      },
+      {
+       "w": "it",
+       "start": 75.541,
+       "end": 75.684
+      },
+      {
+       "w": "was",
+       "start": 75.684,
+       "end": 75.869
+      },
+      {
+       "w": "an",
+       "start": 75.869,
+       "end": 76.012
+      },
+      {
+       "w": "enemy",
+       "start": 76.012,
+       "end": 76.278
+      },
+      {
+       "w": "trick.",
+       "start": 76.278,
+       "end": 76.544
+      }
+     ]
+    },
+    {
+     "text": "In 1959, Japan declared him dead.",
+     "start": 76.843,
+     "end": 79.901,
+     "words": [
+      {
+       "w": "In",
+       "start": 76.843,
+       "end": 77.328
+      },
+      {
+       "w": "1959,",
+       "start": 77.328,
+       "end": 78.091
+      },
+      {
+       "w": "Japan",
+       "start": 78.363,
+       "end": 78.748
+      },
+      {
+       "w": "declared",
+       "start": 78.748,
+       "end": 79.309
+      },
+      {
+       "w": "him",
+       "start": 79.309,
+       "end": 79.576
+      },
+      {
+       "w": "dead.",
+       "start": 79.576,
+       "end": 79.901
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "file": "onoda/vo/line10.mp3",
+   "start": 80.261,
+   "dur": 6.113,
+   "sentences": [
+    {
+     "text": "But he wasn't.",
+     "start": 80.436,
+     "end": 81.28,
+     "words": [
+      {
+       "w": "But",
+       "start": 80.436,
+       "end": 80.698
+      },
+      {
+       "w": "he",
+       "start": 80.698,
+       "end": 80.902
+      },
+      {
+       "w": "wasn't.",
+       "start": 80.902,
+       "end": 81.28
+      }
+     ]
+    },
+    {
+     "text": "And here's what the legend leaves out.",
+     "start": 81.538,
+     "end": 83.292,
+     "words": [
+      {
+       "w": "And",
+       "start": 81.538,
+       "end": 81.733
+      },
+      {
+       "w": "here's",
+       "start": 81.733,
+       "end": 82.015
+      },
+      {
+       "w": "what",
+       "start": 82.015,
+       "end": 82.253
+      },
+      {
+       "w": "the",
+       "start": 82.253,
+       "end": 82.448
+      },
+      {
+       "w": "legend",
+       "start": 82.448,
+       "end": 82.773
+      },
+      {
+       "w": "leaves",
+       "start": 82.773,
+       "end": 83.097
+      },
+      {
+       "w": "out.",
+       "start": 83.097,
+       "end": 83.292
+      }
+     ]
+    },
+    {
+     "text": "To the people of Lubang, he was no hero.",
+     "start": 83.55,
+     "end": 86.148,
+     "words": [
+      {
+       "w": "To",
+       "start": 83.55,
+       "end": 83.709
+      },
+      {
+       "w": "the",
+       "start": 83.709,
+       "end": 83.913
+      },
+      {
+       "w": "people",
+       "start": 83.913,
+       "end": 84.254
+      },
+      {
+       "w": "of",
+       "start": 84.254,
+       "end": 84.413
+      },
+      {
+       "w": "Lubang,",
+       "start": 84.413,
+       "end": 84.753
+      },
+      {
+       "w": "he",
+       "start": 85.015,
+       "end": 85.248
+      },
+      {
+       "w": "was",
+       "start": 85.248,
+       "end": 85.548
+      },
+      {
+       "w": "no",
+       "start": 85.548,
+       "end": 85.781
+      },
+      {
+       "w": "hero.",
+       "start": 85.781,
+       "end": 86.148
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "file": "onoda/vo/line11.mp3",
+   "start": 86.494,
+   "dur": 4.598,
+   "sentences": [
+    {
+     "text": "Over the years, his group is believed to have killed about 30 local people.",
+     "start": 86.494,
+     "end": 91.092,
+     "words": [
+      {
+       "w": "Over",
+       "start": 86.494,
+       "end": 86.792
+      },
+      {
+       "w": "the",
+       "start": 86.792,
+       "end": 87.035
+      },
+      {
+       "w": "years,",
+       "start": 87.035,
+       "end": 87.387
+      },
+      {
+       "w": "his",
+       "start": 87.387,
+       "end": 87.63
+      },
+      {
+       "w": "group",
+       "start": 87.63,
+       "end": 87.982
+      },
+      {
+       "w": "is",
+       "start": 87.982,
+       "end": 88.171
+      },
+      {
+       "w": "believed",
+       "start": 88.171,
+       "end": 88.685
+      },
+      {
+       "w": "to",
+       "start": 88.685,
+       "end": 88.874
+      },
+      {
+       "w": "have",
+       "start": 88.874,
+       "end": 89.171
+      },
+      {
+       "w": "killed",
+       "start": 89.171,
+       "end": 89.577
+      },
+      {
+       "w": "about",
+       "start": 89.577,
+       "end": 89.929
+      },
+      {
+       "w": "30",
+       "start": 89.929,
+       "end": 90.334
+      },
+      {
+       "w": "local",
+       "start": 90.334,
+       "end": 90.686
+      },
+      {
+       "w": "people.",
+       "start": 90.686,
+       "end": 91.092
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "file": "onoda/vo/line12.mp3",
+   "start": 91.212,
+   "dur": 8.594,
+   "sentences": [
+    {
+     "text": "In 1972, police shot his last companion.",
+     "start": 91.212,
+     "end": 94.859,
+     "words": [
+      {
+       "w": "In",
+       "start": 91.212,
+       "end": 91.787
+      },
+      {
+       "w": "1972,",
+       "start": 91.787,
+       "end": 92.69
+      },
+      {
+       "w": "police",
+       "start": 92.995,
+       "end": 93.413
+      },
+      {
+       "w": "shot",
+       "start": 93.413,
+       "end": 93.718
+      },
+      {
+       "w": "his",
+       "start": 93.718,
+       "end": 93.969
+      },
+      {
+       "w": "last",
+       "start": 93.969,
+       "end": 94.275
+      },
+      {
+       "w": "companion.",
+       "start": 94.275,
+       "end": 94.859
+      }
+     ]
+    },
+    {
+     "text": "Onoda was alone, and still at war.",
+     "start": 95.125,
+     "end": 97.6,
+     "words": [
+      {
+       "w": "Onoda",
+       "start": 95.125,
+       "end": 95.531
+      },
+      {
+       "w": "was",
+       "start": 95.531,
+       "end": 95.812
+      },
+      {
+       "w": "alone,",
+       "start": 95.812,
+       "end": 96.219
+      },
+      {
+       "w": "and",
+       "start": 96.52,
+       "end": 96.775
+      },
+      {
+       "w": "still",
+       "start": 96.775,
+       "end": 97.145
+      },
+      {
+       "w": "at",
+       "start": 97.145,
+       "end": 97.344
+      },
+      {
+       "w": "war.",
+       "start": 97.344,
+       "end": 97.6
+      }
+     ]
+    },
+    {
+     "text": "So who could ever reach him?",
+     "start": 97.868,
+     "end": 99.566,
+     "words": [
+      {
+       "w": "So",
+       "start": 97.868,
+       "end": 98.06
+      },
+      {
+       "w": "who",
+       "start": 98.06,
+       "end": 98.306
+      },
+      {
+       "w": "could",
+       "start": 98.306,
+       "end": 98.662
+      },
+      {
+       "w": "ever",
+       "start": 98.662,
+       "end": 98.963
+      },
+      {
+       "w": "reach",
+       "start": 98.963,
+       "end": 99.319
+      },
+      {
+       "w": "him?",
+       "start": 99.319,
+       "end": 99.566
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "file": "onoda/vo/line13.mp3",
+   "start": 99.926,
+   "dur": 10.266,
+   "sentences": [
+    {
+     "text": "Not an army.",
+     "start": 99.926,
+     "end": 101.179,
+     "words": [
+      {
+       "w": "Not",
+       "start": 99.926,
+       "end": 100.344
+      },
+      {
+       "w": "an",
+       "start": 100.344,
+       "end": 100.669
+      },
+      {
+       "w": "army.",
+       "start": 100.669,
+       "end": 101.179
+      }
+     ]
+    },
+    {
+     "text": "A 24-year-old dropout, Norio Suzuki, who set out to find Lieutenant Onoda, a panda, and the Abominable Snowman, in that order.",
+     "start": 101.386,
+     "end": 109.927,
+     "words": [
+      {
+       "w": "A",
+       "start": 101.386,
+       "end": 101.523
+      },
+      {
+       "w": "24-year-old",
+       "start": 101.523,
+       "end": 102.537
+      },
+      {
+       "w": "dropout,",
+       "start": 102.537,
+       "end": 103.002
+      },
+      {
+       "w": "Norio",
+       "start": 103.193,
+       "end": 103.683
+      },
+      {
+       "w": "Suzuki,",
+       "start": 103.683,
+       "end": 104.248
+      },
+      {
+       "w": "who",
+       "start": 104.512,
+       "end": 104.718
+      },
+      {
+       "w": "set",
+       "start": 104.718,
+       "end": 104.925
+      },
+      {
+       "w": "out",
+       "start": 104.925,
+       "end": 105.131
+      },
+      {
+       "w": "to",
+       "start": 105.131,
+       "end": 105.291
+      },
+      {
+       "w": "find",
+       "start": 105.291,
+       "end": 105.543
+      },
+      {
+       "w": "Lieutenant",
+       "start": 105.543,
+       "end": 106.071
+      },
+      {
+       "w": "Onoda,",
+       "start": 106.071,
+       "end": 106.368
+      },
+      {
+       "w": "a",
+       "start": 106.637,
+       "end": 106.817
+      },
+      {
+       "w": "panda,",
+       "start": 106.817,
+       "end": 107.284
+      },
+      {
+       "w": "and",
+       "start": 107.505,
+       "end": 107.744
+      },
+      {
+       "w": "the",
+       "start": 107.744,
+       "end": 107.982
+      },
+      {
+       "w": "Abominable",
+       "start": 107.982,
+       "end": 108.593
+      },
+      {
+       "w": "Snowman,",
+       "start": 108.593,
+       "end": 109.044
+      },
+      {
+       "w": "in",
+       "start": 109.299,
+       "end": 109.44
+      },
+      {
+       "w": "that",
+       "start": 109.44,
+       "end": 109.663
+      },
+      {
+       "w": "order.",
+       "start": 109.663,
+       "end": 109.927
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "file": "onoda/vo/line14.mp3",
+   "start": 110.312,
+   "dur": 6.243,
+   "sentences": [
+    {
+     "text": "He camped alone.",
+     "start": 110.312,
+     "end": 111.349,
+     "words": [
+      {
+       "w": "He",
+       "start": 110.312,
+       "end": 110.519
+      },
+      {
+       "w": "camped",
+       "start": 110.519,
+       "end": 110.964
+      },
+      {
+       "w": "alone.",
+       "start": 110.964,
+       "end": 111.349
+      }
+     ]
+    },
+    {
+     "text": "After four days, a thin man with a rifle walked up to him.",
+     "start": 111.618,
+     "end": 115.169,
+     "words": [
+      {
+       "w": "After",
+       "start": 111.618,
+       "end": 112.012
+      },
+      {
+       "w": "four",
+       "start": 112.012,
+       "end": 112.346
+      },
+      {
+       "w": "days,",
+       "start": 112.346,
+       "end": 112.68
+      },
+      {
+       "w": "a",
+       "start": 112.871,
+       "end": 112.996
+      },
+      {
+       "w": "thin",
+       "start": 112.996,
+       "end": 113.27
+      },
+      {
+       "w": "man",
+       "start": 113.27,
+       "end": 113.495
+      },
+      {
+       "w": "with",
+       "start": 113.495,
+       "end": 113.77
+      },
+      {
+       "w": "a",
+       "start": 113.77,
+       "end": 113.895
+      },
+      {
+       "w": "rifle",
+       "start": 113.895,
+       "end": 114.22
+      },
+      {
+       "w": "walked",
+       "start": 114.22,
+       "end": 114.595
+      },
+      {
+       "w": "up",
+       "start": 114.595,
+       "end": 114.769
+      },
+      {
+       "w": "to",
+       "start": 114.769,
+       "end": 114.944
+      },
+      {
+       "w": "him.",
+       "start": 114.944,
+       "end": 115.169
+      }
+     ]
+    },
+    {
+     "text": "It was Onoda.",
+     "start": 115.423,
+     "end": 116.273,
+     "words": [
+      {
+       "w": "It",
+       "start": 115.423,
+       "end": 115.628
+      },
+      {
+       "w": "was",
+       "start": 115.628,
+       "end": 115.892
+      },
+      {
+       "w": "Onoda.",
+       "start": 115.892,
+       "end": 116.273
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "file": "onoda/vo/line15.mp3",
+   "start": 116.675,
+   "dur": 7.314,
+   "sentences": [
+    {
+     "text": "But Onoda refused to come home.",
+     "start": 116.675,
+     "end": 118.744,
+     "words": [
+      {
+       "w": "But",
+       "start": 116.675,
+       "end": 116.949
+      },
+      {
+       "w": "Onoda",
+       "start": 116.949,
+       "end": 117.344
+      },
+      {
+       "w": "refused",
+       "start": 117.344,
+       "end": 117.861
+      },
+      {
+       "w": "to",
+       "start": 117.861,
+       "end": 118.074
+      },
+      {
+       "w": "come",
+       "start": 118.074,
+       "end": 118.409
+      },
+      {
+       "w": "home.",
+       "start": 118.409,
+       "end": 118.744
+      }
+     ]
+    },
+    {
+     "text": "He would only surrender if his own commander ordered it.",
+     "start": 119.021,
+     "end": 121.985,
+     "words": [
+      {
+       "w": "He",
+       "start": 119.021,
+       "end": 119.191
+      },
+      {
+       "w": "would",
+       "start": 119.191,
+       "end": 119.507
+      },
+      {
+       "w": "only",
+       "start": 119.507,
+       "end": 119.774
+      },
+      {
+       "w": "surrender",
+       "start": 119.774,
+       "end": 120.284
+      },
+      {
+       "w": "if",
+       "start": 120.284,
+       "end": 120.454
+      },
+      {
+       "w": "his",
+       "start": 120.454,
+       "end": 120.673
+      },
+      {
+       "w": "own",
+       "start": 120.673,
+       "end": 120.891
+      },
+      {
+       "w": "commander",
+       "start": 120.891,
+       "end": 121.402
+      },
+      {
+       "w": "ordered",
+       "start": 121.402,
+       "end": 121.815
+      },
+      {
+       "w": "it.",
+       "start": 121.815,
+       "end": 121.985
+      }
+     ]
+    },
+    {
+     "text": "Was that man even alive?",
+     "start": 122.28,
+     "end": 123.732,
+     "words": [
+      {
+       "w": "Was",
+       "start": 122.28,
+       "end": 122.526
+      },
+      {
+       "w": "that",
+       "start": 122.526,
+       "end": 122.828
+      },
+      {
+       "w": "man",
+       "start": 122.828,
+       "end": 123.074
+      },
+      {
+       "w": "even",
+       "start": 123.074,
+       "end": 123.376
+      },
+      {
+       "w": "alive?",
+       "start": 123.376,
+       "end": 123.732
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "file": "onoda/vo/line16.mp3",
+   "start": 124.11,
+   "dur": 10.971,
+   "sentences": [
+    {
+     "text": "He was.",
+     "start": 124.11,
+     "end": 124.75,
+     "words": [
+      {
+       "w": "He",
+       "start": 124.11,
+       "end": 124.39
+      },
+      {
+       "w": "was.",
+       "start": 124.39,
+       "end": 124.75
+      }
+     ]
+    },
+    {
+     "text": "Major Taniguchi, now a bookseller, kept his promise.",
+     "start": 125.043,
+     "end": 128.418,
+     "words": [
+      {
+       "w": "Major",
+       "start": 125.043,
+       "end": 125.438
+      },
+      {
+       "w": "Taniguchi,",
+       "start": 125.438,
+       "end": 126.075
+      },
+      {
+       "w": "now",
+       "start": 126.248,
+       "end": 126.488
+      },
+      {
+       "w": "a",
+       "start": 126.488,
+       "end": 126.621
+      },
+      {
+       "w": "bookseller,",
+       "start": 126.621,
+       "end": 127.234
+      },
+      {
+       "w": "kept",
+       "start": 127.446,
+       "end": 127.735
+      },
+      {
+       "w": "his",
+       "start": 127.735,
+       "end": 127.971
+      },
+      {
+       "w": "promise.",
+       "start": 127.971,
+       "end": 128.418
+      }
+     ]
+    },
+    {
+     "text": "On March 9th, 1974, he flew to Lubang and read the final order: stop fighting.",
+     "start": 128.701,
+     "end": 134.844,
+     "words": [
+      {
+       "w": "On",
+       "start": 128.701,
+       "end": 128.962
+      },
+      {
+       "w": "March",
+       "start": 128.962,
+       "end": 129.446
+      },
+      {
+       "w": "9th,",
+       "start": 129.446,
+       "end": 129.781
+      },
+      {
+       "w": "1974,",
+       "start": 129.781,
+       "end": 130.814
+      },
+      {
+       "w": "he",
+       "start": 131.085,
+       "end": 131.269
+      },
+      {
+       "w": "flew",
+       "start": 131.269,
+       "end": 131.556
+      },
+      {
+       "w": "to",
+       "start": 131.556,
+       "end": 131.739
+      },
+      {
+       "w": "Lubang",
+       "start": 131.739,
+       "end": 132.132
+      },
+      {
+       "w": "and",
+       "start": 132.132,
+       "end": 132.367
+      },
+      {
+       "w": "read",
+       "start": 132.367,
+       "end": 132.655
+      },
+      {
+       "w": "the",
+       "start": 132.655,
+       "end": 132.89
+      },
+      {
+       "w": "final",
+       "start": 132.89,
+       "end": 133.23
+      },
+      {
+       "w": "order:",
+       "start": 133.23,
+       "end": 133.57
+      },
+      {
+       "w": "stop",
+       "start": 133.868,
+       "end": 134.226
+      },
+      {
+       "w": "fighting.",
+       "start": 134.226,
+       "end": 134.844
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "file": "onoda/vo/line17.mp3",
+   "start": 135.201,
+   "dur": 7.262,
+   "sentences": [
+    {
+     "text": "Onoda saluted and handed over his sword.",
+     "start": 135.201,
+     "end": 137.739,
+     "words": [
+      {
+       "w": "Onoda",
+       "start": 135.201,
+       "end": 135.58
+      },
+      {
+       "w": "saluted",
+       "start": 135.58,
+       "end": 136.076
+      },
+      {
+       "w": "and",
+       "start": 136.076,
+       "end": 136.339
+      },
+      {
+       "w": "handed",
+       "start": 136.339,
+       "end": 136.776
+      },
+      {
+       "w": "over",
+       "start": 136.776,
+       "end": 137.097
+      },
+      {
+       "w": "his",
+       "start": 137.097,
+       "end": 137.36
+      },
+      {
+       "w": "sword.",
+       "start": 137.36,
+       "end": 137.739
+      }
+     ]
+    },
+    {
+     "text": "President Marcos pardoned him, and Japan welcomed him home a hero.",
+     "start": 138.041,
+     "end": 142.199,
+     "words": [
+      {
+       "w": "President",
+       "start": 138.041,
+       "end": 138.55
+      },
+      {
+       "w": "Marcos",
+       "start": 138.55,
+       "end": 138.914
+      },
+      {
+       "w": "pardoned",
+       "start": 138.914,
+       "end": 139.375
+      },
+      {
+       "w": "him,",
+       "start": 139.375,
+       "end": 139.593
+      },
+      {
+       "w": "and",
+       "start": 139.861,
+       "end": 140.134
+      },
+      {
+       "w": "Japan",
+       "start": 140.134,
+       "end": 140.529
+      },
+      {
+       "w": "welcomed",
+       "start": 140.529,
+       "end": 141.106
+      },
+      {
+       "w": "him",
+       "start": 141.106,
+       "end": 141.379
+      },
+      {
+       "w": "home",
+       "start": 141.379,
+       "end": 141.713
+      },
+      {
+       "w": "a",
+       "start": 141.713,
+       "end": 141.865
+      },
+      {
+       "w": "hero.",
+       "start": 141.865,
+       "end": 142.199
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "file": "onoda/vo/line18.mp3",
+   "start": 142.583,
+   "dur": 11.572,
+   "sentences": [
+    {
+     "text": "He died in 2014, aged 91.",
+     "start": 142.583,
+     "end": 145.538,
+     "words": [
+      {
+       "w": "He",
+       "start": 142.583,
+       "end": 142.893
+      },
+      {
+       "w": "died",
+       "start": 142.893,
+       "end": 143.379
+      },
+      {
+       "w": "in",
+       "start": 143.379,
+       "end": 143.689
+      },
+      {
+       "w": "2014,",
+       "start": 143.689,
+       "end": 144.176
+      },
+      {
+       "w": "aged",
+       "start": 144.367,
+       "end": 145.083
+      },
+      {
+       "w": "91.",
+       "start": 145.083,
+       "end": 145.538
+      }
+     ]
+    },
+    {
+     "text": "And the yeti hunter?",
+     "start": 145.812,
+     "end": 146.741,
+     "words": [
+      {
+       "w": "And",
+       "start": 145.812,
+       "end": 146.002
+      },
+      {
+       "w": "the",
+       "start": 146.002,
+       "end": 146.192
+      },
+      {
+       "w": "yeti",
+       "start": 146.192,
+       "end": 146.424
+      },
+      {
+       "w": "hunter?",
+       "start": 146.424,
+       "end": 146.741
+      }
+     ]
+    },
+    {
+     "text": "Suzuki found his panda.",
+     "start": 147.015,
+     "end": 148.617,
+     "words": [
+      {
+       "w": "Suzuki",
+       "start": 147.015,
+       "end": 147.496
+      },
+      {
+       "w": "found",
+       "start": 147.496,
+       "end": 147.912
+      },
+      {
+       "w": "his",
+       "start": 147.912,
+       "end": 148.2
+      },
+      {
+       "w": "panda.",
+       "start": 148.2,
+       "end": 148.617
+      }
+     ]
+    },
+    {
+     "text": "In 1986, he died in a Himalayan avalanche, still looking for the yeti.",
+     "start": 148.918,
+     "end": 153.871,
+     "words": [
+      {
+       "w": "In",
+       "start": 148.918,
+       "end": 149.151
+      },
+      {
+       "w": "1986,",
+       "start": 149.151,
+       "end": 149.517
+      },
+      {
+       "w": "he",
+       "start": 149.517,
+       "end": 149.777
+      },
+      {
+       "w": "died",
+       "start": 149.777,
+       "end": 150.186
+      },
+      {
+       "w": "in",
+       "start": 150.186,
+       "end": 150.446
+      },
+      {
+       "w": "a",
+       "start": 150.446,
+       "end": 150.632
+      },
+      {
+       "w": "Himalayan",
+       "start": 150.632,
+       "end": 151.413
+      },
+      {
+       "w": "avalanche,",
+       "start": 151.413,
+       "end": 152.194
+      },
+      {
+       "w": "still",
+       "start": 152.394,
+       "end": 152.72
+      },
+      {
+       "w": "looking",
+       "start": 152.72,
+       "end": 153.145
+      },
+      {
+       "w": "for",
+       "start": 153.145,
+       "end": 153.37
+      },
+      {
+       "w": "the",
+       "start": 153.37,
+       "end": 153.596
+      },
+      {
+       "w": "yeti.",
+       "start": 153.596,
+       "end": 153.871
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "file": "onoda/vo/line19.mp3",
+   "start": 154.275,
+   "dur": 9.665,
+   "sentences": [
+    {
+     "text": "Was Onoda loyal, or did he refuse the truth?",
+     "start": 154.275,
+     "end": 157.294,
+     "words": [
+      {
+       "w": "Was",
+       "start": 154.275,
+       "end": 154.571
+      },
+      {
+       "w": "Onoda",
+       "start": 154.571,
+       "end": 154.999
+      },
+      {
+       "w": "loyal,",
+       "start": 154.999,
+       "end": 155.426
+      },
+      {
+       "w": "or",
+       "start": 155.715,
+       "end": 155.899
+      },
+      {
+       "w": "did",
+       "start": 155.899,
+       "end": 156.136
+      },
+      {
+       "w": "he",
+       "start": 156.136,
+       "end": 156.32
+      },
+      {
+       "w": "refuse",
+       "start": 156.32,
+       "end": 156.715
+      },
+      {
+       "w": "the",
+       "start": 156.715,
+       "end": 156.952
+      },
+      {
+       "w": "truth?",
+       "start": 156.952,
+       "end": 157.294
+      }
+     ]
+    },
+    {
+     "text": "Tell me below.",
+     "start": 157.571,
+     "end": 158.238,
+     "words": [
+      {
+       "w": "Tell",
+       "start": 157.571,
+       "end": 157.808
+      },
+      {
+       "w": "me",
+       "start": 157.808,
+       "end": 157.959
+      },
+      {
+       "w": "below.",
+       "start": 157.959,
+       "end": 158.238
+      }
+     ]
+    },
+    {
+     "text": "His war began at Pearl Harbor.",
+     "start": 158.538,
+     "end": 160.463,
+     "words": [
+      {
+       "w": "His",
+       "start": 158.538,
+       "end": 158.8
+      },
+      {
+       "w": "war",
+       "start": 158.8,
+       "end": 159.063
+      },
+      {
+       "w": "began",
+       "start": 159.063,
+       "end": 159.442
+      },
+      {
+       "w": "at",
+       "start": 159.442,
+       "end": 159.646
+      },
+      {
+       "w": "Pearl",
+       "start": 159.646,
+       "end": 160.025
+      },
+      {
+       "w": "Harbor.",
+       "start": 160.025,
+       "end": 160.463
+      }
+     ]
+    },
+    {
+     "text": "Watch its final hours next, and follow for more.",
+     "start": 160.768,
+     "end": 163.716,
+     "words": [
+      {
+       "w": "Watch",
+       "start": 160.768,
+       "end": 161.124
+      },
+      {
+       "w": "its",
+       "start": 161.124,
+       "end": 161.37
+      },
+      {
+       "w": "final",
+       "start": 161.37,
+       "end": 161.725
+      },
+      {
+       "w": "hours",
+       "start": 161.725,
+       "end": 162.081
+      },
+      {
+       "w": "next,",
+       "start": 162.081,
+       "end": 162.381
+      },
+      {
+       "w": "and",
+       "start": 162.676,
+       "end": 162.889
+      },
+      {
+       "w": "follow",
+       "start": 162.889,
+       "end": 163.243
+      },
+      {
+       "w": "for",
+       "start": 163.243,
+       "end": 163.456
+      },
+      {
+       "w": "more.",
+       "start": 163.456,
+       "end": 163.716
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
